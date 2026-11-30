@@ -1,0 +1,232 @@
+/* Design polish pass. This file loads last and only overrides: one page frame, one text width, one title face,
+   two corner radii, flat surfaces, quieter selected states, and the six feeling colors kept for the six feelings.
+   Rules are grouped by view; the comment above each rule names the problem it fixes. */
+
+/* ================= tokens ================= */
+/* small grey text missed AA contrast on the sunk ground (light theme only; the dark theme rules are more specific and still win) */
+:root{--muted:#62657a; --measure:46rem}
+
+/* ================= every view: frame, measure, type roles ================= */
+/* content sat 16 px from the window edge at 1440 px: a 1280 px column with 48 px gutters, 16 px on phones */
+.wrap{max-width:1376px; padding-left:max(clamp(16px, 4vw, 48px), env(safe-area-inset-left, 0px)); padding-right:max(clamp(16px, 4vw, 48px), env(safe-area-inset-right, 0px))}
+.foot{max-width:1376px}
+/* about a dozen different text widths: headings, intros and the lists under them now share one right edge */
+.sec-h, .prose, .note, .lede, .h-rit-h, .lab-intro, .i-acc, .y-board, .c-topics, .c-move > div, .c-before, .nb-fam-h span, .foot p{max-width:var(--measure)}
+/* the gradient dash above every heading was the only gradient ornament and spent two feeling colors on decoration */
+.sec-h::before{display:none}
+/* the kicker was only styled inside a page heading, so the Lab header showed it as body text */
+.kicker{font-size:0.75rem; font-weight:650; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted)}
+/* sentence-length metadata was set in tracked capitals and wrapped to four lines: capitals stay for short labels only */
+.co-card .eyebrow, .lab-meta .eyebrow, .r-text > .eyebrow, .lab-head .kicker{font-size:0.8125rem; font-weight:500; letter-spacing:0; text-transform:none; line-height:1.45; color:var(--muted)}
+.co-card .eyebrow::first-letter{text-transform:uppercase}
+/* titles of the same rank switched between serif and sans from view to view */
+.card h3, .nb-card h3, .x-card h3, .o-card h3, .b-intro h3, .b-card h3{font-family:var(--serif); font-weight:600; font-size:1.25rem; line-height:1.2; letter-spacing:-0.012em}
+/* side-panel body text was 14, 15 or 16 px depending on the view */
+.b-intro p, .b-card p, .m-story p, .s-steps p{font-size:0.9375rem; line-height:1.55}
+/* in those panels the paragraph rule also caught the small label above the title ("Feeling", "Step 1 of 7"), which grew to body size */
+.b-intro .eyebrow, .b-card .eyebrow, .m-story .eyebrow, .s-steps .eyebrow{font-size:0.75rem; line-height:1.6}
+/* a label sat as far from its own text as from the text before it */
+.i-dl, .x-dl, .o-card dl{display:block}
+.i-dl dt, .x-dl dt, .o-card dt{margin-top:16px}
+.i-dl dt:first-child, .x-dl dt:first-child, .o-card dt:first-child{margin-top:0}
+.i-dl dd, .x-dl dd, .o-card dd{margin:3px 0 0}
+/* QA: the feeling card wraps each label and its text in a div, so every label is a first child and lost the space above it (labels touched the text before them) */
+.o-card dl > div + div{margin-top:16px}
+/* a line could end in a lone opening bracket before a citation */
+.nw{white-space:nowrap}
+.nw > .cite{white-space:normal}
+
+/* ================= every view: surfaces, corners, states ================= */
+/* shadows on some panels and not on their neighbors: flat surfaces with hairlines; small buttons lose the 22 px blur and the link underline */
+.panel-c, .o-eq .o-box, .q-item, .well, .btn{box-shadow:none}
+.btn{text-decoration:none}
+/* five corner radii: 12 px for cards, wells, photos and panels, 8 px for inset blocks */
+.well, .f-card, .r-card, .lab-card, .lab-plot, .lab-hero, .co-card, .x-sim-face, .lab-task{border-radius:var(--r)}
+.nk, .r-how, .c-before, .c-idea, .o-tl .o-item, .m-mol .m-fig, .r-vid iframe, .s-hz svg, .s-iso-wrap{border-radius:8px}
+/* three hover idioms: a border change on cards, a slight zoom on photographs */
+.lab-card{transition:border-color .15s}
+.lab-card:hover{transform:none; box-shadow:none; border-color:var(--ink-2)}
+.f-card:hover img, .f-card:focus-visible img, .r-card:hover img, .r-card:focus-visible img{transform:scale(1.03)}
+/* two constructions for an inset note: one sunk box; the side bar stays only where its color is a verdict (.y-verd) */
+.callout, .hv-q, .lab-assumed{border-left:0; border-radius:8px; background:var(--sunk); padding:10px 14px}
+.o-verdict{border-left:0; padding-left:0}
+/* a selected chip in a pale feeling color had a border under 3:1 on white */
+.chip[aria-pressed="true"], .chip[aria-selected="true"]{border-color:color-mix(in srgb, var(--c, var(--brand)) 60%, var(--ink))}
+/* tag text missed AA contrast on its own tint */
+.tag.t-exp{color:color-mix(in srgb, var(--good) 80%, var(--ink))}
+.tag.t-cor{color:color-mix(in srgb, var(--warm) 70%, var(--ink))}
+.tag.t-ani{color:color-mix(in srgb, var(--c-wonder) 45%, var(--ink))}
+/* unlit meter squares were 1.3:1 against the page, so an empty meter looked like a glitch: outlined squares */
+.meter i{background:transparent; box-shadow:inset 0 0 0 1.5px color-mix(in srgb, var(--muted) 50%, var(--surface))}
+.meter i.on{box-shadow:none}
+/* the AI label was the loudest thing on a photograph: one quiet label */
+.badge-ai{font-size:0.625rem; background:rgba(8,10,20,0.5); color:rgba(255,255,255,0.9); padding:2px 6px; border-radius:4px}
+
+/* ================= header and menu ================= */
+/* the selected view was a solid black pill, the darkest object on every page: an underline tab, as in the Lab steps */
+.subnav{gap:22px; padding-block:0}
+.subnav button{padding:11px 1px 9px; border-radius:0; border-bottom:2px solid transparent}
+.subnav button:hover{background:none; color:var(--ink)}
+.subnav button[aria-selected="true"]{background:none; color:var(--ink); font-weight:600; border-bottom-color:var(--brand)}
+/* the pressed sound switch used the same black: the tinted look of a pressed chip */
+.snd[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand); color:var(--ink)}
+/* the sound icon was built from two boxes and read as a smudge: a speaker in the stroke style of the brand mark, crossed when off, with waves when on */
+.snd-i{width:16px; height:16px; background:currentColor; -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='m22 9-6 6M16 9l6 6'/%3E%3C/svg%3E") center / contain no-repeat; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='m22 9-6 6M16 9l6 6'/%3E%3C/svg%3E") center / contain no-repeat}
+.snd-i::before, .snd-i::after{content:none}
+.snd[aria-pressed="true"] .snd-i{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13'/%3E%3C/svg%3E"); mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13'/%3E%3C/svg%3E")}
+@media (max-width:640px){
+  /* the eight parts wrapped into two ragged rows of 30 px buttons, and the header held 116 to 155 px of the screen while reading:
+     an aligned 4 by 2 grid of 40 px targets that scrolls away, so only the row of views stays stuck (--bar is set in 00_core.js) */
+  .bar{gap:4px 8px; min-height:0; padding-block:4px 6px}
+  .tabs{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:2px; width:100%; order:3; overflow:visible}
+  .tabs button{padding:0 4px; min-height:40px; font-size:0.8125rem; text-align:center}
+  .top{top:calc(-1 * var(--bar, 0px))}
+  /* QA: the address always names the open part (#home, #lab), and a browser scrolls to that part when the page loads. With only the row of views
+     counted in --top, a phone opened 130 px down with the name and the eight parts out of sight. A part counts the row that scrolls away as its own margin,
+     so a page opens at the very top; places inside a page still stop just under the row of views. */
+  main > section{scroll-margin-top:var(--bar, 0px)}
+  /* the row of views scrolls sideways with no cue: a clipped item fades out, and the last one can be scrolled clear */
+  .subnav{gap:18px; padding-right:40px; -webkit-mask-image:linear-gradient(90deg, #000 calc(100% - 36px), transparent); mask-image:linear-gradient(90deg, #000 calc(100% - 36px), transparent)}
+}
+/* most controls were 28 to 34 px high on touch screens */
+@media (pointer:coarse){
+  button.chip, .seg button, .btn, .snd, .subnav button, .f-btn, .toggle{min-height:40px}
+  .chips{gap:8px}
+  .m-dots button, .s-steps .s-dots button{width:36px; height:36px}
+  .r-x{width:44px; height:44px}
+}
+
+/* ================= start page ================= */
+/* the lede sat on the bright horizon with a 10 percent shade: the shade follows the text (lower left on a wide screen, the lower half on a phone) and leaves the sunrise alone */
+.h-shade{background:linear-gradient(180deg, rgba(6,9,26,0.45) 0%, rgba(6,9,26,0) 26%), radial-gradient(120% 95% at 0% 100%, rgba(6,9,26,0.8) 0%, rgba(6,9,26,0.55) 36%, rgba(6,9,26,0) 68%), linear-gradient(180deg, rgba(6,9,26,0) 64%, rgba(6,9,26,0.5) 100%)}
+.h-hero .lede{text-shadow:0 1px 2px rgba(4,6,20,0.5)}
+@media (max-width:900px){ .h-shade{background:linear-gradient(180deg, rgba(6,9,26,0.5) 0%, rgba(6,9,26,0.08) 20%, rgba(6,9,26,0.32) 38%, rgba(6,9,26,0.64) 52%, rgba(6,9,26,0.88) 100%)} }
+/* four hues striped the page under the hero, each a feeling color used for a move of the session: the moves are numbered 1 to 4 */
+.h-doors .h-door{border-top:1px solid var(--rule)}
+/* white titles sat on bright smoke and sky: the shade starts higher and the place line keeps to two lines (the full name is in the opened panel) */
+.r-card::after{background:linear-gradient(180deg, rgba(5,7,18,0) 28%, rgba(5,7,18,0.6) 58%, rgba(5,7,18,0.92) 100%)}
+.r-meta span{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+
+/* ================= start page: the ritual panel ================= */
+/* the first kicker line ran under the round close button */
+.r-text > .eyebrow{padding-right:44px}
+@media (min-width:861px){
+  /* the photograph floated in a near-black slab with dead bands above and below: a figure on the same sheet, level with the text, that stays while the text scrolls */
+  .r-panel{border-radius:var(--r)}
+  .r-fig{background:var(--surface); place-items:start stretch; align-self:start; position:sticky; top:0; min-height:0; padding:22px 0 22px 24px}
+  .r-fig img{height:auto; max-height:calc(100vh - 80px); border-radius:8px}
+  .r-x{background:var(--sunk); color:var(--ink)}
+}
+@media (max-width:860px){
+  /* on a phone the photograph's grid row collapsed and the picture was painted over the title and first paragraph: normal flow */
+  .r-body{display:block}
+  .r-fig{display:block}
+  .r-fig img{height:auto; max-height:46vh}
+}
+
+/* ================= Experience ================= */
+/* meta text sat on aurora green and the lit limb of the Earth: a deeper shade */
+.f-card::after{background:linear-gradient(180deg, rgba(5,7,18,0) 30%, rgba(5,7,18,0.62) 62%, rgba(5,7,18,0.9) 100%)}
+.f-card .f-n{color:#e6e9f7}
+/* the AI label was the first thing read on each card: top right (the inline style pins it left, hence !important), the rating mark below it */
+.f-card .badge-ai{left:auto!important; right:10px!important; z-index:2}
+.f-card .f-done-mark{top:34px}
+/* a rating bar is not a feeling */
+.f-dots i.on{background:var(--brand)}
+/* while a scene asks about sound, the read-out, the first caption and the dead control bar showed through the shade as ghost text */
+.f-player:has(.f-ask:not([hidden])) :is(.f-read, .f-cap, .f-bar){visibility:hidden}
+
+/* ================= In you ================= */
+/* What awe is: a leftover rule removed the top padding, so the heading touched the menu */
+#awe{padding-top:38px}
+@media (max-width:640px){ #awe{padding-top:22px} }
+/* the two ingredients carried amber and teal stripes and the Awe box was centered while its neighbors start at the top; the lavender tint of Awe stays */
+.o-eq .o-box{border-top:1px solid var(--rule)}
+.o-eq .o-awe{align-content:start}
+/* neighbors: a color bar per family, a dot per chip and a stripe on the card; the families already have headings */
+.nb-fam{border-left:0; padding-left:0}
+.nb-chip i{display:none}
+.nb-chip[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+.nb-card{border-top:1px solid var(--rule)}
+/* faces on a phone: three labels covered most of each small portrait; one per row */
+@media (max-width:560px){ .x-faces > :not(:last-child) .badge-ai{display:none} }
+/* brain: the selected region label took the region's own color, dark grey for a dim region, and looked disabled */
+.lbl.sel{background:var(--well-ink); border-color:var(--well-ink); color:#0a0d18}
+/* molecules: "Step 1 of 7" was set in a feeling color at 2 to 3:1 on white (the color is an inline style, hence !important) */
+#mStory > .eyebrow{color:var(--muted)!important}
+
+/* ================= Around you ================= */
+/* read-out lists wrapped on both sides with nothing pairing label and value: table rows with a hairline */
+.s-read{grid-template-columns:minmax(7.5rem, 0.9fr) minmax(0, 1.25fr); gap:0; margin-top:8px}   /* QA: the value column keeps its original share; at 1fr short values such as "rods and cones together" broke into two and three lines on a phone */
+.s-read dt, .s-read dd{padding:7px 0; border-top:1px solid var(--rule)}
+.s-read dt{padding-right:14px}
+.s-read dt:first-of-type, .s-read dd:first-of-type{border-top:0}
+.s-read dd{text-wrap:balance}
+/* a progress bar is not a feeling; the ladder of scales carried one feeling color per card */
+.s-bar i{background:var(--brand)}
+.s-rung{border-top:1px solid var(--rule)}
+
+/* ================= Ideas ================= */
+/* history: names were cut with an ellipsis although there is room for a second line; the color bar per kind had no legend */
+.hv-item{border-left:0; border-radius:8px}
+.hv-item b{white-space:normal; overflow:visible; text-overflow:clip; line-height:1.25}
+@media (max-width:980px){ .hv-list{grid-auto-columns:minmax(210px, 64vw)} .hv-item{align-items:start} .hv-item b{display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden} }
+/* Religion and sovereignty: the side column was 340 px here and 380 px on the other tools */
+@media (min-width:981px){ .i-app{grid-template-columns:minmax(0, 1fr) minmax(300px, 380px)} }
+/* on a phone the courtyard diagram shrank to 5 px labels: 60_ideas.js draws it as two halves, side by side on a wide screen, stacked on a phone */
+#iAppSvg{display:grid; grid-template-columns:625fr 275fr}
+@media (max-width:640px){ #iAppSvg{grid-template-columns:1fr; justify-items:center} #iAppSvg svg + svg{width:46%} }
+
+/* ================= Lab ================= */
+/* the Take part text was cut into three blocks around its citation, because .prose is a grid and the text has no paragraph */
+.lt-intro > .prose{display:block}
+.lt-intro > .prose > * + *{margin-top:12px}
+/* two filled buttons at once: in Take part only Start is filled */
+.lab-take ~ .lab-next .btn.primary{background:var(--surface); border-color:var(--rule); color:var(--ink)}
+.lab-take ~ .lab-next .btn.primary:hover{border-color:var(--ink-2)}
+/* data marks in pale lavender were about 2:1 on white, and "found nothing clear" squares were 1.2:1 so the grid looked half empty */
+.sq.s1{background:var(--brand)}
+.sq.s0{background:var(--surface); box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--muted) 50%, var(--surface))}
+.lt-row i, .lt-people i.on, .lt-meter b{background:var(--brand)}
+.lt-dot{border-color:var(--brand)}
+/* the class tally: bars in a tint of the brand color and grey for the second group; counts stay dark so they read on a short bar */
+.tb{background:color-mix(in srgb, var(--brand) 45%, var(--surface))}
+.tb.t1{background:color-mix(in srgb, var(--muted) 45%, var(--surface))}
+.tb b{color:var(--ink)}
+.tally-sum .t0 b{color:var(--brand)}
+.tally-sum .t1 b{color:var(--ink-2)}
+@media (max-width:640px){
+  /* the four steps wrapped into two rows and the underline hung in mid-air: one row of equal columns, number above label */
+  .lab-steps{flex-wrap:nowrap; gap:0}
+  .lab-steps button{flex:1 1 0; min-width:0; flex-direction:column; gap:4px; padding:8px 2px 9px; font-size:0.75rem; line-height:1.2; text-align:center}
+}
+
+/* ================= Course ================= */
+/* semester: a color bar per move; the four moves are rows with a hairline, like the other rows of the week */
+.c-move{border-left:0; border-top:1px solid var(--rule); padding:14px 0 4px}
+/* two filled buttons in one week: only the scene of the first move is filled */
+.c-move ~ .c-move .btn.primary{background:var(--surface); border-color:var(--rule); color:var(--ink)}
+.c-move ~ .c-move .btn.primary:hover{border-color:var(--ink-2)}
+/* classroom: the title of a shorter move card sat lower than the others, and the cards used a square color bar */
+.cl-move{align-content:start; border:1px solid var(--rule); border-radius:var(--r); padding:14px 16px}
+/* classroom: five columns of 25-character lines with buttons at five heights: wider cards, the button on the bottom line */
+.cl-cards{grid-template-columns:repeat(auto-fill, minmax(min(300px, 100%), 1fr))}
+.cl-cards .card{border-top:1px solid var(--rule); grid-template-rows:auto auto auto 1fr auto}
+.cl-cards .card > p:last-child{align-self:end}
+/* classroom: the filter repeated the move colors as dots */
+#clFilter .chip i{display:none}
+#clFilter .chip[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+/* outdoors: four columns of dense text: three wider cards per row */
+.co-list{grid-template-columns:repeat(auto-fill, minmax(min(380px, 100%), 1fr)); gap:16px}
+/* topic bank: the strength meter followed the title and wrapped alone to a second line: one column at the right */
+.tp > summary{padding-right:92px}
+.tp .fold-t .meter{position:absolute; right:44px; top:21px; margin-left:0}
+
+/* ================= Library ================= */
+/* the five help folds made four uneven boxes and an orphan above the search: one row of short titles; the description shows when a fold is open */
+#evidence .e-folds{grid-template-columns:repeat(auto-fit, minmax(220px, 1fr))}
+#evidence .e-folds .fold:not([open]) > summary .fold-d{display:none}
+#evidence .e-folds .fold:not([open]) > summary{height:100%; align-content:center}
+#evidence .e-folds .fold:not([open]) .fold-t{font-size:0.9375rem}
+/* record titles ran to about 170 characters a line */
+.e-rec h3, .e-rec .e-src{max-width:56rem}

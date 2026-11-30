@@ -93,3 +93,26 @@ table.i-lev td{font-size:0.8125rem}
 .e-legend ol, .e-legend ul{margin:0; padding-left:20px; display:grid; gap:6px}
 .e-layout{display:block!important}
 @media (max-width:900px){ .o-eight{grid-template-columns:repeat(2, minmax(0, 1fr))} }
+
+/* the week in four moves; the classroom; outdoors */
+.c-before{font-size:0.9375rem; color:var(--ink-2); padding:10px 12px; background:var(--sunk); border-radius:10px}
+.c-moves{display:grid; gap:10px}
+.c-move{display:grid; grid-template-columns:7.2rem minmax(0, 1fr); gap:14px; padding:12px 0 12px 14px; border-left:4px solid var(--c)}
+.c-move h4{display:grid; gap:2px; align-content:start} .c-move h4 b{font:600 1.125rem/1.2 var(--serif); color:var(--ink)} .c-move h4 span{font-size:0.6875rem; color:var(--muted); font-weight:500; letter-spacing:0.02em}
+.c-move > div{display:grid; gap:8px} .c-move ul{margin:0; padding-left:18px; display:grid; gap:5px} .c-move p, .c-move li{font-size:0.9375rem; color:var(--ink-2)}
+.c-exit{font:400 1.0625rem/1.5 var(--serif); color:var(--ink)!important}
+.c-proj{font-size:0.9375rem; color:var(--ink-2)}
+.cl-moves{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:10px; margin-bottom:18px}
+.cl-move{border-top:4px solid var(--c); background:var(--surface); border-radius:0 0 12px 12px; padding:12px 14px; display:grid; gap:4px; border-left:1px solid var(--rule); border-right:1px solid var(--rule); border-bottom:1px solid var(--rule)}
+.cl-move b{font:600 1.25rem/1.2 var(--serif); color:var(--ink)} .cl-move i{font-style:normal; font-size:0.75rem; color:var(--muted)} .cl-move span{font-size:0.875rem; color:var(--ink-2)}
+.cl-tools{display:grid; grid-template-columns:minmax(0, 1.6fr) minmax(240px, 1fr); gap:14px; margin-bottom:20px}
+#clTallyKind{margin-bottom:12px}
+.cl-clock{font:600 4.5rem/1 var(--serif); color:var(--ink); font-variant-numeric:tabular-nums; margin:6px 0 12px}
+.cl-clock.run{color:var(--brand)} .cl-clock.done{color:var(--bad)}
+.cl-cards{margin-top:12px}
+.cl-cards .card{border-top:3px solid var(--c)} .cl-cards ol{margin:0; padding-left:18px; display:grid; gap:4px; font-size:0.9375rem; color:var(--ink-2)}
+.co-list{display:grid; grid-template-columns:repeat(auto-fill, minmax(330px, 1fr)); gap:14px; margin-top:12px}
+.co-card{background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:16px 18px; display:grid; gap:8px; align-content:start}
+.co-card h3{font:600 1.25rem/1.2 var(--serif)} .co-card p, .co-card li{font-size:0.9375rem; color:var(--ink-2)} .co-card ol, .co-card ul{margin:0; padding-left:18px; display:grid; gap:4px}
+.co-tags{display:flex; flex-wrap:wrap; gap:5px} .co-tags .tag{text-transform:none; letter-spacing:0}
+@media (max-width:900px){ .cl-moves{grid-template-columns:repeat(2, minmax(0, 1fr))} .cl-tools{grid-template-columns:1fr} .c-move{grid-template-columns:1fr; gap:6px} }

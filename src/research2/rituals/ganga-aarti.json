@@ -1,0 +1,49 @@
+{
+  "id": "ganga-aarti",
+  "name": "Ganga Aarti",
+  "place": "Ghats of Varanasi (best known at Dashashwamedh Ghat), Uttar Pradesh, India",
+  "tradition": "Hinduism",
+  "when": "Every evening, starting soon after sunset; it lasts about 45 minutes",
+  "what": "Each evening soon after sunset, priests stand on raised platforms at the river's edge and offer fire to the Ganges. They raise and circle tiered brass lamps and incense while bells, conch shells and sung prayers fill the steps.",
+  "how": "Several priests in matching dress make the same movements at the same time, and their flames stand out against the darkening river. The crowd watches from the steps and from boats moored along the bank, so the rite has its audience on both sides.",
+  "levers": {
+    "scale": 1,
+    "threshold": 1,
+    "light": 3,
+    "sound": 3,
+    "together": 2,
+    "ordeal": 0
+  },
+  "sensitivity": "This is daily worship, not a show for visitors, although many visitors attend. The priests perform in public on a stage, so the photograph does not intrude on a private moment. Use the scaled rendition (the original is 16.6 MB). No sound recording is attached: the collector set aside one Varanasi recording because its title names a Shiva ceremony, not this rite, and its Commons page was tagged 'License review needed'.",
+  "image": {
+    "ritual": "Ganga Aarti",
+    "tradition": "Hinduism",
+    "place": "Ghats of Varanasi, Uttar Pradesh, India",
+    "kind": "image",
+    "title": "File:Ganga Aarti Varanasi.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ganga_Aarti_Varanasi.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Ganga_Aarti_Varanasi.jpg/1920px-Ganga_Aarti_Varanasi.jpg",
+    "thumbWidth": 1600,
+    "thumbHeight": 1248,
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Philip Nalangan",
+    "credit": "Philip Nalangan, \"Ganga Aarti Varanasi.jpg\" (Wikimedia Commons), CC BY-SA 4.0",
+    "width": 4656,
+    "height": 3632,
+    "sizeBytes": 16558414,
+    "dateTaken": "2015-12-14",
+    "shows": "Priests in matching dress stand on raised platforms facing the Ganges and move large tiered oil lamps together (from the photographer's description).",
+    "lever": "light; together",
+    "cautions": "16.6 MB original; use the scaled rendition (about 0.8 MB). For a requested width of 1600 the Commons API returns the 1920px standard rendition URL and reports 1600 x 1248; the file served is probably 1920 x 1498, the same shape. The photographer asks that the attribution be visible and readable. The Commons page does not say which ghat the photograph shows."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dashashwamedh_Ghat",
+    "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/dashashwamedh-ghat",
+    "https://en.wikipedia.org/wiki/Arti_(Hinduism)",
+    "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg"
+  ],
+  "checkedOn": "2026-11-30"
+}

@@ -1,0 +1,38 @@
+/* First page: the strip of rituals and the panel that opens from it */
+.h-rit{padding-block:8px 34px}
+.h-rit-h{display:grid; gap:6px; max-width:50rem; margin-bottom:14px}
+.r-strip{display:grid; grid-auto-flow:column; grid-auto-columns:minmax(210px, 250px); gap:12px; overflow-x:auto; padding-bottom:10px; scroll-snap-type:x proximity; scrollbar-width:thin}
+.r-card{position:relative; aspect-ratio:4/5; border:0; padding:0; border-radius:14px; overflow:hidden; cursor:pointer; background:#0a0d1a; color:#fff; font:inherit; text-align:left; scroll-snap-align:start; isolation:isolate}
+.r-card img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 1.2s ease}
+.r-card:hover img, .r-card:focus-visible img{transform:scale(1.06)}
+.r-card::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,7,18,0) 45%, rgba(5,7,18,0.88) 100%); z-index:1}
+.r-meta{position:absolute; left:12px; right:12px; bottom:11px; z-index:2; display:grid; gap:1px}
+.r-meta b{font:600 1.0625rem/1.2 var(--serif)}
+.r-meta span{font-size:0.75rem; color:#dfe2f3}
+.r-tags{position:absolute; right:9px; top:9px; z-index:2; display:flex; gap:5px}
+.r-tags i{font-style:normal; font-size:0.75rem; width:24px; height:24px; display:grid; place-items:center; border-radius:50%; background:rgba(8,10,20,0.62); color:#fff}
+.r-box{position:fixed; inset:0; z-index:150; background:rgba(6,8,18,0.82); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); display:grid; place-items:center; padding:18px}
+.r-panel{position:relative; width:min(1180px, 100%); max-height:calc(100vh - 36px); background:var(--surface); color:var(--ink); border-radius:16px; overflow:hidden; display:grid}
+.r-x{position:absolute; right:10px; top:10px; z-index:3; width:38px; height:38px; border-radius:50%; border:0; background:rgba(8,10,20,0.66); color:#fff; font-size:1rem; cursor:pointer}
+.r-body{display:grid; grid-template-columns:minmax(0, 1.25fr) minmax(320px, 1fr); max-height:calc(100vh - 36px); overflow:auto}
+.r-fig{margin:0; background:#06080f; display:grid; place-items:center; min-height:320px}
+.r-fig img{display:block; width:100%; height:100%; max-height:calc(100vh - 36px); object-fit:contain}
+.r-text{padding:22px 24px 20px; display:grid; gap:11px; align-content:start; font-size:0.9375rem; color:var(--ink-2)}
+.r-text h3{font:600 1.75rem/1.15 var(--serif); color:var(--ink)}
+.r-how{padding:10px 12px; background:var(--sunk); border-radius:10px}
+.r-lev{margin:0; display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:5px 14px; font-size:0.8125rem}
+.r-lev dd{margin:0}
+.r-av{display:grid; gap:6px}
+.r-av audio{width:100%; height:38px}
+.r-vid iframe{width:100%; aspect-ratio:16/9; border:0; border-radius:10px; display:block}
+.r-cred{font-size:0.75rem; color:var(--muted)}
+.r-cred summary{cursor:pointer; font-weight:600}
+.r-cred ul{margin:6px 0 0; padding-left:16px; display:grid; gap:3px}
+.r-nav{display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-top:4px}
+@media (max-width:860px){ .r-box{padding:0} .r-panel{border-radius:0; max-height:100vh; height:100vh} .r-body{grid-template-columns:1fr; max-height:100vh} .r-fig{min-height:0} .r-fig img{max-height:46vh} .r-text{padding:16px} .r-strip{grid-auto-columns:minmax(160px, 46vw)} }
+
+/* the first page: four doors, one per move of a session */
+.h-doors{grid-template-columns:repeat(4, minmax(0, 1fr))}
+.h-doors .h-door{border-top:3px solid var(--c, var(--rule))}
+@media (max-width:1100px){ .h-doors{grid-template-columns:repeat(2, minmax(0, 1fr))} }
+@media (max-width:640px){ .h-doors{grid-template-columns:1fr} }

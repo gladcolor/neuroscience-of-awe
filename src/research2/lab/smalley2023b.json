@@ -1,0 +1,106 @@
+{
+  "key": "smalley2023b",
+  "ids": [
+    "smalley2023b"
+  ],
+  "title": "Six skies over one view",
+  "question": "Does the same view feel more beautiful, more awe-inspiring and worth more money to visit when the sky shows a sunrise, sunset, storm, rainbow or starry night instead of a plain blue sky, and does this differ between a city view and a nature view?",
+  "participants": "2,509 people in an online experiment (abstract). Each person was placed at random in the urban group or the natural group (secondary report). The exact group sizes, the country, the recruitment panel, and the age and sex mix were not read, because the full text sits behind a captcha.",
+  "task": "You are placed at random in one of two groups: a city view or a nature view. Both views are computer-generated and share the same layout. You see the same view six times, each time with a different sky: sunrise, midday blue sky, a thunderstorm with visible lightning, a rainbow, sunset, and night with a bright moon and stars. For each picture you rate how beautiful it is from 0 to 10. You rate how much awe and wonder it makes you feel from 0 to 10, with one question. You then say how much money you would pay to visit that place as shown.",
+  "conditions": [
+    {"name": "Setting: urban", "what": "A computer-generated city view. Between-subjects factor: a person sees only this view or only the natural one. Source: abstract (matched urban or natural settings) and secondary report (random assignment)."},
+    {"name": "Setting: natural", "what": "A computer-generated nature view with the same scene structure as the city view. A later paper describes the surroundings as city or lake. Source: abstract; Martens et al. 2026."},
+    {"name": "Sky: blue sky (control)", "what": "Midday, sunny, clear blue sky. This is the comparison condition. Source: press release and secondary report."},
+    {"name": "Sky: sunrise", "what": "The same view at sunrise. Source: abstract and press release."},
+    {"name": "Sky: sunset", "what": "The same view at sunset. Source: abstract and press release."},
+    {"name": "Sky: rainbow", "what": "The same view with a rainbow. Source: abstract and press release."},
+    {"name": "Sky: thunderstorm", "what": "The same view under a storm with visible lightning. Source: abstract (storms); secondary report (visible lightning)."},
+    {"name": "Sky: night", "what": "The same view at night with a prominent moon and stars. Source: abstract (nightfall); secondary report and Martens et al. 2026 (moon and stars)."}
+  ],
+  "outcomes": [
+    {"name": "Beauty", "unit": "rating, 0 to 10", "howMeasured": "One rating per picture. The 0 to 10 range comes from a secondary news report, not from the paper. The exact wording was not read."},
+    {"name": "Awe", "unit": "rating, 0 to 10", "howMeasured": "One single item per picture on how much awe and wonder the scene inspired. The 0 to 10 range comes from a secondary news report. A later paper confirms it was a single-item measure. The exact wording was not read."},
+    {"name": "Willingness to pay to visit", "unit": "money amount (currency and answer format not read)", "howMeasured": "People said how much they would be prepared to pay to visit the landscape as shown. It is a stated amount, not real money. Reports give only percent differences between conditions."}
+  ],
+  "numbers": [
+    {"what": "participants, total", "value": 2509, "sd": null, "n": 2509, "source": "abstract (read on the University of Vienna research portal and OpenAlex) Check: abstract re-read, 2,509 confirmed.", "confidence": "medium", "checked": "confirmed"},
+    {"what": "settings (between subjects)", "value": 2, "sd": null, "n": null, "source": "abstract: matched urban or natural virtual settings; random assignment from secondary: Earth.com article, 20 Jan 2023", "confidence": "medium", "checked": "confirmed"},
+    {"what": "sky conditions each person rated (within subjects)", "value": 6, "sd": null, "n": null, "source": "abstract says six ephemeral phenomena; secondary: Earth.com says each participant saw six images; figure caption quoted by Medical Xpress: six conditions in the urban and the natural setting Check: the abstract says six ephemeral phenomena. That blue sky is one of the six pictures rests on the news report, which lists sunrise, blue sky, thunderstorm, rainbow, sunset and night.", "confidence": "medium", "checked": "confirmed"},
+    {"what": "beauty rating scale, lowest and highest point", "value": "0 to 10", "sd": null, "n": null, "source": "secondary: Earth.com article Check: the news report was re-read and says this. Not checked against the paper.", "confidence": "low", "checked": "unconfirmed"},
+    {"what": "awe rating scale, lowest and highest point (single item)", "value": "0 to 10", "sd": null, "n": null, "source": "secondary: Earth.com article for the range; Martens et al. 2026 (PMC12698502) for single item Check: the news report was re-read and says this. Not checked against the paper.", "confidence": "low", "checked": "unconfirmed"},
+    {"what": "willingness to pay, natural view, sunrise compared with midday blue sky, percent more", "value": "almost 10", "sd": null, "n": null, "source": "secondary: University of Exeter press release, also EurekAlert and ScienceDaily copies Check: the news report was re-read and says this. Not checked against the paper.", "confidence": "low", "checked": "unconfirmed"},
+    {"what": "willingness to pay, natural view, sunrise compared with thunderstorm, percent more", "value": 41, "sd": null, "n": null, "source": "secondary: Earth.com article Check: the news report was re-read and says this. Not checked against the paper.", "confidence": "low", "checked": "unconfirmed"},
+    {"what": "willingness to pay, natural view, thunderstorm as a share of blue sky (ratio)", "value": 0.78, "sd": null, "n": null, "source": "computed: 1.10 divided by 1.41, from the two secondary percent figures above; rough because the first figure is 'almost 10' Check: arithmetic is right, but both inputs are secondary and one is only 'almost 10'.", "confidence": "low", "checked": "unconfirmed"}
+  ],
+  "effects": [
+    {"what": "Natural view rated more positively than urban view overall (beauty, awe, willingness to pay)", "d": null, "ci": null, "p": null, "source": "abstract; direction only, no size read", "confidence": "medium", "checked": "confirmed"},
+    {"what": "Sunrise and sunset were the most valued sky conditions in both settings", "d": null, "ci": null, "p": null, "source": "abstract; direction only, no size read", "confidence": "medium", "checked": "confirmed"},
+    {"what": "The higher value of sunrise and sunset was partly mediated by higher beauty and awe ratings", "d": null, "ci": null, "p": null, "source": "abstract; mediation paths and their sizes not read", "confidence": "medium", "checked": "confirmed"},
+    {"what": "Rainbow, storm and night each shrank the gap between urban and natural ratings (setting by sky interaction)", "d": null, "ci": null, "p": null, "source": "abstract; direction only, no size read", "confidence": "medium", "checked": "confirmed"},
+    {"what": "Urban view: every non-blue-sky condition raised awe above the blue-sky control, to different degrees; rainbow gave the highest urban awe", "d": null, "ci": null, "p": null, "source": "secondary: Earth.com article Check: the news report was re-read and says this. Not checked against the paper.", "confidence": "low", "checked": "unconfirmed"},
+    {"what": "Beauty: sunrise, rainbow and sunset raised beauty ratings; sunset in the natural view was the most beautiful scene of all twelve", "d": null, "ci": null, "p": null, "source": "secondary: Earth.com article Check: the news report was re-read and says this. Not checked against the paper.", "confidence": "low", "checked": "unconfirmed"},
+    {"what": "Night scenes with moon and stars gave some of the lowest awe scores", "d": null, "ci": null, "p": null, "source": "later paper quoting it: Martens, Prokopetz and Tomlinson 2026, introduction (PMC12698502) Check: confirmed in that paper's introduction.", "confidence": "medium", "checked": "confirmed"}
+  ],
+  "replications": [
+    {"who": "No direct replication found", "year": null, "n": null, "result": "No study was found that repeats the six-sky design with new participants; the search budget ran out before citing papers could be checked fully.", "id": "", "source": "Semantic Scholar citation list for doi 10.1016/j.jenvp.2023.101955", "checked": "unconfirmed"},
+    {"who": "Martens, Prokopetz and Tomlinson (related study, not a replication)", "year": 2026, "n": 99, "result": "With real photographs shown within subjects, star photos (AWE-S mean 3.97, SD 1.25, scale 1 to 7) and deep-space photos (4.29, SD 1.37) gave much more awe than urban photos (2.63, SD 1.22), partial eta squared 0.43, which contrasts with the low awe for the computer-generated night scene in Smalley and White.", "id": "", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698502/ (paper, results table; a pilot with 14 people showed the same pattern) Check: confirmed. Published online December 2025, in the 2026 volume. Seven photos per set, 20 seconds each.", "checked": "confirmed"},
+    {"who": "Smalley, White and Hartig (follow-up paper by the same group)", "year": 2026, "n": null, "result": "Titled 'Of sunsets, stars, and rainbows: Embracing the sky in restoration research' (Journal of Environmental Psychology 111:103002); closed access and not read, so it is unknown whether it holds new data.", "id": "", "source": "https://api.openalex.org/works/doi:10.1016/j.jenvp.2026.103002 (metadata only)", "checked": "unconfirmed"}
+  ],
+  "verdict": "A single large online study with a clear pattern but no independent replication yet, so treat the rank order of skies as promising and the exact sizes as unknown here.",
+  "simulate": "Honest state: the paper's means and standard deviations were not read, so a simulation with real distributions cannot be built yet. Proposed build once the table of means is copied in from the open-access paper: outcome is the awe rating (0 to 10, whole numbers). Each drawn participant is assigned to the urban or the natural view and gives six ratings, one per sky. Draw each rating from a normal distribution with that cell's mean and standard deviation, round it, and clip it to 0 to 10; add a shared person effect so one person's six ratings go up and down together. The headline comparison is sunset against blue sky inside one setting (a paired difference), and the second is the urban minus natural gap under blue sky against the same gap under a rainbow. Default sample: 1,250 per setting, close to the real study if the split was even (the exact split was not read); let the student shrink it to 30 per setting to watch the pattern become unstable. Until the real means are entered, the page should only show the facts that are known: the rank-order statements in effects, and the willingness-to-pay ratios for the natural view (sunrise about 1.10 times blue sky, thunderstorm about 0.78 times blue sky, both from secondary reports). Any placeholder means must be labelled as illustrative and not from the paper.",
+  "selfTest": "A two-minute version is honest. The page assigns the student at random to a city view or a nature view. It shows six pictures of that one view in random order: sunrise, midday blue sky, thunderstorm with lightning, rainbow, sunset, and night with moon and stars. Under each picture the student moves two sliders from 0 to 10 (beauty; awe and wonder) and types what they would pay to visit. At the end the page draws the student's own six-point profile and sets it beside the published pattern: sunrise and sunset on top, rainbow highest for awe in the city, night low on awe, nature above city. The pictures must keep the layout fixed and change only the sky. New images can be generated for this. The original stimuli figure is published under CC BY 4.0, so it could also be shown with credit, once someone opens the paper to copy it.",
+  "discuss": [
+    "The sky changed and the land stayed the same. If awe moves with the sky, is awe about the place or about the moment, and what does that mean for how we map 'awe-inspiring places'?",
+    "Each person rated all six skies on a single 0 to 10 awe question while looking at a screen. How much of the sunset effect could come from people guessing what the study wants, or from what the word 'awe' means to them, and what design would rule that out?",
+    "The night scene scored low on awe here, yet real photos of stars score high in another study, and people who stand under a dark sky often report strong awe. What does a screen image of the night leave out, and how would you test it?"
+  ],
+  "missing": [
+    "Full text was not read: the publisher page showed a captcha and no repository copy was reachable.",
+    "Mean and standard deviation of beauty, awe and willingness to pay for each of the 12 cells (2 settings by 6 skies).",
+    "All test statistics, effect sizes, confidence intervals and p values, including the mediation model.",
+    "Exact group sizes for urban and natural, and any exclusions.",
+    "Exact wording and end labels of the beauty and awe items; the 0 to 10 range rests on one news report.",
+    "Willingness-to-pay question format, currency, and how extreme answers were handled.",
+    "Recruitment source, country, age and sex of participants, and date of data collection.",
+    "Whether picture order was randomised.",
+    "Awe results for the natural view by sky condition."
+  ],
+  "sources": [
+    "https://doi.org/10.1016/j.jenvp.2023.101955",
+    "https://ucrisportal.univie.ac.at/en/publications/beyond-blue-sky-thinking-diurnal-patterns-and-ephemeral-meteorolo",
+    "https://api.openalex.org/works/doi:10.1016/j.jenvp.2023.101955",
+    "https://api.unpaywall.org/v2/10.1016/j.jenvp.2023.101955",
+    "https://api.elsevier.com/content/article/pii/S0272494423000038",
+    "https://news.exeter.ac.uk/?p=771",
+    "https://www.eurekalert.org/news-releases/977120",
+    "https://sciencedaily.com/releases/2023/01/230119112753.htm",
+    "https://www.ecehh.org/?p=7971",
+    "https://medicalxpress.com/news/2023-01-quantifies-wow-factor-sunrise-sunset.html",
+    "https://earth.com/news/sunsets-have-a-wow-factor-that-adds-value-to-landscapes",
+    "https://www.ipm.org/show/amomentofscience/2023-07-25/what-a-view-researching-the-wow-factor",
+    "https://www.geoharmony.com.my/sunrises-and-sunsets-can-impact-health-and-wellbeing/",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jenvp.2023.101955/citations",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698502/",
+    "https://api.openalex.org/works/doi:10.1016/j.jenvp.2026.103002",
+    "https://virtual-nature.com/alex-smalley"
+  ],
+  "audit": {
+    "date": "2026-11-30",
+    "by": "independent second reader",
+    "read": "The abstract (two index pages), the Earth.com news report, and Martens 2026 on PubMed Central. The paper itself could not be opened: the publisher's interface refused the requests.",
+    "result": "The design and the direction of the results match the abstract. Nothing numerical beyond the sample size comes from the paper. The empty placeholder row for cell means was removed from 'numbers'; the gap is listed under 'missing'.",
+    "open": [
+      "Full text was not read: the publisher page showed a captcha and no repository copy was reachable.",
+      "Mean and standard deviation of beauty, awe and willingness to pay for each of the 12 cells (2 settings by 6 skies).",
+      "All test statistics, effect sizes, confidence intervals and p values, including the mediation model.",
+      "Exact group sizes for urban and natural, and any exclusions.",
+      "Exact wording and end labels of the beauty and awe items; the 0 to 10 range rests on one news report.",
+      "Willingness-to-pay question format, currency, and how extreme answers were handled.",
+      "Recruitment source, country, age and sex of participants, and date of data collection.",
+      "Whether picture order was randomised.",
+      "Awe results for the natural view by sky condition."
+    ],
+    "safeToSimulate": "No. There are no means, SDs or group sizes. Build only the self-test and the rank-order display until someone copies the table of means from the open-access paper.",
+    "key": "Meaning of the 'checked' field. confirmed: I re-read the stated source (or redid the arithmetic for a computed value) and it matches. corrected: I changed the entry. unconfirmed: I could not check it against the paper or its abstract, so treat it as a lead, not a fact. 'checked' does not replace 'confidence': a computed or rebuilt value can be confirmed as arithmetic and still be low confidence."
+  }
+}

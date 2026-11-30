@@ -1,0 +1,300 @@
+[
+ {
+  "id": "sunrise-sunset",
+  "group": "Sky, light and time",
+  "title": "Sunrise and sunset",
+  "question": "Why do the two daily edges of light move people more than the same place at noon?",
+  "why": "The best direct test is one online experiment with 2,509 people: the same virtual scene was valued most at sunrise and sunset, partly because ratings of beauty and awe went up. People also post photos of sunset about three to four times as often as sunrise, and such posts are over-represented on coasts with a far horizon and in mountains. Evidence from real skies, with awe measured on the spot, is still missing.",
+  "measure": "Solar elevation for any place and minute (NOAA Solar Calculator); cloud cover at that hour (ERA5 reanalysis or NOAA weather stations); how open the horizon is in the direction of the sun, from an elevation model; and counts of geotagged posts that mention sunset or sunrise, as in dunkel2023.",
+  "evidence": [
+   "smalley2023b",
+   "dunkel2023",
+   "joye2015",
+   "fact_colortemp",
+   "fact_illuminance"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "smalley2023b",
+    "The study used computer-made scenes on a screen. What would you have to add to test the same idea under a real sky?"
+   ],
+   [
+    "dunkel2023",
+    "People post about three times as many sunsets as sunrises. Is that a difference in beauty, or in who is awake?"
+   ]
+  ],
+  "activity": "Open the Dawn scene (feel-dawn). Each student rates awe, beauty and calm from 1 to 7 at three moments in the scene. Then use the sunrise page (space-sun) or the NOAA Solar Calculator to find tonight's sunset time and compass direction for campus. Each student picks one spot with an open western horizon and one without, predicts which will score higher, rates both that evening, and brings the numbers to the next class.",
+  "local": "The summit of Stone Mountain, east of Atlanta, has a 360-degree view that the park says reaches 60 miles on a haze-free day, so a class can watch the sun meet a real horizon there; check the park's gate hours first.",
+  "caution": "The one direct experiment used images on a screen and stated willingness to pay, so the size of the effect under a real sky is unknown."
+ },
+ {
+  "id": "twilight-darkness-clock",
+  "group": "Sky, light and time",
+  "title": "Twilight, darkness and the body clock",
+  "question": "The slow change of light at dusk and dawn sets the body clock; does it also shape awe?",
+  "why": "The biology is solid. Light reaches the body clock through special cells in the retina, the colour shift of twilight is a timing signal in mice, and people who camped in natural light found their internal night moved to match sunset and sunrise. Nobody has tested whether dusk and darkness change awe through these pathways, so the link is a hypothesis.",
+  "measure": "Light level in lux across twilight (a phone light sensor is enough for class); the times of civil, nautical and astronomical twilight for a place and date (NOAA Solar Calculator); and outdoor light at night from the NASA Black Marble satellite product or the World Atlas of Artificial Night Sky Brightness.",
+  "evidence": [
+   "wright2013",
+   "walmsley2015",
+   "legates2014",
+   "brainard2001",
+   "scheer1999",
+   "fact_illuminance",
+   "smalley2023b"
+  ],
+  "strength": 0,
+  "reading": [
+   [
+    "wright2013",
+    "Without electric light the body clock followed the sun. What does that say about how far life in a lit city has moved from the natural cycle of light and dark?"
+   ],
+   [
+    "walmsley2015",
+    "The mouse clock reads the colour shift between blue and yellow at twilight. What would a test of the same idea in people look like?"
+   ]
+  ],
+  "activity": "Twenty minutes outdoors, starting at sunset. Each pair logs lux from a phone light-meter app every two minutes, notes the sky colour at the horizon and overhead, and rates alertness and awe from 1 to 7 each time. Back inside, plot lux on a logarithmic axis against time and mark where the ratings change. Compare the curve with the twilight values in the Library record fact_illuminance and with the sunrise page (space-sun).",
+  "local": "",
+  "caution": "The clock studies measured melatonin and sleep timing, not emotion, and the camping study had only eight participants."
+ },
+ {
+  "id": "night-sky-light-pollution",
+  "group": "Sky, light and time",
+  "title": "The night sky and its loss to light pollution",
+  "question": "If the stars are a source of wonder, what happens to wonder where the stars can no longer be seen?",
+  "why": "The loss itself is well measured: the Milky Way is hidden from more than one third of humanity, and the sky is brightening by 7 to 10% a year. The link to feeling is weaker. Darker US states report more wonder about the universe, and people in more light-polluted areas feel less connected to the night sky, but both are correlations. The one experiment that measured awe is an unpublished student project, and in it light-polluted sky images worked about as well as dark ones.",
+  "measure": "Sky brightness overhead at each home or site from the World Atlas of Artificial Night Sky Brightness; night lights from NASA Black Marble; and naked-eye star counts made by students with the Globe at Night method.",
+  "evidence": [
+   "falchi2016",
+   "kyba2023",
+   "barragan2024",
+   "barnes2024",
+   "dao2016",
+   "nadybal2020",
+   "kahanamoku2020"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "barragan2024",
+    "The correlation is between 50 states, not between people. Name two explanations for it other than light pollution causing less wonder."
+   ],
+   [
+    "kyba2023",
+    "Why do star counts by volunteers show faster brightening than satellites do?"
+   ]
+  ],
+  "activity": "Before class each student looks up the sky brightness at a childhood home and at the current address on the World Atlas map, and answers the survey question used in barragan2024: how often do you feel a deep sense of wonder about the universe? In class, plot the answers against sky brightness on the board. Then discuss why 20 students cannot settle what 50 states could not, and design the survey that could.",
+  "local": "Fernbank Science Center in Atlanta has a public observatory, and Okefenokee State Park in the Okefenokee Swamp (called Stephen C. Foster State Park until September 2026) is a certified International Dark Sky Park, so a class can compare a city sky with a certified dark sky in the same state; check Fernbank's current public nights before going.",
+  "caution": "No published study has yet linked measured sky brightness to awe in individual people."
+ },
+ {
+  "id": "total-solar-eclipse",
+  "group": "Sky, light and time",
+  "title": "Total solar eclipses",
+  "question": "What can a rare event with a sharp edge on the map tell us about awe that a laboratory cannot?",
+  "why": "An eclipse path is close to a natural experiment, because for people who stay at home it is chance whether the shadow passes over them. In 2017, Twitter users inside the path used more awe words and more collective language than users outside it. In 2024, people reported more awe after viewing the eclipse than before, and more when they watched with others. Both studies rest on words or self-report from self-selected people, so the evidence is promising but not settled.",
+  "measure": "The path of totality and its local duration (NASA eclipse path files); satellite cloud cover during the minutes of totality (GOES imagery); the share of the sun covered at each place outside the path; and how many people travelled in, from traffic counts or phone-location data.",
+  "evidence": [
+   "goldy2022",
+   "foy2025",
+   "durkheim1912"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "goldy2022",
+    "Awe was scored from words in tweets. What would you accept as evidence that people inside the path felt something different?"
+   ],
+   [
+    "foy2025",
+    "People who watched with others reported more awe. How could you separate the effect of company from the kind of person who seeks company?"
+   ]
+  ],
+  "activity": "Hand out a map of the 2017 path of totality across the United States. In groups of three, students design a study of the next eclipse that fixes one weakness of the Twitter study. Each design must name the comparison group, the measure of awe and the way cloud cover will be used. Each group presents in two minutes and the class votes on the design most likely to survive peer review.",
+  "local": "On 21 August 2017 the path of totality crossed only the northeast corner of Georgia, while Atlanta saw a deep partial eclipse (magnitude about 0.97, meaning the moon covered about 97% of the sun's width), so students can interview people who drove north that day and people who stayed in the city.",
+  "caution": "People choose to travel into the path, so those inside it are not a random sample."
+ },
+ {
+  "id": "aurora",
+  "group": "Sky, light and time",
+  "title": "Aurora",
+  "question": "The aurora is a standard picture of awe, so why has almost nobody measured what people feel under it?",
+  "why": "We found no published study that measures awe in people watching a real aurora. What exists is fieldwork on aurora tours, which describes the trip as a mood made jointly by guides, tourists, darkness and weather. The topic is in this bank because the gap is a good research question and because the event can be forecast and mapped.",
+  "measure": "The Kp index of geomagnetic activity and the 30-minute aurora forecast from the NOAA Space Weather Prediction Center; cloud cover and moon phase at the viewing site; sky brightness at the site; and sightings reported by the public to the Aurorasaurus citizen-science project.",
+  "evidence": [
+   "johannesson2017",
+   "goclowska2023",
+   "falchi2016"
+  ],
+  "strength": 0,
+  "reading": [
+   [
+    "johannesson2017",
+    "The authors treat the aurora trip as something made by guides, tourists, darkness and weather together. What does that add to a model that only counts how bright the lights are?"
+   ],
+   [
+    "goclowska2023",
+    "Aurora tourists arrive with very high expectations. What does this paper predict for those who see only a faint display?"
+   ]
+  ],
+  "activity": "Show the NOAA 30-minute aurora forecast map and the record of the geomagnetic storm of 10 May 2024, which NOAA rated G5, the top of its scale. Then give students ten minutes to write a one-page plan for the first field study of awe under a real aurora: where to stand, whom to ask, what to ask before and after, and what to do on the nights when nothing appears. Pairs swap plans and name the weakest point in each.",
+  "local": "During the G5 geomagnetic storm of 10 May 2024, news outlets reported aurora across Georgia, faintly even from Atlanta, so students can collect photos and memories from people who saw it and from people who missed it.",
+  "caution": "There is no direct evidence, and long-exposure photos can show an aurora that was barely visible to the naked eye."
+ },
+ {
+  "id": "storms-lightning",
+  "group": "Sky, light and time",
+  "title": "Storms, lightning and dangerous weather",
+  "question": "When does a threat in the sky turn into awe, and when does it stay plain fear?",
+  "why": "Several studies agree that awe has a form tinged with threat. People recall threatening events such as tornadoes as awe mixed with fear, with less sense of personal control and certainty, and photo sets that include thunderstorms raise both awe and fear. In the large sky experiment a storm narrowed the gap between a city scene and a natural one. Tourists on storm chasing trips say they come for the sights and power of nature more than for thrills, though they were not asked about awe.",
+  "measure": "Lightning flashes from the Geostationary Lightning Mapper on NOAA's GOES satellites; storm reports and tornado tracks from the NOAA Storm Events Database; rain intensity from NEXRAD weather radar; and the distance from observer to storm, which may decide whether fear or awe wins.",
+  "evidence": [
+   "gordon2017",
+   "joye2015",
+   "smalley2023b",
+   "xu2012",
+   "anderson2018b",
+   "takano2022",
+   "burke1757",
+   "kant1790"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "gordon2017",
+    "What separates threat-based awe from fear in this paper: the feeling, the body, or only the label?"
+   ],
+   [
+    "xu2012",
+    "Storm chasers put 'to experience the power of nature' near the top and risk near the bottom. Would you trust that self-report?"
+   ]
+  ],
+  "activity": "Play the Storm scene (feel-storm) twice. The first time, students rate awe, fear and sense of safety from 1 to 7 at the start, the peak and the end. Before the second play, tell them to imagine they are outdoors with no shelter, and rate again. Compare the two sets of ratings. Ask what the difference says about the old idea in Burke and Kant that the sublime needs danger seen from a safe place.",
+  "local": "A tornado crossed downtown Atlanta on the evening of 14 March 2008, and the National Weather Service office for Atlanta is at Peachtree City, so students can look up the storm in the NOAA Storm Events Database and map a local case of a storm seen from very close.",
+  "caution": "Most studies use photos, videos or recalled events, because nobody can ethically expose people to a real dangerous storm."
+ },
+ {
+  "id": "rainbows-fog-inversions",
+  "group": "Sky, light and time",
+  "title": "Rainbows, fog, cloud inversions and other passing sky events",
+  "question": "Can a brief event in the sky make an ordinary place awe-inspiring for a few minutes?",
+  "why": "One large experiment gives partial support for rainbows: adding a rainbow to a virtual scene narrowed the gap in ratings between city and countryside, though its abstract does not say how far awe itself rose. Rainbows can also be mapped. A model trained on photos from the public finds that an average land location has about 117 days a year with rainbow conditions. For fog, for cloud inversions (a 'sea of clouds' seen from above) and for halos, we found no study of awe.",
+  "measure": "Rainbow conditions from hourly weather data such as ERA5: rain nearby, direct sun, and the sun lower than about 42 degrees above the horizon, which the geometry of the main bow requires. Fog and low cloud from GOES satellite images or airport weather reports. For inversions, the height of the cloud top against the height of the viewpoint, checked with public webcams.",
+  "evidence": [
+   "smalley2023b",
+   "carlson2022",
+   "joye2015",
+   "dawkins1998"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "carlson2022",
+    "The model is trained on photos that people chose to take and upload. How does that shape the map of where rainbows 'occur'?"
+   ],
+   [
+    "smalley2023b",
+    "Rainbows, storms and nightfall narrowed the gap between urban and natural scenes. Why might a passing event matter more in a city?"
+   ]
+  ],
+  "activity": "Each student opens a public mountain webcam and a satellite image for the same morning and decides whether the summit is above or below the cloud. Then the class writes a simple rule for 'rainbow possible now' from three inputs: is it raining nearby, is the sun out, and is the sun lower than 42 degrees? Test the rule against today's weather for campus. End by asking which passing events the Dawn scene (feel-dawn) leaves out.",
+  "local": "Brasstown Bald, the highest point in Georgia at 4,784 feet, has a 360-degree observation deck, and the US Forest Service page for the site links to live webcams, so students can check from their desks whether the valleys below it are filled with fog.",
+  "caution": "The only awe data come from one screen-based experiment, and fog, inversions and halos have not been studied for awe at all."
+ },
+ {
+  "id": "seasons-ephemeral",
+  "group": "Sky, light and time",
+  "title": "Seasons and the short-lived: blossom, autumn colour and migration",
+  "question": "Does knowing that something will be gone in a week make it more moving?",
+  "why": "We found no study that measures awe at cherry blossom viewing, autumn colour or bird migration. The indirect evidence is of three kinds. In one experiment, students who were led to feel that an experience was ending soon enjoyed it more. Tourists on a remote coast named ecological events among their most awe-inspiring moments. And the events themselves are very well recorded: Kyoto has cherry flowering dates back to the 9th century, and radar now forecasts the nights when hundreds of millions of birds fly over the United States.",
+  "measure": "Dates of leaf-out, flowering and leaf colour from the USA National Phenology Network and from satellite measures of greenness (MODIS or VIIRS land surface phenology); nightly bird numbers by county from the BirdCast migration dashboard; sightings from eBird; and festival visitor counts as a sign of human attention.",
+  "evidence": [
+   "kurtz2008",
+   "pearce2017",
+   "aono2008",
+   "vandoren2018",
+   "carson1965",
+   "soga2016"
+  ],
+  "strength": 0,
+  "reading": [
+   [
+    "kurtz2008",
+    "The experiment was about graduation, not blossom. What would a fair test of the same idea look like for a two-week flowering season?"
+   ],
+   [
+    "aono2008",
+    "People in Kyoto wrote down the flowering date for more than a thousand years. What does the existence of this record tell you about feeling, and what does it not tell you?"
+   ]
+  ],
+  "activity": "Open the BirdCast migration dashboard for the county and read last night's estimate of birds that crossed overhead. Ask who noticed. Then split the class. Half write a one-paragraph invitation to a local seasonal event that stresses how short it is; half write one that does not mention time. Swap, and rate each invitation for how much it makes the reader want to go. Discuss whether shortness changes the feeling or only the decision to show up.",
+  "local": "Macon, Georgia, holds its International Cherry Blossom Festival each March around the bloom of what the festival says are over 350,000 Yoshino cherry trees, and the BirdCast dashboard gives nightly migration estimates for any Georgia county in spring and fall.",
+  "caution": "There is no direct evidence for awe, and the one experiment on endings concerned college graduation, not nature."
+ },
+ {
+  "id": "deep-time",
+  "group": "Sky, light and time",
+  "title": "Deep time: rocks, fossils and the age of the Earth",
+  "question": "Can a person feel the vastness of time the way they feel the vastness of a canyon?",
+  "why": "Awe theory names vastness as a core feature of awe, and vastness in time should count, but this has rarely been tested. What we have is testimony, such as Playfair's account of growing 'giddy' before the rocks at Siccar Point, and interviews in which tourists name vast geological landscapes among their most awe-inspiring experiences. Experiments show that people have difficulty with geologic time and estimate it better after a teaching activity. We found no experiment that compares awe at an old rock with awe at an equally large young one.",
+  "measure": "Age of the bedrock under any point from the Macrostrat database or the USGS National Geologic Map Database; the span of time exposed in one outcrop or canyon wall; fossil finds from the Paleobiology Database; and whether the age can be seen on site (layers, breaks between layers, signs) or is known only from a map.",
+  "evidence": [
+   "playfair1805",
+   "pearce2017",
+   "resnick2017",
+   "keltner2003",
+   "mcphetres2019",
+   "valdesolo2017"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "playfair1805",
+    "Playfair grew 'giddy' on a trip with Hutton, who read the rocks as proof of immense age. Is this awe at a thing seen, or awe at an idea?"
+   ],
+   [
+    "resnick2017",
+    "If people cannot estimate a million years, can they feel it? What would count as evidence either way?"
+   ]
+  ],
+  "activity": "Lay a 4.5-meter string on the floor as a timeline of the Earth, one millimeter for each million years. Students first place cards by guess (first life, first animals with shells, the last dinosaurs, the first humans), then move them to the dated positions. Each student rates surprise and awe from 1 to 7 before and after the correction. Then run the Scale scene (feel-scale) and ask which was easier to feel: vastness in space or vastness in time.",
+  "local": "Stone Mountain is a granite dome that the New Georgia Encyclopedia dates to around 300 million years ago, and Fernbank Museum of Natural History in Atlanta shows casts of Argentinosaurus and Giganotosaurus in its Giants of the Mesozoic hall, so a class can stand on deep time and then under it.",
+  "caution": "The evidence is testimony and interviews; whether deep time produces awe apart from the large landscapes that display it has not been tested."
+ },
+ {
+  "id": "view-from-above",
+  "group": "Sky, light and time",
+  "title": "The view from above: flight, summits, orbit and the overview effect",
+  "question": "Is the 'overview effect' that astronauts describe a special state, or the far end of what anyone feels on a summit?",
+  "why": "Astronauts' reports are consistent: in a survey answered by 39 of them, every one reported a positive reaction, and the strongest concerned the beauty and fragility of the Earth. On the ground, mapped viewsheds show that high points with long views are rated most beautiful. In small studies, people shown a virtual view from orbit reported awe or the overview effect, but a controlled study found no change in donations, shopping or diet afterwards, and it did not report awe ratings by condition. So the feeling has some support and the claimed lasting effects do not. We found no study that measured awe on a real summit or from an airplane window.",
+  "measure": "Visible area and longest line of sight from a viewshed on an elevation model (Copernicus DEM or the USGS 3D Elevation Program); the height of the viewpoint above its surroundings; and the distance to the horizon for a given height, which the scale page (space-scale) calculates.",
+  "evidence": [
+   "ihle2006",
+   "white1987",
+   "yaden2016",
+   "schirpke2016",
+   "vanhoren2024",
+   "vanlimptbroers2024",
+   "reinermanjones2013",
+   "stepanova2019",
+   "fact_horizon"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "ihle2006",
+    "Only 39 of 175 astronauts answered. How might those who replied differ from those who did not?"
+   ],
+   [
+    "vanhoren2024",
+    "The virtual overview produced no change in behaviour. Does that count against the overview effect, or only against the virtual copy?"
+   ]
+  ],
+  "activity": "Run the Orbit scene (feel-orbit) and collect awe ratings from 1 to 7. Open the horizon calculator on the scale page (space-scale) and find the horizon distance from eye height, from a hilltop, from a cruising airliner and from the International Space Station. Then move the observer on the viewshed page (space-geo) from a valley to a ridge and note how the visible area changes. Ask the class to sketch how awe should rise with height, and where the curve would flatten.",
+  "local": "The summit of Stone Mountain is 1,683 feet above sea level with a 360-degree view that the park says reaches 60 miles on a haze-free day; students can compute the viewshed in GIS first and then check it from the top.",
+  "caution": "The astronaut evidence comes from small, self-selected groups answering after the fact, and the one controlled virtual study found no change in behaviour."
+ }
+]

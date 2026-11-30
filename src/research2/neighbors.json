@@ -1,0 +1,393 @@
+{
+ "families": [
+  {
+   "id": "knowledge",
+   "name": "Knowledge feelings",
+   "oneLine": "Feelings about what you know and do not know: they start when something is new, unexpected or hard to explain."
+  },
+  {
+   "id": "social",
+   "name": "Other-directed feelings",
+   "oneLine": "Feelings about another being's excellence, goodness, closeness or sacredness; researchers call several of them self-transcendent emotions because they bind people to others."
+  },
+  {
+   "id": "aesthetic",
+   "name": "Aesthetic feelings",
+   "oneLine": "Feelings about how something looks, sounds or is made, enjoyed for their own sake in art, buildings and nature."
+  },
+  {
+   "id": "threat",
+   "name": "Threat feelings",
+   "oneLine": "Feelings about danger and harm, which share with awe the sense of facing something more powerful than you."
+  },
+  {
+   "id": "selfloss",
+   "name": "Self-loss states",
+   "oneLine": "States in which the sense of a separate self fades; researchers call them self-transcendent experiences."
+  },
+  {
+   "id": "hedonic",
+   "name": "Plain positive feelings",
+   "oneLine": "Pleasant feelings with no vastness in them, which experiments use as the contrast that shows what awe adds."
+  }
+ ],
+ "neighbors": [
+  {
+   "id": "wonder",
+   "name": "Wonder",
+   "zh": "惊奇",
+   "family": "knowledge",
+   "oneLine": "Wonder is the feeling of being held by something you cannot yet explain and wanting to understand it.",
+   "shares": "Both begin when something does not fit what you know, and both turn attention outward to the thing itself.",
+   "differs": "Wonder is the questioning side and can be set off by something small, such as a snowflake under a lens, while awe is the overwhelmed side and usually needs something that feels far bigger than you.",
+   "tell": "Are you mostly asking how this can be (wonder), or mostly taking in something too big to grasp (awe)?",
+   "evidence": "Darbor and colleagues (2016) found that stories of wonder used more reasoning words and more tentative words, while stories of awe used more words about perception. Fingerhut and Prinz (2018) divide wonder into puzzlement, close looking and a sense of reverence, a description that also fits many accounts of awe, and the large rating study by Cowen and Keltner (2017) did not offer wonder among its 34 words.",
+   "ids": [
+    "darbor2016",
+    "fingerhut2018",
+    "cowen2017",
+    "gottlieb2018",
+    "smith1795",
+    "descartes1649"
+   ],
+   "inBlurb": true,
+   "closeness": 3,
+   "siteId": "wonder"
+  },
+  {
+   "id": "curiosity",
+   "name": "Curiosity and interest",
+   "zh": "好奇与兴趣",
+   "family": "knowledge",
+   "oneLine": "Curiosity is the wish to close a gap in what you know, and interest is the pull toward something new and complex that you feel able to understand.",
+   "shares": "Like awe they respond to novelty and lead people to explore, and people who often feel awe are also rated as more curious.",
+   "differs": "Curiosity comes from having too little information and pushes you to go and find out, while awe comes when expectations are exceeded and tends to hold you in place.",
+   "tell": "Do you want to do something to get the answer (curiosity), or do you want to stay where you are and keep looking (awe)?",
+   "evidence": "In two recall experiments, Noordewier and Gocłowska (2024) found that curiosity and confusion went with having too little information while awe and interest went with having enough, and that the urge to explore was highest for curiosity and interest. Anderson and colleagues (2020) found that awe-prone people rated themselves as more curious (1,005 people) and were rated as more curious by friends (100 people).",
+   "ids": [
+    "noordewier2024",
+    "anderson2020",
+    "silvia2008",
+    "joye2016",
+    "kang2009",
+    "gruber2014",
+    "kidd2015"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "amazement",
+   "name": "Surprise, astonishment and amazement",
+   "zh": "惊讶与惊叹",
+   "family": "knowledge",
+   "oneLine": "Surprise is the brief jolt when something unexpected happens, and astonishment and amazement are everyday words for strong surprise.",
+   "shares": "Awe usually opens with this jolt, and the surprised face (raised brows, wide eyes, open mouth) shades into the awe face.",
+   "differs": "Surprise is brief, can be good or bad and needs nothing vast, while awe lasts longer and comes when expectations are exceeded and not merely broken.",
+   "tell": "Was it over once you saw what had happened (surprise), or did the feeling stay and grow as you kept looking (awe)?",
+   "evidence": "Noordewier and Gocłowska (2024) found awe tied to exceeded expectations and surprise tied to both exceeded and contradicted ones, which matches the experiments of Gocłowska and colleagues (2023). In Cowen and Keltner's (2020) map of facial expressions some surprise pictures lay close to awe and others close to fear, and their 2017 rating study offered the word surprise but not amazement or astonishment.",
+   "ids": [
+    "noordewier2024",
+    "goclowska2023",
+    "noordewier2013",
+    "cowen2020",
+    "cowen2017",
+    "shiota2003"
+   ],
+   "inBlurb": true,
+   "closeness": 2,
+   "siteId": "amaze"
+  },
+  {
+   "id": "admiration",
+   "name": "Admiration",
+   "zh": "钦佩",
+   "family": "social",
+   "oneLine": "Admiration is the looking-up feeling toward a person who shows outstanding skill, talent or achievement.",
+   "shares": "Both answer to something exceptional, both can bring chills, and in large rating studies the two shade into each other.",
+   "differs": "Admiration is about a person who could be a model and makes you want to improve yourself, while awe needs no person and makes the self feel small.",
+   "tell": "Do you want to become more like what you see (admiration), or does it feel beyond anything you could be (awe)?",
+   "evidence": "Algoe and Haidt (2009) found that admiration, unlike joy or amusement, made people want to improve themselves; 61% of viewers of their admiration video described feelings of awe or admiration in their own words, against 8% after the elevation video and 0% after the amusement video, and chills were reported mainly after the admiration video. Cowen and Keltner (2017) found gradients linking admiration, awe and aesthetic appreciation in ratings of 2,185 short videos.",
+   "ids": [
+    "algoe2009",
+    "cowen2017",
+    "schindler2013",
+    "keltner2003"
+   ],
+   "inBlurb": false,
+   "closeness": 3,
+   "siteId": ""
+  },
+  {
+   "id": "elevation",
+   "name": "Elevation",
+   "zh": "道德提升感",
+   "family": "social",
+   "oneLine": "Elevation is the warm, uplifted feeling of seeing someone act with unusual kindness, courage or virtue.",
+   "shares": "Both lift people out of everyday self-interest and make them more willing to help, and Keltner's collection of awe stories from 26 countries names other people's moral beauty as the most common source of awe.",
+   "differs": "Elevation is always about a good act by a person and is often described as warmth in the chest, while awe is about scale or power and needs neither a person nor a moral act.",
+   "tell": "Is it the goodness of what someone did that moves you (elevation), or the scale of what you are facing (awe)?",
+   "evidence": "Algoe and Haidt (2009) found that elevation made people want to help others and become better people, while admiration made them want to improve themselves. Pizarro and colleagues (2021) showed 1,064 students an awe video, an elevation video and a kama muta video, and all three questionnaires gave their highest scores for the same video (the kama muta one), so the authors wrote that they were not able to fully distinguish the three emotions.",
+   "ids": [
+    "algoe2009",
+    "pizarro2021",
+    "keltner2003",
+    "keltner2023book"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "being-moved",
+   "name": "Being moved (kama muta)",
+   "zh": "感动",
+   "family": "social",
+   "oneLine": "Being moved is the tender, often tearful feeling when people suddenly come closer, as at a reunion, a wedding or an act of loyalty.",
+   "shares": "Both can bring chills or goosebumps, both can mix pleasant and unpleasant feeling, and both leave people feeling more connected to others.",
+   "differs": "Being moved is about closeness between people and blends joy with sadness, while awe is about vastness and, when it is mixed, blends delight with fear.",
+   "tell": "Is there a lump in your throat about people and their bond (being moved), or a held breath about something huge (awe)?",
+   "evidence": "Menninghaus and colleagues (2015) found that being moved came mostly from relationship and life events such as birth, death, marriage and reunion, with joy and sadness as its two main ingredients. Zickfeld and colleagues (2019) measured it in 19 countries as a distinct social emotion, and on the Aesthetic Emotions Scale being moved and awe are separate scores that correlated .39 (Schindler and colleagues 2017).",
+   "ids": [
+    "menninghaus2015",
+    "zickfeld2019",
+    "schindler2017",
+    "pizarro2021"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "gratitude",
+   "name": "Gratitude and compassion",
+   "zh": "感恩与同情",
+   "family": "social",
+   "oneLine": "Gratitude is the feeling of having received a kindness you were not owed, and compassion is the concern you feel at another's suffering.",
+   "shares": "Stellar and colleagues group both with awe as self-transcendent emotions, because all three bind people to others and make them more generous.",
+   "differs": "Gratitude and compassion are always about a particular person (a giver, or someone in need), while awe can come from a canyon or an idea with no person in it.",
+   "tell": "Is there someone you want to thank or help (gratitude, compassion), or is there no one to thank and nothing to do but look (awe)?",
+   "evidence": "Stellar and colleagues (2017) reviewed compassion, gratitude and awe together and argued that these emotions arose to solve problems of caretaking, cooperation and group coordination. Campos and colleagues (2013) found that gratitude had a meaning of its own but no display of its own, while awe had both.",
+   "ids": [
+    "stellar2017",
+    "campos2013",
+    "algoe2009"
+   ],
+   "inBlurb": false,
+   "closeness": 1,
+   "siteId": ""
+  },
+  {
+   "id": "reverence",
+   "name": "Reverence and adoration",
+   "zh": "崇敬",
+   "family": "social",
+   "oneLine": "Reverence is deep respect for something held sacred or far above you, such as a deity, an ancestor, a teacher or a tradition.",
+   "shares": "It is the looking-up side of awe, which the Chinese word 敬畏 shows directly: 敬 is respect and 畏 is fear.",
+   "differs": "Reverence is usually described as a lasting attitude that people hold and show on purpose, for example in ritual, while awe is a passing state that comes over you.",
+   "tell": "Is it respect that you choose to show and that will still be there tomorrow (reverence), or a state that came over you and will fade (awe)?",
+   "evidence": "No experiment that compared reverence with awe directly was found; Schindler and colleagues (2013) describe adoration, which they also call worship or reverence, as binding a community to a figure seen as superhuman or sacred, unlike admiration, which drives self-improvement. Nakayama and Uchida (2020) found that Japanese awe words differ from plain respect words and plain fear words by pointing to beings beyond the human scale.",
+   "ids": [
+    "schindler2013",
+    "nakayama2020",
+    "otto1917",
+    "fingerhut2018"
+   ],
+   "inBlurb": false,
+   "closeness": 3,
+   "siteId": ""
+  },
+  {
+   "id": "sublime",
+   "name": "The sublime",
+   "zh": "崇高",
+   "family": "aesthetic",
+   "oneLine": "The sublime is the philosophers' name for the mixed thrill of facing something overwhelmingly large or powerful from a safe place.",
+   "shares": "Its classic triggers (mountains, storms, the night sky, huge buildings) are the same things psychologists use to produce awe, and questionnaire scores for the two overlap strongly.",
+   "differs": "The sublime is a concept from aesthetics that keeps fear and safe distance at its center, while awe as psychologists measure it also covers gentle, social and religious cases with no danger in them.",
+   "tell": "Is part of the thrill that this could crush you but cannot reach you (the sublime), or is there no hint of danger at all (plain positive awe)?",
+   "evidence": "Clewis, Yaden and Chirico (2022) turned philosophers' descriptions of the sublime into questionnaire items and found high correlations with three awe scales, while Arcangeli and colleagues (2020) still list seven possible relations between the two concepts. Hur and colleagues (2020) found that photographs rated as more sublime were also rated as more frightening, yet the face and the skin showed no bodily sign of fear.",
+   "ids": [
+    "clewis2022",
+    "arcangeli2020",
+    "hur2020",
+    "schindler2017",
+    "burke1757",
+    "kant1790",
+    "brady2013"
+   ],
+   "inBlurb": false,
+   "closeness": 3,
+   "siteId": ""
+  },
+  {
+   "id": "beauty",
+   "name": "Beauty and aesthetic appreciation",
+   "zh": "美感与审美欣赏",
+   "family": "aesthetic",
+   "oneLine": "The feeling of beauty is the calm pleasure of finding something lovely to look at or listen to.",
+   "shares": "Much positive awe is awe at beautiful things, and in rating studies calmness, aesthetic appreciation and awe lie along one smooth gradient.",
+   "differs": "Beauty needs no great size and no strain on understanding, while awe can be felt at things that are not beautiful at all, such as a tornado.",
+   "tell": "Does it simply please you (beauty), or does it also stop you and feel like too much to take in (awe)?",
+   "evidence": "Cowen and Keltner (2017) found a gradient from calmness through aesthetic appreciation to awe in ratings of 2,185 short videos, and on the Aesthetic Emotions Scale awe correlated only .33 with the feeling of beauty and liking (Schindler and colleagues 2017). Ishizu and Zeki (2014) found that brain activity that rose with ratings of the sublime did not overlap with the areas they had earlier linked to beauty.",
+   "ids": [
+    "cowen2017",
+    "schindler2017",
+    "ishizu2014",
+    "burke1757",
+    "keltner2003"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "chills",
+   "name": "Chills, goosebumps and frisson",
+   "zh": "战栗感（起鸡皮疙瘩）",
+   "family": "aesthetic",
+   "oneLine": "Chills are a bodily sensation of shivers, tingling or goosebumps, often felt during music, films or speeches, and frisson is the French word used for the pleasant kind.",
+   "shares": "People list chills among the typical signs of awe, and in a four-week diary awe was the second most common cause of goosebumps after cold.",
+   "differs": "Chills are a signal from the body and not an emotion, and the same signal comes with being moved, admiration, fear and plain cold.",
+   "tell": "What was the shiver about: something vast (awe), something tender (being moved) or something frightening (fear)?",
+   "evidence": "Maruskin, Thrash and Elliot (2012) split chills into 'goosetingles', which came with awe, surprise and enjoyment, and 'coldshivers', which came with fear, disgust and sadness. McPhetres and colleagues (2024) found that only 31.8% of self-reported goosebumps matched goosebumps seen on camera, so reported chills are weak evidence of anything.",
+   "ids": [
+    "maruskin2012",
+    "schurtz2012",
+    "mcphetres2024",
+    "benedek2011",
+    "quesnel2018"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "fear",
+   "name": "Fear",
+   "zh": "恐惧",
+   "family": "threat",
+   "oneLine": "Fear is the alarm set off by a threat to you, which readies the body to freeze, flee or fight.",
+   "shares": "Both answer to something more powerful than you, and some awe (at storms, at heights, before a god) has real fear in it.",
+   "differs": "Fear is about your own safety and makes you want to get away, while awe keeps your attention on the thing itself and usually feels good.",
+   "tell": "Do you want to get away from it (fear), or do you want to stay and keep looking even though it unsettles you (awe)?",
+   "evidence": "Gordon and colleagues (2017) found that threat-based awe brought more fear and more sympathetic arousal than positive awe and did not raise well-being, and Chaudhury and colleagues (2022) concluded from five studies with 1,140 people that it is a mixed emotion in which awe and fear are felt together. Stellar and colleagues (2024) found that Chinese students reported more fear during awe than American students did.",
+   "ids": [
+    "gordon2017",
+    "chaudhury2022",
+    "stellar2024",
+    "takano2022",
+    "burke1757",
+    "otto1917"
+   ],
+   "inBlurb": true,
+   "closeness": 2,
+   "siteId": "fear"
+  },
+  {
+   "id": "horror",
+   "name": "Horror and dread",
+   "zh": "惊骇与畏惧",
+   "family": "threat",
+   "oneLine": "Horror is the shocked reaction to extreme or abnormal harm that has already happened, and dread is the heavy expectation of harm to come.",
+   "shares": "Like awe, horror arises when an event breaks your basic picture of the world and leaves you struggling to take it in.",
+   "differs": "Horror is set off by extreme harm and stays hard to absorb, while awe is set off by vastness and is easier to come to terms with.",
+   "tell": "Does your mind refuse it and wish it were not true (horror), or does your mind stretch to take it in (awe)?",
+   "evidence": "Taylor and Uchida (2019) found that awe and horror both involved a break with existing mental frameworks and a need to adjust them, but that this need and the uncertainty were higher in horror than in awe, with awe coming from spiritual vastness and horror from extremity. Cowen and Keltner (2017) found horror to be a category of its own, on a gradient that runs from anxiety to fear to horror to disgust.",
+   "ids": [
+    "taylor2019",
+    "taylor2022",
+    "cowen2017",
+    "gordon2017",
+    "otto1917"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "mystical",
+   "name": "Mystical, peak and flow experiences",
+   "zh": "神秘体验、高峰体验与心流",
+   "family": "selfloss",
+   "oneLine": "These are states in which the sense of a separate self fades: a feeling of unity with everything (mystical experience), a rare moment of highest happiness and meaning (peak experience), or full absorption in a task (flow).",
+   "shares": "Yaden and colleagues place awe in the same family of self-transcendent experiences, because in all of them the self becomes less prominent and the sense of connection grows.",
+   "differs": "In mystical experience the boundary of the self dissolves and in flow you are absorbed in your own skilled action, while in awe the self stays intact but feels small before something outside it.",
+   "tell": "Did you feel small in front of something (awe), merged with everything (mystical experience), or lost in what you were doing (flow)?",
+   "evidence": "The grouping comes from a review (Yaden and colleagues 2017), and each state is measured with its own questionnaire, so the common core is assumed more than shown. Psilocybin produced mystical-type experiences in the trial by Griffiths and colleagues (2006), which did not report awe as a separate outcome, and Hendricks (2018) proposes awe as the link without testing it.",
+   "ids": [
+    "yaden2017",
+    "griffiths2006",
+    "hendricks2018",
+    "james1902"
+   ],
+   "inBlurb": false,
+   "closeness": 2,
+   "siteId": ""
+  },
+  {
+   "id": "amusement",
+   "name": "Amusement",
+   "zh": "好笑（逗乐）",
+   "family": "hedonic",
+   "oneLine": "Amusement is the light, playful feeling of finding something funny, usually shown by laughing.",
+   "shares": "Both are positive feelings, and both can begin when something breaks an expectation.",
+   "differs": "Amusement comes with laughter and makes people less critical of weak arguments, while awe comes with stillness and makes them more critical.",
+   "tell": "Did it make you laugh and loosen up (amusement), or go quiet and still (awe)?",
+   "evidence": "Amusement is one of the most common comparison conditions in awe experiments, so many reported 'effects of awe' are differences from amusement; Griskevicius and colleagues (2010) found that amusement made people accept weak arguments while awe made them harder to persuade with weak arguments. On the Aesthetic Emotions Scale awe and humor were unrelated (correlation -.04; Schindler and colleagues 2017), and Shiota and colleagues (2003) found that the awe display is not a smile.",
+   "ids": [
+    "griskevicius2010",
+    "schindler2017",
+    "shiota2003",
+    "campos2013",
+    "algoe2009",
+    "takano2022",
+    "prade2023",
+    "bai2021"
+   ],
+   "inBlurb": true,
+   "closeness": 1,
+   "siteId": "amuse"
+  },
+  {
+   "id": "pleasure",
+   "name": "Pleasure",
+   "zh": "愉悦",
+   "family": "hedonic",
+   "oneLine": "Pleasure is the plain sense that something feels good, the 'liking' that food, warmth, music and beauty have in common.",
+   "shares": "Most awe is pleasant, so pleasure is usually one ingredient of it.",
+   "differs": "Pleasure is a dimension that runs through many emotions and has no trigger of its own, and awe can also be unpleasant, as in threat-based awe.",
+   "tell": "Can you say only that it felt good (pleasure), or can you also say what was vast and what you could not take in (awe)?",
+   "evidence": "Cowen and Keltner (2017) found that ratings on 14 general scales such as pleasantness and arousal explained at most 61% of the reliable variation in category ratings such as awe, so knowing that a feeling was pleasant does not identify it as awe. Berridge and Kringelbach (2015) describe pleasure as a 'liking' reaction amplified by small opioid-sensitive hotspots, a system shared by many kinds of reward.",
+   "ids": [
+    "cowen2017",
+    "berridge2015",
+    "kringelbach2005",
+    "gordon2017"
+   ],
+   "inBlurb": true,
+   "closeness": 1,
+   "siteId": "pleasure"
+  }
+ ],
+ "blurb": {
+  "pleasure": "The literature treats pleasure as a dimension of feeling (how good or bad something feels) more than as an emotion of its own. Most awe is pleasant and threat-based awe is not, so pleasure is an ingredient of awe and not a neighbor on the map.",
+  "wonder": "Wonder is the closest of the five, and many authors write 'awe and wonder' as a pair. Where the two are separated, wonder is the questioning side that wants to understand and awe is the overwhelmed side that takes in; the largest rating study (Cowen and Keltner 2017) did not offer wonder as a category.",
+  "fear": "Fear is a neighbor of one variety of awe. Burke and Otto put fear at the center, and threat-based awe is now described as awe and fear felt together, but most modern experiments produce a positive awe with little fear in it.",
+  "amazement": "Amazement and astonishment are everyday words for strong surprise and are rarely studied as separate emotions. Surprise is the brief opening jolt; awe follows when expectations are exceeded and the thing is vast.",
+  "amusement": "Amusement is not close to awe. It appears in the literature mainly as the control condition: a positive feeling without vastness, against which the effects of awe are measured."
+ },
+ "notes": "What the map shows. The five words in the course blurb are not five neighbors of the same kind. Wonder is a close neighbor. Pleasure is an ingredient and a dimension. Fear is the partner of one variety of awe. Amazement names the opening moment. Amusement is the usual contrast. In the compiler's reading, the literature places several feelings closer to awe than three of those five, and the blurb leaves them out: admiration, the sublime, reverence, elevation, beauty and being moved. It also adds curiosity and interest on the knowledge side, horror on the threat side, and mystical, peak and flow experiences as states of self-loss. Where the map comes from. Two sources were used as maps. Cowen and Keltner (2017) had 853 Americans judge 2,185 short videos and found 27 kinds of reported feeling joined by gradients; awe sat on gradients with aesthetic appreciation, calmness and admiration. Their word list had no wonder, amazement, astonishment or elevation, so the map is silent on those. Schindler and colleagues (2017) built the Aesthetic Emotions Scale on 494 German-speaking event visitors; awe grouped with beauty, fascination, being moved and enchantment, and correlated .46 with fascination and enchantment, .39 with being moved, .33 with beauty and liking, .32 with interest, .30 with surprise and -.04 with humor. Three cautions. First, the borders are gradients and not walls: questionnaires for awe, elevation and kama muta all gave their highest scores for the same video, the one chosen for kama muta (Pizarro and colleagues 2021). Second, the 'need for accommodation' is not unique to awe: Taylor and Uchida (2019) found more of it in horror, which matters for the formula 'vastness plus need for accommodation equals awe'. Third, awe itself is not a settled category: in Ekman's (2016) survey only 31% of the emotion scientists who were asked counted awe as empirically established, against 90% for fear (the question went to the roughly three quarters of respondents who accepted discrete emotions at all). Two uses of one word. 'Self-transcendent' has two meanings in this literature. Stellar and colleagues (2017) use it for emotions that bind people to others (compassion, gratitude, awe). Yaden and colleagues (2017) use it for states in which the self fades (flow, peak and mystical experience, awe). The families 'social' and 'selfloss' keep the two apart. Left out of the 16. Humility is treated as an effect of awe more than a neighbor: Stellar and colleagues (2018) found that awe-prone people were rated as more humble by friends and that induced awe led to a more balanced view of one's strengths and weaknesses, through a smaller sense of self. Nostalgia is a separate category in both maps (it correlated .34 with awe on the Aesthetic Emotions Scale), and no study that compared it with awe directly was found. How to read the fields. 'closeness' (3 = closest) is a reading of the literature by the compiler and not a measured quantity. The Chinese terms are common translations; usage varies, and the site already uses 惊奇与好奇 for wonder, 惊叹 for amazement and 愉快与好笑 for amusement. The site's own ids for the five blurb feelings are pleasure, wonder, fear, amaze and amuse; here amazement and amusement are spelled out, and the field 'siteId' gives the site id. Not confirmed. The full texts of Stellar (2017, 2018), Taylor and Uchida (2019, 2022), Noordewier and Gocłowska (2024), Anderson (2020), Maruskin (2012), Chaudhury (2022), Clewis (2022), Hur (2020), Fingerhut and Prinz (2018) and Schindler (2013) were not opened; statements about them rest on their abstracts. Keltner and Haidt's (2003) treatment of admiration and elevation as states related to awe is taken from their abstract. Independent check. A second reader re-checked the numbers from Cowen and Keltner (2017), Schindler and colleagues (2017), Algoe and Haidt (2009), Pizarro and colleagues (2021) and Ekman (2016) against the full texts, and the other new records against their abstracts. Two points are weaker than the neighbor entries may suggest. Warm feelings in the chest were reported by about half of the people in every condition of Algoe and Haidt's first study, so that sensation does not mark elevation off from its neighbors. Menninghaus and colleagues (2015) say that their German-language data do not speak to awe, so the border between being moved and awe rests on argument and on the .39 correlation, not on a direct test.",
+ "noteIds": [
+  "cowen2017",
+  "schindler2017",
+  "pizarro2021",
+  "taylor2019",
+  "ekman2016",
+  "stellar2017",
+  "yaden2017",
+  "stellar2018",
+  "keltner2003"
+ ]
+}

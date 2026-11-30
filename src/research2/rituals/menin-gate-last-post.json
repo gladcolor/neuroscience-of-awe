@@ -1,0 +1,47 @@
+{
+  "id": "menin-gate-last-post",
+  "name": "Last Post ceremony at the Menin Gate",
+  "place": "Menin Gate Memorial, Ypres (Ieper), Belgium",
+  "tradition": "Commonwealth war remembrance",
+  "when": "Every evening at 8 pm",
+  "what": "Every evening at eight, the road under the memorial arch is closed and buglers of the Last Post Association sound the Last Post, the British Army's bugle call for the end of the day, for the soldiers of the British Empire who died around Ypres in the First World War. The ceremony began in 1928 and has been held nightly since 1929, except during the German occupation of 1940 to 1944, when it was sounded at Brookwood Military Cemetery in England.",
+  "how": "The arch stands where the road east cut through the old town ramparts, and its walls carry the names of more than 54,000 Commonwealth soldiers who have no known grave. A short bugle call in that stone vault, then a silence kept by a crowd of strangers: sound, threshold and stillness work together.",
+  "levers": {
+    "scale": 2,
+    "threshold": 3,
+    "light": 1,
+    "sound": 3,
+    "together": 2,
+    "ordeal": 0
+  },
+  "sensitivity": "A place of mourning; keep the caption sober. This is a daily public ceremony photographed openly, but people in the crowd may be recognisable at full size, so prefer the reduced rendition over the full-resolution original. No matching open sound recording of the Last Post was among the candidates.",
+  "image": {
+    "ritual": "Last Post ceremony at the Menin Gate",
+    "tradition": "Commonwealth war remembrance; begun in 1928 and sounded nightly since 1929",
+    "place": "Menin Gate Memorial, Ypres (Ieper), Belgium",
+    "kind": "image",
+    "title": "File:Last Post ceremony at the Menin Gate in Ypres (DSCF9452).jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Last_Post_ceremony_at_the_Menin_Gate_in_Ypres_(DSCF9452).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Last_Post_ceremony_at_the_Menin_Gate_in_Ypres_%28DSCF9452%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Last_Post_ceremony_at_the_Menin_Gate_in_Ypres_%28DSCF9452%29.jpg/1920px-Last_Post_ceremony_at_the_Menin_Gate_in_Ypres_%28DSCF9452%29.jpg",
+    "thumbWidth": 1600,
+    "thumbHeight": 1112,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "author": "Trougnouf (Benoit Brummer)",
+    "credit": "Trougnouf (Benoit Brummer), \"Last Post ceremony at the Menin Gate in Ypres (DSCF9452).jpg\" (Wikimedia Commons), CC BY 4.0",
+    "mime": "image/jpeg",
+    "width": 4652,
+    "height": 3233,
+    "sizeBytes": 7651199,
+    "shows": "People gathered under the memorial arch for the evening Last Post ceremony on 10 September 2018, in low evening light.",
+    "lever": "sound; approach and threshold; acting together",
+    "cautions": "A daily public ceremony, photographed openly. The walls carry the names of the missing, so keep the caption sober. People in the crowd may be recognisable at full size."
+  },
+  "sources": [
+    "https://lastpost.be/about/",
+    "https://www.cwgc.org/find-a-cemetery/cemetery/91800",
+    "https://en.wikipedia.org/wiki/Menin_Gate"
+  ],
+  "checkedOn": "2026-11-30"
+}

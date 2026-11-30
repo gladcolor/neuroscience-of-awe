@@ -1,0 +1,55 @@
+{
+ "title": "The card game that widens your pupil",
+ "kicker": "Amazement · 12 people, 2011",
+ "question": "Does the pupil track how surprising an outcome is, and not whether you won?",
+ "img": "lab_cards",
+ "ids": [
+  "preuschoff2011",
+  "joshi2016"
+ ],
+ "take": {
+  "kind": "cards",
+  "rounds": 10,
+  "intro": "This is the game twelve people played in a dark room in Marburg while a camera watched their pupils. You bet one dollar that the second of two cards will be higher or lower than the first, before you see either. Then the cards are turned one at a time. After each round, say how surprised you were.",
+  "outro": "In the study, the pupil was larger about one second after a surprising second card, and it made no difference whether the bet was won or lost {preuschoff2011}. If your own ratings follow the model’s surprise more closely than they follow winning and losing, you have felt the same thing from the inside."
+ },
+ "sim": {
+  "kind": "two",
+  "unit": "pupil change after the second card (percent, assumed scale)",
+  "a": {
+   "name": "Surprising cards",
+   "mean": 3,
+   "sd": 4
+  },
+  "b": {
+   "name": "Expected cards",
+   "mean": 0,
+   "sd": 4
+  },
+  "n": 12,
+  "nMin": 6,
+  "nMax": 120,
+  "intro": "The study had 12 people. Each dot below is one simulated person’s average pupil change. Run the study many times and see how often 12 people are enough.",
+  "try": "Set the group to 12 and run it 100 times. Then set the true effect to “none” and run it again: how many of those false alarms would have been published?",
+  "assumed": "The paper reports when the pupils differed and how strongly pupil size followed surprise (r = 0.76 across card and outcome pairs), but not the size of the difference in plain units or its spread. Both numbers here are assumptions, chosen to show the logic."
+ },
+ "did": [
+  "Twelve volunteers sat in a dark, sound-proof room and looked at a dot. A voice read out two cards from a deck of ten, five seconds apart. Nothing on the screen changed, so any change in the pupil could not come from light."
+ ],
+ "found": [
+  "About one second after the second card, pupils were larger when the outcome was surprising than when it was expected. Whether the dollar was won or lost made no difference {preuschoff2011}.",
+  "After the first card, pupils were larger for the cards that settle the bet at once (a 1 or a 10) than for the cards that leave it open."
+ ],
+ "since": [
+  "Later studies with other games also found that the pupil widens with surprise. No direct repeat of this twelve-person card game was found.",
+  "The step from pupil to norepinephrine remains an assumption: in monkeys the pupil follows the locus coeruleus, but it follows other brain areas too {joshi2016}."
+ ],
+ "level": 2,
+ "verdict": "The idea has held up across different tasks; the size of the effect was never reported in plain units.",
+ "discuss": [
+  "After the first card the pupil was larger for the sure cards, where nothing is uncertain. Does that fit “the pupil tracks uncertainty” or “the pupil tracks surprise”?",
+  "The model’s surprise correlates 0.96 with the plain size of the error in expected reward. What new game would pull the two apart?",
+  "The title of the paper names noradrenaline, yet only pupil size was measured. What would you need before saying that the wide eyes of awe are a locus coeruleus signal?"
+ ],
+ "project": "Wide eyes are part of the awe face. Nobody has tracked the pupil during an awe scene while holding the brightness of the picture constant."
+}

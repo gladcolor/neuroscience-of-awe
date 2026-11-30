@@ -1,0 +1,340 @@
+[
+ {
+  "id": "sacred-buildings",
+  "group": "Built, designed and virtual",
+  "title": "Sacred buildings: height, light and the approach",
+  "question": "Which measurable features of a sacred building go with awe: its height, its light, or the route by which you enter it?",
+  "why": "Interiors scored high on immensity, adornment and sanctity predicted more awe in one study of 60 photographs rated by 41 students (negami2021), pictures of tall monumental buildings are reported to have made people feel awestruck and slowed their responses (joye2016, known here only through later papers), and simple shapes that are vertical, symmetrical and hard to reach are judged more sacred (costa2016). All of this comes from pictures and small samples. No study has measured awe while people walk the approach to a real building, and for light I found a patron's own words (suger) but no experiment.",
+  "measure": "Height from floor to vault and enclosed volume (published dimensions as in fact_heights, or a laser distance meter). Light level in lux at the door, along the axis and at the centre (a lux meter). The length of the entry axis and the isovist, meaning the area visible from each step of the approach (benedikt1979), computed from a floor plan with a space syntax tool such as depthmapX. Awe on the AWE-S questionnaire (yaden2019).",
+  "evidence": [
+   "negami2021",
+   "joye2016",
+   "costa2016",
+   "bermudez2017",
+   "suger",
+   "fact_heights",
+   "pentcheva2017",
+   "joye2013",
+   "negami2020",
+   "benedikt1979",
+   "yaden2019"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "negami2021",
+    "Which three groups of features predicted awe, and what can 60 photographs rated by 41 students not tell us about a real visit?"
+   ],
+   [
+    "costa2016",
+    "Why might the same shapes be judged sacred, dominant and attractive, and what follows for the design of an entrance?"
+   ]
+  ],
+  "activity": "On the space-church page, build a nave at three heights and note the reverberation each one gives. Then play the feel-nave scene once with sound and once muted. After each step every student rates awe from 1 to 7, and the class compares which single change (height, light or sound) moved the ratings most.",
+  "local": "On the Emory campus, compare Cannon Chapel (designed by Paul Rudolph, a project dated 1977 to 1982) with Glenn Memorial Church: measure ceiling height and light at the door and at the centre of each.",
+  "caution": "The evidence is about photographs and shapes, and what a building means to a believer is not captured by its height and light."
+ },
+ {
+  "id": "rooms-ceilings",
+  "group": "Built, designed and virtual",
+  "title": "Rooms and ceilings: enclosure, height and how interiors change thinking and feeling",
+  "question": "Does the height and openness of an ordinary room change how people think and feel, and is any of that awe?",
+  "why": "High ceilings primed ideas of freedom and more abstract thinking in three laboratory experiments (meyerslevy2007), and in a brain imaging study of 18 people, high and open rooms were more often judged beautiful while enclosed rooms prompted decisions to leave (vartanian2015). The area visible from a point predicts how people rate a room (wiener2007), and scene areas of the brain carry a graded code for room size (park2015). These studies measured beauty, preference or thinking style. Among the studies listed here, awe itself was measured in only one small study of interior photographs (negami2021).",
+  "measure": "Ceiling height, floor area and volume from plans or a laser distance meter. Enclosure as the share of the surrounding view that is blocked by walls. Isovist area and longest sight line from a floor plan (benedikt1979, wiener2007). Ratings on the three dimensions found for interiors: coherence, fascination and hominess (coburn2020), plus one awe item.",
+  "evidence": [
+   "meyerslevy2007",
+   "vartanian2015",
+   "coburn2020",
+   "wiener2007",
+   "park2015",
+   "negami2021",
+   "benedikt1979",
+   "dosen2016"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "vartanian2015",
+    "What did people judge (beauty, and whether to enter or leave), and why is that not the same as measuring awe?"
+   ],
+   [
+    "meyerslevy2007",
+    "What exactly was primed by the high ceiling, and how would you test the claim in a real building instead of a laboratory?"
+   ]
+  ],
+  "activity": "Split the class. One half goes to a low seminar room and the other to the tallest atrium or lobby nearby. Both do the same five-minute task (list as many uses as possible for a campus courtyard), then rate how free, how confined and how awed they felt from 1 to 7. Back together, compare the two groups and list everything besides ceiling height that differed. The space-church page can be used first to show how volume grows with height.",
+  "local": "In downtown Atlanta, the Hyatt Regency Atlanta has a 22-story atrium designed by John Portman that opened in 1967; compare it with a standard hotel lobby or a classroom.",
+  "caution": "A 2024 paper that linked high exam-hall ceilings to lower marks was retracted later that year (Bower and colleagues, Journal of Environmental Psychology 97, article 102367), so treat striking ceiling-height claims with care."
+ },
+ {
+  "id": "sound-of-place",
+  "group": "Built, designed and virtual",
+  "title": "The sound of a place: reverberation, silence and natural soundscapes",
+  "question": "How much of the feeling of a place is carried by its sound: its reverberation, its quiet and its natural sounds?",
+  "why": "Longer reverberation raised wonder and transcendence in headphone listening (wilkie2025), though the longest setting was the most unpleasant in an older study (vastfjall2002). Natural sound added to a nature film raised awe in an online experiment with 7,636 people (smalley2023), hidden loudspeakers that added birdsong to two trails raised hikers' reported restoration (ferraro2020), and a meta-analysis finds that natural sound lowers stress (buxton2021). Awe was the outcome in only one of these studies. Silence has good physiological data (bernardi2006) but no awe study.",
+  "measure": "Reverberation time (RT60, the time for a sound to fade by 60 decibels) from a clap or balloon pop recorded on a phone, checked against Sabine's formula (fact_sabine). Sound level in A-weighted decibels and the share of minutes in which natural sounds can be heard. For maps, the US National Park Service geospatial sound model (a 270 m grid of existing and natural sound levels) and the US Department of Transportation National Transportation Noise Map.",
+  "evidence": [
+   "wilkie2025",
+   "vastfjall2002",
+   "smalley2023",
+   "ferraro2020",
+   "buxton2021",
+   "fact_reverb",
+   "fact_sabine",
+   "pentcheva2017",
+   "bernardi2006",
+   "kern2020",
+   "angliss2003",
+   "french2009"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "smalley2023",
+    "Natural sound raised awe and music did not. What was held constant, and what role did personal memories play?"
+   ],
+   [
+    "ferraro2020",
+    "What does switching hidden loudspeakers on and off rule out that a survey of hikers on quiet and noisy trails could not?"
+   ]
+  ],
+  "activity": "Play the feel-voices scene twice, once muted, and rate awe from 1 to 7 each time. Then clap once and record it on a phone in three places (a stairwell, the classroom, outdoors), read the decay time off the waveform, and compare with the cathedral values in fact_reverb and the reverberation shown on the space-church page.",
+  "local": "At Emory, record one minute inside Glenn Memorial Church or Cannon Chapel and one minute in Lullwater Preserve, the wooded park on campus, then compare sound level, decay after a clap, and the count of natural and human-made sounds.",
+  "caution": "The reverberation studies used headphones and recorded music, not real rooms, and the claims that very low tones (infrasound) cause awe are weak (angliss2003, french2009)."
+ },
+ {
+  "id": "architecture-as-power",
+  "group": "Built, designed and virtual",
+  "title": "Monuments, palaces and capitals: architecture as power",
+  "question": "Why do rulers build far larger than use requires, and does size in fact make people feel small, impressed or obedient?",
+  "why": "Archaeology explains monuments as conspicuous spending of energy: building beyond need shows who controls labour (trigger1990). Psychologists have proposed that awe is the link, because very large buildings tap a sensitivity to bigness and viewers know what they cost (joye2013). The experimental support is thin: pictures of tall buildings are reported to have made people feel awestruck and briefly slower (joye2016), awe raised respect for social norms in one online experiment and conformity to a majority in another (prade2023), and shapes judged sacred are also judged dominant (costa2016). No experiment found here tests whether a monument raises obedience or loyalty.",
+  "measure": "Height and footprint of the monument, for example from the building height layer of the Global Human Settlement Layer (GHS-BUILT-H). Length and width of the axial approach. The angle the monument fills in the eye at the main viewing point. A reverse viewshed, meaning a map of every place from which the monument can be seen, computed from a lidar surface model such as the USGS 3D Elevation Program. For ancient sites, published estimates of labour in person-days.",
+  "evidence": [
+   "trigger1990",
+   "joye2013",
+   "joye2016",
+   "prade2023",
+   "costa2016",
+   "hobbes1651",
+   "geertz1980",
+   "kantorowicz1957",
+   "nye1994",
+   "keltner2003",
+   "ullman1996"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "joye2013",
+    "The authors join two mechanisms, costly signalling and sensory exploitation. Which observations would count against each?"
+   ],
+   [
+    "trigger1990",
+    "Why does Trigger count processions and 'needlessly large rooms' as the same kind of thing as a pyramid?"
+   ]
+  ],
+  "activity": "Read the ideas-power page. Then each pair opens a satellite map of one seat of power (a capital mall, a palace axis, a parade ground), measures the length of the approach and the height of the main structure, and answers three questions: is the design declared, can a visitor leave, and who benefits from the feeling? Pairs report in one minute each.",
+  "local": "At Stone Mountain east of Atlanta, the Confederate Memorial Carving was dedicated in 1970 and finished in 1972, and the park describes it as the largest high relief sculpture in the world: map where it can be seen from and discuss who it was made to impress and who has to look at it.",
+  "caution": "Almost all the evidence is what rulers built and what writers said, not what subjects felt, and Geertz warns that spectacle is not always a tool of something else (geertz1980)."
+ },
+ {
+  "id": "technological-sublime",
+  "group": "Built, designed and virtual",
+  "title": "Cities, skylines, bridges and dams: the technological sublime",
+  "question": "Can a city or a great work of engineering produce awe as a mountain does, and does the answer change between the distant view and the street?",
+  "why": "Historians describe how Americans moved the sublime from scenery to railways, dams and skylines (nye1994). Experiments now give some support: slideshows of awe-evoking built scenes had positive effects on attention and mood (collado2020), an aerial 360-degree video of Manhattan at sunset raised awe as much as videos of a mountain and a waterfall in 36 adults (barth2025), and awe from architecture and from nature both raised feelings of connection (negami2020). The street-level picture differs: standing beside a high-rise in London made people feel less happy and less in control (mazumder2022), and only the nature videos lowered anxiety (barth2025). I found no study of awe at bridges or dams.",
+  "measure": "Building heights from GHS-BUILT-H or city lidar. The viewshed from a viewpoint using a surface model that includes buildings (USGS 3D Elevation Program). The fractal dimension of the skyline profile (taylor2011). At street level, the sky view factor (the share of sky that is visible) and the ratio of building height to street width. Crowd ratings of 'beautiful' street images from Place Pulse 2.0, and scenic ratings as in seresinhe2017.",
+  "evidence": [
+   "nye1994",
+   "collado2020",
+   "barth2025",
+   "negami2020",
+   "mazumder2022",
+   "joye2016",
+   "seresinhe2017",
+   "taylor2011",
+   "smalley2023b"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "barth2025",
+    "The city video raised awe as much as the nature videos but did not lower anxiety. What in the city video was not urban, and how would you fix that?"
+   ],
+   [
+    "mazumder2022",
+    "Why might the same tower produce awe from a distance and unease from the pavement?"
+   ]
+  ],
+  "activity": "Use the space-geo page to see how the visible area grows as the viewpoint rises. Then show two photographs of the same skyline, one from a distant viewpoint and one from the foot of its tallest tower. Each student rates both for awe, beauty and comfort from 1 to 7, and the class plots the three ratings side by side.",
+  "local": "In Atlanta, rate the downtown skyline from the Jackson Street Bridge, a public street bridge much used as a skyline viewpoint, and then again from the pavement beside one of the downtown towers.",
+  "caution": "The 'urban' scenes in these experiments included sunsets, rivers and sky, so they do not show that buildings alone produce awe."
+ },
+ {
+  "id": "gardens-designed-landscapes",
+  "group": "Built, designed and virtual",
+  "title": "Gardens and designed landscapes: borrowed scenery and the staged view",
+  "question": "Can a designed landscape give a sense of vastness inside a small plot, for example by borrowing a distant mountain into the view?",
+  "why": "The design ideas are old and explicit. Ji Cheng's garden treatise Yuanye, from the 1630s, ends with a chapter on jiejing, 'borrowing scenery' (kuitert2015), and the rock garden at Ryoanji in Kyoto has, by one computer analysis, a hidden structure in its empty space that lines up with the temple building (vantonder2002). Measured effects are few and concern calm more than awe: 19 older adults had lower heart rate while viewing a Japanese-style garden (goto2013), and 15 minutes seated in an arboretum raised awe compared with a built setting (ballew2018). I found no study that measures awe in a Chinese, Japanese or English landscape garden, so the link to the sublime (burke1757) is history and interpretation.",
+  "measure": "Borrowed scenery as a number: from each seat or path point, the share of the view (in degrees of the horizon, or in pixels of a panorama) that falls on land outside the garden boundary, computed as a viewshed on a lidar surface model that includes trees and walls. Longest sight line, and the ratio of visible area to plot area. Prospect and refuge scores for each viewing point (appleton1975, dosen2016).",
+  "evidence": [
+   "kuitert2015",
+   "vantonder2002",
+   "goto2013",
+   "ballew2018",
+   "appleton1975",
+   "dosen2016",
+   "guo1072",
+   "burke1757"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "kuitert2015",
+    "What does Ji Cheng mean by 'borrowing', and which parts of that idea could a viewshed analysis capture and which could it not?"
+   ],
+   [
+    "vantonder2002",
+    "The authors analyse the empty space, not the rocks. What would count as evidence that visitors respond to that structure?"
+   ]
+  ],
+  "activity": "On the space-geo page, move the viewpoint and note how much of the visible area lies far away. Then open a satellite map of any walled or fenced garden, mark three seats, and for each one sketch which features outside the boundary (a hill, a tower, a line of trees) a designer could borrow and what would have to be hidden to make the borrowing work.",
+  "local": "In Atlanta, visit the Japanese Garden at the Atlanta Botanical Garden, or the Japanese garden at the Carter Center, attributed to the garden designer Kinsaku Nakane (the Carter Center lists its grounds as private, so ask before a visit), and map what each view borrows from outside the garden.",
+  "caution": "Calling a garden's effect awe is our reading; the measured outcomes are mood and heart rate in small samples."
+ },
+ {
+  "id": "pilgrimage-processions",
+  "group": "Built, designed and virtual",
+  "title": "Pilgrimage routes and processions: awe along a path",
+  "question": "Does awe build along a route, and what does a long walk to a sacred place change in people?",
+  "why": "The strongest design is a lottery: Pakistani applicants who won a visa for the Hajj later expressed more belief in equality and harmony between groups than those who lost (clingingsmith2009). On the Camino de Santiago, 444 walkers improved more in mood and stress than 124 holiday-makers, without random assignment (feliusoler2024), and in a fire-walking ritual heart rates of walkers and their relatives moved together (konvalinka2011). None of these measured awe. The idea that effort, sequence and arrival build the feeling is a design tradition, not a tested result; the nearest test is the weekly awe walk (sturm2022).",
+  "measure": "A GPS track of the route with distance, climb and time. A viewshed at each step that shows where the goal first comes into sight and how much of it is visible. Short awe ratings at fixed waypoints by phone (experience sampling) with items from the AWE-S (yaden2019). Heart rate from a wrist sensor, to compare people walking together.",
+  "evidence": [
+   "clingingsmith2009",
+   "feliusoler2024",
+   "konvalinka2011",
+   "yudkin2022",
+   "durkheim1912",
+   "sturm2022",
+   "trigger1990",
+   "yaden2019"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "clingingsmith2009",
+    "Why does a visa lottery let the authors speak of cause, and what about the pilgrims' feelings did they not measure?"
+   ],
+   [
+    "feliusoler2024",
+    "The comparison group was people on ordinary holidays. Which differences between pilgrims and holiday-makers could explain the result without the route?"
+   ]
+  ],
+  "activity": "Walk a fixed 15-minute route that ends at a tall interior or a wide view. Stop at four marked points and rate awe from 1 to 7 on a shared phone form. Back in class, plot the ratings against position on the route and against whether the goal was in sight, and compare with the feel-voices scene watched alone at a desk.",
+  "local": "In Atlanta, walk Auburn Avenue in the Martin Luther King, Jr. National Historical Park from the birth home at 501 Auburn Avenue (seen from the street) past Ebenezer Baptist Church to the tomb at the King Center, rating at each stop.",
+  "caution": "Pilgrims choose to go, so outside the lottery study the differences may reflect who sets out, and effort, company and belief are mixed together with the route."
+ },
+ {
+  "id": "museums-planetariums",
+  "group": "Built, designed and virtual",
+  "title": "Museums, planetariums and exhibitions as awe machines",
+  "question": "Do exhibition spaces that are built to impress in fact produce awe, and in whom?",
+  "why": "Several field studies say yes, at modest levels. Among 899 museum visitors, prior knowledge was a strong predictor of positive awe (price2021). In a science museum, looking up at a dome went with feeling connected and small, and looking at a captured submarine went with a darker kind of awe (kroghjespersen2020, 31 people). Art museum visitors report awe and credit the art work itself (luke2021), and planetarium films evoke awe that goes with more interest in the topic (kanerva2025). All of these are correlational studies of people who chose to come.",
+  "measure": "Gallery height and volume and the size of the main object relative to a person. Where visitors look and for how long, with mobile eye-tracking glasses, or more simply dwell time by stopwatch. Awe on the Situational Awe Scale used in the museum studies or on the AWE-S (yaden2019). Prior knowledge of the topic on a short quiz before entry.",
+  "evidence": [
+   "price2021",
+   "kroghjespersen2020",
+   "luke2021",
+   "kanerva2025",
+   "stamkou2023",
+   "valdesolo2017",
+   "troscianko2012",
+   "yaden2019"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "kroghjespersen2020",
+    "Visitors to the submarine spent most of their looking time on signs. What does that suggest about where awe in an exhibit comes from?"
+   ],
+   [
+    "price2021",
+    "If prior knowledge predicts awe, is awe a cause of learning, a result of it, or both? What design would tell?"
+   ]
+  ],
+  "activity": "Before viewing, each student rates their prior knowledge of the topic from 1 to 7. Then watch one item from the watch page (or stand in a real exhibit hall) and note what you looked at first and for how long, then rate awe. Plot awe against prior knowledge for the class and compare with the museum finding.",
+  "local": "In Atlanta, use the atrium of Fernbank Museum, where the permanent exhibition Giants of the Mesozoic shows life-size cast skeletons of very large dinosaurs, or the planetarium at the nearby Fernbank Science Center with its 70-foot dome.",
+  "caution": "Visitors choose to come and choose what to look at, and in the planetarium study awe went with more false recognition of statements the film never made, so awe is not the same as learning."
+ },
+ {
+  "id": "maps-globes-vr",
+  "group": "Built, designed and virtual",
+  "title": "Maps, globes, satellite images and virtual reality: can a representation produce awe?",
+  "question": "Can a representation of a place (a map, a globe, a satellite image or a headset scene) produce awe, or does that take the place itself?",
+  "why": "For immersive displays the answer is yes: Google Earth in a headset gave high awe ratings and camera-recorded goose bumps in 7 of 16 people (quesnel2018), familiar places gave less awe than unfamiliar ones (ochadleus2023), and 360-degree videos of a city and of mountains raised awe above a plain room (barth2025). An Earth-from-space headset video did not change later behaviour (vanhoren2024). For paper maps, globes and flat satellite images I found no study that measures awe at all. Two ideas from geography frame the gap: spaces too large to see can only be learned from maps and models (montello1993), and the Apollo photographs of Earth took their meaning from the texts and culture around them (cosgrove1994).",
+  "measure": "Display field of view and a short presence questionnaire ('I felt I was there'). Map scale and extent, and the range of scales a viewer zooms through, counted in powers of ten. Awe on the AWE-S (yaden2019) and a yes or no question on goose bumps, or a forearm camera as in quesnel2018. A familiarity rating for each place shown.",
+  "evidence": [
+   "quesnel2018",
+   "ochadleus2023",
+   "chirico2018",
+   "barth2025",
+   "vanhoren2024",
+   "vanlimptbroers2024",
+   "cosgrove1994",
+   "montello1993",
+   "white1987",
+   "kahn2021",
+   "yeo2020",
+   "yaden2019"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "cosgrove1994",
+    "Which captions, poems and press reports told viewers what the Apollo photographs meant, and would the images produce the same feeling without them?"
+   ],
+   [
+    "quesnel2018",
+    "Most goose bumps came at a place the participant chose. What does that say about familiarity, meaning and vastness?"
+   ]
+  ],
+  "activity": "Show the same place four ways: a flat web map, a satellite image, a tilted 3D globe view, and then the feel-scale scene for comparison of scale. After each, rate awe and 'I felt I was there' from 1 to 7. Check on the space-scale page how far the horizon would be from that spot, then ask whether awe followed presence, novelty or neither.",
+  "local": "Compare Stone Mountain as it appears in a web globe with the view from the top of the mountain itself, using classmates who have stood there as a second group.",
+  "caution": "The strength score applies to headsets only; for maps, globes and satellite images there is no direct evidence, and headset samples are small and mostly students."
+ },
+ {
+  "id": "everyday-healing-environments",
+  "group": "Built, designed and virtual",
+  "title": "Healing and everyday environments: designing for small doses of awe",
+  "question": "Can ordinary places such as a ward, a campus or an office be designed to give small, repeated doses of awe, and would that help anyone?",
+  "why": "The evidence is indirect. Surgery patients with a window view of trees had shorter stays than matched patients facing a wall, in one retrospective study of 46 people (ulrich1984). A weekly 15-minute awe walk raised awe and joy in older adults (sturm2022), people who stood among towering trees were more helpful afterwards (piff2015), and phone sampling shows that people meet beauty often in daily life, mostly in nature (knoll2024). I found no study that measures awe as an outcome of hospital, campus or office design, so 'designing for awe' in these settings runs ahead of the evidence.",
+  "measure": "For each bed, desk or seat: the share of the window view that is sky or trees (from a fisheye photograph or a viewshed), the longest sight line, and the walking time to the nearest tall space, large tree or open view. Phone prompts at random times that ask for a photograph and a rating of beauty and awe, as in knoll2024. A short awe scale (yaden2019) before and after a change to the space.",
+  "evidence": [
+   "ulrich1984",
+   "sturm2022",
+   "piff2015",
+   "knoll2024",
+   "monroy2025",
+   "bai2021",
+   "anderson2018",
+   "kaplan1995",
+   "ballew2018",
+   "yaden2019",
+   "ochadleus2023"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "sturm2022",
+    "What did the awe walkers do differently from the control walkers, and which outcomes did not change?"
+   ],
+   [
+    "knoll2024",
+    "The study sampled beauty, not awe. How would you change the phone prompt to sample awe, and what would you expect to find indoors?"
+   ]
+  ],
+  "activity": "Run an awe audit of the building. In pairs, walk for 15 minutes with a floor plan and mark every spot that offers a long view, a tall space, a large tree or open sky, rating each from 1 to 7. Pool the maps, find the 'awe deserts', and propose one low-cost change. The space-scale page can be used to estimate how far each long view reaches.",
+  "local": "At Emory, take the 15-minute awe walk of sturm2022 in Lullwater Preserve, the park of woods and water on campus, and compare ratings with a 15-minute walk through a corridor or car park.",
+  "caution": "The hospital window study is one small look back at records and measured recovery, not awe, and repeated exposure may fade because familiar scenes give less awe (ochadleus2023)."
+ }
+]

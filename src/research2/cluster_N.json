@@ -1,0 +1,241 @@
+[
+ {
+  "id": "mulvey2026",
+  "authors": "Mulvey KL, Deutsch AR, Cooper C, Absher R, Atkinson N, Wilson B, Cerda-Smith J, Batul M, Martens LL, Hartstone-Rose A",
+  "year": 2026,
+  "title": "Awe in nature fosters science identity and belonging in participatory scientists during an eclipse",
+  "journal": "People and Nature",
+  "volume_pages": "8(7):2295-2303",
+  "doi": "10.1002/pan3.70347",
+  "url": "https://doi.org/10.1002/pan3.70347",
+  "kind": "human correlational",
+  "design": "A citizen science project in which 528 volunteers aged 8 to 80 recorded animal behavior during the total solar eclipse of 8 April 2024 in North America. Afterwards they answered a survey about awe, about seeing themselves as a science person (science identity) and about feeling they belong in science. The survey asked them to look back; there was no measurement before the eclipse.",
+  "finding": "Volunteers who saw totality reported more awe than those who saw only a partial eclipse. Seeing larger changes in animal behavior went with more awe. Awe predicted gains in science identity and belonging, and statistically carried the effect of seeing totality.",
+  "limits": "A look-back survey of volunteers who had signed up for a science project, so the sample is not typical and memory may color the answers. Where a person stood (totality or partial) was not assigned at random. No effect sizes were seen.",
+  "verified": "yes",
+  "claim_check": "Abstract read in the publisher's record at Crossref on 30 November 2026 (528 participants aged 8 to 80, look-back survey, totality against partial eclipse, awe as predictor of changes in science identity and belonging). Bibliographic data confirmed there too. The full text was not read.",
+  "topics": [
+   "awe",
+   "wonder",
+   "apply",
+   "method",
+   "space"
+  ]
+ },
+ {
+  "id": "aguilar2025",
+  "authors": "Aguilar LA, Miller-Crews I, Dobris JM, Tracy JA, Macklin P, Dixit S, Jacobson RA, Evans RL, McGuire EL, Beverly DP, Reichard DG, Rosvall KA",
+  "year": 2025,
+  "title": "Total solar eclipse triggers dawn behavior in birds: Insights from acoustic recordings and community science",
+  "journal": "Science",
+  "volume_pages": "390(6769):152-155",
+  "doi": "10.1126/science.adx3025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12925511",
+  "kind": "animal experiment",
+  "design": "A natural experiment on wild birds during the total solar eclipse of 8 April 2024, when totality lasted about four minutes in southern Indiana. Automatic recorders at 14 sites near Bloomington captured bird calls, which software sorted by species (52 species; nearly 100,000 calls analyzed in all). A phone app collected more than 10,000 observations from the public. Calling in the hour before and after totality was compared with the same times on afternoons without an eclipse. Nothing was manipulated by the researchers.",
+  "finding": "More than half of the species changed their behavior. During totality 12 species changed their calling, half calling less and half calling more. The largest change came afterwards: 19 species changed their calling, nearly all of them calling more, which the authors read as a dawn chorus. American robins called at about six times their normal rate just after totality, and barred owls gave four times as many calls as on other afternoons. The authors conclude that even four minutes of 'night' produce robust changes in behavior.",
+  "limits": "One region, one eclipse, in spring when birds sing most. Software identification of species makes errors. The study measures calls, not what the birds experience, and human crowds may have affected some sites.",
+  "verified": "yes",
+  "claim_check": "Abstract read through the PubMed record (PMID 41066559) and the detailed counts through the full text on PubMed Central on 30 November 2026; both were re-read by a second checker the same day.",
+  "topics": [
+   "sound",
+   "light",
+   "method",
+   "geo"
+  ]
+ },
+ {
+  "id": "cui2026",
+  "authors": "Cui X",
+  "year": 2026,
+  "title": "The awe-some paradox: The contrary effects of science media events' modality on audience's intention of science information-seeking",
+  "journal": "Journal of Science Communication",
+  "volume_pages": "25(4):A02",
+  "doi": "10.22323/347420260322081637",
+  "url": "https://jcom.sissa.it/article/pubid/JCOM_2504_2026_A02/",
+  "kind": "human experiment",
+  "design": "Online experiment with 356 adults (about 90 percent in the United States) recruited through Prolific in July 2023. People were assigned to watch the first eight minutes of the live broadcast of the first Falcon Heavy rocket launch (6 February 2018), from countdown to the landing of the two boosters, or to read a 1,012-word account with 13 still images. Awe was measured with a single item on a 5-point scale, followed by scales for a small self, for finding the event thought-provoking, for confidence in one's own ability to understand science, and for the intention to look for science information.",
+  "finding": "Video produced more awe than text (standardized path .33), and awe went with a smaller sense of self. Awe then worked in two opposite directions. It raised the intention to seek science information by making the event thought-provoking, and lowered it by reducing confidence in one's ability to understand science. Both indirect effects were very small (about .009 and minus .008) and they cancelled, so the format had no net effect.",
+  "limits": "Awe was one question. The video took eight minutes and the text about five, so format and exposure time are mixed. One event only. Intentions were measured, not behavior, and the paths come from a statistical model of data collected at one sitting.",
+  "verified": "yes",
+  "claim_check": "Design, measures and results read on the journal's article page on 30 November 2026; DOI and bibliographic data confirmed on Crossref.",
+  "topics": [
+   "awe",
+   "apply",
+   "method",
+   "culture"
+  ]
+ },
+ {
+  "id": "hershfield2014",
+  "authors": "Hershfield HE, Bang HM, Weber EU",
+  "year": 2014,
+  "title": "National differences in environmental concern and performance are predicted by country age",
+  "journal": "Psychological Science",
+  "volume_pages": "25(1):152-160",
+  "doi": "10.1177/0956797613501522",
+  "url": "https://doi.org/10.1177/0956797613501522",
+  "kind": "human experiment",
+  "design": "Two studies. Study 1 related the age of countries (years since founding) to their scores on an index of environmental performance, controlling for national income and quality of government; a secondary summary gives 131 countries. Study 2 was an experiment: participants in the United States saw their country presented as old or as young and could then donate to an environmental organization.",
+  "finding": "Older countries scored higher on environmental performance. People who saw the United States framed as an old country were willing to donate more to the environmental organization. The authors' reading: a long past leads people to expect a long future, which makes care for the future seem worthwhile.",
+  "limits": "The country comparison is correlational, and country age is tied to many other things. The experiment concerns a nation's age of a few centuries, not geological time, so its link to 'deep time' is an analogy. Sample size and effect size of Study 2 are not in the abstract.",
+  "verified": "yes",
+  "claim_check": "Abstract read through the PubMed record (PMID 24264938) on 30 November 2026. The number of countries comes from a search summary of the paper and was not checked in the full text.",
+  "topics": [
+   "apply",
+   "culture",
+   "theory",
+   "geo"
+  ]
+ },
+ {
+  "id": "stack2011",
+  "authors": "Stack DW, Peter N, Manning RE, Fristrup KM",
+  "year": 2011,
+  "title": "Reducing visitor noise levels at Muir Woods National Monument using experimental management",
+  "journal": "The Journal of the Acoustical Society of America",
+  "volume_pages": "129(3):1375-1380",
+  "doi": "10.1121/1.3531803",
+  "url": "https://doi.org/10.1121/1.3531803",
+  "kind": "human experiment",
+  "design": "Field experiment in an old-growth redwood park near San Francisco. Signs declaring a 'quiet zone' in Cathedral Grove, or a 'quiet day' for the whole park, were posted on a randomized schedule that included control days without signs. Sound levels were measured and visitors were surveyed.",
+  "finding": "Sound levels fell substantially on days with signs. Visitors strongly supported the signs and said they had deliberately made less noise. The National Park Service reports the drop in the quiet zone as 3 decibels, which it equates to about 1,200 fewer visitors.",
+  "limits": "One park. The study measured noise and approval, not awe or any other emotion. The abstract gives no numbers; the 3 decibel figure comes from a Park Service summary.",
+  "verified": "yes",
+  "claim_check": "Abstract read through the PubMed record (PMID 21428501) on 30 November 2026. The 3 decibel figure was read on the National Park Service page nps.gov/subjects/sound/difference.htm.",
+  "topics": [
+   "sound",
+   "apply",
+   "geo",
+   "method"
+  ]
+ },
+ {
+  "id": "ballerini2008",
+  "authors": "Ballerini M, Cabibbo N, Candelier R, Cavagna A, Cisbani E, Giardina I, Lecomte V, Orlandi A, Parisi G, Procaccini A, Viale M, Zdravkovic V",
+  "year": 2008,
+  "title": "Interaction ruling animal collective behavior depends on topological rather than metric distance: Evidence from a field study",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume_pages": "105(4):1232-1237",
+  "doi": "10.1073/pnas.0711437105",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234121/",
+  "kind": "animal experiment",
+  "design": "Field observation, with no manipulation, of wild European starlings above their evening roost near Termini railway station in Rome, December 2005 to February 2006. Paired cameras and computer vision gave the three-dimensional position of each bird in flocks of up to 2,600 birds. Ten flocking events were analyzed out of about 500 recorded.",
+  "finding": "Each bird interacts with a fixed number of nearest neighbors, six to seven on average (6.5 with a standard error of 0.9), and not with all birds inside a fixed distance. The authors call this a topological rule, as opposed to a metric one, and show in a simulation that it keeps a flock together better when its density changes, as under attack.",
+  "limits": "Ten events at one roost, one species. About 88 percent of birds were matched between cameras, and the method needs large compact flocks. That the rule works through vision and helps against predators is the authors' interpretation; the supporting simulation was in two dimensions.",
+  "verified": "yes",
+  "claim_check": "Abstract and key details (flocks of up to 2,600 birds, 6.5 with a standard error of 0.9, 10 events chosen from about 500, 88 percent of birds matched, a simulation in two dimensions) read in the full text on PubMed Central on 30 November 2026 and re-read by a second checker; bibliographic data confirmed on Crossref.",
+  "topics": [
+   "space",
+   "method",
+   "theory",
+   "geo"
+  ]
+ },
+ {
+  "id": "reynolds1987",
+  "authors": "Reynolds CW",
+  "year": 1987,
+  "title": "Flocks, herds and schools: A distributed behavioral model",
+  "journal": "ACM SIGGRAPH Computer Graphics",
+  "volume_pages": "21(4):25-34",
+  "doi": "10.1145/37402.37406",
+  "url": "https://www.red3d.com/cwr/boids/",
+  "kind": "review or theory",
+  "design": "A computer model made for animation, developed in 1986 and presented at the SIGGRAPH conference in 1987. Each simulated bird ('boid') steers by three rules that use only nearby flockmates: separation (avoid crowding them), alignment (steer toward their average heading) and cohesion (move toward their average position). The neighborhood is set by a distance and an angle around the direction of flight.",
+  "finding": "Lifelike flocking appears from the three local rules, with no leader and no global plan. The author reports that the film Batman Returns (1992) was the first to use the model, for swarms of bats and flocks of penguins.",
+  "limits": "A model built to look right, not fitted to measurements of birds. Its neighborhood is a fixed distance, while real starlings were later found to track a fixed number of neighbors (ballerini2008). The murmuration scene on this site uses this kind of model as an illustration.",
+  "verified": "partly",
+  "claim_check": "Bibliographic data confirmed on Crossref on 30 November 2026. The rules and the film history were read on the author's own web page; the paper itself was not read.",
+  "topics": [
+   "theory",
+   "method",
+   "space"
+  ]
+ },
+ {
+  "id": "gee2023",
+  "authors": "Gee KL, Hart GW, Cunningham CF, Anderson MC, Bassett MS, Mathews LT, Durrant JT, Moats LT, Coyle WL, Kellison MS, Kuffskie MJ",
+  "year": 2023,
+  "title": "Space Launch System acoustics: Far-field noise measurements of the Artemis-I launch",
+  "journal": "JASA Express Letters",
+  "volume_pages": "3(2):023601",
+  "doi": "10.1121/10.0016878",
+  "url": "https://doi.org/10.1121/10.0016878",
+  "kind": "fact",
+  "design": "Sound measurements at five stations 1.5 to 5.2 km from the pad during the first launch of NASA's Space Launch System (Artemis I, November 2022). All stations were outside the blast danger area.",
+  "finding": "Maximum levels after liftoff ranged from 127 to 136 decibels across the stations, higher than predicted before launch. The publisher's summary gives 136 decibels at 1.5 km and 129 decibels at 5.2 km, the latter nearly 20 decibels above the prediction. The spectrum peaked on average at 20 Hz, the lower edge of human hearing, so levels weighted for human hearing are much lower than unweighted ones; weighted, the level at 5.2 km was about as loud as a chainsaw. The noise had a strong crackling quality caused by shock waves, and the solid rocket boosters were probably the main source at liftoff.",
+  "limits": "One launch, five stations, one set of weather conditions. Decibel values depend on the weighting and the averaging time, which were not checked in the paper. The delay between sight and sound quoted on this site (about 15 seconds at 5.2 km) is our own arithmetic from the speed of sound.",
+  "verified": "yes",
+  "claim_check": "Abstract read in the publisher's record at Crossref on 30 November 2026: distances of 1.5 to 5.2 km, maximum levels of 127 to 136 decibels above predictions, and the 20 Hz spectral peak. The values at single stations, the chainsaw comparison, the crackle and the role of the boosters were read in the publisher's news summary (AIP Publishing, February 2023), not in the paper.",
+  "topics": [
+   "sound",
+   "amaze",
+   "method"
+  ]
+ },
+ {
+  "id": "goldbogen2019",
+  "authors": "Goldbogen JA, Cade DE, Calambokidis J, Czapanskiy MF, Fahlbusch J, Friedlaender AS, Gough WT, Kahane-Rapport SR, Savoca MS, Ponganis KV, Ponganis PJ",
+  "year": 2019,
+  "title": "Extreme bradycardia and tachycardia in the world's largest animal",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume_pages": "116(50):25329-25332",
+  "doi": "10.1073/pnas.1914273116",
+  "url": "https://doi.org/10.1073/pnas.1914273116",
+  "kind": "animal experiment",
+  "design": "Field measurement on a wild blue whale: a tag recorded the heart's electrical signal and the depth during feeding dives as deep as 184 m and as long as 16.5 minutes. The abstract does not give the number of animals.",
+  "finding": "During dives the heart beat 4 to 8 times a minute and as slowly as twice a minute. At the surface after a dive it beat 25 to 37 times a minute, close to the estimated maximum. The authors argue that this explains the very elastic main artery of these whales and that the animal works near a physiological limit on body size.",
+  "limits": "Very few recordings, as far as the abstract shows, and the limit on body size is an inference. The measurements say nothing about people who meet a whale.",
+  "verified": "yes",
+  "claim_check": "Abstract read through the PubMed record (PMID 31767746) on 30 November 2026; bibliographic data confirmed on Crossref.",
+  "topics": [
+   "space",
+   "method"
+  ]
+ },
+ {
+  "id": "laine2016",
+  "authors": "Laine UK",
+  "year": 2016,
+  "title": "Auroral Acoustics project: a progress report with a new hypothesis",
+  "journal": "Proceedings of the Baltic-Nordic Acoustic Meeting (BNAM 2016), Stockholm",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://www.aalto.fi/en/news/acoustics-researcher-finds-explanation-for-auroral-sounds",
+  "kind": "fact",
+  "design": "Sound recordings made with separated microphones at Fiskars in southern Finland during a geomagnetic storm on 17 to 18 March 2013, at about minus 20 degrees Celsius, compared with magnetic field data and with temperature profiles from the Finnish Meteorological Institute. Of hundreds of recorded sound events, the 60 loudest were analyzed. Presented at a conference on 22 June 2016.",
+  "finding": "The sounds were popping and crackling, and their sources were about 75 m above the ground, the height of a layer of warmer air (a temperature inversion) measured that night. Laine proposes that on calm, clear, very cold nights electric charge collects in this layer and a geomagnetic storm sets off small discharges that make the sounds. In 2022 he reported similar sounds on nights with no visible aurora.",
+  "limits": "One researcher's hypothesis, presented at acoustics conferences and not in a peer-reviewed journal as far as this search found. One site and one night. Many scientists doubt that auroral sound exists at all. Even a light wind prevents the conditions.",
+  "verified": "partly",
+  "claim_check": "Details read in two Aalto University news articles (2016 and May 2022) on 30 November 2026. The conference paper was not read and no DOI was found.",
+  "topics": [
+   "sound",
+   "light",
+   "method",
+   "geo"
+  ]
+ },
+ {
+  "id": "sagan1977",
+  "authors": "Sagan C",
+  "year": 1977,
+  "title": "The Dragons of Eden: Speculations on the Evolution of Human Intelligence",
+  "journal": "Random House",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://cse.iitk.ac.in/users/amit/books/sagan-1977-dragons-of-eden.html",
+  "kind": "book",
+  "design": "Popular science book by an astronomer. Its first chapter introduces the 'Cosmic Calendar', which maps the whole history of the universe onto one calendar year. Sagan used the age then accepted, about 15 billion years.",
+  "finding": "On Sagan's scale one second stands for about 476 years, and 'All of recorded history occupies the last ten seconds of December 31.' With today's age of 13.787 billion years, one second stands for about 437 years, our species appears about 12 minutes before midnight, and writing about 12 seconds before midnight.",
+  "limits": "A teaching device, not a study. The dates of events have been revised since 1977, so the numbers on this site are recalculated. Whether the calendar produces awe or only a shrug has not been tested, as far as this search found.",
+  "verified": "partly",
+  "claim_check": "The scale and the quotation were seen on 30 November 2026 on a reader's notes page about the book (a university staff page), which quotes the sentence as an indented passage; they were not checked in the book. The recalculated figures are our own arithmetic from the Planck 2018 age.",
+  "topics": [
+   "theory",
+   "wonder",
+   "apply",
+   "culture"
+  ]
+ }
+]

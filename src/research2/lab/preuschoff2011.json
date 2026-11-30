@@ -1,0 +1,585 @@
+{
+  "key": "preuschoff2011",
+  "ids": [
+    "preuschoff2011",
+    "joshi2016",
+    "astonjones2005"
+  ],
+  "title": "The card game that widens your pupil",
+  "question": "Does the pupil track how surprising an outcome is, and not how much reward is expected or whether the bet was won?",
+  "participants": "Twelve volunteers from the Philipps-University Marburg community (5 men, 7 women, mean age 25.7 years, range 19 to 47), all with normal or corrected vision. Each played 90 trials.",
+  "task": "You sit in a dark, sound-proof room and keep your eyes on a black dot on a dim gray screen. A voice asks you to bet 1 dollar that the second of two cards will be higher or lower than the first; you answer on a gamepad before you know either card. Five seconds later the voice reads the first card, a number from 1 to 10. Five seconds after that it reads the second card, drawn from the same deck of 10 without replacement, so the two cards are never equal. Five seconds later you press a button to say whether you won or lost; a wrong report costs 25 cents. Nothing on the screen changes, so any change in pupil size cannot come from light.",
+  "conditions": [
+    {
+      "name": "First card: low uncertainty",
+      "what": "First card is 1 or 10. The outcome is already certain (win probability 0 or 1, risk 0)."
+    },
+    {
+      "name": "First card: medium uncertainty",
+      "what": "First card is 2, 3, 8 or 9 (risk 32/81 or 56/81). Shown in the figure but not used in the significance test."
+    },
+    {
+      "name": "First card: high uncertainty",
+      "what": "First card is 4, 5, 6 or 7 (risk 72/81 or 80/81). The outcome is close to a coin flip."
+    },
+    {
+      "name": "Second card: high surprise",
+      "what": "Expected reward before the second card was positive and the participant lost, or it was negative and the participant won."
+    },
+    {
+      "name": "Second card: low surprise",
+      "what": "Expected reward before the second card was positive and the participant won, or it was negative and the participant lost."
+    },
+    {
+      "name": "Second card: win against loss",
+      "what": "Control comparison. Trials split only by whether the dollar was won or lost."
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Pupil diameter after the first card",
+      "unit": "signal change relative to pupil size at the end of the spoken card (subtract the reference, then divide by it); the paper calls it percentage signal change",
+      "howMeasured": "Eyelink-2000 eye tracker, at least 500 Hz, downsampled to 500 Hz. Blinks filled in by cubic spline. Traces followed for the 5 s until the second card."
+    },
+    {
+      "name": "Pupil diameter after the second card",
+      "unit": "signal change relative to pupil size at the draw of the second card",
+      "howMeasured": "Same recording. Traces followed for the 5 s until the win or loss report."
+    },
+    {
+      "name": "Correlation of pupil size with the model variables",
+      "unit": "Pearson r, computed at every time point",
+      "howMeasured": "Mean pupil size per card (first card) or per card and outcome (second card) correlated with risk, win probability, or risk prediction error. Point-wise two-sided t-tests with a 5 percent false discovery rate."
+    },
+    {
+      "name": "Win or loss report",
+      "unit": "correct reports out of 90",
+      "howMeasured": "Gamepad press 5 s after the second card. Only correctly reported trials were analysed."
+    }
+  ],
+  "numbers": [
+    {
+      "what": "participants",
+      "value": 12,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "sex of participants: men, women",
+      "value": [
+        5,
+        7
+      ],
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "age, mean in years (range 19 to 47)",
+      "value": 25.7,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods (Participants). The SD of age is not given.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "trials per participant",
+      "value": 90,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "trials analysed in total (98.6 percent of all 1080 trials; only trials with a correct win or loss report)",
+      "value": 1065,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "correct win or loss reports per participant, mean out of 90 (minimum 87)",
+      "value": 88.75,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "bets on 'second card higher' (reported as 53.2 percent; no strong bias in any participant)",
+      "value": 576,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Materials and Methods. Check: 576 of 1080 trials is 53.3 percent; the paper prints 53.2.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "deck size (cards numbered 1 to 10, two drawn without replacement in each trial)",
+      "value": 10,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "bet size in play dollars (start bank 25 dollars; 1 play dollar paid out as 0.20 euro)",
+      "value": 1,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "penalty for a wrong win or loss report, play dollars",
+      "value": 0.25,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "delay from bet to first card, from first card to second card, and from second card to the report prompt, seconds each",
+      "value": 5,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods and Figure 1 caption",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "screen luminance: fixation dot below 0.01 cd/m2, background 6 cd/m2, 21 inch screen at about 80 cm",
+      "value": 6,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "bet-adjusted first card c*: c* = c if the bet was 'lower', c* = 11 - c if the bet was 'higher'",
+      "value": "c* runs 1 to 10; a high c* is a good card for the bet",
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods and Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "win probability after the first card, p = (c* - 1) / 9, for c* = 1 to 10 (0.5 before any card)",
+      "value": [
+        0,
+        0.111,
+        0.222,
+        0.333,
+        0.444,
+        0.556,
+        0.667,
+        0.778,
+        0.889,
+        1
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 1 (given as ninths). Check: the web copy of Table 1 appears to print a win probability of 0 for card 1 under a 'higher' bet; the formula and the expected reward of +1 in the same row give 1, so that cell looks like a misprint. The values here follow the formula.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "expected reward after the first card in dollars, P1 = 2p - 1 = (2c* - 11) / 9, for c* = 1 to 10 (0 before any card)",
+      "value": [
+        -1,
+        -0.78,
+        -0.56,
+        -0.33,
+        -0.11,
+        0.11,
+        0.33,
+        0.56,
+        0.78,
+        1
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "risk before the first card, R0 = expected squared change in expected reward",
+      "value": "33/81 = 0.41, the same on every trial",
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "risk (uncertainty) after the first card, R1 = 4p - 4p^2, as numerators over 81, for c* = 1 to 10",
+      "value": [
+        0,
+        32,
+        56,
+        72,
+        80,
+        80,
+        72,
+        56,
+        32,
+        0
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 1 (0, 0.40, 0.69, 0.89, 0.99, 0.99, 0.89, 0.69, 0.40, 0). Risk is the same for either bet.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "risk prediction error at the first card, RE1 = P1^2 - R0, as numerators over 81, for c* = 1 to 10",
+      "value": [
+        48,
+        16,
+        -8,
+        -24,
+        -32,
+        -32,
+        -24,
+        -8,
+        16,
+        48
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 1. RE1 = 48/81 - R1, so it correlates exactly -1 with risk at the first card.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "squared reward prediction error at the second card on a WIN, (1 - P1)^2, as numerators over 81, for c* = 1 to 10 (no win is possible at c* = 1)",
+      "value": [
+        null,
+        256,
+        196,
+        144,
+        100,
+        64,
+        36,
+        16,
+        4,
+        0
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2. On a loss the row is mirrored: 0, 4, 16, 36, 64, 100, 144, 196, 256, none.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "risk prediction error (surprise) at the second card on a WIN, RE2 = (1 - P1)^2 - R1 = 4 - 12p + 8p^2, as numerators over 81, for c* = 1 to 10",
+      "value": [
+        null,
+        224,
+        140,
+        72,
+        20,
+        -16,
+        -36,
+        -40,
+        -28,
+        0
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2 (2.77, 1.73, 0.89, 0.25, -0.20, -0.44, -0.49, -0.35, 0). The two formulas appear with swapped win and loss labels in the web text of the paper; the labels here follow Table 2 and were checked by hand.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "risk prediction error (surprise) at the second card on a LOSS, RE2 = (-1 - P1)^2 - R1 = -4p + 8p^2, as numerators over 81, for c* = 1 to 10 (no loss is possible at c* = 10)",
+      "value": [
+        0,
+        -28,
+        -40,
+        -36,
+        -16,
+        20,
+        72,
+        140,
+        224,
+        null
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2 (0, -0.35, -0.49, -0.44, -0.20, 0.25, 0.89, 1.73, 2.77)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "share of trials expected to be high surprise under random draws (about 20 of 90 trials per person)",
+      "value": "2/9 = 22.2 percent",
+      "sd": null,
+      "n": null,
+      "source": "computed from the game rules, not stated in the paper",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed from the rules: 2/9."
+    },
+    {
+      "what": "share of trials expected in each first-card group under random draws: low, medium, high uncertainty",
+      "value": "20, 40, 40 percent (about 18, 36, 36 of 90 trials)",
+      "sd": null,
+      "n": null,
+      "source": "computed from the game rules, not stated in the paper",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed from the rules: 2, 4 and 4 cards out of 10."
+    },
+    {
+      "what": "first card: time the low against high uncertainty difference in pupil size becomes significant, seconds after the card",
+      "value": 0.77,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 2 (stays significant until the second card; FDR threshold p < 0.042)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "first card: time of peak significance of the uncertainty effect, seconds",
+      "value": 1.66,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "first card: plateau of the fitted risk coefficient u in the model pupil = u x risk + v x win probability + w, reached about 1.6 s after the card",
+      "value": -0.04,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 2E. Units are normalized pupil change per unit of risk; the text does not say whether this is a fraction or a percent. The v coefficient 'meanders around zero'; w peaks about 1 s after the card and returns to baseline before the second card. No values are given for v and w.",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Value confirmed in the text. The unit (fraction or percent) is still not stated, so confidence stays medium."
+    },
+    {
+      "what": "first card: residual norm of the quadratic fit of pupil size against card value at 1.66 s",
+      "value": 0.015,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 2D",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "first card: time from which pupil size correlates negatively with risk, seconds (significant until the second card; FDR threshold 0.045)",
+      "value": 0.46,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 2F. The r value itself is described only as a 'high negative correlation'.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "second card: window in which high surprise trials show a larger pupil than low surprise trials, seconds after the card",
+      "value": "0.79 to 1.56",
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 4 (FDR threshold p < 0.0077)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "second card: time of peak significance of the surprise effect, seconds",
+      "value": 1.12,
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 4",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "second card: times at which pupil size correlates with risk prediction error, seconds",
+      "value": "0.18 to 0.24, at 0.55, then from 0.80 until the report prompt at 5 s, with a short gap at 2.40 to 2.48",
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Figure 4F (p < 0.042)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "participants whose own trace shows the group pattern (larger pupil for sure cards after card 1; larger pupil for high surprise after card 2)",
+      "value": "the captions say all observers show the same qualitative behavior as the group plot",
+      "sd": null,
+      "n": 12,
+      "source": "paper, Figure 3 and Figure 5 captions ('All observers show the same qualitative behavior'). The single-person plots were not inspected, and 'qualitative' is the authors' word, so this is not 12 separate significant effects.",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Caption wording confirmed. Value reworded so it is not read as a count of significant individuals."
+    },
+    {
+      "what": "mean and SD of pupil size in each group (low, medium, high uncertainty; high and low surprise)",
+      "value": "not reported in the text",
+      "sd": null,
+      "n": 12,
+      "source": "missing: shown only as curves in Figures 2A and 4A, which were not read",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Confirmed as missing: the Results text gives times, r and p values only."
+    }
+  ],
+  "effects": [
+    {
+      "what": "correlation between pupil size 1.12 s after the second card and risk prediction error RE2 (points are card by outcome means, not single trials)",
+      "d": "not given; r = 0.76",
+      "ci": null,
+      "p": 0.0003,
+      "source": "paper, Results and Figure 4E. An r of 0.76 with p = 0.0003 fits 18 points, the 18 possible card and outcome pairs (computed, not stated). Check: recomputed, r = 0.76 gives p = 0.00025 with 18 points and p = 0.0004 with 17, so 18 fits; the paper still does not state the number of points.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "high surprise against low surprise, pupil size 0.79 to 1.56 s after the second card",
+      "d": "not given and cannot be computed; no group means or SDs are in the text",
+      "ci": null,
+      "p": "below 0.0077 at every time point in the window (FDR 5 percent)",
+      "source": "paper, Results and Figure 4A and 4B",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "low uncertainty (cards 1, 10) against high uncertainty (cards 4 to 7), pupil size from 0.77 s after the first card; the pupil is LARGER for the sure cards",
+      "d": "not given and cannot be computed; fitted risk slope u = -0.04 at plateau",
+      "ci": null,
+      "p": "below 0.042 at every time point from 0.77 s to the second card (FDR 5 percent)",
+      "source": "paper, Results and Figure 2A, 2B, 2E",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "win against loss, pupil size at any time after the second card (null result)",
+      "d": "not given",
+      "ci": null,
+      "p": "above 0.26 at all time points",
+      "source": "paper, Results",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "correlation between pupil size after the first card and win probability, which equals expected reward up to scale (null result)",
+      "d": "not given; r below 0.31 throughout",
+      "ci": null,
+      "p": "above 0.17 throughout",
+      "source": "paper, Results and Figure 2F",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "overlap of risk prediction error with simpler surprise measures across the 18 card and outcome pairs",
+      "d": "not applicable; r = 0.96 with absolute reward prediction error, r = 0.84 with squared reward prediction error",
+      "ci": null,
+      "p": null,
+      "source": "paper, Appendix and Figure 6. The authors note the pupil correlation with the absolute error is slightly stronger at the tested time point, so this study cannot tell the three measures apart.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "sign test, if all 12 participants show the surprise effect in the same direction",
+      "d": "not applicable",
+      "ci": null,
+      "p": 0.0005,
+      "source": "computed here as 2 x 0.5^12 from the caption statement that all individuals follow the group pattern; not a test the authors report",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Arithmetic confirmed (2 x 0.5^12 = 0.0005). It rests on the caption wording only, so keep it out of any 'what the study found' panel."
+    }
+  ],
+  "replications": [
+    {
+      "who": "Lavin, San Martin and Rosales Jubal (Frontiers in Behavioral Neuroscience)",
+      "year": 2014,
+      "n": 10,
+      "result": "In an Iowa Gambling Task where odds must be learned, the pupil was larger after rare, surprising losses and tracked learned uncertainty, not feedback size; the authors say this replicates Preuschoff but call their own surprise result not conclusive because losses were few.",
+      "id": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879532/ (paper read)",
+      "checked": "confirmed"
+    },
+    {
+      "who": "Nassar, Rumsey, Wilson, Parikh, Heasly and Gold (Nature Neuroscience)",
+      "year": 2012,
+      "n": 30,
+      "result": "In a number prediction task with 30 people, the trial-by-trial change in pupil size tracked how likely it was that the hidden mean had just changed (surprise), and average pupil size tracked uncertainty about the current estimate; a different task, so a conceptual extension and not a replication. A second experiment (22 people analysed) raised arousal with an unexpected sound and changed learning.",
+      "id": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3386464/ (author manuscript read through a text fetch in the check on 2026-11-30)",
+      "checked": "corrected",
+      "checkNote": "Source upgraded from a search summary to the paper; n = 30 confirmed."
+    },
+    {
+      "who": "de Gee, Correa, Weaver, Donner and van Gaal (Cerebral Cortex)",
+      "year": 2021,
+      "n": 32,
+      "result": "In a visual discrimination task the pupil dilated more after error feedback when people had been sure, a prediction error pattern (three-way interaction F(1,31) = 6.13, p = 0.020), but only when the feedback was clearly visible.",
+      "id": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8196307/ (paper read)",
+      "checked": "confirmed"
+    },
+    {
+      "who": "Colizoli, van Leeuwen, Rutar and Bekkering (eLife reviewed preprint)",
+      "year": 2025,
+      "n": null,
+      "result": "Post-feedback pupil size was explained in part by information gain, but the direction of the effect differed between tasks, so the surprise signal depends on how prediction error is defined and when it is measured.",
+      "id": "",
+      "source": "secondary: search summary of https://elifesciences.org/reviewed-preprints/105287 (page would not load; sample sizes not read)",
+      "checked": "unconfirmed",
+      "checkNote": "The eLife page still would not load and no abstract was found through Europe PMC. Do not quote numbers from this entry."
+    },
+    {
+      "who": "Joshi, Li, Kalwani and Gold (Neuron)",
+      "year": 2016,
+      "n": 5,
+      "result": "In five monkeys, locus coeruleus spikes preceded pupil changes most reliably, but colliculi and cingulate cortex showed similar links, so the pupil is not an exclusive readout of noradrenaline; this tests the 2011 paper's key assumption, not its card game.",
+      "id": "joshi2016",
+      "source": "Library record joshi2016 in data/30_evidence.js (not re-read on the web)",
+      "checked": "unconfirmed",
+      "checkNote": "Matches the Library record joshi2016 word for word; the paper itself was not re-read."
+    }
+  ],
+  "verdict": "The main idea, that the pupil widens with surprise and not with reward or winning, has been supported by several later studies using other tasks, but no direct repeat of this 12-person card game was found, the size of the effect was never reported in plain units, and the step from pupil to noradrenaline remains an assumption.",
+  "simulate": "Outcome: pupil change 1.12 s after the second card. Two groups: high surprise trials against low surprise trials, inside each simulated participant. Draw cards from the real rules (two of ten, no replacement, random bet), compute RE2 from Table 2, and build each trial's pupil value as slope x RE2 + normal noise. The paper gives the shape (linear in RE2, cell-level r = 0.76, peak at 1.12 s, significant 0.79 to 1.56 s) and the first-card slope (u = -0.04 per unit of risk from about 1.6 s) but NOT the second-card slope or the trial noise, so those two must be labelled as assumed sliders and never shown as the paper's values. A reasonable way to set them: choose slope and noise so that the 18 card by outcome means correlate with RE2 at about 0.76 when 12 people play 90 trials each. Default sample: 12 participants x 90 trials (about 20 high surprise trials each). Let the student rerun the study many times and count how often the paired t-test across participants is significant, then drop to 6 participants or 30 trials, and add a control panel showing that win against loss stays flat. For the first card, draw the trace as w(t) + u(t) x R1, with u falling to -0.04 by 1.6 s and w a bump that peaks near 1 s (shape from the text, height assumed).",
+  "selfTest": "Play 20 rounds of the card game in the browser with the real timing shortened (bet, 2 s, first card, 2 s, second card). After each first card, move a slider for 'how sure am I of the outcome'; after each second card, move a slider for 'how surprised am I'. The page then plots your surprise ratings against the model's risk prediction error and against plain win or loss, and draws the pupil trace the model predicts for each of your trials, clearly labelled as simulated. A browser cannot measure your real pupil reliably, so the page must not claim to.",
+  "discuss": [
+    "After the first card the pupil was larger for the sure cards (1 and 10), where risk is zero but risk prediction error is highest. Does this fit 'the pupil tracks uncertainty' or 'the pupil tracks surprise', and why can the first card alone not settle it?",
+    "Risk prediction error correlated 0.96 with the plain absolute size of the reward prediction error. What new game would you design so that these two kinds of surprise come apart?",
+    "The title names noradrenaline, yet only pupil size was measured. What evidence would you need before saying that awe's 'widened eyes' are a locus coeruleus signal, given that later monkey work found the pupil follows several brain areas?"
+  ],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3183372/",
+    "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2011.00115/full",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3183372/fullTextXML",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879532/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8196307/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3386464/",
+    "https://elifesciences.org/reviewed-preprints/105287"
+  ],
+  "audit": {
+    "date": "2026-11-30",
+    "by": "independent check",
+    "read": "Open-access full text (Europe PMC XML of PMC3183372, first 100,000 characters, which cover Methods, Results, both tables and the appendix correlations). Lavin 2014, de Gee 2021 and Nassar 2012 read at PubMed Central.",
+    "taskMatchesMethod": "yes. Gamepad, spoken cards through speakers, fixation spot, bet placed before either card, 5 s steps, 1 dollar bet, 25 cent penalty and the black sound-proof room are all in the Methods.",
+    "recomputed": "Table 1 and Table 2 rows from the formulas; shares of trial types (2/9 high surprise; 20, 40, 40 percent first-card groups); p value of r = 0.76 for 17 and 18 points; sign test.",
+    "stillUnknown": "Size of the pupil effect in any unit, the second-card slope and trial noise. The simulation must show these as assumed sliders."
+  }
+}

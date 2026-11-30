@@ -1,0 +1,49 @@
+{
+  "id": "stonehenge-solstice",
+  "name": "Summer solstice sunrise at Stonehenge",
+  "place": "Stonehenge, Wiltshire, England",
+  "tradition": "Modern Druid, pagan and secular gathering at a Neolithic monument",
+  "when": "Summer solstice, 20 or 21 June",
+  "what": "On the shortest night of the year, people gather among the stones and wait for dawn. Modern Druids and pagans hold rites, and many others simply come to watch the sun rise in line with the monument.",
+  "how": "Seen from the centre of the circle, the midsummer sun rises in the north-east, close to the outlying Heel Stone. A night of waiting, standing stones from about four to nearly seven metres tall and a crowd of many thousands (about 15,000 in 2024), all facing one point on the horizon, turn an ordinary sunrise into an event.",
+  "levers": {
+    "scale": 2,
+    "threshold": 2,
+    "light": 3,
+    "sound": 1,
+    "together": 2,
+    "ordeal": 1
+  },
+  "sensitivity": "The gathering is modern. The large stones were raised about 4,500 years ago, and what the builders did here is not known. English Heritage says the winter solstice may have been more important to them than the summer one; say this in the caption. Faces in the crowd may be recognisable at full size. A sister frame, (28), has the same license, author and description.",
+  "image": {
+    "ritual": "Summer solstice sunrise at Stonehenge",
+    "tradition": "Modern Druid, pagan and secular gathering at a Neolithic monument",
+    "place": "Stonehenge, Wiltshire, England",
+    "kind": "image",
+    "title": "File:2024 Summer Solstice at Stonehenge (27).jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Summer_Solstice_at_Stonehenge_(27).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/2024_Summer_Solstice_at_Stonehenge_%2827%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2024_Summer_Solstice_at_Stonehenge_%2827%29.jpg/1920px-2024_Summer_Solstice_at_Stonehenge_%2827%29.jpg",
+    "thumbWidth": 1600,
+    "thumbHeight": 1196,
+    "thumbNote": "The Commons API was asked for a 1600-pixel rendition and returned this URL with thumbwidth 1600 and thumbheight 1196. The file name says 1920px, so the served file is probably 1920 pixels wide (about 1920 x 1435); a literal 1600px URL is refused by the server. Set the display size in the page.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Doyle of London",
+    "credit": "Doyle of London, \"2024 Summer Solstice at Stonehenge (27).jpg\" (Wikimedia Commons), CC BY-SA 4.0",
+    "mime": "image/jpeg",
+    "width": 4541,
+    "height": 3393,
+    "sizeBytes": 6378284,
+    "shows": "Crowds inside the stone circle at the 2024 summer solstice, watching the sunrise (per the Commons description, dated 21 June 2024).",
+    "lever": "light; scale; acting together",
+    "cautions": "Crowd photo at a public event that is openly photographed; faces may be recognisable at full size. A sister frame, (28), has the same license, author and description."
+  },
+  "sources": [
+    "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/",
+    "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/what-is-the-winter-solstice/",
+    "https://www.expressandstar.com/uk-news/around-15000-people-attend-summer-solstice-at-stonehenge-5795382",
+    "https://en.wikipedia.org/wiki/Stonehenge"
+  ],
+  "checkedOn": "2026-11-30"
+}

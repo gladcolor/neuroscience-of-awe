@@ -1,0 +1,662 @@
+[
+  {
+    "id": "stone-mountain-sunrise",
+    "name": "Sunrise from the top of Stone Mountain",
+    "place": "Stone Mountain Park, Walk-Up Trail, Stone Mountain, Georgia",
+    "area": "near the city, 20 to 30 minutes",
+    "km": 20,
+    "minutes": 20,
+    "kind": "sky",
+    "levers": [
+      "light",
+      "scale",
+      "threshold",
+      "ordeal"
+    ],
+    "what": "The group walks up the bare granite trail in the dark with headlamps and reaches the summit about 20 minutes before sunrise. They sit in silence through first light and sunrise, then fill in a short form and walk down.",
+    "why": "The trail climbs about 700 to 786 feet in roughly one mile (the two official sites differ), so the body pays for the view. The summit at 1,683 feet has no trees, so the whole horizon is open. The park says you can see 60 miles on a haze-free day, and the light changes minute by minute.",
+    "numbers": [
+      {
+        "text": "The park association lists the Walk-Up Trail as 1 mile one way, climbing 786 feet, rated strenuous, on rock tread.",
+        "url": "https://stonemountainpark.org/activities/hiking/"
+      },
+      {
+        "text": "The attractions site gives an elevation gain of about 700 feet and, in its FAQ, a length of 1.3 miles (2.1 km). The two official sites disagree, so plan for 1 to 1.3 miles and 700 to 786 feet of climb.",
+        "url": "https://stonemountainpark.com/activity/recreation-golf/walk-up-trail/"
+      },
+      {
+        "text": "The summit is 1,683 feet above sea level.",
+        "url": "https://stonemountainpark.com/activity/recreation-golf/walk-up-trail/"
+      },
+      {
+        "text": "Some sections have grades steeper than 20 percent. The page says 30 to 60 minutes to reach the summit; its FAQ says 45 minutes to 1 hour one way.",
+        "url": "https://stonemountainpark.com/activity/recreation-golf/walk-up-trail/"
+      },
+      {
+        "text": "A covered pavilion, the Halfway House, stands at the 0.6-mile mark.",
+        "url": "https://stonemountainpark.com/activity/recreation-golf/walk-up-trail/"
+      },
+      {
+        "text": "On a haze-free day you can see 60 miles from the mountain.",
+        "url": "https://stonemountainpark.com/activity/recreation-golf/walk-up-trail/"
+      },
+      {
+        "text": "Park gates are open daily from 5:00 a.m. to midnight.",
+        "url": "https://stonemountainpark.com/faqs/"
+      },
+      {
+        "text": "Daily parking is 25 dollars per vehicle and an annual pass is 40 dollars. Trail access is included with the parking pass.",
+        "url": "https://stonemountainpark.com/tickets-specials/parking/"
+      },
+      {
+        "text": "Sunrise in Atlanta is 6:26 a.m. at its earliest (mid June 2027), 7:43 a.m. at its January peak (January 8, 2027), and 7:32 a.m. on December 12, 2026. With a 5:00 a.m. gate, a meeting time 90 minutes before sunrise works from autumn to spring but not in June.",
+        "url": "https://www.timeanddate.com/sun/usa/atlanta?month=1&year=2027"
+      }
+    ],
+    "measure": "A 1-to-7 awe rating with a GPS point at four set places (parking lot, halfway pavilion at 0.6 mile, summit before sunrise, summit at sunrise). At the summit also a self-size circle, a guess of how many minutes have passed since arrival, heart rate from a watch, and goosebumps yes or no.",
+    "protocol": [
+      "1. Meet at the Walk-Up Trail parking lot 90 minutes before sunrise. Stand 3 minutes in silence, then fill in the baseline form.",
+      "2. Walk up without talking, in pairs, each person with a headlamp, with one leader in front and one at the back. Stop at the halfway pavilion for the second rating.",
+      "3. Reach the summit 20 minutes before sunrise. Sit apart but within sight of the group, no phones, no talk, until the sun is fully above the horizon.",
+      "4. Fill in the summit form: awe rating, self-size circle, time estimate, heart rate.",
+      "5. Talk in pairs for 10 minutes about what changed and when.",
+      "6. Walk down in daylight and take a last rating at the parking lot."
+    ],
+    "compare": "The same form filled in at the parking lot before the climb, and again on the Emory Quad at the same clock time on another morning. A second group can ride the Summit Skyride cable car at midday: same summit, no climb, no dawn light.",
+    "best": "October to March, when sunrise is after 7:00 a.m. and the air is clear and cool. Pick a dry morning after a cold front.",
+    "practical": "Gates are open 5:00 a.m. to midnight daily (park FAQ). Hours for the Walk-Up Trail itself are not stated on any official page read, so pre-dawn use of the trail is not confirmed: call the park association at 770-498-5611 before a dawn visit. Trail access is included with parking: 25 dollars per vehicle per day or 40 dollars for an annual pass; the page says prices may be higher on site. For more than 10 parking passes the page says to call Group Sales at 770-498-5632. The park has a public assembly ordinance with a permit form; whether a class needs a permit is not confirmed, so ask on the same call. The trail is rock tread, rated strenuous by the park association and moderate by the attractions site, and is not wheelchair accessible. The Summit Skyride cable car is wheelchair accessible and is listed 10 a.m. to 6 p.m., so it does not serve sunrise; its ticket price is not listed (not confirmed). On November 30, 2026 the calendar showed the other park attractions as closed, so check the calendar before planning the Skyride comparison. Restrooms are at the trailhead; summit restrooms close at 2 p.m. on weekends and holidays in November and December. The two official sites disagree about dogs on the trail. Park emergency number: 770-413-5333. Road distance is about 20 km by an OpenStreetMap routing query, about 20 minutes before dawn without traffic.",
+    "risks": "The park says the rock is extremely slippery when wet and should be avoided then: cancel after rain, in frost, or in fog. The summit is bare and exposed to lightning and wind: do not go up if thunderstorms are forecast. The climb is in the dark, so each person needs a headlamp, closed shoes with grip, and a partner. Winter wind on the summit is cold for people who sit still, so bring warm layers. Drivers will be short of sleep on the way there.",
+    "sitePage": "feel-dawn",
+    "sources": [
+      "https://stonemountainpark.org/activities/hiking/",
+      "https://stonemountainpark.com/activity/recreation-golf/walk-up-trail/",
+      "https://stonemountainpark.com/activity/history-nature/hiking-trails/",
+      "https://stonemountainpark.com/faqs/",
+      "https://stonemountainpark.com/tickets-specials/parking/",
+      "https://stonemountainpark.com/calendar/",
+      "https://stonemountainpark.com/activity/attractions/summit-skyride/",
+      "https://stonemountainpark.org/public-safety/park-rules-ordinances/",
+      "https://stonemountainpark.org/public-safety/general-information/",
+      "https://www.timeanddate.com/sun/usa/atlanta?month=6&year=2027",
+      "https://www.timeanddate.com/sun/usa/atlanta?month=1&year=2027",
+      "https://www.timeanddate.com/sun/usa/atlanta?month=12&year=2026",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "arabia-mountain-open-horizon",
+    "name": "Open horizon on the bare granite of Arabia Mountain",
+    "place": "Davidson-Arabia Mountain Nature Preserve, 3787 Klondike Road, Stonecrest, Georgia",
+    "area": "near the city, 35 minutes",
+    "km": 30,
+    "minutes": 33,
+    "kind": "land and water",
+    "levers": [
+      "scale",
+      "light",
+      "threshold"
+    ],
+    "what": "The group walks from the forest edge out onto the open rock and up to the top, rating awe at set points as the trees fall away. On top they map how far they can see in each compass direction and compare it with a point inside the woods.",
+    "why": "The rock has no tree cover, so the visible area jumps the moment you leave the forest. This is the viewshed and horizon idea from the geography page, on a rock the heritage area describes as 400 million years in the making.",
+    "numbers": [
+      {
+        "text": "The preserve is a 2,550 acre DeKalb County greenspace.",
+        "url": "https://arabiaalliance.org/explore/places-to-see/davidson-arabia-mountain-nature-preserve/"
+      },
+      {
+        "text": "The trails are open from dawn to dusk.",
+        "url": "https://arabiaalliance.org/explore/places-to-see/davidson-arabia-mountain-nature-preserve/"
+      },
+      {
+        "text": "There is no fee for parking or for use of the trails.",
+        "url": "https://arabiaalliance.org/explore/places-to-see/davidson-arabia-mountain-nature-preserve/"
+      },
+      {
+        "text": "The heritage area describes Arabia Mountain as 400 million years in the making, and asks walkers to stay on the gray: step on bare granite and avoid puddles, pits, and sandy patches.",
+        "url": "https://arabiaalliance.org/landmarks/arabia-mountain/"
+      },
+      {
+        "text": "The preserve page dates the Davidson family's land donation to 1972.",
+        "url": "https://arabiaalliance.org/explore/places-to-see/davidson-arabia-mountain-nature-preserve/"
+      },
+      {
+        "text": "The paved Arabia Mountain PATH nearby has a 10-foot wide surface and is ADA compliant.",
+        "url": "https://arabiaalliance.org/explore/trail-maps/"
+      }
+    ],
+    "measure": "A 1-to-7 awe rating with a GPS point every 5 minutes from the parking lot to the top. On top: a phone compass sketch of the farthest thing visible in eight directions, a self-size circle, and a light reading from a phone lux app. The class later computes the viewshed of each GPS point from a digital elevation model.",
+    "protocol": [
+      "1. At the trailhead stand 3 minutes in silence. Fill in the baseline form in the woods.",
+      "2. Walk to the rock edge in silence and rate awe at the last tree.",
+      "3. Walk up the bare rock following the cairns, staying on the gray rock, with a rating every 5 minutes.",
+      "4. On top sit apart for 10 minutes. Then fill in the form and the eight-direction sketch.",
+      "5. Talk in groups of three: at which point did the rating jump, and what had changed in the view?",
+      "6. Walk down and take a final rating in the woods."
+    ],
+    "compare": "The forest point at the trailhead against the open rock, same people, same hour. For a second contrast, repeat the form on a flat mown field of similar size on campus: open, but with no height and no rock.",
+    "best": "Late winter and spring on a clear morning or the last hour before dusk. Avoid summer midday: the rock is hot and has no shade.",
+    "practical": "Open dawn to dusk, with free parking and free trails (confirmed). The page gives no clock times for dawn and dusk and does not say whether the lots are gated: not confirmed, so plan to be on the rock in full daylight. The heritage area asks visitors to park at the Nature Center, 3787 Klondike Road, Stonecrest; lots are crowded on weekends, so go on a weekday. The route to the top is the Mountaintop Trail, marked with cairns. Its length and climb and the summit elevation are not confirmed: the official trail map is an image and a PDF that could not be read, so check it before the visit. The page says special group tours and education programs are arranged through the preserve office at 770-484-3060; call before bringing a class. Leashed dogs are allowed. The bare rock route is not wheelchair accessible, but the paved PATH trail is ADA compliant. Road distance is about 30 km by an OpenStreetMap routing query, about 33 minutes without traffic.",
+    "risks": "No shade and strong heat on the rock in warm months, and the open top is a bad place in a thunderstorm: leave the rock at the first thunder. The rock is slick when wet. The shallow pits hold rare plants, so the preserve asks walkers to stay on bare gray rock. Carry water; none is confirmed on the trail.",
+    "sitePage": "space-geo",
+    "sources": [
+      "https://arabiaalliance.org/explore/places-to-see/davidson-arabia-mountain-nature-preserve/",
+      "https://arabiaalliance.org/landmarks/arabia-mountain/",
+      "https://arabiaalliance.org/explore/trail-maps/",
+      "https://arabiaalliance.org/explore/trail-maps/davidson-arabia-mountain-nature-preserve-trails/",
+      "https://arabiaalliance.org/places-to-see/parks-trailheads/",
+      "https://arabiaalliance.org/field-notes/early-morning-hikes/",
+      "https://www.dekalbcountyga.gov/parks/davidson-arabia-mountain-nature-preserve",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "lullwater-awe-walk",
+    "name": "A 15-minute awe walk in Lullwater Preserve",
+    "place": "Lullwater Preserve, Emory University campus, Atlanta",
+    "area": "on campus, on foot",
+    "km": 0,
+    "minutes": 0,
+    "kind": "land and water",
+    "levers": [
+      "threshold",
+      "scale",
+      "sound"
+    ],
+    "what": "Each student walks alone for 15 minutes in the preserve with one instruction: look for what is large, old, or new to you. On another day the same student walks 15 minutes along a campus street with no instruction, and fills in the same form.",
+    "why": "It is the nearest place where a class can leave buildings and traffic within one class period. Emory describes it as a public greenspace with trees, lawns, and a lake that holds at least 175 wildlife species.",
+    "numbers": [
+      {
+        "text": "Emory describes Lullwater Preserve as a public greenspace with trees, lawns, and a lake.",
+        "url": "https://sustainability.emory.edu/initiatives/grounds/"
+      },
+      {
+        "text": "The page says the University president lives in the Tudor house in Lullwater with at least 175 wildlife species as neighbors.",
+        "url": "https://sustainability.emory.edu/initiatives/grounds/"
+      },
+      {
+        "text": "Almost half of Emory's campus is protected land.",
+        "url": "https://sustainability.emory.edu/initiatives/grounds/"
+      },
+      {
+        "text": "736 acres of campus sit in Atlanta's Piedmont forests.",
+        "url": "https://sustainability.emory.edu/"
+      }
+    ],
+    "measure": "Before and after each walk: a 1-to-7 rating of awe, calm, and joy, a self-size circle, and a guess of how long the walk lasted. During the walk the phone logs the GPS track and one photo of the thing that held attention longest. A sound level app reading at the start and at the lake.",
+    "protocol": [
+      "1. Meet at the preserve entrance. Stand 3 minutes in silence, phones on airplane mode, and fill in the before form.",
+      "2. Start alone, 1 minute apart, and walk 15 minutes toward the lake on the main path. No talk, no music. One instructor waits at the turn point and one leaves last.",
+      "3. Take one photo of the thing you looked at longest.",
+      "4. At the turn point fill in the after form before speaking to anyone.",
+      "5. Walk back together and compare photos: how many are of large things, how many of small ones?",
+      "6. Next class, repeat the same form after a 15-minute walk along Clifton Road."
+    ],
+    "compare": "A 15-minute walk along Clifton Road or through a parking deck at the same time of day, same form, order of the two walks swapped for half the class.",
+    "best": "Any season, in full daylight. Early morning or the hour before sunset has low light and few runners, but stay inside daylight because posted hours are not confirmed.",
+    "practical": "Emory's sustainability office describes Lullwater as a public greenspace, and it is on campus, so the walk is free and needs no vehicle. The size of the preserve, its posted hours, and any rule for class groups are not confirmed: no Emory page that could be read states them (the Lullwater management plan is a PDF that could not be read, and the Campus Services page does not mention the preserve). So check the sign at the gate, or ask Campus Services at 404-727-7463 or cscsc@emory.edu. The university president's house is inside the preserve, so stay on the public paths. Path surfaces and wheelchair access: not confirmed.",
+    "risks": "Uneven and muddy paths near the creek and lake, and no swimming or wading. In summer watch for heat, ticks, and afternoon thunderstorms. Students walk alone, so keep to the main path in daylight and agree on a return time.",
+    "sitePage": "lab",
+    "sources": [
+      "https://sustainability.emory.edu/initiatives/grounds/",
+      "https://sustainability.emory.edu/",
+      "https://sustainability.emory.edu/resources/lullwater-comprehensive-management-plan/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "fernbank-forest-old-growth",
+    "name": "Standing under 300-year-old trees in Fernbank Forest",
+    "place": "Fernbank Museum, 767 Clifton Road, Atlanta (WildWoods and Fernbank Forest)",
+    "area": "next to campus, 7 minutes",
+    "km": 3.3,
+    "minutes": 7,
+    "kind": "living things",
+    "levers": [
+      "scale",
+      "threshold",
+      "light"
+    ],
+    "what": "The group walks out of the museum, through the younger 10-acre WildWoods, and into the 65-acre old-growth forest. Each student picks one large tree, measures it, stands at its base looking up for 3 minutes, and fills in the form.",
+    "why": "The museum says the forest has trees over 300 years old that stand about 160 feet tall, roughly 16 stories. Age and height are both far outside the daily scale of a campus tree, and both can be measured on the spot.",
+    "numbers": [
+      {
+        "text": "Fernbank Forest is a 65-acre old-growth forest, described as the largest old-growth urban Piedmont forest in the country.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/outdoor-exhibits/fernbank-forest/"
+      },
+      {
+        "text": "There are trees in Fernbank Forest that are over 300 years old.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/outdoor-exhibits/fernbank-forest/"
+      },
+      {
+        "text": "Trees tower 16 stories, about 160 feet, above the ground.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/outdoor-exhibits/fernbank-forest/"
+      },
+      {
+        "text": "A champion loblolly pine is over 148 feet tall and a champion eastern hemlock is over 99 feet tall.",
+        "url": "https://www.fernbankmuseum.org/experiences/outdoor-experiences/"
+      },
+      {
+        "text": "WildWoods, the woodland you cross first, is 10 acres.",
+        "url": "https://www.fernbankmuseum.org/experiences/outdoor-experiences/"
+      },
+      {
+        "text": "The forest closes at 4:30 p.m. daily; the museum is open 10 a.m. to 5 p.m.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/outdoor-exhibits/fernbank-forest/"
+      },
+      {
+        "text": "Online adult admission is 25.95 dollars Monday to Friday and 27.95 dollars on weekends; it includes the outdoor areas and free parking.",
+        "url": "https://www.fernbankmuseum.org/visit/get-tickets/"
+      }
+    ],
+    "measure": "Trunk girth with a paper tape, tree height with a phone clinometer app, and light level under the canopy with a lux app. Then a 1-to-7 awe rating, a self-size circle, and a guess of the tree's age before the true range is told. GPS point for each tree.",
+    "protocol": [
+      "1. On the museum terrace stand 3 minutes in silence and fill in the baseline form.",
+      "2. Walk through WildWoods without talking. Rate awe once at a tree there.",
+      "3. Enter Fernbank Forest. Each student chooses one large tree and measures girth and height.",
+      "4. Stand at the base, look straight up for 3 minutes, then fill in the form.",
+      "5. Meet in groups of four and plot awe rating against tree height and girth on one sheet.",
+      "6. Leave the forest by 4:15 p.m."
+    ],
+    "compare": "The WildWoods tree against the old-growth tree on the same walk. A third point is a planted tree on the Emory Quad, measured with the same tape and app.",
+    "best": "Weekday afternoons in any season. Late October to November for color; April for new leaves and bird song.",
+    "practical": "Museum open daily 10 a.m. to 5 p.m.; the forest closes at 4:30 p.m. Closed Thanksgiving Day and December 25, closed December 7, 2026 for a private event, and closing at 2 p.m. on December 24. Online adult admission is 25.95 dollars on weekdays and 27.95 dollars on weekends and includes the outdoor experiences and free parking. Tickets at the counter or by phone cost 3 dollars more, and the museum is cashless. Groups of 10 or more pay 21.95 dollars per adult on weekdays (23.95 on weekends) plus tax, with advance purchase about one month ahead; tickets are nonrefundable. Call Group Sales at 404-929-6320. The group page lists schools up to grade 12 and other groups but not colleges, so a rate for a university class or for Emory IDs is not confirmed. Parking is free but limited, with overflow on South Ponce de Leon Avenue and no parking on Clifton Road. WildWoods has ADA-accessible paths; some forest areas have rugged or steep terrain. Trail length inside the forest: not confirmed. Access may be suspended in bad weather. Road distance is 3.3 km by an OpenStreetMap routing query, about 6 minutes without traffic.",
+    "risks": "Roots and steep sections on the forest paths, and falling limbs in wind. The museum may suspend access in bad weather.",
+    "sitePage": "feel-trees",
+    "sources": [
+      "https://www.fernbankmuseum.org/experiences/exhibits/outdoor-exhibits/fernbank-forest/",
+      "https://www.fernbankmuseum.org/experiences/outdoor-experiences/",
+      "https://www.fernbankmuseum.org/visit/plan-your-visit/",
+      "https://www.fernbankmuseum.org/visit/get-tickets/",
+      "https://www.fernbankmuseum.org/visit/get-tickets/group-experiences/",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "sweetwater-creek-water-and-ruins",
+    "name": "Loud water and a burned mill at Sweetwater Creek",
+    "place": "Sweetwater Creek State Park, 1750 Mount Vernon Road, Lithia Springs, Georgia",
+    "area": "near the city, 40 minutes",
+    "km": 38,
+    "minutes": 40,
+    "kind": "land and water",
+    "levers": [
+      "sound",
+      "threshold",
+      "scale"
+    ],
+    "what": "The group walks the Red Trail along the creek, about half a mile, to the brick ruins of the New Manchester mill. They log sound level and awe rating at set points, then sit on the bank beside the mill for 10 minutes.",
+    "why": "The sound of the creek rises along a half-mile approach and ends at a five-story ruin burned during the Civil War. Sound level in decibels and the distance walked are both easy to log against the awe rating.",
+    "numbers": [
+      {
+        "text": "The park covers 2,549 acres and has 15 miles of trails.",
+        "url": "https://gastateparks.org/SweetwaterCreek"
+      },
+      {
+        "text": "The Red (History) Trail is 1 mile one way, 1 to 2 hours each way, rated easy to difficult.",
+        "url": "https://gastateparks.org/SweetwaterCreek/Trails"
+      },
+      {
+        "text": "The five-story New Manchester mill ruins stand beside the white-water rapids about half a mile along the Red Trail.",
+        "url": "https://gastateparks.org/SweetwaterCreek/Trails"
+      },
+      {
+        "text": "The ruins are of the New Manchester Manufacturing Company, a textile mill burned during the Civil War.",
+        "url": "https://gastateparks.org/SweetwaterCreek"
+      },
+      {
+        "text": "The park is open from 7 a.m. to dark; the office is open 9 a.m. to 5 p.m.",
+        "url": "https://gastateparks.org/SweetwaterCreek"
+      },
+      {
+        "text": "The daily ParkPass is 10 dollars per vehicle, 50 dollars for a van of 13 to 30 passengers, and 100 dollars for a bus.",
+        "url": "https://gastateparks.org/ParkPass"
+      }
+    ],
+    "measure": "Sound level from a phone decibel app and a 1-to-7 awe rating at five GPS points: parking lot, first view of the creek, mid trail, first view of the mill, the bank beside the mill. At the mill also a self-size circle and a time estimate for the 10-minute sit.",
+    "protocol": [
+      "1. At the trailhead stand 3 minutes in silence. Record sound level and the baseline form.",
+      "2. Walk the Red Trail in single file without talking. Stop at each set point for a sound reading and a rating.",
+      "3. At the mill look at the ruin from outside for 5 minutes.",
+      "4. Sit on the bank beside the mill, apart, on dry ground well back from the water, for 10 minutes. Then guess how long you sat and fill in the form.",
+      "5. In pairs, plot rating against decibels for the five points.",
+      "6. Turn back at the mill. Walk back and take a last rating at the parking lot."
+    ],
+    "compare": "A sound-matched ordinary place: stand beside a busy road or a large air handler on campus at the same decibel level and fill in the same form. Same loudness, different source.",
+    "best": "Late fall to spring, one or two days after rain, when the creek is high and loud. Weekday mornings are quiet.",
+    "practical": "Park open 7 a.m. to dark; office 9 a.m. to 5 p.m.; phone 770-732-5871. Dark is not given as a clock time, so be back at the cars before sunset. ParkPass is 10 dollars per car, 50 dollars per day for a van of 13 to 30 passengers, 100 dollars for a bus. The state lists organized school groups as exempt but does not define them; whether a university class counts is not confirmed, so call the park. The inside of the mill is closed except on guided hikes, school field trips, and special events; the outside can be seen on your own. The class turns back at the mill: the second half mile is much more strenuous because of very rocky terrain. The Red Trail is not described as wheelchair accessible. Group reservation rules for a day visit: not confirmed. Road distance is about 38 km by an OpenStreetMap routing query, about 40 minutes without traffic.",
+    "risks": "Rocky, uneven footing near the mill and fast water after rain: nobody goes into the creek or onto wet rocks at the water's edge. Heat and ticks in summer. The park closes at dark, so do not plan a late start.",
+    "sitePage": "ideas-power",
+    "sources": [
+      "https://gastateparks.org/SweetwaterCreek",
+      "https://gastateparks.org/SweetwaterCreek/Trails",
+      "https://gastateparks.org/ParkPass",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tallulah-gorge-rim-and-stairs",
+    "name": "The rim, the stairs, and the bridge at Tallulah Gorge",
+    "place": "Tallulah Gorge State Park, 338 Jane Hurt Yarn Drive, Tallulah Falls, Georgia",
+    "area": "day trip, 2 hours",
+    "km": 150,
+    "minutes": 113,
+    "kind": "land and water",
+    "levers": [
+      "scale",
+      "ordeal",
+      "threshold",
+      "sound"
+    ],
+    "what": "The group walks the rim overlooks first, then goes down the Hurricane Falls stairs to the suspension bridge and climbs back out. They rate awe and fear separately at each overlook, on the bridge, and at the top after the climb.",
+    "why": "The gorge is two miles long and nearly 1,000 feet deep, and the bridge hangs 80 feet above the rocks. The loop has 1,099 stairs, so depth, height above ground, and effort can each be set against the ratings.",
+    "numbers": [
+      {
+        "text": "The gorge is two miles long and nearly 1,000 feet deep.",
+        "url": "https://gastateparks.org/TallulahGorge"
+      },
+      {
+        "text": "The suspension bridge hangs 80 feet above the rocky bottom.",
+        "url": "https://gastateparks.org/TallulahGorge"
+      },
+      {
+        "text": "The Hurricane Falls Loop is about 2 miles round trip with 1,099 stairs in total, rated difficult.",
+        "url": "https://gastateparks.org/TallulahGorge/Trails"
+      },
+      {
+        "text": "The North and South Rim trails are about 3 miles round trip together, rated moderate, with five overlooks on each rim.",
+        "url": "https://gastateparks.org/TallulahGorge/Trails"
+      },
+      {
+        "text": "Gorge floor permits are free and limited to 100 per day; gorge floor groups are limited to 20 on weekends and 30 on weekdays. This plan does not use the gorge floor.",
+        "url": "https://gastateparks.org/TallulahGorge"
+      },
+      {
+        "text": "Normal river flow is 35 to 40 cubic feet per second; on release days it is 200 to 700. The 2026 releases were on November 7, 8, 14, 15, 21, and 22.",
+        "url": "https://gastateparks.org/TallulahGorge"
+      }
+    ],
+    "measure": "Two separate 1-to-7 ratings, awe and fear, at each overlook, mid stairs, on the bridge, and back on the rim, each with a GPS point. Heart rate from a watch at the same points, sound level at the bridge, and a self-size circle on the rim before and after the descent.",
+    "protocol": [
+      "1. At the first overlook stand 5 minutes in silence. Fill in the baseline form.",
+      "2. Walk the North Rim overlooks with a rating at each.",
+      "3. Those who are able go down the stairs to the bridge and rate awe and fear at mid stairs and at mid bridge. The others stay with an instructor on the rim and rate at the overlooks.",
+      "4. Stand on the bridge for 3 minutes, looking down, then up.",
+      "5. Climb out at your own pace. Rate again on the rim and log heart rate.",
+      "6. Sit together and compare: where did fear and awe move together, and where did they split?"
+    ],
+    "compare": "The same form after climbing a similar number of stairs inside a campus building or parking deck: the same effort with no depth and no view. Within the trip, rim overlook against bridge is the height contrast.",
+    "best": "October and early November for color, or April and May. On scheduled water release weekends the river is far louder, but gorge floor hiking is not allowed and the southside staircase is closed. Release dates for 2027 were not yet listed: not confirmed.",
+    "practical": "Park open 8 a.m. to dark; office 8 a.m. to 5 p.m.; phone 706-754-7981. ParkPass is 10 dollars per car, 50 dollars per day for a van of 13 to 30 passengers. The rim trails and the bridge need no permit. Gorge floor permits are given the same day only, after safety briefings at 8 a.m., 10 a.m., and noon, and are not needed for this plan. The park says not to try the Hurricane Falls Loop with any known health condition; students who cannot do stairs stay on the rim overlooks. The paved 3-mile Bill and Dustie MacKay Trail is rated easy. Flip-flops and Crocs are refused for gorge floor permits; wear closed shoes with grip in any case. Pets are not allowed on the staircase. Whether a class must give notice for the rim trails is not confirmed; call ahead, also for weather and release closures. Amicalola Falls State Park is a closer site of the same kind, but its facts were not re-checked (the state page points to the lodge operator's site): not confirmed. Road distance is about 150 km by an OpenStreetMap routing query, about 1 hour 55 minutes without traffic.",
+    "risks": "Long metal staircases, drop-offs, and wet rock that the park calls deceptively slippery. The climb out is hard in heat; carry water. The drive is about two hours each way, so plan a rested driver, leave the park well before dark, and avoid a night return on mountain roads.",
+    "sitePage": "space-scale",
+    "sources": [
+      "https://gastateparks.org/TallulahGorge",
+      "https://gastateparks.org/TallulahGorge/Trails",
+      "https://gastateparks.org/ParkPass",
+      "https://amicalolafallslodge.com/georgia-state-park/",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "brasstown-bald-highest-point",
+    "name": "The full circle view from Brasstown Bald, the highest point in Georgia",
+    "place": "Brasstown Bald Visitor Information Center, 2941 Highway Spur 180, Hiawassee, Georgia (Chattahoochee-Oconee National Forests)",
+    "area": "day trip, 2 hours 20 minutes",
+    "km": 159,
+    "minutes": 141,
+    "kind": "land and water",
+    "levers": [
+      "scale",
+      "threshold",
+      "light"
+    ],
+    "what": "The group walks the steep 0.6 mile paved trail from the parking lot to the observation deck and spends 20 silent minutes with the 360 degree view. They then name the farthest ridge they can see in each direction and estimate its distance.",
+    "why": "At 4,784 feet it is the highest ground in the state, and the Forest Service says the deck looks over four states. Horizon distance and relief here are several times larger than at any site near Atlanta, so it anchors the top of the class scale.",
+    "numbers": [
+      {
+        "text": "Brasstown Bald is the highest point in Georgia, rising 4,784 feet above sea level.",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+      },
+      {
+        "text": "The Summit Trail is a 0.6 mile paved foot trail and is very steep.",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+      },
+      {
+        "text": "The observation deck gives a 360 degree view of four states: Georgia, Tennessee, North Carolina, and South Carolina.",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+      },
+      {
+        "text": "The fee is 10 dollars per adult aged 16 and over, and it includes the shuttle and the visitor center.",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+      },
+      {
+        "text": "Open 7 days a week, 10:00 a.m. to 5:00 p.m.; last shuttle up at 4:30 p.m.",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+      }
+    ],
+    "measure": "A 1-to-7 awe rating at the parking lot, mid trail, and on the deck, each with GPS and phone barometer altitude. On the deck: a self-size circle, a time estimate for the silent period, and for each of eight directions a guess of the distance to the farthest ridge, checked later against a map.",
+    "protocol": [
+      "1. In the parking lot stand 3 minutes in silence. Fill in the baseline form.",
+      "2. Anyone with a health limit rides the shuttle. The rest are split by coin toss: half walk up, half ride.",
+      "3. On the deck spend 20 minutes apart, without talk or phones.",
+      "4. Fill in the form and the eight-direction distance guesses.",
+      "5. Compare walkers and riders: did the climb change the rating?",
+      "6. Walk down together and take a last rating at the lot."
+    ],
+    "compare": "Walkers against shuttle riders on the same summit tests the ordeal lever. Stone Mountain or Arabia Mountain give the same form at about one third of the elevation.",
+    "best": "Clear, dry days in October, or in spring after a cold front. Start from Atlanta early to be on the deck before noon haze builds.",
+    "practical": "Open daily 10 a.m. to 5 p.m.; closed the Wednesday before Thanksgiving, Thanksgiving Day, Christmas Eve, and Christmas Day. 10 dollars per adult 16 and over, including the shuttle. The page also lists an after-hours fee of 6 dollars per adult, but gate rules for sunrise or sunset visits are not confirmed, so call 706-896-4137. No shuttle from 12:30 to 1:10 p.m.; last shuttle up at 4:30 p.m.; last return at 5:00 p.m. The shuttle is the option for anyone who cannot walk the steep trail. No potable water at the site: bring your own. Winter road closures, group or bus rules, and wheelchair access on the deck are not on the page: not confirmed; the Blue Ridge Ranger District is at 706-745-6928. To be on the deck by late morning the class must leave Atlanta by about 7:30 a.m. Road distance is about 159 km by an OpenStreetMap routing query, about 2 hours 20 minutes without traffic.",
+    "risks": "An exposed summit with wind, cold, and lightning risk that can differ sharply from Atlanta weather on the same day. The drive is long and the last part is a steep mountain road, so do not plan a night return with tired drivers.",
+    "sitePage": "feel-scale",
+    "sources": [
+      "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center",
+      "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/blue-ridge-ranger-district",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "dark-sky-night-charlie-elliott",
+    "name": "A dark-sky night with the astronomy club at Charlie Elliott",
+    "place": "Jon Wood Astronomy Field, Charlie Elliott Wildlife Center, 543 Elliott Trail, Mansfield, Georgia",
+    "area": "evening trip, 1 hour 15 minutes",
+    "km": 82,
+    "minutes": 71,
+    "kind": "sky",
+    "levers": [
+      "scale",
+      "light",
+      "together"
+    ],
+    "what": "The class joins a public meeting night of the Charlie Elliott Astronomy chapter, lets eyes adapt for 20 minutes, and counts stars in a fixed patch of sky. The same count is made from the Emory campus in the same week.",
+    "why": "The number of stars you can see with the naked eye is a direct measure of sky darkness, and students can count it themselves at both places. The field lies in a 6,700 acre wildlife center east of the Atlanta light dome; its measured sky brightness is not confirmed, which is why the class measures it.",
+    "numbers": [
+      {
+        "text": "Charlie Elliott Wildlife Center covers 6,700 acres.",
+        "url": "https://georgiawildlife.com/charlie-elliott-wildlife-center"
+      },
+      {
+        "text": "The chapter gives the astronomy field as 33 degrees 28 minutes 09 seconds N, 83 degrees 44 minutes 06 seconds W, elevation 300 m, and says it is open to the public on meeting nights.",
+        "url": "https://sites.google.com/view/ceastro/home"
+      },
+      {
+        "text": "Listed meeting dates: Dec 12, 2026 (3:30 p.m., holiday potluck); Jan 9 (3:30 p.m.), Feb 6 (4:00 p.m.), Mar 6 (5:30 p.m.), Apr 3 (6:00 p.m.), May 1 (6:00 p.m.), and Jun 5, 2027 (6:30 p.m.). The page says dates and times may change.",
+        "url": "https://sites.google.com/view/ceastro/home"
+      },
+      {
+        "text": "New Moon in 2027 falls on Jan 7, Feb 6, Mar 8, Apr 6, May 6, and Jun 4, so each meeting date is within about five days of a moonless night.",
+        "url": "https://www.timeanddate.com/moon/phases/usa/atlanta?year=2027"
+      },
+      {
+        "text": "On campus, Emory has a telescope with a 24-inch mirror in the dome on the Mathematics and Science Center.",
+        "url": "https://physics.emory.edu/undergrad/astronomy/observatory.html"
+      },
+      {
+        "text": "The Emory planetarium is a 56-seat room under a 35-foot dome with a Zeiss Skymaster ZKP3 projector.",
+        "url": "https://physics.emory.edu/undergrad/astronomy/planetarium.html"
+      }
+    ],
+    "measure": "Star count in one fixed constellation patch (for example Orion in winter) after 20 minutes in the dark, done at the field and on campus. Then a 1-to-7 awe rating, a self-size circle, a time estimate, and one line on what was seen for the first time. If a sky quality meter can be borrowed, log its reading too.",
+    "protocol": [
+      "1. Arrive at the meeting start time, before sunset. Park where the chapter directs, and switch every phone to a red screen or put it away.",
+      "2. Stand 5 minutes in silence as the light fades. Fill in the baseline form by red light.",
+      "3. Wait 20 minutes for dark adaptation, lying on a mat, no talk.",
+      "4. Count the stars in the fixed patch twice and record both counts.",
+      "5. Fill in the form, then look through the club telescopes and talk with members.",
+      "6. Within one week, repeat steps 2 to 4 on the Emory Quad or a parking deck roof."
+    ],
+    "compare": "The same star count and form from the Emory campus on a clear moonless night in the same week. The planetarium under its 35-foot dome is a third condition: a perfect sky with no real depth.",
+    "best": "October to March on a meeting night near New Moon, with a dry, clear forecast. Winter air is clearest and it gets dark early.",
+    "practical": "The chapter says the field is open to the public on meeting nights; gate codes on other nights are for active members only. Meetings start at the Visitor Center at the listed time and observing follows if the weather allows. How late visitors may stay, lighting rules, and any limit on group size are not on the page: not confirmed, so write to the chapter through its contact form before bringing a class. No fee is listed; not confirmed. The wildlife center says museum admission is free, its Visitor Center is open Monday to Saturday, 9 a.m. to 4:30 p.m., and it asks for advance notice for groups of ten or more. The measured sky brightness of the field is not confirmed. Public nights at the Emory observatory and planetarium are not confirmed: the pages list no schedule, only staff contacts and the Physics office at 404-727-6584. The Atlanta Astronomy Club says it sets up telescopes free of charge for schools and other groups on request. Deerlick Astronomy Village is farther and darker by reputation, but its access rules were not re-checked: not confirmed. Road distance is about 82 km by an OpenStreetMap routing query, about 1 hour 10 minutes without traffic.",
+    "risks": "A late drive home on dark rural roads with deer: use two rested drivers per vehicle and set a leaving time in advance. Cold on winter nights, and uneven ground in the dark with only red light. If the sky is cloudy there is no observing, so have a fallback date.",
+    "sitePage": "feel-orbit",
+    "sources": [
+      "https://sites.google.com/view/ceastro/home",
+      "https://georgiawildlife.com/charlie-elliott-wildlife-center",
+      "https://atlantaastronomy.org/public-outreach/",
+      "https://physics.emory.edu/undergrad/astronomy/observatory.html",
+      "https://physics.emory.edu/undergrad/astronomy/planetarium.html",
+      "https://www.timeanddate.com/moon/phases/usa/atlanta?year=2027",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "georgia-aquarium-whale-sharks",
+    "name": "Whale sharks overhead at the Georgia Aquarium",
+    "place": "Georgia Aquarium, Ocean Voyager gallery, 225 Baker Street NW, Atlanta",
+    "area": "in the city, 15 minutes",
+    "km": 8.5,
+    "minutes": 13,
+    "kind": "living things",
+    "levers": [
+      "scale",
+      "light",
+      "threshold"
+    ],
+    "what": "The group walks through the 100-foot underwater tunnel and then sits in front of the main Ocean Voyager window for 15 silent minutes. They rate awe each time a whale shark passes and estimate its length before reading the real figure.",
+    "why": "It is the nearest place to stand next to an animal many times your own size. Whale sharks are commonly 18 to 32.8 feet long, and the window they pass is 23 feet tall and 61 feet wide. This is an indoor visit, not an outdoor one.",
+    "numbers": [
+      {
+        "text": "The Ocean Voyager gallery holds more than 6.3 million gallons of water.",
+        "url": "https://www.georgiaaquarium.org/gallery/ocean-voyager/"
+      },
+      {
+        "text": "The main viewing window is 23 feet tall, 61 feet wide, and 2 feet thick.",
+        "url": "https://www.georgiaaquarium.org/gallery/ocean-voyager/"
+      },
+      {
+        "text": "The underwater tunnel is 100 feet long.",
+        "url": "https://www.georgiaaquarium.org/gallery/ocean-voyager/"
+      },
+      {
+        "text": "Whale sharks are commonly 18 to 32.8 feet (5.5 to 10 m) long; the largest measured was 61.7 feet (18.8 m).",
+        "url": "https://www.georgiaaquarium.org/animal/whale-shark/"
+      },
+      {
+        "text": "The aquarium says it is the only aquarium in the western hemisphere to display whale sharks.",
+        "url": "https://www.georgiaaquarium.org/whale-shark-research/"
+      }
+    ],
+    "measure": "A 1-to-7 awe rating at the entrance hall, in the tunnel, and at the main window, plus a rating each time a whale shark passes. A guess of the animal's length in body lengths of the nearest person, a self-size circle, a time estimate for the silent sit, and a sound level reading in the gallery.",
+    "protocol": [
+      "1. Before entry, stand 3 minutes in silence outside and fill in the baseline form.",
+      "2. Go straight to Ocean Voyager. Walk the tunnel slowly without talking and rate awe at its midpoint.",
+      "3. Sit at the main window for 15 minutes, apart, no photos. Mark each whale shark pass with a rating.",
+      "4. Fill in the form: length guess, self-size circle, time estimate.",
+      "5. Read the true size figures and talk in pairs about the gap between guess and fact.",
+      "6. Repeat the short rating in a small-fish gallery before leaving."
+    ],
+    "compare": "A gallery of small fish in the same building, same light and crowd, same form. A second control is the same whale shark on a phone video watched in class.",
+    "best": "Weekday at opening. The aquarium runs low-sensory hours each day until 10 a.m., with low light, little music, and fewer announcements, which also means less crowd noise.",
+    "practical": "Hours on the day checked (November 30, 2026) were 9:00 a.m. to 6:00 p.m.; hours vary, so check the daily schedule. Tickets are timed: the page says to enter within one hour of the selected arrival time. A last-entry time is not confirmed. Fixed-date tickets start at 54.99 dollars and vary by day; an Anytime ticket is 69.99 dollars; no student rate is listed. Groups of 15 or more get discounted rates if booked at least 72 hours ahead through a request form that has a College/University option; group prices are not listed (Group Sales 404-581-4121). The parking deck at 357 Luckie Street NW is 30 dollars for non-members and cashless. By MARTA it is a 10 to 15 minute walk from the Blue or Green line station that the aquarium page calls Dome/GWCC/Philips Arena/CNN Center and the stadium page calls SEC District. Wheelchairs are free with a photo ID, first come, first served, and there is a sensory room on level 2. The number of whale sharks now on display is not confirmed. Road distance is about 8.5 km by an OpenStreetMap routing query, about 12 minutes without traffic.",
+    "risks": "Crowds and noise on weekends and holidays can swamp the effect and can overwhelm some students. Downtown traffic and event days make timing uncertain.",
+    "sitePage": "feel-whale",
+    "sources": [
+      "https://www.georgiaaquarium.org/gallery/ocean-voyager/",
+      "https://www.georgiaaquarium.org/animal/whale-shark/",
+      "https://www.georgiaaquarium.org/whale-shark-research/",
+      "https://www.georgiaaquarium.org/tickets/",
+      "https://www.georgiaaquarium.org/booking/group-tickets/",
+      "https://www.georgiaaquarium.org/booking/directions-parking/",
+      "https://www.georgiaaquarium.org/accessibility-at-georgia-aquarium/",
+      "https://www.georgiaaquarium.org/",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "sky-events-2027",
+    "name": "Eclipse and meteor nights visible from Atlanta, December 2026 to 2028",
+    "place": "Emory campus with an open east and south view for the lunar eclipses; a dark site outside the city for meteor showers",
+    "area": "on campus, or an evening trip of about 1 hour to a dark site",
+    "km": 0,
+    "minutes": 0,
+    "kind": "sky",
+    "levers": [
+      "light",
+      "scale",
+      "together"
+    ],
+    "what": "The class meets outdoors for one predicted sky event, watches in silence, and logs what each person sees minute by minute. For a meteor shower they lie on mats for one hour and count meteors in 10-minute blocks.",
+    "why": "These events have exact published times and brightness, so the stimulus is known in advance. Atlanta gets no solar eclipse and only two faint penumbral lunar eclipses in 2027, so the strong candidates are the meteor showers with little moonlight, and most of those fall outside teaching weeks.",
+    "numbers": [
+      {
+        "text": "No solar eclipse is visible from Atlanta in 2027. The next is a small partial eclipse on Jan 26, 2028, from 8:30 to 10:18 a.m., maximum 9:21 a.m., magnitude 0.152.",
+        "url": "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20280126"
+      },
+      {
+        "text": "Penumbral lunar eclipse, Feb 20, 2027: the Moon rises at 6:24 p.m. already in eclipse and the eclipse ends at 8:13 p.m.; the true maximum is before moonrise.",
+        "url": "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20270220"
+      },
+      {
+        "text": "Penumbral lunar eclipse, Aug 17, 2027: 1:24 a.m. to 5:03 a.m., maximum 3:13 a.m. with the Moon 38 degrees high.",
+        "url": "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20270817"
+      },
+      {
+        "text": "Next eclipses with Earth's dark shadow: a slight partial lunar eclipse on Jan 11, 2028 (partial phase 10:45 to 11:41 p.m., maximum 11:13 p.m., magnitude 0.066; penumbral phase 9:07 p.m. to 1:18 a.m.), then total lunar eclipses on Jun 26, 2029 and Dec 20, 2029. A partial solar eclipse is also listed for Jan 14, 2029.",
+        "url": "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20280112"
+      },
+      {
+        "text": "Perseids peak on the night of Aug 12 to 13, 2027, with 30 to 50 meteors per hour from rural sites, under a waxing gibbous Moon about 80 to 85 percent lit that sets at 3:24 a.m. on Aug 13.",
+        "url": "https://www.amsmeteors.org/calendar/"
+      },
+      {
+        "text": "Darker choices: Geminids on Dec 13 to 14, 2026 (Moon 15 percent, no hourly rate given), Quadrantids on Jan 3 to 4, 2027 (Moon 18 percent, about 25 per hour), and Eta Aquariids on May 5 to 6, 2027 (Moon 2 percent, 10 to 30 per hour before dawn).",
+        "url": "https://www.amsmeteors.org/calendar/"
+      }
+    ],
+    "measure": "Meteor count per person in 10-minute blocks, with a 1-to-7 awe rating at the end of each block and a mark for each fireball. For the lunar eclipses: every 15 minutes, a yes or no on whether the shading is visible and a confidence rating, plus a phone photo at fixed exposure. Self-size circle before and after.",
+    "protocol": [
+      "1. Meet 30 minutes before the event. Phones on red screen. Stand 5 minutes in silence and fill in the baseline form.",
+      "2. Lie down or sit facing the agreed direction. No talk during counting blocks.",
+      "3. Record counts or yes or no sightings on the paper form at each time mark.",
+      "4. After 60 minutes fill in the full form.",
+      "5. Talk as a group: did knowing the prediction raise or lower the feeling?",
+      "6. Next class, compare the class data with the published rate and Moon phase."
+    ],
+    "compare": "The same hour on the same spot on an ordinary clear night with no event, same form. The faint penumbral eclipses also work as a low-stimulus control against a good meteor night.",
+    "best": "Geminids, night of Dec 13 to 14, 2026, from about 10 p.m.; the Charlie Elliott meeting night of Dec 12, 2026 is one night before the peak. Eta Aquariids, before dawn on May 6, 2027. Perseids, after moonset from about 3:30 a.m. to dawn on Aug 13, 2027. Full Moon falls on Dec 13, 2027, so the 2027 Geminids will be poor. For a daytime class event, the partial solar eclipse of Jan 26, 2028.",
+    "practical": "Lunar eclipses can be watched from campus at no cost. Both 2027 lunar eclipses are penumbral, and the source says such eclipses are hard to see; for Feb 20, 2027 the Moon rises already near maximum, so you need a clear view low to the east-northeast. Do not expect a strong effect. None of the darker meteor peaks falls in a normal teaching week: Jan 3 to 4 and Aug 12 to 13 are before term, and Dec 13 to 14 and May 5 to 6 are at the end of term. Meteor showers need a dark site with legal access after dark: the state parks checked here close at dark, and the Charlie Elliott astronomy field is open to the public only on chapter meeting nights, so a site for a meteor night is not confirmed. From campus only the brightest meteors will show. The Atlanta Astronomy Club says it sometimes holds special events for eclipses and meteor showers and announces them on its website; ask at observing@atlantaastronomy.org. The total solar eclipse of Aug 2, 2027 does not appear in the list of eclipses visible from Atlanta. Meteor rates are for dark rural skies.",
+    "risks": "Late night or pre-dawn driving and cold ground in winter. For the Jan 26, 2028 partial solar eclipse nobody looks at the Sun without certified eclipse glasses.",
+    "sitePage": "feel-eclipse",
+    "sources": [
+      "https://www.timeanddate.com/eclipse/in/usa/atlanta",
+      "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20270220",
+      "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20270817",
+      "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20280112",
+      "https://www.timeanddate.com/eclipse/in/usa/atlanta?iso=20280126",
+      "https://www.amsmeteors.org/calendar/",
+      "https://www.timeanddate.com/moon/usa/atlanta?month=8&year=2027",
+      "https://www.timeanddate.com/moon/phases/usa/atlanta?year=2027",
+      "https://atlantaastronomy.org/public-outreach/",
+      "https://sites.google.com/view/ceastro/home"
+    ],
+    "confidence": "medium"
+  }
+]

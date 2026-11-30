@@ -1,0 +1,48 @@
+{
+  "id": "tiananmen-flag-raising",
+  "name": "Daily flag raising at Tiananmen Square",
+  "place": "Tiananmen Square, Beijing, China",
+  "tradition": "People's Republic of China state ceremony",
+  "when": "Every day at sunrise; the flag is lowered at sunset",
+  "what": "Each morning a People's Liberation Army honour guard marches out of the Tiananmen gate, crosses Chang'an Avenue to the flagpole at the north end of the square, and raises the national flag while the anthem plays. Visitors gather on the square early in the morning to watch.",
+  "how": "The flag goes up at the time of sunrise, which shifts through the year, so the flag of the state appears to rise with the sun. A very large open square, the slow drill of the guard and a waiting crowd supply the rest.",
+  "levers": {
+    "scale": 3,
+    "threshold": 2,
+    "light": 3,
+    "sound": 2,
+    "together": 2,
+    "ordeal": 0
+  },
+  "sensitivity": "A state ceremony on the square that was the centre of the 1989 protests, which ended in a military crackdown; students from mainland China and elsewhere may hold strong and different feelings about it. Keep the caption on the form of the ceremony. The photo is from an ordinary day (camera time 05:25 on 11 August 2022), not National Day, and its Commons description is one line, so confirm by eye how much of the crowd and guard is visible before publishing; frame 02 by the same author has the same license. Fits the page on awe and sovereignty.",
+  "image": {
+    "ritual": "Daily flag raising at Tiananmen Square",
+    "tradition": "People's Republic of China state ceremony",
+    "place": "Tiananmen Square, Beijing, China",
+    "kind": "image",
+    "title": "File:天安门广场上正在升旗 01.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E4%B8%8A%E6%AD%A3%E5%9C%A8%E5%8D%87%E6%97%97_01.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E4%B8%8A%E6%AD%A3%E5%9C%A8%E5%8D%87%E6%97%97_01.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E4%B8%8A%E6%AD%A3%E5%9C%A8%E5%8D%87%E6%97%97_01.jpg/1920px-%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E4%B8%8A%E6%AD%A3%E5%9C%A8%E5%8D%87%E6%97%97_01.jpg",
+    "thumbWidth": 1600,
+    "thumbHeight": 1067,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Liuxingy",
+    "credit": "Liuxingy, \"天安门广场上正在升旗 01.jpg\" (Wikimedia Commons), CC BY-SA 4.0",
+    "width": 6000,
+    "height": 4000,
+    "sizeBytes": 7292591,
+    "mime": "image/jpeg",
+    "shows": "The flag being raised on Tiananmen Square at dawn (camera time 05:25 on 11 August 2022), per the Chinese title, which reads \"the flag being raised on Tiananmen Square\", and the Commons category for the ceremony.",
+    "lever": "light; acting together; scale",
+    "cautions": "An ordinary day, not National Day. The Commons description is one line and the checker read metadata only, so confirm by eye how much of the crowd and guard is visible and that no bystander is shown in close-up. The API reports the rendition as 1600 by 1067 pixels but returns a URL in the 1920-pixel size step, so the served file may be 1920 by 1280. A second frame, File:天安门广场上正在升旗 02.jpg (camera time 05:29, 6000 by 4000, 6697001 bytes), has the same author and license."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_Raising_Ceremony",
+    "https://en.wikipedia.org/wiki/Tiananmen_Square",
+    "https://mobile.chinadaily.com.cn/cn/html5/2022-10/01/content_003_633732eeed50696f9f8502bf.htm",
+    "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566110.html"
+  ],
+  "checkedOn": "2026-11-30"
+}

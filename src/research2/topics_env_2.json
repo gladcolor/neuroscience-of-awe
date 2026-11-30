@@ -1,0 +1,302 @@
+[
+ {
+  "id": "env-mountains",
+  "group": "Land, water and life",
+  "title": "Mountains, height and the view from a summit",
+  "question": "Is it the mountain, the height, the climb or the view that produces awe?",
+  "why": "Mountains are the most dependable awe scene in the laboratory: a virtual snowy range gave the highest awe of three scenes {chirico2018}, and slideshows of mountains and dramatic weather scored 6.2 against 4.3 for ordinary nature on a 7-point scale {joye2015}. Field evidence is survey work, such as 296 visitors to Mount Emei in China for whom the sense of vastness predicted awe {lu2017}. No study has separated height, relief, physical effort and the view itself.",
+  "measure": "Relief (the elevation range within 1 to 5 km), the height of the viewpoint above its surroundings (topographic position index), slope, and the climb in meters, all from an elevation model such as Copernicus DEM GLO-30 or the USGS 3D Elevation Program. Also record how each person arrived: on foot or by vehicle.",
+  "evidence": [
+   "chirico2018",
+   "joye2015",
+   "lu2017",
+   "davis2013",
+   "schirpke2016",
+   "gordon2017"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "lu2017",
+    "How did the authors measure vastness and awe, and why can a one-time survey not show that vastness causes awe?"
+   ],
+   [
+    "chirico2018",
+    "Three virtual scenes raised awe. What differed between them besides the mountains?"
+   ]
+  ],
+  "activity": "Open space-geo and move the observer from a valley floor to a ridge. Each student records visible area and relief at five points, predicts which point would feel most awe-inspiring, and says which variable drove the prediction. Then play feel-scale and list what a real summit adds that a screen cannot: effort, wind, cold and exposure.",
+  "local": "Kennesaw Mountain National Battlefield Park, about 20 miles from Atlanta, has a mountain of roughly 1,800 feet (National Park Service figures) that a class can climb while rating awe at the base, halfway and at the top.",
+  "caution": "People who choose to climb differ from people who stay below, and effort and expectation are mixed with the view, so a summit survey cannot isolate the landscape."
+ },
+ {
+  "id": "env-viewshed",
+  "group": "Land, water and life",
+  "title": "Viewsheds, horizons and prospect: how much can be seen",
+  "question": "Does awe rise with the amount of the world that is visible from one spot?",
+  "why": "Awe theory implies that seeing more of the world from one spot means more awe, but the link has not been tested directly. People agree on which photographs look vast {klatzky2017}, and a viewshed model (a GIS calculation of the land visible from a point) put the highest beauty in the Alps at high points with long views {schirpke2016}. All such evidence concerns beauty, vastness or preference; the search for this course found no study with viewshed area and an awe rating in the same model.",
+  "measure": "Visible area, longest line of sight, and the number of distance zones in view (near, middle, far), computed with a viewshed tool from an elevation model at an eye height of about 1.7 m. Add sky view factor, the share of the sky that is unobstructed, from lidar surface models (USGS 3D Elevation Program). Over flat land or sea use the geometric horizon, about 3.57 km times the square root of eye height in meters {fact_horizon}.",
+  "evidence": [
+   "klatzky2017",
+   "schirpke2016",
+   "seresinhe2017",
+   "dosen2016",
+   "appleton1975",
+   "fact_horizon"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "schirpke2016",
+    "Which viewshed measures predicted the ratings, and what was rated: beauty or awe?"
+   ],
+   [
+    "klatzky2017",
+    "What makes a scene look vast, if it is not judged distance?"
+   ]
+  ],
+  "activity": "Use space-scale to compute the horizon distance for eye heights of 1.7 m, 30 m and 250 m. Then use space-geo to find the spot with the largest visible area and the spot with the longest single line of sight. They are often different places. Vote on which one better stands for vastness, and write the hypothesis as one testable sentence.",
+  "local": "Stone Mountain Park east of Atlanta states that its summit (1,683 feet above sea level, reached by a walk-up trail of about one mile) gives views of 60 miles on a haze-free day, a claim students can test with a viewshed run and the horizon formula; the mountain also carries the Confederate Memorial Carving, which an instructor should weigh before planning a class visit.",
+  "caution": "Scenic beauty and awe are different ratings, so every link in this topic is a hypothesis about awe until someone collects awe ratings at mapped viewpoints."
+ },
+ {
+  "id": "env-water",
+  "group": "Land, water and life",
+  "title": "Water: the sea, waterfalls and blue space",
+  "question": "Water makes scenes better liked and more restful. Does it also make them awe-inspiring, and is it the size, the motion or the sound that matters?",
+  "why": "Water reliably makes scenes better liked: in a set of 120 photographs, natural and built scenes with water were preferred and rated more restorative than scenes without it {white2010}. For awe the evidence is thin and descriptive: eight coastal residents tied awe to the size and power of a sea that people do not control {severin2022}, and awe felt during whitewater rafting predicted well-being a week later {anderson2018}. No experiment found in this search tested waterfalls or separated the sight of water from its sound.",
+  "measure": "Share of water in the viewshed and distance to a coast or river (JRC Global Surface Water; USGS National Hydrography Dataset). For moving water add what a map of water cover misses: waterfall height, river discharge from a USGS stream gauge, wave height from a NOAA buoy, and sound level in decibels at the viewpoint.",
+  "evidence": [
+   "white2010",
+   "severin2022",
+   "anderson2018",
+   "seresinhe2017",
+   "vanzanten2016",
+   "buxton2021"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "white2010",
+    "How did the authors keep water from being mixed up with 'natural', and which outcomes did they measure?"
+   ],
+   [
+    "severin2022",
+    "What exactly about the sea did participants link to awe, and how far can eight interviews be generalized?"
+   ]
+  ],
+  "activity": "Play feel-storm twice, once with sound and once muted, and rate awe, fear and calm each time. Then list the properties of water that a land cover map does not hold (motion, sound, depth, danger) and name one data source for each.",
+  "local": "The Chattahoochee River National Recreation Area has 15 park units along a 48-mile river corridor through the Atlanta area, so students can rate a calm stretch and a stretch of shoals on the same afternoon.",
+  "caution": "Liking water and feeling awe at water are different outcomes, and water is also dangerous, so fear should be measured alongside awe."
+ },
+ {
+  "id": "env-forests",
+  "group": "Land, water and life",
+  "title": "Forests and very large or very old trees",
+  "question": "Do tall and old trees evoke awe because of their size, their age or the enclosed space beneath them?",
+  "why": "One field experiment is well known: people who stood among towering trees helped a stranger more than people who faced a control view {piff2015}. A virtual forest of tall trees and 15 minutes in an arboretum also raised awe {chirico2018,ballew2018}. No study found in this search varied tree height or age while holding the rest of the scene constant.",
+  "measure": "Canopy height from airborne lidar (USGS 3D Elevation Program) or from NASA's GEDI spaceborne lidar, trunk diameter at breast height, stand age from forest inventory records (US Forest Service Forest Inventory and Analysis), canopy cover, and sky view factor under the canopy.",
+  "evidence": [
+   "piff2015",
+   "chirico2018",
+   "ballew2018",
+   "ochadleus2023",
+   "kaplan1995",
+   "bratman2015"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "piff2015",
+    "Read the field study among the trees. What was the control view, what was measured, and how large was the act of helping?"
+   ],
+   [
+    "ballew2018",
+    "What is absorption, and why can this design not show that it causes the awe?"
+   ]
+  ],
+  "activity": "A 20-minute tree transect on campus. In pairs, estimate the height of five trees with a phone clinometer app, measure the trunk girth with a tape, and rate awe from 1 to 7 while standing at each trunk and looking up. Pool the class data, plot rating against height, and discuss what the scatter can and cannot show.",
+  "local": "Fernbank Forest, which the Fernbank Museum in Atlanta describes as a 65-acre old-growth forest on its campus, lets a class compare ratings among large old trees with ratings in a young campus stand.",
+  "caution": "The forest bathing literature measures stress and mood, not awe, so it should not be cited as evidence for awe."
+ },
+ {
+  "id": "env-desert-ice",
+  "group": "Land, water and life",
+  "title": "Deserts, ice and empty land",
+  "question": "Why do landscapes that few people would choose to live in produce some of the strongest reports of awe?",
+  "why": "Preference research and awe reports point in different directions here. Elementary school children in a classic slide study preferred savanna to every other biome, desert included {balling1982}, yet travellers report awe in remote places with little vegetation: tourists in the Kimberley in Australia named vast geological landscapes {pearce2017}, tourists in Antarctica described feeling humbled {powell2012}, and students on a Svalbard glacier wrote of vastness and power {lovoll2022}. All three awe studies are descriptive, with self-selected travellers and no comparison landscape, and none was set in a hot desert.",
+  "measure": "Share of bare ground and of snow or ice from land cover (ESA WorldCover has classes for both), vegetation greenness (NDVI from Sentinel-2), population density (Global Human Settlement Layer), distance to the nearest road (OpenStreetMap), night-sky brightness, and the absence of human sound.",
+  "evidence": [
+   "balling1982",
+   "pearce2017",
+   "powell2012",
+   "lovoll2022",
+   "cronon1996",
+   "falchi2016"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "lovoll2022",
+    "Which moments did the students write about, and what might the presence of a teacher who was also a researcher have done to the data?"
+   ],
+   [
+    "balling1982",
+    "What would the savanna idea predict about deserts and ice, and do the awe reports agree?"
+   ]
+  ],
+  "activity": "Each student picks one place on a web map with no building or road within 50 km and writes two lines on what would be seen and heard there. The class then invents an 'emptiness index' from three map layers, ranks the places, and argues whether emptiness is the absence of people, of plants or of landmarks. Close with feel-scale: does scale without objects still read as vast?",
+  "local": "There is no desert or ice near Atlanta; the nearest stand-in for bare land is the exposed granite of Arabia Mountain, in the 2,550-acre Davidson-Arabia Mountain Nature Preserve in DeKalb County, which the Arabia Mountain Heritage Area Alliance calls a 'seemingly barren landscape'.",
+  "caution": "People who pay to reach Antarctica or Svalbard expect to be moved, so their reports cannot tell us what an unprepared visitor would feel."
+ },
+ {
+  "id": "env-caves-canyons",
+  "group": "Land, water and life",
+  "title": "Caves, canyons and enclosed natural space",
+  "question": "Vastness usually means openness. Why can a space that closes in also produce awe?",
+  "why": "Direct evidence is almost absent: one small virtual reality study rated a Grand Canyon scene above a familiar forest, which mixes canyon with novelty {ochadleus2023}, and the search found no awe ratings for caves at all. There are indirect hints: painted spots in Palaeolithic caves show a weak link with places that resonate {fazenda2017}, and one chapter argues that darkness itself pushes people toward imaginative thinking {moyes2017}. Enclosure can also repel, since enclosed rooms made people more likely to choose to leave {vartanian2015}.",
+  "measure": "For canyons: depth, width and their ratio from an elevation model, and sky view factor at the floor and at the rim (lidar from the USGS 3D Elevation Program). For caves: chamber volume and ceiling height from a laser scan, light level in lux, reverberation time from a recorded hand clap, and the isovist, the area visible from one point.",
+  "evidence": [
+   "ochadleus2023",
+   "fazenda2017",
+   "moyes2017",
+   "vartanian2015",
+   "dosen2016",
+   "wiener2007",
+   "fact_reverb"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "fazenda2017",
+    "What was measured in the caves, and why do the authors call the link weak but tenable?"
+   ],
+   [
+    "ochadleus2023",
+    "List everything that differs between the two scenes besides familiarity."
+   ]
+  ],
+  "activity": "On space-geo, place the observer on a rim and then in the valley below, and note how visible area changes. Then hold a five-minute dark and silent sit in a windowless room, end it with one hand clap to hear the room, and write three words for the feeling. Discuss whether a canyon is vast (you see the far wall) and whether a cave is (you see almost nothing).",
+  "local": "Tallulah Gorge State Park in north Georgia is two miles long and nearly 1,000 feet deep, with rim overlooks and a suspension bridge 80 feet above the bottom, so ratings can be taken from above and from within.",
+  "caution": "Enclosure and darkness also produce fear and discomfort, so any dark or enclosed exercise must be optional."
+ },
+ {
+  "id": "env-animals",
+  "group": "Land, water and life",
+  "title": "Large animals and animal multitudes",
+  "question": "Is a whale awe-inspiring for the same reason as a flock of 30,000 starlings?",
+  "why": "Large animals have descriptive support: tourists and trainee guides name marine animals and a swimming polar bear among their strongest moments of awe {pearce2017,lovoll2022}, and among whale watchers more awe went with stronger intentions to act for the environment {kjaer2025}. For multitudes there are counts but no emotion data: starling murmurations average about 30,000 birds and last about 26 minutes {goodenough2017}, and the search found no study of what watchers feel. A whale is one large thing and a flock is many small things acting as one, so the two may fit different parts of awe theory.",
+  "measure": "Body length relative to the viewer, distance to the animal, and the number of individuals. For flocks: number of birds, duration, and the share of the sky covered, from video. Where and when to find them: eBird abundance maps (Cornell Lab of Ornithology), GBIF occurrence records, and citizen-science counts like those in {goodenough2017}.",
+  "evidence": [
+   "pearce2017",
+   "lovoll2022",
+   "kjaer2025",
+   "goodenough2017"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "goodenough2017",
+    "What predicts the size and length of a murmuration, and what do the data say about the people who watch?"
+   ],
+   [
+    "kjaer2025",
+    "Awe predicted intentions. What would it take to show that awe changed behaviour?"
+   ]
+  ],
+  "activity": "Show two silent one-minute clips, one of a single whale and one of a murmuration, in a different order for each half of the room, and rate awe, wonder and fear after each. Then estimate the number of birds in a paused frame by laying a grid over it, and compare with the published mean of about 30,000. Ask which clip made students revise their mental picture more.",
+  "local": "The Ocean Voyager exhibit at the Georgia Aquarium in Atlanta holds more than 6.3 million gallons and houses whale sharks and manta rays behind a window 23 feet tall and 61 feet wide, a controlled setting for rating awe at a very large animal.",
+  "caution": "Tourists on a whale trip chose and paid to be there, and awe at captive animals raises welfare questions that belong in the discussion."
+ },
+ {
+  "id": "env-patterns",
+  "group": "Land, water and life",
+  "title": "Patterns in nature: fractals, symmetry and the very small",
+  "question": "Can something be vast without being big?",
+  "why": "For fractals (patterns that repeat at finer and finer scales) the evidence is about liking and calm, not awe: preference peaks at a mid-range fractal dimension of about 1.3 to 1.5 {taylor2011}. The search found no study that rated awe for fractal or symmetric patterns, or for views through a microscope. The nearest evidence is that slow-motion films of objects drew awe from children aged 4 to 9 {obi2024}, which fits the idea that vastness can be conceptual {keltner2003} but is very little data.",
+  "measure": "Fractal dimension of an image or of a skyline by box counting (the free program ImageJ has a box count tool), symmetry scores from image analysis, and the ratio between the size of the object and the size of the viewer. On a map: the fractal dimension of a coastline or river network from vector data, and of the visible skyline from an elevation model.",
+  "evidence": [
+   "taylor2011",
+   "hagerhall2008",
+   "obi2024",
+   "keltner2003",
+   "daston1998"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "taylor2011",
+    "Which outcomes were measured, and which explanations do the authors themselves call speculative?"
+   ],
+   [
+    "obi2024",
+    "What kinds of scenes drew awe from children, and what did the children actually rate?"
+   ]
+  ],
+  "activity": "Each student photographs one small natural pattern with a phone through a hand lens or clip-on lens: a leaf vein, lichen, frost or a fern. The class rates ten of the pictures for awe, beauty and interest. Then open space-scale and ask where on the ladder of scales the top-rated pictures sit, and whether the awe and beauty ratings came apart.",
+  "local": "On Arabia Mountain in DeKalb County, shallow solution pits in the granite hold the small red plant Diamorpha in winter, a ready subject for a hand lens, as long as nobody steps in the pits.",
+  "caution": "Liking a pattern is not awe, and the fractal findings come largely from one research programme."
+ },
+ {
+  "id": "env-nearby",
+  "group": "Land, water and life",
+  "title": "Nearby nature and the awe walk: awe without wilderness",
+  "question": "How much awe is available within a 15-minute walk of home, and does looking for it change what is found?",
+  "why": "This is the best tested idea in this group, though some samples are small. Older adults told to look for awe on a weekly 15-minute walk reported more awe and joy than control walkers {sturm2022}, and in a two-week trial with 395 students, those assigned to notice nearby nature reported more elevating experiences than those assigned to notice built objects {passmore2017}. A 30-minute walk in an urban park raised awe and lowered rumination, but improved mood explained the drop with or without awe {lopes2020}.",
+  "measure": "Greenness (NDVI from Sentinel-2) and tree canopy cover (the NLCD Tree Canopy Cover layer) within 300 m of home, walking distance to the nearest park (Trust for Public Land ParkServe), sky view factor along the route, and the GPS track of the walk with the time and place of each awe rating.",
+  "evidence": [
+   "sturm2022",
+   "passmore2017",
+   "lopes2020",
+   "ballew2018",
+   "anderson2018",
+   "smalley2023b",
+   "soga2016"
+  ],
+  "strength": 2,
+  "reading": [
+   [
+    "sturm2022",
+    "What exactly were the awe walkers told, and which outcomes did not change?"
+   ],
+   [
+    "lopes2020",
+    "Draw the mediation model. What does it mean that nature lowered rumination through mood 'irrespective of awe'?"
+   ]
+  ],
+  "activity": "A 15-minute walk from the classroom door with a phone recording the GPS track. Half the class is told to look for something vast or surprising and half gets no instruction. Everyone drops a pin with a 1 to 7 awe rating at the strongest moment. Back in class, map the pins and compare the two groups. Follow with feel-dawn as a reminder that the sky is nearby nature too.",
+  "local": "Lullwater Preserve on the Emory University campus, a wooded preserve of roughly 150 acres around Candler Lake (Emory pages give figures from 140 to 185 acres, and entry is limited to the Emory community), is within reach of a single class period.",
+  "caution": "Telling people to look for awe invites them to report it, so self-report alone cannot separate an instruction effect from a real change in feeling."
+ },
+ {
+  "id": "env-wilderness-access",
+  "group": "Land, water and life",
+  "title": "Wilderness, national parks and who gets access",
+  "question": "If awe is good for people, who lives within reach of the places that are said to provide it?",
+  "why": "Two things are well documented. Wilderness as the proper home of the sublime is a cultural idea with a history {cronon1996}, and access to parks is unequal: minority visitors are concentrated at closer and smaller park units {weber2013} and phone location data show far fewer park visits from non-white communities {alba2022}. Whether wild places give more awe than managed ones is not settled: one survey found more awe at wild cliffs than in gardens {davis2013}, but rainbows, storms and night narrowed the gap between urban and natural scenes {smalley2023b}, and the search found no study of whether crowding lowers awe.",
+  "measure": "Drive time from each census tract to the nearest park unit (US Census population data, a road network such as OpenStreetMap, and park boundaries from the USGS Protected Areas Database, PAD-US), compared across income and racial groups. Visits per unit and per month from National Park Service Visitor Use Statistics, which report 323 million recreation visits for 2025. Crowding as visits per kilometer of trail.",
+  "evidence": [
+   "cronon1996",
+   "weber2013",
+   "alba2022",
+   "davis2013",
+   "smalley2023b",
+   "nadybal2020",
+   "buxton2021"
+  ],
+  "strength": 1,
+  "reading": [
+   [
+    "cronon1996",
+    "What does Cronon mean by calling wilderness a cultural invention, and what does he want us to value instead?"
+   ],
+   [
+    "weber2013",
+    "How was accessibility computed, and what can a visit count not tell us about what visitors felt?"
+   ]
+  ],
+  "activity": "Each student finds the nearest national park unit and the nearest large scenic national park to their home town, and notes the drive time and the entrance fee for each. Put the results on one class map. Then return to space-geo and ask what a map of 'awe potential' built from terrain would leave out: transport, cost, time off work, and whether a person feels welcome.",
+  "local": "The Chattahoochee River National Recreation Area is a National Park Service unit in the Atlanta area, so its monthly visit counts can be compared with those of a distant mountain park using the agency's public statistics.",
+  "caution": "Visit counts measure presence, not feeling, and low visitation by a group shows a barrier or a different preference only when members of that group are asked."
+ }
+]

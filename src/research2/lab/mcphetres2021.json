@@ -1,0 +1,823 @@
+{
+  "key": "mcphetres2021",
+  "ids": [
+    "mcphetres2021",
+    "mcphetres2024",
+    "quesnel2018",
+    "benedek2011"
+  ],
+  "title": "Do goosebumps really mark awe?",
+  "question": "When a video makes people feel awe in the lab, does a camera on the skin actually see goosebumps, and do people know when they have them?",
+  "participants": "2021 paper, two samples run at the same time. Sample 1: 156 undergraduates at the University of Rochester (mean age 20.39, SD 1.23; 112 women, 43 men, 1 not stated); 23 were excluded for audio, video or headset problems, leaving 133. Sample 2: 77 undergraduates at Occidental College (58 women, 16 men). 133 plus 77 gives the 210 in the journal abstract; the 2019 preprint abstract says 233 because it counts the 23 excluded people. 2024 paper, three studies, total 617. Study 1: 90 people in the lab (72 women, 18 men, age 18 to 50, mean 21.08, SD 5.33). Study 2: 500 people online through Prolific (291 women, 205 men, 4 other; mean age 40.4, SD 13). Study 3: 30 recruited, 27 analysed after a computer error lost three videos (24 women, 5 men, mean age 19.93, SD 0.88).",
+  "task": "2021, Sample 1. You sit alone at a computer with a small camera strapped to your non-dominant forearm; it films about one square inch of skin. You watch three videos, about 20 minutes in all: first a funny control clip, then, in random order, an emotional advert with a surprise ending and a 360-degree virtual reality video of the northern lights. After each video you take the camera off, write two words for what you felt, and rate awe, other emotions, surprise, \"chills down your spine\" and \"goosebumps\" from 1 (not at all) to 7 (extremely). Later a research assistant who does not know which video is which scores your skin video as -1 (no piloerection), 0 (slight) or 1 (clear, with visible muscle contraction). In the 2024 follow-up you instead press a button every time you feel goosebumps while cameras film your arm, calf and both thighs, and the button presses are compared with what the cameras saw.",
+  "conditions": [
+    {
+      "name": "2021 Sample 1, control video",
+      "what": "A humour clip, BBC Walk on the Wild Side, always shown first. Meant to produce amusement, not awe. Link in the supplement: https://youtu.be/EQ1HKCYJM5U"
+    },
+    {
+      "name": "2021 Sample 1, emotional surprise video",
+      "what": "The whisky advert \"Dear Brother\", an emotional story with an unexpected ending. Chosen as a violation of expectations. Link in the supplement: https://youtu.be/h2caT4q4Nbs"
+    },
+    {
+      "name": "2021 Sample 1, virtual reality awe video",
+      "what": "A 3D, 360-degree video of the aurora borealis seen in a headset. The same video raised awe in McPhetres 2019. The file is on the OSF project page. This video and the emotional one came in random order after the control."
+    },
+    {
+      "name": "2021 Sample 2, expected physics clip",
+      "what": "Either six eggs sink in water, or a bowling ball falls faster than a feather. Nothing surprising happens. Before the clip you say what you expect and how strongly (1 to 7)."
+    },
+    {
+      "name": "2021 Sample 2, unexpected physics clip",
+      "what": "Either five eggs sink and one floats, or a bowling ball and a feather fall at the same rate. Each person saw one expected and one unexpected clip, one about buoyancy and one about gravity, in random order."
+    },
+    {
+      "name": "2021 Sample 2, Planet Earth montage",
+      "what": "A montage from BBC Planet Earth, always shown third. Used as the vast-nature awe video in earlier studies. Link in the supplement: https://www.youtube.com/watch?v=R3qpluJb6pE"
+    },
+    {
+      "name": "2024 Study 1, goosebump button",
+      "what": "After a baseline you watch seven emotional videos in random order and press a button in real time whenever you notice goosebumps. 50 people had one camera site, 40 had four. The preprint leaves the video names to its supplement. A companion paper from the same lab that used a seven-video set of about 25 minutes lists: Avengers: Endgame, Dear Brother, Thank you Mom, Ripple, Sandy Hook Promise, Shallow, and 10-year-old singer. Whether it is exactly the same set is likely but not confirmed."
+    },
+    {
+      "name": "2024 Study 2, online body map",
+      "what": "You are told the study is about goosebumps, shown a description and pictures, and asked to attend to your body. You watch one of three short videos, answer yes or no to \"did you get goosebumps\", click a body picture at the most intense spot, then click up to 10 other spots. About five minutes. No camera, so nothing can be checked."
+    },
+    {
+      "name": "2024 Study 3, moved button",
+      "what": "Same camera setup as Study 1. You watch one video (\"Thank you, Mom\", n = 16, or \"10-year-old Singer\", n = 14) and press the button whenever you feel emotionally touched or moved."
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Observed piloerection (2021)",
+      "unit": "score per video: -1 none, 0 slight or hair erection without visible muscle contraction, 1 clearly visible with muscle contraction",
+      "howMeasured": "A camera attached to the non-dominant forearm, following the Benedek 2010 device, filmed about one square inch of skin during each video. The plan was to analyse the videos with the Gooselab software, but movement, blur and a broken batch function ruled that out. Two research assistants, blind to condition and hypotheses, each coded one sample by eye; the first author reviewed the codes until agreement was 100 percent."
+    },
+    {
+      "name": "Self-reported goosebumps (2021 Sample 1)",
+      "unit": "rating from 1 (not at all) to 7 (extremely)",
+      "howMeasured": "After reading that goosebumps are raised hairs you can see, while chills need not come with them: \"To what extent did you experience goosebumps or goose pimples while watching the video?\""
+    },
+    {
+      "name": "Self-reported chills (2021 Sample 1)",
+      "unit": "rating from 1 to 7",
+      "howMeasured": "\"To what extent did you experience the sensation of chills down your spine while watching the video?\""
+    },
+    {
+      "name": "Felt awe (2021)",
+      "unit": "Sample 1: 1 to 7. Sample 2: printed as 0 to 100 in the paper's Table 1",
+      "howMeasured": "Sample 1 used a single word, awe, rated among other emotion words, and a three-item scale (feelings of self-transcendence, loss of sense of space and time, being impressed; alpha .66, .78, .83 across the three videos). Sample 2 asked \"How much awe did you experience watching that video?\" The Sample 2 materials file shows a 1 to 7 scale but the results table says 0 to 100; the mismatch is not explained."
+    },
+    {
+      "name": "Surprise (2021)",
+      "unit": "Sample 1: mean of three items, 1 to 7. Sample 2: printed as 0 to 100",
+      "howMeasured": "Sample 1: the ending was unexpected, the ending was surprising, I did not understand the video until the ending (alpha .85 to .86). Sample 2: \"How much surprise did you experience watching that video?\""
+    },
+    {
+      "name": "Observed piloerection events (2024)",
+      "unit": "count of episodes, with the onset time of each",
+      "howMeasured": "High-definition cameras on the dominant upper arm (back and outer side), dominant calf and both front outer thighs, synced with the physiology recording. Two coders marked the start of each episode in the BORIS video software and agreed 100 percent; the first author checked a subset. Camera model and frame rate are not given."
+    },
+    {
+      "name": "Self-reported goosebumps in real time (2024 Study 1)",
+      "unit": "count of button presses",
+      "howMeasured": "Participants pressed a button whenever they noticed goosebumps during the videos. The exact wording of the instruction is not in the preprint."
+    },
+    {
+      "name": "Detection accuracy (2024)",
+      "unit": "percent",
+      "howMeasured": "The authors looked for a button press inside a 16-second symmetrical window around each observed episode. The preprint Results give 31.8 percent as the share of observed episodes that had a matching press. The abstract words it as the share of self-reports that matched a visible episode. The two are not the same quantity and the raw matched count is not printed."
+    },
+    {
+      "name": "Reported body location (2024 Study 2)",
+      "unit": "clicks on a body picture",
+      "howMeasured": "One click for the most intense goosebumps, then up to 10 more clicks for other places."
+    }
+  ],
+  "numbers": [
+    {
+      "what": "2021 Sample 1, people recruited",
+      "value": 156,
+      "sd": null,
+      "n": 156,
+      "source": "OSF preprint (2019 version of the paper), Method, Participants",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, people excluded for audio, video or headset problems",
+      "value": 23,
+      "sd": null,
+      "n": 156,
+      "source": "OSF preprint, Method, Participants. 156 minus 23 leaves 133 (computed)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, people",
+      "value": 77,
+      "sd": null,
+      "n": 77,
+      "source": "OSF preprint, Method, Participants",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, people with observed piloerection, control (humour) video, count",
+      "value": 1,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. The table prints no denominator. 133 is used because 12 events over 399 viewings gives the 3 percent stated in the text. That is 0.8 percent (computed). Check: count confirmed in Table S2. The denominator is not confirmed. Table S1 prints mean scores of -0.991, -0.965 and -0.965; with 133 people those means cannot hold 1, 6 and 5 people at score 0 or above (6 of 133 would give -0.955 or higher). They fit about 115 people with 1, 4 and 4 slight cases, so the two tables probably use different sets of people. Show the count, and label '133' as an assumption.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, people with observed piloerection, emotional surprise video, count",
+      "value": 6,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. 4.5 percent (computed, denominator assumed 133). Check: count confirmed in Table S2. The denominator is not confirmed. Table S1 prints mean scores of -0.991, -0.965 and -0.965; with 133 people those means cannot hold 1, 6 and 5 people at score 0 or above (6 of 133 would give -0.955 or higher). They fit about 115 people with 1, 4 and 4 slight cases, so the two tables probably use different sets of people. Show the count, and label '133' as an assumption.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, people with observed piloerection, virtual reality awe video, count",
+      "value": 5,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. 3.8 percent (computed, denominator assumed 133). Check: count confirmed in Table S2. The denominator is not confirmed. Table S1 prints mean scores of -0.991, -0.965 and -0.965; with 133 people those means cannot hold 1, 6 and 5 people at score 0 or above (6 of 133 would give -0.955 or higher). They fit about 115 people with 1, 4 and 4 slight cases, so the two tables probably use different sets of people. Show the count, and label '133' as an assumption.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, observed piloerection across all three videos, percent of viewings",
+      "value": 3,
+      "sd": null,
+      "n": 133,
+      "source": "OSF preprint, Results, Frequency of piloerection",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Text confirmed: 3 percent in total across three videos. 12 of 399 viewings is 3.0 percent."
+    },
+    {
+      "what": "2021 Sample 1, people who self-reported goosebumps, control video, count",
+      "value": 13,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. The cutoff is not stated. These counts are lower than the 59 percent in the text, and 13 people cannot produce a mean of 1.6, so the table probably uses a stricter cutoff than \"above 1\" (our inference). Check: count confirmed in Table S2, but its meaning is not. With 133 people, 13 reporters cannot produce a mean of 1.60 even if all 13 answered 7, so this is not 'people above 1'. Do not present it as the share who reported goosebumps without that warning.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "The printed value is confirmed, but what it counts could not be confirmed, so it is marked unconfirmed for use in a simulation."
+    },
+    {
+      "what": "2021 Sample 1, people who self-reported goosebumps, emotional surprise video, count",
+      "value": 43,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. Cutoff not stated. 32 percent if the denominator is 133 (computed). Check: count confirmed in Table S2. With 133 people, 43 reporters would need an average answer above 7 to give the mean of 2.96, so the cutoff or the denominator is unknown.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "The printed value is confirmed, but what it counts could not be confirmed, so it is marked unconfirmed for use in a simulation."
+    },
+    {
+      "what": "2021 Sample 1, people who self-reported goosebumps, virtual reality awe video, count",
+      "value": 60,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. Cutoff not stated. 45 percent if the denominator is 133 (computed). Check: count confirmed in Table S2. Cutoff and denominator unknown, as for the other two videos.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "The printed value is confirmed, but what it counts could not be confirmed, so it is marked unconfirmed for use in a simulation."
+    },
+    {
+      "what": "2021 Sample 1, people who self-reported chills, control, emotional and virtual reality videos, counts",
+      "value": "15, 60, 71",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S2. Cutoff not stated. 11, 45 and 53 percent if the denominator is 133 (computed). Check: counts confirmed in Table S2. Cutoff and denominator unknown.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "The printed value is confirmed, but what it counts could not be confirmed, so it is marked unconfirmed for use in a simulation."
+    },
+    {
+      "what": "2021 Sample 1, self-reported goosebumps across all three videos, percent answering above the lowest scale point",
+      "value": 59,
+      "sd": null,
+      "n": 133,
+      "source": "OSF preprint, Results, Frequency of piloerection. The text does not say whether this is per viewing or per person",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, self-reported chills across all three videos, percent answering above the lowest scale point",
+      "value": 61,
+      "sd": null,
+      "n": 133,
+      "source": "OSF preprint, Results, Frequency of piloerection",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, self-reported goosebumps (1 to 7), mean, control video",
+      "value": 1.6,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1. No SDs are printed. Omnibus test across the three videos: p < .001, eta squared = .29",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, self-reported goosebumps (1 to 7), mean, emotional surprise video",
+      "value": 2.96,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1. Not statistically different from the virtual reality video",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, self-reported goosebumps (1 to 7), mean, virtual reality awe video",
+      "value": 3.07,
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, self-reported chills (1 to 7), mean, control, emotional and virtual reality videos",
+      "value": "1.54, 2.96, 3.2",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1. Omnibus p < .001, eta squared = .35. No SDs printed",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, awe single item (1 to 7), mean, control, emotional and virtual reality videos",
+      "value": "2.9, 3.3, 5.24",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1. Omnibus p < .001, eta squared = .38. No SDs printed",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, awe three-item scale (1 to 7), mean, control, emotional and virtual reality videos",
+      "value": "3.12, 3.65, 4.89",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1. Omnibus p < .001, eta squared = .46. No SDs printed",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, observed piloerection score (-1 to 1), mean, control, emotional and virtual reality videos",
+      "value": "-0.991, -0.965, -0.965",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S1. Omnibus p = .408, eta squared = .01. No SDs printed",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, correlation of observed piloerection with the awe scale, control, emotional and virtual reality videos",
+      "value": "-0.08, 0.01, 0.14",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S3. None significant. The preprint Discussion names r = .14 for virtual reality as the largest awe link",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, correlation of observed piloerection with the single awe item, control, emotional and virtual reality videos",
+      "value": "0.01, -0.13, 0.16",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S3. None marked significant",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, correlation of observed piloerection with self-reported goosebumps, control, emotional and virtual reality videos",
+      "value": "-0.05, 0.15, 0.11",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S3. None marked significant",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, correlation of observed piloerection with self-reported chills, control, emotional and virtual reality videos",
+      "value": "-0.05, 0.19, 0.10",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S3. Only the emotional video value (.19) is marked p < .05. It is the one significant link in the whole sample",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1, correlation of the awe scale with self-reported goosebumps, control, emotional and virtual reality videos",
+      "value": "0.28, 0.44, 0.47",
+      "sd": null,
+      "n": 133,
+      "source": "OSF supplement, Table S3. All marked p < .01. Self-reported chills and goosebumps correlate .73 to .75 with each other",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, felt awe (0 to 100), expected physics clip, mean",
+      "value": 10.47,
+      "sd": 17.05,
+      "n": 77,
+      "source": "OSF preprint, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, felt awe (0 to 100), unexpected physics clip, mean",
+      "value": 27.53,
+      "sd": 26.14,
+      "n": 77,
+      "source": "OSF preprint, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, felt awe (0 to 100), Planet Earth montage, mean",
+      "value": 61.69,
+      "sd": 30.12,
+      "n": 77,
+      "source": "OSF preprint, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, surprise (0 to 100), expected clip, mean",
+      "value": 13.77,
+      "sd": 22.21,
+      "n": 77,
+      "source": "OSF preprint, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, surprise (0 to 100), unexpected clip, mean",
+      "value": 35.18,
+      "sd": 30.57,
+      "n": 77,
+      "source": "OSF preprint, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, surprise (0 to 100), Planet Earth montage, mean",
+      "value": 17.69,
+      "sd": 19.13,
+      "n": 77,
+      "source": "OSF preprint, Table 1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, observed piloerection score (-1 to 1), expected clip, mean",
+      "value": -0.83,
+      "sd": 0.45,
+      "n": 77,
+      "source": "OSF preprint, Table 1. Correlation with awe in this clip: r = -.03",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, observed piloerection score (-1 to 1), unexpected clip, mean",
+      "value": -0.94,
+      "sd": 0.24,
+      "n": 77,
+      "source": "OSF preprint, Table 1. Correlation with awe in this clip: r = .05",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, observed piloerection score (-1 to 1), Planet Earth montage, mean",
+      "value": -0.81,
+      "sd": 0.47,
+      "n": 77,
+      "source": "OSF preprint, Table 1. Correlation with awe in this clip: r = .02",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, observed piloerection across all three videos, percent",
+      "value": 15,
+      "sd": null,
+      "n": 77,
+      "source": "OSF preprint, Results, Sample 2, Frequency of piloerection. Counts per video are not printed. Check: confirmed in the text. The shares rebuilt from Table 1 average about 12 percent, so the 15 percent may count people with piloerection in any of the three videos.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2, rough share of people scored slight (0) and clear (1), by video, rebuilt",
+      "value": "expected clip about 11 percent slight and 3 percent clear; unexpected clip about 6 percent slight and 0 clear; Planet Earth about 12 percent slight and 3 percent clear",
+      "sd": null,
+      "n": 77,
+      "source": "computed here from the means and SDs in Table 1 on a three-point scale. Not printed in the paper. The rebuilt total (about 12 percent) is a little under the 15 percent in the text, so treat these as approximate",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed from the Table 1 means and SDs: 10.9 and 3.1 percent; 5.9 and 0.1 percent; 12.3 and 3.4 percent. Agrees."
+    },
+    {
+      "what": "2024, total people across three studies",
+      "value": 617,
+      "sd": null,
+      "n": 617,
+      "source": "journal abstract (PubMed record 38715216). 90 plus 500 plus 27 (computed check)",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Abstract confirmed: three studies, total N = 617."
+    },
+    {
+      "what": "2024, share of self-reported goosebumps that matched observable piloerection, percent",
+      "value": 31.8,
+      "sd": null,
+      "n": 90,
+      "source": "journal abstract: 'only 31.8% of self-reports coincided with observable piloerection'. The bioRxiv preprint Results say the opposite direction: 'only 31.8% of objective piloerection events mapped onto self-reported piloerection'. Both wordings were confirmed in the check. With 1,447 presses and 1,012 episodes the two readings cannot both be 31.8 percent, and the matched count is not printed.",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Number confirmed, meaning not. The page must show both readings or pick the preprint Results wording and say so."
+    },
+    {
+      "what": "2024 Study 1, people with at least one observed piloerection episode",
+      "value": 52,
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results (57 percent), read through a text fetch, not checked against the journal version",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, people who pressed the goosebump button at least once",
+      "value": 46,
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results (51 percent)",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, total observed piloerection episodes",
+      "value": 1012,
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, total goosebump button presses",
+      "value": 1447,
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, observed episodes per person, mean",
+      "value": 19.4,
+      "sd": 28.6,
+      "n": 52,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results. 1012 divided by 52 is 19.5, so this mean is per person who had any episode (computed check). SD larger than the mean: a few people had very many",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Mean and SD confirmed. The denominator is not stated in the preprint; 'per person with any episode' is the first reader's inference and I agree with the arithmetic."
+    },
+    {
+      "what": "2024 Study 1, button presses per person, mean",
+      "value": 31.4,
+      "sd": 51.6,
+      "n": 46,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results. 1447 divided by 46 is 31.5, so this mean is per person who pressed at all (computed check)",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Mean and SD confirmed. Denominator inferred, as above."
+    },
+    {
+      "what": "2024 Study 1, people whose detection was better than chance",
+      "value": 15,
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text, Study 1 Results (16 percent). The chance level is not defined in the text",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, time window used to match a button press to an observed episode, seconds",
+      "value": 16,
+      "sd": null,
+      "n": null,
+      "source": "bioRxiv preprint v1 full text, Method. Described as symmetrical around each episode. The split, presumably 8 seconds each side, is not spelled out",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, detection accuracy with one camera site against four camera sites, percent",
+      "value": "26.6 against 33.7",
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text. 50 people had one site, 40 had four. Difference not significant, pseudo R squared = .02, p = .230",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, detection accuracy for the most intense episodes, percent",
+      "value": 40.1,
+      "sd": null,
+      "n": null,
+      "source": "bioRxiv preprint v1 full text. How intensity was scored is not described in the main text",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1, detection accuracy by body site: upper arm, calf, left thigh, right thigh, percent",
+      "value": "30.6, 35.76, 32.9, 30.65",
+      "sd": null,
+      "n": 40,
+      "source": "bioRxiv preprint v1 full text. Episodes were equally frequent across sites, chi squared = 0.40, p = .900. Check: the four values are in the preprint, but they sit in the text of Study 2, which had no cameras, so which data they come from is unclear.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "The printed value is confirmed, but what it counts could not be confirmed, so it is marked unconfirmed for use in a simulation."
+    },
+    {
+      "what": "2024 Study 1, people who said they are always aware of their goosebumps (4 or 5 out of 5)",
+      "value": 27,
+      "sd": null,
+      "n": 90,
+      "source": "bioRxiv preprint v1 full text. They were no more accurate, p = .330. No body-awareness subscale (MAIA-2) predicted accuracy, all p > .150. Heart rate variability did not either, all p > .06",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 2, people who said yes to having goosebumps",
+      "value": 187,
+      "sd": null,
+      "n": 500,
+      "source": "bioRxiv preprint v1 full text, Figure 1 note. 37.4 percent (computed)",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 2, share of reported goosebump locations that were on the forearm, percent",
+      "value": 41,
+      "sd": null,
+      "n": 187,
+      "source": "bioRxiv preprint v1 full text (k = 251 clicks). People marked 2.69 places on average, most often 1. In the lab the cameras saw equal rates across sites",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 3, people with observed piloerection",
+      "value": 17,
+      "sd": null,
+      "n": 27,
+      "source": "bioRxiv preprint v1 full text, Study 3 (63 percent). They averaged 24 episodes each",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 3, people who pressed the button for feeling emotionally moved",
+      "value": 22,
+      "sd": null,
+      "n": 27,
+      "source": "bioRxiv preprint v1 full text, Study 3 (81 percent)",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 3, share of moved button presses that matched observed piloerection, percent",
+      "value": 24.6,
+      "sd": null,
+      "n": 27,
+      "source": "bioRxiv preprint v1 full text, Study 3",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Timing, length of one piloerection episode, mean in seconds, from a later methods preprint by the same lab",
+      "value": 10.09,
+      "sd": null,
+      "n": null,
+      "source": "abstract of the PsyArXiv preprint \"Morphology and quantification of piloerection in humans\" (McPhetres, 2024), as shown in the OSF preprint record. Stronger episodes lasted longer. Neither the 2021 nor the 2024 paper reports episode length or delay",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Sentence confirmed in the OSF record: 'the duration of piloerection to be 10.09 seconds'. It is from a different preprint, not from the 2021 or 2024 paper."
+    },
+    {
+      "what": "Timing, 2021 Sample 1 session length for the three videos, minutes",
+      "value": 20,
+      "sd": null,
+      "n": null,
+      "source": "OSF preprint, Method (\"about 20 minutes\"). Single video lengths are not given. Piloerection was scored once per video, not second by second",
+      "confidence": "high",
+      "checked": "confirmed"
+    }
+  ],
+  "effects": [
+    {
+      "what": "2021 Sample 1: observed piloerection score across the control, emotional and virtual reality videos",
+      "d": null,
+      "ci": null,
+      "p": "0.408",
+      "source": "OSF supplement, Table S1. Eta squared = .01. No d given and none can be computed without SDs",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1: people with observed piloerection, virtual reality awe video against control video",
+      "d": null,
+      "ci": null,
+      "p": null,
+      "source": "computed from Table S2: 5 of 133 against 1 of 133, a gap of 3 percentage points (Cohen's h about 0.22). No test for this pair is in the preprint. The design is within-person and the paired table is not printed. Check: Cohen's h recomputed as 0.22. A Fisher exact test on 5 of 133 against 1 of 133 gives p = 0.21 (computed, treating the videos as separate groups).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 1: self-reported goosebumps across the three videos (control 1.6, emotional 2.96, virtual reality 3.07)",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "OSF supplement, Table S1. Eta squared = .29. No SDs, so no d",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2: felt awe, unexpected clip minus expected clip",
+      "d": 0.77,
+      "ci": null,
+      "p": "< .001",
+      "source": "OSF preprint, Results, Sample 2. Check: recomputed from the Table 1 means and SDs with the average SD: 0.77.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2: felt awe, Planet Earth minus unexpected clip",
+      "d": 1.21,
+      "ci": null,
+      "p": "< .001",
+      "source": "OSF preprint, Results, Sample 2. Check: recomputed from the Table 1 means and SDs with the average SD: 1.21.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2: felt awe, Planet Earth minus expected clip",
+      "d": 2.09,
+      "ci": null,
+      "p": "< .001",
+      "source": "OSF preprint, Results, Sample 2. Across the three videos partial eta squared = .66. Check: recomputed from the Table 1 means and SDs with the average SD: 2.09.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2021 Sample 2: observed piloerection score, Planet Earth minus expected clip",
+      "d": 0.04,
+      "ci": null,
+      "p": null,
+      "source": "computed from Table 1 means and SDs (-0.81 and -0.83, SDs 0.47 and 0.45), treating the videos as separate groups. The same people saw both, so a paired d would differ. The journal version reports tests and Bayes factors that were not readable",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 0.04."
+    },
+    {
+      "what": "2021 Sample 2: observed piloerection score, Planet Earth minus unexpected clip",
+      "d": 0.35,
+      "ci": null,
+      "p": null,
+      "source": "computed from Table 1 means and SDs (-0.81 and -0.94, SDs 0.47 and 0.24), same caveat. This is the largest gap in the study, on a score where almost everyone is at -1",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 0.35."
+    },
+    {
+      "what": "2021 Sample 2: observed piloerection score, unexpected clip minus expected clip (negative means the clip that raised MORE awe showed LESS piloerection)",
+      "d": -0.31,
+      "ci": null,
+      "p": null,
+      "source": "computed from Table 1 means and SDs (-0.94 and -0.83, SDs 0.24 and 0.45), same caveat",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: -0.31."
+    },
+    {
+      "what": "2021: correlation between felt awe and observed piloerection within a video (r, not d)",
+      "d": null,
+      "ci": null,
+      "p": "not significant in any video",
+      "source": "OSF supplement Table S3 (Sample 1, r from -.13 to .16) and OSF preprint Table 1 (Sample 2, r from -.03 to .05)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1: were accurate detectors different in how many episodes they had",
+      "d": 0.1,
+      "ci": "-0.50 to 0.70",
+      "p": "0.800",
+      "source": "bioRxiv preprint v1 full text, Welch t test",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "2024 Study 1: were accurate detectors different in how often they pressed the button",
+      "d": 0.23,
+      "ci": "-0.39 to 0.85",
+      "p": "0.600",
+      "source": "bioRxiv preprint v1 full text, Welch t test",
+      "confidence": "medium",
+      "checked": "confirmed"
+    }
+  ],
+  "replications": [
+    {
+      "who": "Quesnel and Riecke (earlier study, opposite result)",
+      "year": 2018,
+      "n": 16,
+      "result": "Seven of 16 people (43.8 percent) showed instrument-recorded goosebumps at some point during four five-minute Google Earth virtual reality scenes shown in a fixed order (a colour tour, Vancouver, Mount Everest and a place of their own choice), with no control condition; the 2021 paper names this as the only earlier test and notes its small size.",
+      "id": "quesnel2018",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02158/full (paper read in the check on 2026-11-30)",
+      "checked": "corrected",
+      "checkNote": "Source upgraded to the paper. The goosebumps were not tied to the self-chosen scene alone."
+    },
+    {
+      "who": "Benedek and Kaernbach (camera method, music and film sound, not awe)",
+      "year": 2011,
+      "n": 50,
+      "result": "Visible piloerection in 40 percent of 50 participants and in 18 percent of trials (70 of 400), using music and film sound, half picked by the experimenters and half by the participant; so camera-seen goosebumps were far more common there than with the awe videos of 2021.",
+      "id": "benedek2011",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3061318/fullTextXML (paper read in the check on 2026-11-30)",
+      "checked": "corrected",
+      "checkNote": "The stimuli were not all self-chosen: half were chosen by the experimenters."
+    },
+    {
+      "who": "Zickfeld, Arriaga, Schubert and Seibt (being moved, physiology)",
+      "year": 2020,
+      "n": null,
+      "result": "The 2021 authors say this study found similarly low rates of observed piloerection and little link between awe and piloerection or chills; its numbers were not read here.",
+      "id": "",
+      "source": "as described in https://doi.org/10.31219/osf.io/72j4w (secondary)",
+      "checked": "unconfirmed",
+      "checkNote": "Still secondary. The Zickfeld paper was not read."
+    },
+    {
+      "who": "McPhetres and seven colleagues (same lab, detection of one's own goosebumps)",
+      "year": 2024,
+      "n": 617,
+      "result": "With four body sites filmed, 57 percent of people showed piloerection, but button presses and camera episodes matched only about a third of the time, and feeling moved matched 24.6 percent of the time.",
+      "id": "mcphetres2024",
+      "source": "https://www.biorxiv.org/content/10.1101/2023.07.19.549671v1.full and journal abstract",
+      "checked": "confirmed",
+      "checkNote": "57 percent and 24.6 percent confirmed in the preprint. 'About a third of the time' carries the direction problem described under numbers."
+    },
+    {
+      "who": "McPhetres and colleagues, PLOS ONE (same lab, repeated exposure)",
+      "year": 2024,
+      "n": 107,
+      "result": "Half of 80 people showed piloerection to seven emotional videos and emotion ratings mostly did not predict it; in a second study 17 of 27 showed it and 10 of those still did on the fifth viewing of the same video.",
+      "id": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11410212",
+      "checked": "confirmed",
+      "checkNote": "80 people, 50 percent, 17 of 27 and 10 of 17 on the fifth viewing confirmed at PMC11410212. The seven video names and the 25 minutes are also confirmed there."
+    }
+  ],
+  "verdict": "No independent lab has directly repeated the awe study, but later camera studies from the same lab agree with it: goosebumps that a camera can see are much rarer than goosebumps people report, and the two line up poorly, so a self-report of goosebumps cannot stand in for a body measure of awe.",
+  "simulate": "Run 2021 Sample 1 as a count study. Each simulated participant watches the control video and the virtual reality awe video. Draw two yes or no results per video. Camera: piloerection seen with chance 1 in 133 (0.8 percent) for control and 5 in 133 (3.8 percent) for awe. Self-report: goosebumps reported with chance 13 in 133 (10 percent) for control and 60 in 133 (45 percent) for awe; say on the page that the cutoff behind these self-report counts is not stated in the supplement. Default sample: 133 people. Show two side by side dot grids, one for the camera and one for self-report, and test each difference with an exact test. Repeat 1,000 times so students see that the self-report gap is significant almost every run and the camera gap only now and then. The draws are independent between videos because the paper does not print the paired table; state that as an assumption. Add a switch for Sample 2 (n = 77): draw each person's felt awe from a normal with mean 61.69 and SD 30.12 (Planet Earth) or mean 10.47 and SD 17.05 (expected clip), clipped to 0 to 100, and draw the camera score from three levels with rough chances of 85, 12 and 3 percent for -1, 0 and 1 in both videos (rebuilt from the table, low confidence). A second panel can replay the 2024 detection result: give each simulated person a number of episodes and a number of button presses, let each episode find a press inside a 16-second window with chance 0.318, and count how many people beat chance (the paper found 15 of 90). The paper gives only means and SDs for episodes (19.4, SD 28.6) and presses (31.4, SD 51.6) among people who had any, with 43 percent having no episode and 49 percent no press, so the skewed shape used for the draw is our assumption and must be labelled as such. Check note for the builder: the camera counts (1 and 5) are confirmed but the denominator of 133 is assumed, and the self-report counts (13 and 60) cannot be 'people who answered above 1', so label them 'counts printed in the supplement, cutoff unknown'. A safer self-report display is the mean rating (1.60 control, 3.07 awe, no SDs printed). For the detection panel, state which reading of 31.8 percent is used: the preprint Results define it as the share of camera episodes that had a button press inside the 16 second window.",
+  "selfTest": "A browser cannot see skin, so the honest version copies the two parts that need no lab camera. Part 1, from 2024 Study 2: read a one-line definition (goosebumps are raised hairs you could see, chills are only a feeling), watch a clip of about 90 seconds that the site supplies, answer yes or no to \"did you get goosebumps\", and click a body outline where you felt them. The page then shows that 187 of 500 people said yes and that 41 percent of their clicks were on the forearm, although cameras saw goosebumps equally often on arm, calf and thighs. Part 2, optional and in pairs: roll up a sleeve, press the space bar each time you feel goosebumps while a partner watches your forearm, or your own phone films it, and taps a key each time bumps are visible. The page matches the two streams with a 16-second window and reports your share of matches next to the published 31.8 percent. Say plainly that a partner's eye on one forearm is far weaker than four lab cameras, and that one person is an illustration, not a test.",
+  "discuss": [
+    "In Sample 1 the awe video raised self-reported goosebumps to a mean of 3.07 on a 7-point scale, yet the camera saw piloerection in 5 of 133 people. Are those people misreporting, feeling chills without visible goosebumps, or having goosebumps somewhere the forearm camera could not see? What would each explanation predict in the 2024 study with four cameras?",
+    "The paper's own limit is that lab videos may not be strong awe. Benedek and Kaernbach saw piloerection in 40 percent of people with music and film sound, half of it chosen by the participant, and Quesnel and Riecke in 7 of 16 with Google Earth virtual reality that included a place of the person's own choice. Design a study that could tell apart \"awe does not cause goosebumps\" from \"these videos were too weak or too impersonal\".",
+    "The 31.8 percent can be read two ways: the share of button presses that had a visible episode, or the share of visible episodes that had a button press. With 1,447 presses and 1,012 episodes these give different pictures of how wrong people are. Which one matters for a researcher who uses a goosebumps questionnaire, and what does this do to diary and survey findings such as awe being the second most common cause of goosebumps?"
+  ],
+  "sources": [
+    "https://doi.org/10.31219/osf.io/72j4w",
+    "https://api.osf.io/v2/preprints/72j4w/",
+    "https://api.osf.io/v2/nodes/5q96f/files/osfstorage/",
+    "https://osf.io/download/cypsv/",
+    "https://osf.io/download/p9dgq/",
+    "https://osf.io/download/udgkr/",
+    "https://osf.io/download/w89he/",
+    "https://osf.io/download/4j9ad/",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38715216,33245919&rettype=abstract&retmode=text",
+    "https://www.biorxiv.org/content/10.1101/2023.07.19.549671v1.full",
+    "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.19.549671",
+    "https://api.crossref.org/works/10.1111/psyp.14605",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11410212",
+    "https://medicalxpress.com/news/2024-06-psychologist-goosebumps.html",
+    "https://api.osf.io/v2/preprints/?filter[title]=piloerection"
+  ],
+  "audit": {
+    "date": "2026-11-30",
+    "by": "independent check",
+    "read": "2019 OSF preprint PDF and the supplement file (Tables S1 to S3) read directly; PubMed abstracts of both journal papers; bioRxiv preprint v1 of the 2024 paper through a text fetch; Quesnel 2018, Benedek 2011 and the 2024 PLOS ONE companion paper at source. The journal versions of the 2021 and 2024 papers were still not readable.",
+    "taskMatchesMethod": "yes for 2021 (camera on the non-dominant forearm, about one square inch, control video first, two words, 1 to 7 ratings, blind manual coding on a -1, 0, 1 scale). 2024 details match the preprint.",
+    "recomputed": "Sample 2 effect sizes (0.77, 1.21, 2.09, 0.04, 0.35, -0.31), rebuilt category shares, Cohen's h, consistency of Table S1 means with Table S2 counts.",
+    "newProblems": "Table S1 means and Table S2 counts do not fit one denominator. Self-report counts in Table S2 cannot mean 'above the lowest scale point'. The 31.8 percent is worded in opposite directions in the abstract and the preprint Results."
+  }
+}

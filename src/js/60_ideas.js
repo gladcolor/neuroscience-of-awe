@@ -36,7 +36,7 @@
     $('#iDisc').innerHTML = S.read.map(([id]) => `<button type="button" class="chip" role="tab" data-disc="${id}" aria-selected="${id === disc}">${esc(D(id).name)}</button>`).join('');
     const d = D(disc), text = S.read.find(r => r[0] === disc)[1];
     $('#iRead').innerHTML = `<p class="eyebrow">${esc(d.name)} looks at ${esc(S.name.toLowerCase())}</p><p class="i-big">${A.rich(text)}</p><p><button type="button" class="btn sm" data-go="feel-${S.feel}">Open this scene ▸</button></p>`;
-    $('#iCard').innerHTML = `<h3>${esc(d.name)}</h3><dl class="x-dl"><dt>Its question</dt><dd>${esc(d.q)}</dd><dt>How it works</dt><dd>${esc(d.how)}</dd><dt>Two of its terms</dt><dd>${d.terms.map(([t, m]) => `<b>${esc(t)}:</b> ${esc(m)}`).join('<br>')}</dd><dt>What it sees that a scan misses</dt><dd>${esc(d.sees)}</dd><dt>What it cannot settle</dt><dd>${esc(d.cannot)}</dd><dt>Start with</dt><dd>${A.rich(d.src).replace(/^ ?\(|\)$/g, '')}</dd></dl>`;
+    $('#iCard').innerHTML = `<h3>${esc(d.name)}</h3><dl class="x-dl"><dt>Its question</dt><dd>${esc(d.q)}</dd><dt>How it works</dt><dd>${esc(d.how)}</dd><dt>Two of its terms</dt><dd>${d.terms.map(([t, m]) => `<b>${esc(t)}:</b> ${esc(m)}`).join('<br>')}</dd><dt>What it sees that a scan misses</dt><dd>${esc(d.sees)}</dd><dt>What it cannot settle</dt><dd>${esc(d.cannot)}</dd><dt>Start with</dt><dd>${A.bare(d.src)}</dd></dl>`;
   }
   function initLenses(){
     lenses();
@@ -56,7 +56,7 @@
     const hx = tx + 8 * k, hy = gy - H * k, hw = 30 * k, hh = B * k;
     const person = (x, y, s, c) => `<g fill="${c}"><rect x="${(x - 0.22 * s).toFixed(1)}" y="${(y - 1.45 * s).toFixed(1)}" width="${(0.44 * s).toFixed(1)}" height="${(1.45 * s).toFixed(1)}" rx="${(0.1 * s).toFixed(1)}"/><circle cx="${x.toFixed(1)}" cy="${(y - 1.58 * s).toFixed(1)}" r="${Math.max(0.9, 0.13 * s).toFixed(1)}"/></g>`;
     const vx = 640, vy = 28, vw = 232, vh = 300, kd = Math.min(8.5, 250 / Math.max(hall + 4, 12)), base = vy + vh - 30, yDeg = a => base - deg(a) * kd;
-    $('#iAppSvg').innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Side view of a courtyard, a terrace and a hall with a ruler on it, and the same scene as the eye sees it">
+    const pic = `
       <rect width="${W}" height="${Hh}" fill="#070b16"/><text x="${x0}" y="24" fill="#97a2b8" font-size="12" font-weight="600" letter-spacing="1">FROM THE SIDE, TO SCALE</text>
       <rect x="0" y="${gy}" width="610" height="${Hh - gy}" fill="#151b2c"/><line x1="${x0}" y1="${gy - eye * k}" x2="${(hx + 2 * k).toFixed(1)}" y2="${(hy - 1.6 * k).toFixed(1)}" stroke="#ffd98a" stroke-width="1" stroke-dasharray="4 4" opacity="0.7"/>
       ${terr}<rect x="${hx.toFixed(1)}" y="${(hy - hh * 0.62).toFixed(1)}" width="${hw.toFixed(1)}" height="${(hh * 0.62).toFixed(1)}" fill="#a23b2e"/><path d="M${(hx - 4 * k).toFixed(1)} ${(hy - hh * 0.62).toFixed(1)} Q${(hx + hw / 2).toFixed(1)} ${(hy - hh * 1.12).toFixed(1)} ${(hx + hw + 4 * k).toFixed(1)} ${(hy - hh * 0.62).toFixed(1)} Z" fill="#d2a23c"/>
@@ -69,7 +69,9 @@
       <path d="M${vx + 18} ${yDeg(Math.atan2(H + B * 0.62 - eye, D)).toFixed(1)} Q${vx + vw / 2} ${(yDeg(aTop) - (yDeg(Math.atan2(H + B * 0.62 - eye, D)) - yDeg(aTop)) * 0.3).toFixed(1)} ${vx + vw - 18} ${yDeg(Math.atan2(H + B * 0.62 - eye, D)).toFixed(1)} Z" fill="#d2a23c"/>
       <rect x="${(vx + vw / 2 - Math.max(0.8, ruler * kd * 0.14)).toFixed(1)}" y="${yDeg(aHead).toFixed(1)}" width="${Math.max(1.6, ruler * kd * 0.28).toFixed(1)}" height="${Math.max(1.6, ruler * kd).toFixed(1)}" fill="#ffe9c4"/>
       <circle cx="${vx + vw - 34}" cy="${vy + 62}" r="${(0.26 * kd).toFixed(1)}" fill="#f4f1e6"/></g><text x="${vx + vw - 34}" y="${vy + 62 + 0.26 * kd + 14}" fill="#97a2b8" font-size="10.5" text-anchor="middle">full moon, 0.5°</text>
-      <text x="${vx + 12}" y="${vy + vh + 22}" fill="#97a2b8" font-size="12">the ruler: ${ruler.toFixed(2)}° · the hall: ${hall.toFixed(1)}°</text></svg>`;
+      <text x="${vx + 12}" y="${vy + vh + 22}" fill="#97a2b8" font-size="12">the ruler: ${ruler.toFixed(2)}° · the hall: ${hall.toFixed(1)}°</text>`;
+    /* the same picture twice, cut at x = 625: side by side they read as one picture; on a phone the two halves stack, so the labels stay legible */
+    $('#iAppSvg').innerHTML = `<svg viewBox="0 0 625 ${Hh}" role="img" aria-label="Side view of a courtyard, a terrace and a hall with a ruler on it, and the same scene as the eye sees it">${pic}</svg><svg viewBox="625 0 ${W - 625} ${Hh}" aria-hidden="true">${pic.replace(/iClip/g, 'iClip2')}</svg>`;
   }
   function initPower(){
     const P = A.power;
@@ -98,7 +100,7 @@
     ['Trait questionnaires', 'How often a person says they feel awe', 'Whether they do; overlaps with openness and good mood'],
     ['State scales {yaden2019}', 'The person’s label for what they just felt', 'People can guess the hypothesis after a mountain video; the items contain the theory, so the theory cannot fail'],
     ['Drawings of the self {bai2017}', 'A judgment of self-size without words', 'Still a self-report; may reflect the visual scale of the scene'],
-    ['Reported chills {schurtz2012}', 'A felt sensation', 'Agreement with the skin is poor (31.8 percent) {mcphetres2024}; shared with being moved'],
+    ['Reported chills {schurtz2012}', 'A felt sensation', 'Felt and filmed goosebumps matched in only 31.8 percent of cases {mcphetres2024}; shared with being moved'],
     ['Goosebumps on camera {mcphetres2021}', 'A real event in the skin', 'Rare in the laboratory; not raised by standard awe videos'],
     ['The face {campos2013}', 'A recognizable way to show awe', 'Mostly produced on request; overlaps with fear and surprise'],
     ['Words in stories {darbor2016}', 'How people tell awe: more words of perception', 'Told afterwards; “awe” and “wonder” are used loosely'],
@@ -109,7 +111,7 @@
     ['Brain scans {vanelk2019}', 'Activity or anatomy linked to awe ratings', 'A scanner tube limits vastness; small samples; one region does many jobs']
   ];
   function initTheory(){
-    $('#iAcc').innerHTML = A.accounts.map((a, i) => `<details class="fold i-a"${i === 0 ? ' open' : ''}><summary><span class="fold-t">${esc(a.name)}</span><span class="fold-d">${esc(a.core)}</span></summary><div class="fold-b"><dl class="i-dl"><dt>It predicts</dt><dd>${A.rich(a.predicts)}</dd><dt>Best evidence</dt><dd>${A.rich(a.best).replace(/^ ?\(|\)$/g, '')}</dd><dt>Weakest point</dt><dd>${A.rich(a.weak)}</dd><dt>What would count against it</dt><dd>${A.rich(a.against)}</dd></dl></div></details>`).join('');
+    $('#iAcc').innerHTML = A.accounts.map((a, i) => `<details class="fold i-a"${i === 0 ? ' open' : ''}><summary><span class="fold-t">${esc(a.name)}</span><span class="fold-d">${esc(a.core)}</span></summary><div class="fold-b"><dl class="i-dl"><dt>It predicts</dt><dd>${A.rich(a.predicts)}</dd><dt>Best evidence</dt><dd>${A.bare(a.best)}</dd><dt>Weakest point</dt><dd>${A.rich(a.weak)}</dd><dt>What would count against it</dt><dd>${A.rich(a.against)}</dd></dl></div></details>`).join('');
     A.claimCheck($('#iCheck'), A.claims.theory);
     $('#iBrainT').innerHTML = table(['Study', 'Method', 'People', 'How awe was produced', 'Main result', 'Caution'], BRAIN.map(r => [r[0].replace(/[{}]/g, m => m), r[1], r[2] || 'not confirmed', r[3], r[4], r[5]]));
     $('#iMeasT').innerHTML = table(['Measure', 'What it captures', 'What it misses'], MEAS);

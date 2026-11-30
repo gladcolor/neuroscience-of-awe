@@ -5,7 +5,9 @@
   'use strict';
   const A = window.AWE, { $, $$, esc } = A, S = A.audio;
   const F = A.feel = { scenes: [], cur: null };
-  const ORDER = ['dawn', 'nave', 'storm', 'voices', 'scale', 'orbit'];
+  /* the scenes in four groups, in the order they are shown */
+  const GROUPS = [['Sky', ['dawn', 'eclipse', 'aurora', 'orbit']], ['Land and water', ['storm', 'trees', 'whale']], ['People and their works', ['nave', 'voices', 'launch']], ['Scale and pattern', ['scale', 'deeptime', 'murmuration']]], ORDER = GROUPS.flatMap(g => g[1]);
+  F.GROUPS = GROUPS;
   F.add = sc => { F.scenes.push(sc); F.scenes.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id)); };
   F.get = id => F.scenes.find(s => s.id === id);
 
@@ -87,7 +89,8 @@
   }
   function drawGrid(){
     const m = mine();
-    $('#fGrid').innerHTML = F.scenes.map((s, i) => `<button type="button" class="f-card" data-scene="${s.id}">${s.thumb ? `<img src="${A.media(s.thumb + '_s')}" alt="" loading="lazy">` : `<canvas data-thumb="${s.id}" width="560" height="373"></canvas>`}${s.thumb ? '<span class="badge-ai" style="top:10px; bottom:auto; right:auto; left:10px">AI-generated image</span>' : ''}${m[s.id] ? `<span class="f-done-mark">rated · awe ${m[s.id].awe}/7</span>` : ''}<span class="f-meta"><span class="f-n">Scene ${i + 1} · about ${s.mins} min</span><b>${esc(s.name)}</b><span class="f-l">${esc(s.line)}</span></span></button>`).join('');
+    const card = (s, i) => `<button type="button" class="f-card" data-scene="${s.id}">${s.thumb ? `<img src="${A.media(s.thumb + '_s')}" alt="" loading="lazy">` : `<canvas data-thumb="${s.id}" width="560" height="373"></canvas>`}${s.thumb ? '<span class="badge-ai" style="top:10px; bottom:auto; right:auto; left:10px">AI-generated image</span>' : ''}${m[s.id] ? `<span class="f-done-mark">rated · awe ${m[s.id].awe}/7</span>` : ''}<span class="f-meta"><span class="f-n">Scene ${i + 1} · about ${s.mins} min</span><b>${esc(s.name)}</b><span class="f-l">${esc(s.line)}</span></span></button>`;
+    $('#fGrid').innerHTML = GROUPS.map(([name, ids]) => { const list = ids.map(id => F.get(id)).filter(Boolean); return list.length ? `<h3 class="f-group">${esc(name)}</h3><div class="f-row">${list.map(s => card(s, F.scenes.indexOf(s))).join('')}</div>` : ''; }).join('');
     F.scenes.forEach(s => { if (!s.thumb && s.paintThumb){ const c = $(`canvas[data-thumb="${s.id}"]`); if (c) try { s.paintThumb(c); } catch (e){ A.fail('thumb ' + s.id, e); } } });
   }
   function drawMine(){

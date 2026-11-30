@@ -1,0 +1,45 @@
+/* The classroom: how one session runs (feel, analyze, test, sum up), activities for each move, which experiments of the Lab go
+   with which week, and one closing question per week. Written for an instructor who teaches by talking with the room. */
+window.AWE = window.AWE || {};
+window.AWE.moves = [
+  { id: 'feel', name: 'Feel', mins: '10 to 15 min', c: 'var(--c-pleasure)', line: 'A scene, a sound, a place. No explanation and no reading first. Then one silent minute and a private rating.' },
+  { id: 'analyze', name: 'Analyze', mins: '15 to 20 min', c: 'var(--c-awe)', line: 'What did we just feel, and what in the scene did it? Name the feeling, the lever, the body, the brain.' },
+  { id: 'test', name: 'Test', mins: '15 to 20 min', c: 'var(--c-wonder)', line: 'Turn the hunch into a study. Predict, then run it in the Lab or on the class itself.' },
+  { id: 'sum', name: 'Sum up', mins: '5 to 10 min', c: 'var(--c-amaze)', line: 'One sentence and one doubt each. What do we now believe, how strongly, and what would change our minds?' }
+];
+/* which experiments of the Lab fit which week, and the closing question */
+window.AWE.weekLab = { 1: ['smalley2023b'], 3: ['mcphetres2021', 'bai2017'], 5: ['opioid-music'], 6: ['preuschoff2011'], 7: ['valdesolo2014'], 8: ['smalley2023b'], 10: ['bai2017', 'rudd2012'], 11: ['konvalinka2011'], 12: ['piff2015', 'lin2025'] };
+window.AWE.weekSum = {
+  1: 'In one sentence: what is awe, in your own words, today? Keep the sentence; you will rewrite it in week 14.',
+  2: 'Which old idea about awe do you find still useful, and which word of theirs would you no longer use?',
+  3: 'Name one thing about awe you would trust a questionnaire to measure, and one thing you would not.',
+  4: 'What is the least we can honestly say about the brain in awe?',
+  5: 'Is the pleasure in awe the same pleasure as in a good meal? How would you find out?',
+  6: 'Does awe need surprise? Give one example for and one against.',
+  7: 'Where does awe end and fear begin? Draw the line, then say what moves it.',
+  8: 'Name one property of a place that you could put on a map and that you think predicts awe.',
+  9: 'If you could change one thing about this classroom to make awe more likely, what would it be?',
+  10: 'What gets smaller in the small self?',
+  11: 'When is building awe on purpose fair, and when is it not?',
+  12: 'Which claim about what awe does would you stake money on? Which one would you bet against?',
+  13: 'One design choice you would make, and the evidence or the craft it rests on.',
+  14: 'Rewrite your sentence from week 1. What changed?'
+};
+window.AWE.activities = [
+  { move: 'feel', name: 'Lights down, no words', mins: 6, how: ['Dim the room. Say only: “Watch. Do not write.”', 'Play one scene from Experience with sound, on the projector, without touching it.', 'When it ends, keep one full minute of silence.', 'Everyone rates the scene privately before anyone speaks.'], go: 'feel', tip: 'The silence is the activity. Do not fill it.' },
+  { move: 'feel', name: 'Sound first', mins: 8, how: ['Screen off. Play The nave or Many voices as sound only.', 'Ask: how big is the room you are in? Students write a number in meters.', 'Play it again with the picture.', 'Compare the guesses with the picture: what in the sound told you the size?'], go: 'feel-nave', tip: 'Works best with real speakers, not laptop speakers.' },
+  { move: 'feel', name: 'One real minute', mins: 10, how: ['Go outside, or to the tallest indoor space nearby.', 'Half the class looks up at the tallest tree or ceiling for one minute; the other half looks at a plain wall.', 'No phones, no talking.', 'Back inside, both halves do the same short task from the Lab.'], go: 'lab-piff2015', tip: 'This is the method of a real study: one minute among tall trees.' },
+  { move: 'feel', name: 'Bring one', mins: 10, how: ['Before class each student picks one photograph, sound or object that once gave them awe.', 'In threes, show it for 30 seconds without explaining.', 'The others say what they felt; only then does the owner tell the story.', 'Sort the room’s examples into the eight sources of awe.'], go: 'awe', tip: 'Expect people, music and ideas, not only nature.' },
+  { move: 'analyze', name: 'Five corners', mins: 10, how: ['Label five corners or walls: pleasure, wonder, fear, amazement, amusement.', 'After a scene, everyone walks to the word closest to what they felt.', 'Count each corner on the class tally.', 'Each person finds someone from another corner and they explain themselves for two minutes.'], go: 'awe', tip: 'The spread across corners is the finding. Ask why the same scene split the room.' },
+  { move: 'analyze', name: 'Stand on the line', mins: 8, how: ['Play The storm and let it approach.', 'Students raise a hand at the moment it becomes “too close”.', 'Or line up along a wall: one end “pure wonder”, the other “pure fear”.', 'Ask the two ends to interview each other.'], go: 'feel-storm', tip: 'Burke said terror delights only at a distance. The class measures that distance.' },
+  { move: 'analyze', name: 'Name the lever', mins: 12, how: ['Open one ritual from the first page, picture only.', 'Pairs name which levers it uses: scale, threshold, light, sound, acting together, ordeal.', 'Open the card and compare.', 'Then apply the same six levers to this classroom, a stadium, a hospital lobby.'], go: 'home', tip: 'Six levers are easy to remember and travel well outside the course.' },
+  { move: 'analyze', name: 'Draw a lens', mins: 15, how: ['Each group draws a discipline at random from Many lenses.', 'They read today’s scene only through that discipline for five minutes.', 'Each group reports: what does your discipline see that a brain scan misses?', 'Finish with: what can none of us settle?'], go: 'ideas-lenses', tip: 'Give the neuroscientists the art history card.' },
+  { move: 'analyze', name: 'Follow it inward', mins: 15, how: ['Pick one moment of the scene, for example the first light.', 'Trace it on the board: world, eye, brain regions, molecules.', 'At each arrow ask: measured in people, measured in animals, or inferred?', 'Mark the weakest arrow.'], go: 'space-sun', tip: 'The weakest arrow is usually a good project.' },
+  { move: 'test', name: 'Predict, then run', mins: 12, how: ['Open an experiment in the Lab at “Run the study”.', 'Before pressing anything, everyone writes down: of 100 repeats, how many will find the effect?', 'Run it 100 times. Compare with the predictions.', 'Change the number of people until 80 of 100 find it. How many did the real study have?'], go: 'lab', tip: 'Most people guess far too high. That gap explains failed replications better than a lecture.' },
+  { move: 'test', name: 'Split the room', mins: 15, how: ['Open a task that puts each student in group A or B at random (for example “Human or computer?”).', 'Everyone does it on their own phone or laptop.', 'Tally the two groups on the board, hand by hand.', 'Ask: is our difference real? What would a skeptic say about how we ran it?'], go: 'lab-valdesolo2014', tip: 'Thirty students is about the size of many classic experiments.' },
+  { move: 'test', name: 'Measure the room', mins: 15, how: ['Clap once in the classroom and time the echo; then in a stairwell or atrium.', 'Estimate the height and volume of each space by pacing.', 'Enter the numbers in Around you, Cathedral and compare with what you heard.', 'Rate each space for awe. Does the rating follow the numbers?'], go: 'space-church', tip: 'Any campus has one reverberant space. Find it before class.' },
+  { move: 'test', name: 'Break a classic', mins: 12, how: ['Take a famous finding and write the result that would prove it wrong.', 'In the Lab, set the true effect to “none” and run it 100 times.', 'Count the false alarms. Would any of them have been published?', 'Now read what happened when the study was repeated.'], go: 'society-effects', tip: 'Do this before the class has read the replication paper.' },
+  { move: 'sum', name: 'One sentence, one doubt', mins: 6, how: ['Each student writes one sentence they now believe about today’s topic.', 'Under it, one doubt about that sentence.', 'Three students read theirs aloud; the room votes on the strongest doubt.', 'Collect the cards. Open next week with the best doubt.'], go: 'course-map', tip: 'The doubt is worth more than the sentence.' },
+  { move: 'sum', name: 'Thumbs on a claim', mins: 8, how: ['Open a claim check from Theories, Molecules, Geography or Ethics.', 'Read the claim aloud. Thumbs up, sideways or down: supported, overstated, not supported.', 'Tally, then reveal.', 'Whoever was most confident and wrong explains what fooled them.'], go: 'ideas-theory', tip: 'Being wrong together in public is good for a seminar.' },
+  { move: 'sum', name: 'What would change your mind?', mins: 8, how: ['Put one of the seven theories on the screen.', 'Each group names one result that would make them drop it.', 'Check their answer against the card’s “What would count against it”.', 'Could that study be run this semester?'], go: 'ideas-theory', tip: 'A theory that nothing could count against is not doing any work.' }
+];

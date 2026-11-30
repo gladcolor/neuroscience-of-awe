@@ -1,0 +1,906 @@
+{
+  "key": "opioid-music",
+  "ids": [
+    "mallik2017",
+    "laeng2021",
+    "masherrero2023",
+    "ferreri2019",
+    "goldstein1980",
+    "putkinen2025"
+  ],
+  "title": "Run a drug study on music pleasure",
+  "question": "If a pill blocks or boosts the brain's opioid or dopamine signals, does your favourite music feel less or more pleasurable?",
+  "participants": "Four small studies of healthy adults, each person tested under every pill. Mallik 2017 (Montreal): 21 enrolled, 15 analysed (6 men, 9 women). Laeng 2021 (Oslo): about 49 or 50 men and women; the paper itself could not be opened. Mas-Herrero 2023 (Barcelona): 30 enrolled, 21 finished (11 women, mean age 27, SD 6.76), all non-musicians who like pop. Ferreri 2019 (Barcelona): 29 finished, 27 analysed (18 women, mean age 23, SD 4.48).",
+  "task": "You bring your own favourite music, the pieces that give you strong pleasure or chills; the lab adds music you did not choose (10 pop excerpts in Barcelona, 2 neutral pieces in Montreal, another person's favourites in Oslo). You come to the lab two or three times, at least a week apart, and each time swallow an unmarked capsule; neither you nor the experimenter knows whether it is a drug or the placebo. One hour later you put on headphones and listen (45-second excerpts in the Barcelona studies). While the music plays you report your pleasure moment by moment: you press one of four keys whenever the feeling changes (1 no pleasure, 2 low pleasure, 3 high pleasure, 4 chills) in Barcelona, you move a 0 to 100 slider in Montreal, or you look up and down an on-screen thermometer in Oslo. After each excerpt you rate overall pleasure, arousal and mood, and for the lab's songs you say how much of your own money you would pay for the song. Sensors record your body the whole time: skin conductance on two fingers, the smile and frown muscles of the face, or pupil size.",
+  "conditions": [
+    {
+      "name": "Placebo",
+      "what": "A look-alike capsule with no active drug. Cellulose in Mallik 2017, lactose in Ferreri 2019 and Mas-Herrero 2023, 40 micrograms of vitamin D3 in Laeng 2021."
+    },
+    {
+      "name": "Naltrexone 50 mg (opioid blocker)",
+      "what": "One oral dose that blocks mu-opioid receptors (and partly kappa and delta). Testing starts 1 hour later. Used in Mallik 2017, Laeng 2021 and Mas-Herrero 2023."
+    },
+    {
+      "name": "Oxycodone 20 mg (opioid booster)",
+      "what": "One oral dose of a mu-opioid agonist. Used only in Mas-Herrero 2023, so that opioid signalling is pushed up as well as down."
+    },
+    {
+      "name": "Levodopa 100 mg with carbidopa 25 mg (dopamine booster)",
+      "what": "One oral dose of the dopamine precursor. Used in Ferreri 2019."
+    },
+    {
+      "name": "Risperidone 2 mg (dopamine blocker)",
+      "what": "One oral dose of a dopamine D2 receptor antagonist. Used in Ferreri 2019."
+    },
+    {
+      "name": "Music type (inside every session)",
+      "what": "Self-selected favourite music against music the participant did not choose. This is the check that the task can detect pleasure at all."
+    },
+    {
+      "name": "Money task (control)",
+      "what": "Monetary incentive delay task, 35 trials (14 win, 14 loss, 7 neutral; 1 euro or 0.10 euro at stake). Used in Ferreri 2019 and Mas-Herrero 2023 to show the drug changed reward responses outside music."
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Real-time pleasure (Barcelona key task)",
+      "unit": "1 to 4 (1 no pleasure, 2 low pleasure, 3 high pleasure, 4 chills); summarised as a time-weighted mean per excerpt, or as time spent at each level",
+      "howMeasured": "Keyboard press whenever the felt pleasure changes during a 45 s excerpt. Mas-Herrero 2023 multiplies each response value by its duration and divides by total duration. Ferreri 2019 reports time spent reporting chills, high, low and no pleasure."
+    },
+    {
+      "name": "Chills",
+      "unit": "count per excerpt (Mas-Herrero 2023) or time reporting chills (Ferreri 2019)",
+      "howMeasured": "Key 4 in the Barcelona task. In Ferreri 2019 only the 16 of 27 people who reported any chills in the placebo session enter the chills analysis."
+    },
+    {
+      "name": "Real-time pleasure (Montreal slider)",
+      "unit": "0 to 100 slider, rescaled to 0 to 10",
+      "howMeasured": "MIDI slider moved continuously while listening. Mallik 2017 reports the mean per condition."
+    },
+    {
+      "name": "Real-time pleasure (Oslo gaze thermometer)",
+      "unit": "position on a vertical visual analogue scale",
+      "howMeasured": "The participant looks higher or lower on an on-screen thermometer; an eye tracker reads the gaze position as the rating. Laeng 2021."
+    },
+    {
+      "name": "Liking after each excerpt",
+      "unit": "1 to 5 in Ferreri 2019; 1 to 10 in Mas-Herrero 2023",
+      "howMeasured": "Rating of general pleasantness after each excerpt, with arousal (1 to 5), emotional valence (1 to 5) and familiarity."
+    },
+    {
+      "name": "Willingness to pay (wanting)",
+      "unit": "euros per song: 0, 0.29, 0.99 or 1.29 in Ferreri 2019; 0 to 1.99 in Mas-Herrero 2023",
+      "howMeasured": "Auction for the experimenter-selected songs only; participants bid their own money."
+    },
+    {
+      "name": "Skin conductance at pleasurable moments",
+      "unit": "normalised amplitude, high-pleasure minus low-pleasure responses, drug minus placebo",
+      "howMeasured": "Electrodes on the forefinger and middle finger of the non-dominant hand. Amplitude in the 0 to 6 s after a key press, relative to the 1 s before it. Ferreri 2019 and Mas-Herrero 2023."
+    },
+    {
+      "name": "Facial muscle activity",
+      "unit": "scaled units (raw units not given)",
+      "howMeasured": "Surface electrodes over the zygomatic (smile) and corrugator (frown) muscles on the left side of the face. Mallik 2017."
+    },
+    {
+      "name": "Pupil diameter",
+      "unit": "not available (paper not opened)",
+      "howMeasured": "Eye tracker, recorded while the participant rates with gaze. Laeng 2021."
+    }
+  ],
+  "numbers": [
+    {
+      "what": "Mallik 2017: participants enrolled",
+      "value": 21,
+      "sd": null,
+      "n": 21,
+      "source": "paper, Materials and Methods (Participants), PMC full text read through a text extraction",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: participants analysed (6 men, 9 women); 4 withdrew after adverse reactions to naltrexone, 2 lost to equipment errors",
+      "value": 15,
+      "sd": null,
+      "n": 15,
+      "source": "paper, Materials and Methods (Participants). Age is not reported.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: naltrexone dose in mg, one oral capsule, tested 1 hour later; sessions 7 days apart",
+      "value": 50,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: music pieces per session (2 self-selected pleasurable, 2 experimenter-selected neutral)",
+      "value": 4,
+      "sd": null,
+      "n": null,
+      "source": "paper, Materials and Methods (Musical stimuli). Length of the pieces is not reported.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: slider pleasure rating, pleasurable music, placebo, mean on 0 to 10",
+      "value": 6.33,
+      "sd": "not given; SEM 0.25, which gives SD about 0.97 if the SEM is between people with n = 15 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 2",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Mean and SEM confirmed. SD recomputed: 0.97."
+    },
+    {
+      "what": "Mallik 2017: slider pleasure rating, pleasurable music, naltrexone, mean on 0 to 10",
+      "value": 5.78,
+      "sd": "not given; SEM 0.26, SD about 1.01 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 2",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "SD recomputed: 1.01."
+    },
+    {
+      "what": "Mallik 2017: slider pleasure rating, neutral music, placebo, mean on 0 to 10",
+      "value": 3.29,
+      "sd": "not given; SEM 0.29, SD about 1.12 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 2",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "SD recomputed: 1.12."
+    },
+    {
+      "what": "Mallik 2017: slider pleasure rating, neutral music, naltrexone, mean on 0 to 10",
+      "value": 2.92,
+      "sd": "not given; SEM 0.38, SD about 1.47 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 2",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "SD recomputed: 1.47."
+    },
+    {
+      "what": "Mallik 2017: smile muscle (zygomatic) activity, pleasurable music, placebo, scaled units",
+      "value": 73.07,
+      "sd": "not given; SEM 4.38, SD about 17.0 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 1a",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: smile muscle activity, pleasurable music, naltrexone, scaled units",
+      "value": 58.76,
+      "sd": "not given; SEM 5.48, SD about 21.2 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 1a",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: smile muscle activity, neutral music, placebo, scaled units, AS PRINTED",
+      "value": 58.76,
+      "sd": "not given; SEM 5.17",
+      "n": 15,
+      "source": "paper, Results. This is the same value as the pleasurable-music naltrexone mean, and the printed naltrexone mean for neutral music is higher (76.03), against the stated direction. Probably a misprint. Do not simulate from this pair.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Printed value confirmed, and so is the oddity. Keep out of the simulation."
+    },
+    {
+      "what": "Mallik 2017: smile muscle activity, neutral music, naltrexone, scaled units, AS PRINTED",
+      "value": 76.03,
+      "sd": "not given; SEM 5.96",
+      "n": 15,
+      "source": "paper, Results. See the note on the placebo value.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Printed value confirmed, and so is the oddity. Keep out of the simulation."
+    },
+    {
+      "what": "Mallik 2017: frown muscle (corrugator) activity, pleasurable music, placebo, scaled units",
+      "value": 36.88,
+      "sd": "not given; SEM 2.07, SD about 8.0 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 1b",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: frown muscle activity, pleasurable music, naltrexone, scaled units",
+      "value": 26.74,
+      "sd": "not given; SEM 2.86, SD about 11.1 (computed)",
+      "n": 15,
+      "source": "paper, Results and Figure 1b",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: frown muscle activity, neutral music, placebo, scaled units",
+      "value": 30.69,
+      "sd": "not given; SEM 0.73",
+      "n": 15,
+      "source": "paper, Results and Figure 1b",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: frown muscle activity, neutral music, naltrexone, scaled units",
+      "value": 24.98,
+      "sd": "not given; SEM 2.95",
+      "n": 15,
+      "source": "paper, Results and Figure 1b",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: coefficient of variation of the slider (placebo, naltrexone), reported by the authors to argue the slider is a noisy measure",
+      "value": [
+        0.36,
+        0.57
+      ],
+      "sd": null,
+      "n": 15,
+      "source": "paper, Discussion. These do not match SD divided by mean from the SEMs above (about 0.15); the paper does not say how they were computed.",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "0.36 and 0.57 confirmed in the Discussion."
+    },
+    {
+      "what": "Mallik 2017: standard deviation of the within-person difference in slider rating (placebo minus naltrexone, pleasurable music)",
+      "value": 1.24,
+      "sd": null,
+      "n": 15,
+      "source": "computed: mean difference 0.55 divided by t / sqrt(15), with t = 1.72, assuming a paired t-test. The paper does not give degrees of freedom. Implied within-person correlation about 0.21.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 0.55 / (1.72 / sqrt(15)) = 1.24; implied correlation 0.21. Rests on the assumption that the t is a paired t on 15 people."
+    },
+    {
+      "what": "Laeng 2021: participants",
+      "value": 49,
+      "sd": null,
+      "n": 49,
+      "source": "later paper quoting it: Mas-Herrero 2023, Introduction ('a larger sample (49 participants)'). The 2019 Oslo master's thesis on the same study (Garvija) says fifty. The article's abstract gives no number and the full text is behind a paywall.",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "The quote in Mas-Herrero 2023 is confirmed ('a larger sample (49 participants)'). The Laeng paper itself was not read."
+    },
+    {
+      "what": "Laeng 2021: naltrexone dose in mg, oral; placebo was 40 micrograms of vitamin D3",
+      "value": 50,
+      "sd": null,
+      "n": null,
+      "source": "abstract",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Dose and placebo confirmed in the PubMed abstract."
+    },
+    {
+      "what": "Laeng 2021: sessions (drug and placebo, one week apart, counterbalanced, double-blind); listening started 1 hour after the pill",
+      "value": 2,
+      "sd": null,
+      "n": null,
+      "source": "secondary: abstract of the Garvija 2019 master's thesis, the same study before publication. Not stated in the article abstract.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "The thesis record would not load in the check. Design details for Laeng 2021 rest on the first reader's reading of the thesis abstract."
+    },
+    {
+      "what": "Laeng 2021: duration of a music chill, seconds, with large differences between people",
+      "value": "about 4",
+      "sd": null,
+      "n": null,
+      "source": "secondary: abstract of the Garvija 2019 master's thesis. Not confirmed in the article.",
+      "confidence": "low",
+      "checked": "unconfirmed",
+      "checkNote": "Thesis record would not load. Do not show as a finding of the 2021 paper."
+    },
+    {
+      "what": "Laeng 2021: means and SDs of pleasure rating and pupil size under naltrexone and placebo, and all test statistics",
+      "value": "not available",
+      "sd": null,
+      "n": null,
+      "source": "missing: the article is not open access and no author copy was found. Only the direction of results is known, from the abstract.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Confirmed as missing: the abstract gives direction only."
+    },
+    {
+      "what": "Mas-Herrero 2023: participants randomised (14 women); 9 dropped out, none because of side effects",
+      "value": 30,
+      "sd": null,
+      "n": 30,
+      "source": "paper, Methods (Participants), PDF read in full",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: participants who finished all three sessions (11 women)",
+      "value": 21,
+      "sd": null,
+      "n": 21,
+      "source": "paper, Methods (Participants) and abstract",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: age of the 21 completers, mean in years",
+      "value": 27,
+      "sd": 6.76,
+      "n": 21,
+      "source": "paper, Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: doses in mg, one oral capsule each: oxycodone, naltrexone (placebo was lactose)",
+      "value": [
+        20,
+        50
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Procedures)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: minimum days between sessions; three sessions, drug order counterbalanced",
+      "value": 7,
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Procedures): 'at least 1 week'",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: excerpts per session (10 experimenter-selected pop songs and the participant's 10 favourites), each 45 s",
+      "value": 20,
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Music task)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: participants reporting moderate side effects, dizziness to nausea (5 with oxycodone only, 1 with naltrexone only, 1 with both)",
+      "value": 7,
+      "sd": null,
+      "n": 21,
+      "source": "paper, Methods (Procedures)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: real-time pleasure, self-selected minus experimenter-selected music, model estimate on the 1 to 4 scale",
+      "value": 1.24,
+      "sd": "SE 0.101",
+      "n": 21,
+      "source": "paper, Results, linear mixed model (chi-square(1) = 151.85, p < 0.001)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: real-time pleasure, first session minus second session (order effect; first minus third is also 0.26)",
+      "value": 0.26,
+      "sd": "SE 0.071",
+      "n": 21,
+      "source": "paper, Results (t = 3.63, p = 0.003)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: liking after each excerpt, sessions with side effects against sessions without, model estimate",
+      "value": -0.32,
+      "sd": "SE 0.133",
+      "n": 21,
+      "source": "paper, Results (chi-square(1) = 5.93, p = 0.015)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: skin conductance trials kept per person, low pleasure and high pleasure, after oxycodone",
+      "value": [
+        22.3,
+        14.2
+      ],
+      "sd": [
+        8.5,
+        5.4
+      ],
+      "n": 21,
+      "source": "paper, Methods (Skin conductance responses)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: skin conductance trials kept per person, low pleasure and high pleasure, after naltrexone",
+      "value": [
+        21.1,
+        17.1
+      ],
+      "sd": [
+        7.1,
+        7.3
+      ],
+      "n": 21,
+      "source": "paper, Methods (Skin conductance responses)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: skin conductance trials kept per person, low pleasure and high pleasure, after placebo",
+      "value": [
+        19.9,
+        17.1
+      ],
+      "sd": [
+        5.7,
+        6.5
+      ],
+      "n": 21,
+      "source": "paper, Methods (Skin conductance responses). 28.9 percent of trials were dropped on average.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: accuracy in the money task, percent, under placebo, naltrexone, oxycodone",
+      "value": [
+        61.7,
+        60.8,
+        62.3
+      ],
+      "sd": null,
+      "n": 21,
+      "source": "paper, Methods (Monetary incentive delay task)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: mean pleasure rating, chills count and bid in each drug session",
+      "value": "not in the text",
+      "sd": null,
+      "n": 21,
+      "source": "missing: raw averages are in Supporting Information Figure S1, which was not read. The main text gives only model tests.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Confirmed: the paper sends readers to Supporting Information Figure S1 for raw averages."
+    },
+    {
+      "what": "Ferreri 2019: participants who finished all three sessions (19 women, mean age 22.83, SD 4.39); target was 30",
+      "value": 29,
+      "sd": null,
+      "n": 29,
+      "source": "paper, Methods (Participants), PMC full text read through a text extraction",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: participants analysed (18 women); 2 excluded for anhedonia scores",
+      "value": 27,
+      "sd": null,
+      "n": 27,
+      "source": "paper, Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: age of the 27 analysed, mean in years",
+      "value": 23,
+      "sd": 4.48,
+      "n": 27,
+      "source": "paper, Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: doses in mg, one oral capsule each: levodopa (with 25 mg carbidopa), risperidone (placebo was lactose)",
+      "value": [
+        100,
+        2
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Procedure)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: excerpts per session (10 experimenter-selected pop songs and 5 self-selected favourites), about 45 s each; sessions at least 1 week apart; testing began 1 hour after the pill",
+      "value": 15,
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Music Task, Procedure). Check: the main text gives the counts (10 and 5) but states the 45 s only as the listening period used in the skin conductance analysis; excerpt length is in the supplement, which was not read.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: participants who reported chills in the placebo session (the only people in the chills analysis)",
+      "value": 16,
+      "sd": null,
+      "n": 27,
+      "source": "paper, Results and Figure 1A legend",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: change in time reporting chills under levodopa, percent of placebo",
+      "value": 65,
+      "sd": null,
+      "n": 16,
+      "source": "paper, Figure 1A legend",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: change in time reporting chills under risperidone, percent of placebo",
+      "value": -43,
+      "sd": null,
+      "n": 16,
+      "source": "paper, Figure 1A legend",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: bid options in the auction, euros",
+      "value": [
+        0,
+        0.29,
+        0.99,
+        1.29
+      ],
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Music Task)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: mean and SD of chills time, pleasure time, liking, bids and skin conductance in each session",
+      "value": "not in the text",
+      "sd": null,
+      "n": 27,
+      "source": "missing: shown only as bars in Figure 1 and in Supporting Information Figures S1 to S4. The supplement could not be opened (HTTP 403).",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Confirmed as missing from the main text."
+    },
+    {
+      "what": "Putkinen 2025 (PET study, context for a chills count): chills reported during a 51-minute scan with own favourite music, mean",
+      "value": 6,
+      "sd": 4.8,
+      "n": 15,
+      "source": "paper (PMC12316753), read through a text extraction of the full-text XML",
+      "confidence": "high",
+      "checked": "confirmed"
+    }
+  ],
+  "effects": [
+    {
+      "what": "Mallik 2017: slider pleasure for self-selected pleasurable music, placebo against naltrexone (lower under naltrexone)",
+      "d": 0.5,
+      "ci": null,
+      "p": "reported as p < 0.05, t = 1.72; the paper does not say whether this t-test is one-tailed or two-tailed",
+      "source": "paper, Results. Checked here (computed): a t of 1.72 with 14 degrees of freedom gives one-tailed p = 0.054 and two-tailed p = 0.107. From the SEMs the standardized difference is 0.56; as a within-person effect (t / sqrt(15)) it is 0.44. The paper also gives a resampling test (2,000 draws) with 'p = 0.000'. Check: the neutral-music result in the same paragraph (t = 1.22, p = 0.12) matches a one-tailed test with 14 degrees of freedom, so the pleasant-music test is one-tailed by inference, and one-tailed p for t = 1.72 is 0.054, not below 0.05. All recomputed values agree (0.054, 0.107, 0.56, 0.44). The 2,000-draw resampling test is stated to be one-tailed.",
+      "confidence": "high",
+      "checked": "corrected",
+      "checkNote": "The file said the paper reports the t-test as one-tailed. The paper does not say; it is an inference."
+    },
+    {
+      "what": "Mallik 2017: slider pleasure for neutral music, placebo against naltrexone",
+      "d": 0.13,
+      "ci": null,
+      "p": 0.12,
+      "source": "paper, Results (t = 1.22, one-tailed). From the SEMs the standardized difference comes out at 0.28 (computed), so the printed d does not match the printed means.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "t, p and printed d confirmed. Recomputed from SEMs: 0.28."
+    },
+    {
+      "what": "Mallik 2017: smile muscle activity, pleasurable music, placebo against naltrexone (lower under naltrexone)",
+      "d": 0.77,
+      "ci": null,
+      "p": 0.02,
+      "source": "paper, Results and Figure 1a. One-tailed resampling test. From the SEMs: 0.74 (computed).",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed from SEMs: 0.74."
+    },
+    {
+      "what": "Mallik 2017: frown muscle activity, pleasurable music, placebo against naltrexone (lower under naltrexone)",
+      "d": 1.05,
+      "ci": null,
+      "p": 0.001,
+      "source": "paper, Results and Figure 1b. From the SEMs: 1.05 (computed), so the paper's d uses between-person SDs.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed from SEMs: 1.05."
+    },
+    {
+      "what": "Mallik 2017: smile muscle activity, neutral music, placebo against naltrexone",
+      "d": 0.67,
+      "ci": null,
+      "p": 0.03,
+      "source": "paper, Results. The printed means run in the opposite direction (see numbers). Treat as unreliable.",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: frown muscle activity, neutral music, placebo against naltrexone (lower under naltrexone)",
+      "d": 0.69,
+      "ci": null,
+      "p": 0.04,
+      "source": "paper, Results and Figure 1b",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mallik 2017: heart rate, breathing rate and blood volume pulse, placebo against naltrexone",
+      "d": "not given",
+      "ci": null,
+      "p": "none significant alone; sign test across five measures p = 0.03; skin conductance discarded for movement artifacts",
+      "source": "paper, Results and Discussion. Check: the Discussion also gives p = 0.13 for the three non-muscle measures taken together.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Laeng 2021: self-reported pleasure, naltrexone against placebo",
+      "d": "not available; reported as no change",
+      "ci": null,
+      "p": null,
+      "source": "abstract. No statistic is given there and the full text was not read.",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Abstract confirmed: 'Self-reported pleasure remained unchanged by naltrexone'."
+    },
+    {
+      "what": "Laeng 2021: pupil diameter during chills, naltrexone against placebo (smaller under naltrexone, more than at other pleasure levels)",
+      "d": "not available",
+      "ci": null,
+      "p": null,
+      "source": "abstract ('selectively decreased pupillary diameters during Chills'). The first reader adds from the thesis abstract that naltrexone also shrank the pupil in general; the thesis record would not load in the check, so that part is unconfirmed.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: real-time pleasure, main effect of drug (oxycodone, placebo, naltrexone)",
+      "d": "not given; no effect",
+      "ci": null,
+      "p": 0.38,
+      "source": "paper, Results: chi-square(2) = 1.95; drug by music-type and drug by weight interactions all p > 0.40. Bayes factor below 1/1000, called extreme evidence for no effect.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: number of chills per song, effect of drug",
+      "d": "not given; no effect",
+      "ci": null,
+      "p": "all p > 0.2",
+      "source": "paper, Results. Bayes factor below 1/1000. Chills were more frequent for self-selected music (chi-square(1) = 19.18, p < 0.001).",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: liking, arousal and valence after each excerpt, effect of drug",
+      "d": "not given; no effect",
+      "ci": null,
+      "p": "all p > 0.25",
+      "source": "paper, Results. Bayes factor below 1/1000 for each.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: willingness to pay, effect of drug",
+      "d": "not given; no effect",
+      "ci": null,
+      "p": "not significant (value not printed)",
+      "source": "paper, Results. Bayes factor = 1, which means no evidence either way. Familiar songs drew higher bids (estimate 0.43, SE 0.061, p < 0.001).",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: skin conductance at high-pleasure moments, oxycodone against naltrexone, both placebo-corrected (larger after oxycodone)",
+      "d": "not given and cannot be computed",
+      "ci": null,
+      "p": 0.03,
+      "source": "paper, Results and Figure 2A: cluster-based permutation test, significant window 1.67 to 4.79 s after the key press",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mas-Herrero 2023: skin conductance to large against small money wins, oxycodone against naltrexone (larger after oxycodone)",
+      "d": "not given and cannot be computed",
+      "ci": null,
+      "p": 0.03,
+      "source": "paper, Results and Figure 2B: cluster from 0 to 4.33 s. No drug difference for money losses, neutral trials or the 3-minute baseline (all p > 0.25).",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ferreri 2019: time reporting chills, levodopa against risperidone, each as change from placebo (more under levodopa)",
+      "d": "not given; r = 0.59 (computed as Z / sqrt(16))",
+      "ci": null,
+      "p": "reported as P < 0.019",
+      "source": "paper, Results: Wilcoxon signed-rank Z = 2.341, 16 chill responders. No test of either drug against placebo alone is reported.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed r = 0.59."
+    },
+    {
+      "what": "Ferreri 2019: time reporting high pleasure, levodopa against risperidone (more under levodopa)",
+      "d": "not given; r = 0.38 (computed as Z / sqrt(27))",
+      "ci": null,
+      "p": "reported as P < 0.049",
+      "source": "paper, Results: Wilcoxon Z = 1.968, n = 27",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed r = 0.38."
+    },
+    {
+      "what": "Ferreri 2019: time reporting low pleasure, levodopa against risperidone (less under levodopa)",
+      "d": "not given; r = 0.44 (computed as Z / sqrt(27))",
+      "ci": null,
+      "p": "reported as P < 0.023",
+      "source": "paper, Results: Wilcoxon Z = 2.273, n = 27. Time reporting no pleasure did not differ (Z = 0.698; the paper prints 'P < 0.485', which must mean P = 0.485).",
+      "confidence": "high",
+      "checked": "corrected",
+      "checkNote": "Direction filled in from the paper. Recomputed r = 0.44."
+    },
+    {
+      "what": "Ferreri 2019: skin conductance, high-pleasure minus low-pleasure moments, levodopa against risperidone (larger under levodopa)",
+      "d": "not given; within-person d = 0.44 (computed as t / sqrt(26))",
+      "ci": null,
+      "p": 0.033,
+      "source": "paper, Results and Figure 1B: paired t(25) = -2.261. The 25 degrees of freedom mean 26 people, one fewer than the sample; the paper does not say why.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed d = 0.44. The same paragraph reports no difference in average skin conductance across whole songs, t(25) = 0.873, P = 0.391."
+    },
+    {
+      "what": "Ferreri 2019: willingness to pay for experimenter-selected songs, levodopa against risperidone (higher bids under levodopa)",
+      "d": "not given; r = 0.47 (computed as Z / sqrt(27))",
+      "ci": null,
+      "p": 0.015,
+      "source": "paper, Results and Figure 1C: Wilcoxon Z = 2.435",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed r = 0.47."
+    },
+    {
+      "what": "Ferreri 2019: liking rating after each excerpt (1 to 5), levodopa against risperidone",
+      "d": "not given; r = 0.37 (computed as Z / sqrt(27))",
+      "ci": null,
+      "p": 0.052,
+      "source": "paper, Results: Wilcoxon Z = -1.947. Not significant at 0.05. Arousal, valence and familiarity: all P > 0.105.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed r = 0.37."
+    },
+    {
+      "what": "Ferreri 2019: skin conductance to high-incentive money trials, levodopa against risperidone (control task)",
+      "d": "not given; within-person d = 0.55 (computed as t / sqrt(27))",
+      "ci": null,
+      "p": 0.008,
+      "source": "paper, Results: paired t(26) = -2.868. Neutral trials: t(26) = -0.926, P = 0.363.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed d = 0.55."
+    },
+    {
+      "what": "Power check: chance that a study finds the Mallik-sized effect (within-person d = 0.44) at two-sided p < 0.05 with a paired t-test",
+      "d": 0.44,
+      "ci": null,
+      "p": "n = 15: 36 percent. n = 21: 48 percent. n = 27: 60 percent. n = 49: 86 percent. 43 people are needed for 80 percent.",
+      "source": "computed here with the noncentral t distribution. Not from any paper. With a one-tailed test, as Mallik used, n = 15 gives 49 percent.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed with the noncentral t: 36, 48, 60 and 86 percent; 43 people for 80 percent; 49 percent one-tailed at n = 15. Agrees."
+    },
+    {
+      "what": "Sensitivity check: smallest within-person effect each null study could detect with 80 percent power (two-sided 0.05, paired t-test)",
+      "d": "n = 49 (Laeng): 0.41. n = 21 (Mas-Herrero): 0.65.",
+      "ci": null,
+      "p": null,
+      "source": "computed here. The real analyses used many trials per person, so their true sensitivity is better than this simple figure.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 0.41 and 0.65. Agrees."
+    }
+  ],
+  "replications": [
+    {
+      "who": "Goldstein (naloxone injection, the original 'thrills' study)",
+      "year": 1980,
+      "n": "10 in the drug test, as described in a later paper",
+      "result": "Naloxone reduced music thrills in only some subjects, so the first opioid result was already inconsistent.",
+      "id": "goldstein1980",
+      "source": "Library record goldstein1980 (3 of 10, from a later paper); Mas-Herrero 2023 Introduction says Goldstein 'failed to report a consistent decrease'",
+      "checked": "unconfirmed",
+      "checkNote": "The '3 of 10' comes from the Library record and a later paper; Goldstein 1980 was not read. The Mas-Herrero wording is confirmed."
+    },
+    {
+      "who": "Mallik, Chanda and Levitin",
+      "year": 2017,
+      "n": 15,
+      "result": "Naltrexone 50 mg lowered slider-rated pleasure a little (6.33 to 5.78 of 10) and lowered both smile and frown muscle activity, for pleasant and neutral music alike.",
+      "id": "mallik2017",
+      "source": "paper (PMC5296903)",
+      "checked": "confirmed"
+    },
+    {
+      "who": "Laeng, Garvija, Loseth, Eikemo, Ernst and Leknes",
+      "year": 2021,
+      "n": "49 (as quoted by Mas-Herrero 2023)",
+      "result": "Same drug and dose, three times the sample: no change in self-reported pleasure, but a smaller pupil during chills.",
+      "id": "laeng2021",
+      "source": "abstract; sample size from Mas-Herrero 2023",
+      "checked": "confirmed",
+      "checkNote": "Direction confirmed in the abstract; the 49 is Mas-Herrero's description."
+    },
+    {
+      "who": "Mas-Herrero and colleagues (naltrexone, oxycodone and placebo, with a money task as control)",
+      "year": 2023,
+      "n": 21,
+      "result": "Neither blocking nor boosting opioids changed rated pleasure, chills, liking or bids, but skin conductance at pleasurable moments was higher after oxycodone than after naltrexone.",
+      "id": "masherrero2023",
+      "source": "paper, read in full (open access PDF)",
+      "checked": "confirmed"
+    },
+    {
+      "who": "Putkinen and colleagues (PET with the opioid tracer carfentanil, no drug challenge)",
+      "year": 2025,
+      "n": 15,
+      "result": "Opioid tracer binding was higher during favourite music than in a baseline scan without music, and participants (all 15 were women) with lower binding in the right nucleus accumbens reported more chills (r = -0.52, p < 0.05; the whole-brain version held only at an uncorrected threshold).",
+      "id": "putkinen2025",
+      "source": "paper (PMC12316753) and Library record putkinen2025",
+      "checked": "confirmed"
+    },
+    {
+      "who": "Ferreri and colleagues (the dopamine version of the same task)",
+      "year": 2019,
+      "n": 27,
+      "result": "Levodopa raised and risperidone lowered chills time, high-pleasure time, pleasure-related skin conductance and bids, tested as one drug against the other; no direct replication was found in this search.",
+      "id": "ferreri2019",
+      "source": "paper (PMC6397525)",
+      "checked": "confirmed",
+      "checkNote": "All statistics confirmed at PubMed Central. No test of either drug against placebo is reported."
+    }
+  ],
+  "verdict": "The claim that blocking opioids dulls the felt pleasure of music rests on one study of 15 people and failed in two later studies (49 and 21 people); what repeats is a drop in bodily arousal at peak moments (pupil, skin conductance), while the dopamine result still rests on a single study of 27 people that compared the two drugs with each other, not with placebo.",
+  "simulate": "Outcome: within-person difference in rated pleasure between two capsules (placebo minus drug). Each simulated participant gets two scores, so draw one difference per person from a normal distribution and test whether the mean differs from zero (paired t-test, two-sided 0.05). Offer four presets. (1) Mallik 2017: slider 0 to 10, placebo mean 6.33, naltrexone mean 5.78, difference mean 0.55 with SD 1.24 (SD computed from the reported t, low confidence), default n = 15. Students will see the result reach p < 0.05 in only about 36 of 100 runs. (2) Laeng 2021: same measure, true difference set to 0, default n = 49; with the Mallik effect switched on instead, 86 of 100 runs are significant, which shows why this null result counts. (3) Mas-Herrero 2023: three capsules, n = 21, true difference in rated pleasure 0; add a second panel for skin conductance (oxycodone minus naltrexone) where the effect size is NOT known from the paper (only p = 0.03), so give the student a slider from 0 to 0.8 for the standardized effect. (4) Ferreri 2019: levodopa minus risperidone in standardized units, mean 0.44, SD 1 (computed from t(25) = -2.261 for skin conductance), default n = 26, because that test had 25 degrees of freedom; for chills, use only 16 responders and show +65 percent and -43 percent of each person's placebo chills time. Let the student change n from 10 to 100 and count significant runs out of 1,000. Chills can be shown as a count per session drawn with mean 6 and SD 4.8 (Putkinen 2025; variance larger than the mean, so use a negative binomial, not a Poisson). State on the page which values are computed and that Laeng's means are unknown. Check note for the builder: every Mallik, Mas-Herrero and Ferreri figure used here was confirmed against the papers. The Laeng preset has no published numbers behind it at all, only 'no change' in the abstract, so its 'true difference 0' is a modelling choice and must be labelled as one.",
+  "selfTest": "No pill, but the measurement is real. The student opens their own favourite song in another tab and the page starts a 45-second timer. While listening they hold keys 1 to 4 (no pleasure, low pleasure, high pleasure, chills) and change key whenever the feeling changes. Then the page plays a 45-second control: a random tone sequence made in the browser (Putkinen 2025 used random tone sequences as the control in its brain imaging part). The page computes the time-weighted mean pleasure for each excerpt (each key value times its duration, divided by 45 s), the seconds spent in chills, and a bid of 0, 0.29, 0.99 or 1.29 euros for each. The student's favourite-minus-control difference is compared with the 1.24-point gap between self-selected and experimenter-selected music in Mas-Herrero 2023. This reproduces the task and the manipulation check, not the drug effect.",
+  "discuss": [
+    "Mallik tested 15 people with a one-tailed test and found a half-point drop on a 10-point slider. Laeng tested about 49 and found none. Run both in the simulator: how often does a true effect of that size show up at n = 15, and how often would a study with no true effect produce Mallik's result by chance?",
+    "In two studies the drug changed the body (pupil, skin conductance) but not the rating. Is pleasure what you report or what your body does? What would each answer mean for the claim that music chills are 'an endorphin rush'?",
+    "Seven of 21 people in Mas-Herrero's study felt dizzy or sick, mostly on oxycodone, and four of Mallik's 21 quit after reacting to naltrexone. How could side effects break the blinding or lower pleasure on their own, and what did adding an agonist, a money task and a side-effect term in the model each buy the Barcelona team? Ferreri compared levodopa with risperidone, not each with placebo: what can and cannot be concluded from that?"
+  ],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5296903",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5296903/fullTextXML",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/",
+    "https://ddd.uab.cat/pub/artpub/2023/302812/302812.pdf",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.concog.2021.103105?fields=title,abstract,year,openAccessPdf,externalIds,citationCount",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33711654&resultType=core&format=json",
+    "https://api.openalex.org/works/doi:10.1016/j.concog.2021.103105",
+    "https://hdl.handle.net/10852/72011",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12316753/fullTextXML",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00259-025-07232-z&resultType=core&format=json",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11122921/"
+  ],
+  "audit": {
+    "date": "2026-11-30",
+    "by": "independent check",
+    "read": "Mallik 2017 full text (Europe PMC XML); Mas-Herrero 2023 full PDF text; Ferreri 2019 full text at PubMed Central; Putkinen 2025 full text; PubMed abstracts of Laeng 2021 and Ferreri 2019. Laeng 2021 full text and the Garvija thesis were not readable.",
+    "taskMatchesMethod": "yes for Mallik, Mas-Herrero and Ferreri (capsule, one hour wait, sessions a week apart, key task 1 to 4, auction bids, slider). The Oslo gaze thermometer and 'another person's favourites' come from the thesis and the Library record and were not confirmed here.",
+    "recomputed": "All SDs from SEMs; all standardized differences; r = Z / sqrt(N); d = t / sqrt(n); one-tailed and two-tailed p for t = 1.72 and t = 1.22; power and sensitivity figures.",
+    "stillUnknown": "Any mean or SD from Laeng 2021; raw session means for Mas-Herrero and Ferreri; SD of the within-person difference in Mallik (reconstructed)."
+  }
+}

@@ -1,0 +1,710 @@
+{
+  "key": "konvalinka2011",
+  "ids": [
+    "konvalinka2011",
+    "fischer2014"
+  ],
+  "title": "Hearts in step at a fire-walk",
+  "question": "When one person walks on fire, do the heart rates of watching relatives and friends rise and fall in the same pattern as the walker's, while strangers' heart rates do not?",
+  "participants": "38 people at the midnight fire-walk of 23 June in San Pedro Manrique, a village of 600 in Spain. 12 of the 28 fire-walkers (11 men, mean age 32.5, range 19 to 46). 9 related spectators, relatives or self-reported friends of at least one walker (5 men), recruited through the walkers. 17 unrelated spectators, visitors with no ties to locals, recruited at random hours before (11 men). Spectators were matched to walkers for age within 5 years. Nobody was assigned to a group. The year of the ritual is not stated in the PNAS paper or in the companion paper's PDF. Xygalatas's 2014 Aeon essay says he put the team together in 2008, so 2008 is likely but not confirmed.",
+  "task": "Each person wore a Polar Team chest belt hidden under the clothes. It logged heart rate as one value every 5 seconds. A 30-minute resting baseline was recorded 1 to 3 hours before the procession. Walkers then paraded to a 3,000-seat amphitheater, danced in a circle round the coals, sat down, and were called one by one by a trumpet. Each walked barefoot over 7 meters of coals in 4 to 5 seconds, most with a relative or friend on their back, then was hugged by family and sat down again. Spectators stayed seated and only watched; the ritual epoch ran about 30 minutes, from the first walk to the 28th.",
+  "conditions": [
+    {
+      "name": "Fire-walker",
+      "what": "Local who crossed the coals. 12 monitored out of 28. 10 of the 12 carried a person on their back. The carried people were not monitored."
+    },
+    {
+      "name": "Related spectator",
+      "what": "Seated in the stands. A relative or self-reported friend of at least one walker. 9 monitored. Recruited through the walkers."
+    },
+    {
+      "name": "Unrelated spectator",
+      "what": "Seated in the stands. A visitor with no tie to any local. 17 monitored. Recruited at random hours before the ritual."
+    },
+    {
+      "name": "Pair type: related",
+      "what": "A walker paired with his or her own relative or friend in the stands. 6 pairs, because only 6 of the related spectators were tied to a walker who was also monitored."
+    },
+    {
+      "name": "Pair type: tangentially related",
+      "what": "The same 6 related spectators, each paired again with a different walker picked at random. The spectator knows a walker, but not this one."
+    },
+    {
+      "name": "Pair type: unrelated",
+      "what": "The same 6 walkers as in the related pairs, each paired with a tourist spectator picked at random."
+    },
+    {
+      "name": "Epoch",
+      "what": "Baseline (30 minutes, hours before, 290 data points) against ritual (first walk to 28th walk, 325 data points). Every person and every pair was measured in both."
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Heart rate",
+      "unit": "beats per minute, one value per 5 seconds",
+      "howMeasured": "Polar Team chest belt. It measured the ECG, computed instant heart rate from beat-to-beat intervals, and averaged it over 5-second windows. Belts were time-synced through a docking unit. Five video cameras synced to the same clock marked the start of the ritual and each walk."
+    },
+    {
+      "name": "Structure of one person's heart rate (RQA)",
+      "unit": "four scores: %DET (predictability), MAXLine (stability), Entropy (complexity), Laminarity (smoothness)",
+      "howMeasured": "Recurrence quantification analysis on each person's z-scored series. In plain words: plot every moment against every other moment and mark a dot when the heart is in a similar state. Then count how many dots line up in runs. Embedding dimension 3 to 4, delay 3 to 21 samples, radius set so that exactly 2% of points recur. CRP MATLAB toolbox 5.16."
+    },
+    {
+      "name": "Shared structure between two people's heart rates (CRQA)",
+      "unit": "the same four scores, computed for a pair",
+      "howMeasured": "Cross-recurrence quantification analysis. One person's series goes on the x axis and the other's on the y axis. A dot means the two hearts were in a similar state at those two times. Diagonal runs of dots mean the two hearts followed the same path for a while. Recurrence rate fixed at 2%. Delay and dimension were the average of the two people's own values. The authors chose this over plain correlation because heart rate drifts and correlation averages over the whole epoch."
+    }
+  ],
+  "numbers": [
+    {
+      "what": "People with heart-rate belts, total",
+      "value": 38,
+      "sd": null,
+      "n": 38,
+      "source": "paper, abstract and Results",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Fire-walkers monitored, out of all who walked",
+      "value": "12 of 28",
+      "sd": null,
+      "n": 12,
+      "source": "paper, Results and Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Related spectators monitored",
+      "value": 9,
+      "sd": null,
+      "n": 9,
+      "source": "paper, Results and Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Unrelated spectators monitored",
+      "value": 17,
+      "sd": null,
+      "n": 17,
+      "source": "paper, Results and Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Men in each group: walkers, related, unrelated",
+      "value": "11 of 12, 5 of 9, 11 of 17",
+      "sd": null,
+      "n": 38,
+      "source": "paper, Methods (Participants)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Walkers' age, mean (range)",
+      "value": "32.5 years (19 to 46)",
+      "sd": null,
+      "n": 12,
+      "source": "paper, Methods (Participants). No SD given. Spectators' ages are not given, only that they were matched within 5 years.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Monitored walkers who carried someone on their back",
+      "value": "10 of 12",
+      "sd": null,
+      "n": 12,
+      "source": "paper, Methods (Materials and Procedure)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Village population",
+      "value": 600,
+      "sd": null,
+      "n": null,
+      "source": "paper, Introduction. An Aarhus University project page gives 800.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "600 confirmed in the paper. The 800 on the Aarhus page was not re-checked."
+    },
+    {
+      "what": "Amphitheater capacity, spectators",
+      "value": 3000,
+      "sd": null,
+      "n": null,
+      "source": "paper, Introduction. Actual attendance that night is not reported in the paper.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Bed of coals, length",
+      "value": "7 m",
+      "sd": null,
+      "n": null,
+      "source": "paper, Results",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Coal surface temperature",
+      "value": "677 degrees C (1250 F)",
+      "sd": null,
+      "n": null,
+      "source": "paper, Results (677 degrees C). The pyrometer and the 1250 F figure are from the Aeon essay by Xygalatas (secondary, read in the check).",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Fire: wood burned and burn time before the walk",
+      "value": "more than 2 tons of oak, 4 hours",
+      "sd": null,
+      "n": null,
+      "source": "paper, Introduction",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Duration of one fire-walk",
+      "value": "4 to 5 seconds, equal to one data point",
+      "sd": null,
+      "n": 28,
+      "source": "paper, Results",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Sampling: heart rate averaged over",
+      "value": "5 seconds",
+      "sd": null,
+      "n": null,
+      "source": "paper, Results and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ritual epoch length as stated",
+      "value": "30 minutes, first walk to 28th walk",
+      "sd": null,
+      "n": null,
+      "source": "paper, Results and Methods",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Ritual epoch length in data points",
+      "value": 325,
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Data Analysis). 325 points x 5 s = 1,625 s = 27.1 min (computed), a little under the stated 30 minutes.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Baseline epoch length in data points",
+      "value": 290,
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Data Analysis). 290 points x 5 s = 1,450 s = 24.2 min (computed). Stated as a 30-minute baseline.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "When the baseline was recorded",
+      "value": "1 to 3 hours before the procession (Methods); 2 to 3 hours before the ritual (Results)",
+      "sd": null,
+      "n": null,
+      "source": "paper. The two sections differ slightly.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Average gap between walks",
+      "value": "about 58 seconds",
+      "sd": null,
+      "n": 28,
+      "source": "computed: 1,625 s divided by 28 walks. The paper gives no walk-by-walk times.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 1,625 s / 28 = 58 s."
+    },
+    {
+      "what": "RQA settings: embedding dimension, delay, recurrence rate",
+      "value": "3 to 4, 3 to 21 samples, fixed at 2%",
+      "sd": null,
+      "n": null,
+      "source": "paper, Methods (Recurrence plots)",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pairs per pair type in the cross-recurrence analysis",
+      "value": 6,
+      "sd": null,
+      "n": 18,
+      "source": "paper, Methods (CRQA): six related spectators, re-paired for the other two types. The error degrees of freedom, F(8,24) and F(4,12), fit 18 pairs. Check: the Methods name six related spectators and re-pair them; 18 pairs in a 3 x 2 MANOVA with four measures give exactly F(8,24) and F(4,12), so 6 pairs per type is confirmed by the degrees of freedom.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example walker (PNAS Fig. 1A), heart rate at the start of the procession",
+      "value": "about 100 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example walker (PNAS Fig. 1A), heart rate during the procession",
+      "value": "about 120 to 155 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example walker (PNAS Fig. 1A), peak at his own fire-walk",
+      "value": "about 180 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. The peak touches the top of the axis at 180. It falls about 400 s after the ritual began (ritual start line at about 1,600 s, own walk at about 2,000 s). Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "corrected",
+      "checkNote": "Timing changed from 410 s to about 400 s."
+    },
+    {
+      "what": "Example walker (PNAS Fig. 1A), second peak when his brother walked",
+      "value": "about 160 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. About 430 s after his own walk. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example walker (PNAS Fig. 1A), level late in the ritual",
+      "value": "about 110 to 125 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example related spectator, the walker's wife (PNAS Fig. 1A), seated level between walks",
+      "value": "about 85 to 100 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. She also held a plateau of about 115 to 130 bpm for several minutes during the procession. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example wife (PNAS Fig. 1A), spike at her husband's walk",
+      "value": "about 130 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. A sharp spike lasting a few samples. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example wife (PNAS Fig. 1A), peak when the walker's brother walked",
+      "value": "about 140 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. This is her highest point in the ritual. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example unrelated spectator (PNAS Fig. 1A), heart rate through procession and ritual",
+      "value": "mostly 65 to 75 bpm, range about 55 to 90",
+      "sd": null,
+      "n": 1,
+      "source": "paper, Fig. 1A, read off the graph by eye. No visible change at either marked walk. Check: re-read independently from Fig. 1A on 2026-11-30; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Second example walker (companion paper Fig. 1), peak at his own walk",
+      "value": "about 180 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "Xygalatas et al. 2011, Communicative and Integrative Biology, Fig. 1, read off the graph by eye. Typical level 120 to 135, about 158 when his brother walked. Check: re-read from the companion paper's Fig. 1 on 2026-11-30; agrees. In this example the brother walked before the walker did (about 400 s against 840 s on the figure's clock).",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Second example related spectator, the walker's sister (companion paper Fig. 1), peak just after his walk",
+      "value": "about 183 bpm",
+      "sd": null,
+      "n": 1,
+      "source": "Xygalatas et al. 2011, Fig. 1, read off the graph by eye. She was seated. Her level was 135 to 165 for most of the ritual. Check: re-read from the companion paper's Fig. 1; agrees. The PNAS paper says spectators were seated throughout.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example tangentially related spectator (companion paper Fig. 1)",
+      "value": "mostly 80 to 100 bpm, range about 65 to 120",
+      "sd": null,
+      "n": 1,
+      "source": "Xygalatas et al. 2011, Fig. 1, read off the graph by eye. Check: re-read from the companion paper's Fig. 1; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Example unrelated spectator (companion paper Fig. 1)",
+      "value": "mostly 65 to 75 bpm, range about 55 to 90",
+      "sd": null,
+      "n": 1,
+      "source": "Xygalatas et al. 2011, Fig. 1, read off the graph by eye. Check: re-read from the companion paper's Fig. 1; agrees.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "How high walkers' heart rates went in general",
+      "value": "often approach 200 bpm",
+      "sd": null,
+      "n": null,
+      "source": "secondary: Xygalatas, 'Trial by fire', Aeon essay, 2014. Not a number from the PNAS paper. The paper gives no group mean or maximum in bpm. Check: wording confirmed in the essay ('often approaching 200 beats per minute'). Still a secondary source with no table behind it.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Confirmed as a quote from a secondary source only."
+    },
+    {
+      "what": "Walkers' own account of their arousal",
+      "value": "said they were completely calm on the coals; some bet their heart rate was higher in the interview than in the walk",
+      "sd": null,
+      "n": null,
+      "source": "secondary: Xygalatas, Aeon essay, 2014. The 2013 memory paper's abstract reports a large gap between measured heart rate and self-reported arousal. Check: wording confirmed in the essay ('completely calm'; some offered to bet). Still secondary.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Confirmed as a quote from a secondary source only."
+    },
+    {
+      "what": "Pair synchrony, %DET, related pairs, ritual, mean",
+      "value": 0.34,
+      "sd": 0.27,
+      "n": 6,
+      "source": "paper, Fig. 3, mean and SE (about 0.11) read off the bar chart by eye. SD computed as SE x square root of 6. Axis runs 0 to 0.5. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, %DET, tangentially related pairs, ritual, mean",
+      "value": 0.31,
+      "sd": 0.21,
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye (SE about 0.085). SD computed. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, %DET, unrelated pairs, ritual, mean",
+      "value": 0.19,
+      "sd": 0.16,
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye (SE about 0.065). SD computed. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, %DET, baseline: related, tangential, unrelated",
+      "value": "0.29, 0.24, 0.19",
+      "sd": null,
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye. SEs about 0.09, 0.075, 0.065. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, MAXLine, ritual: related, tangential, unrelated",
+      "value": "6.0, 5.7, 3.2",
+      "sd": "3.7, 5.9, 1.8",
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye (SEs about 1.5, 2.4, 0.75). SDs computed. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, MAXLine, baseline: related, tangential, unrelated",
+      "value": "4.5, 4.2, 3.7",
+      "sd": null,
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye. SEs about 0.5, 1.2, 0.5. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, Entropy, ritual: related, tangential, unrelated",
+      "value": "0.67, 0.60, 0.19",
+      "sd": "0.34, 0.38, 0.29",
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye (SEs about 0.14, 0.155, 0.12). SDs computed. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, Entropy, baseline: related, tangential, unrelated",
+      "value": "0.59, 0.45, 0.40",
+      "sd": null,
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye. SEs about 0.19, 0.09, 0.07. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, Laminarity, ritual: related, tangential, unrelated",
+      "value": "0.46, 0.48, 0.27",
+      "sd": "0.37, 0.39, 0.27",
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye (SEs about 0.15, 0.16, 0.11). SDs computed. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pair synchrony, Laminarity, baseline: related, tangential, unrelated",
+      "value": "0.58, 0.55, 0.34",
+      "sd": null,
+      "n": 6,
+      "source": "paper, Fig. 3, read by eye. SEs about 0.12, 0.085, 0.08. Laminarity fell from baseline to ritual in all three pair types. Check: re-read independently on 2026-11-30 from the embedded Fig. 3 image at full resolution; the reading agrees to within about 0.01 (0.1 for MAXLine).",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mauritius fire-walk (Fischer 2014): standardized heart rate during the 18-minute fire-walk, walkers",
+      "value": 0.59,
+      "sd": 0.57,
+      "n": 28,
+      "source": "Fischer et al. 2014, PLoS ONE, Results. In z units, not bpm. Heart-rate analyses used 68 of the 70 people. Check: values confirmed. The paper calls these 28 people fire-walkers; heart rate was z-scored inside each person against the rest of the recording.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mauritius fire-walk (Fischer 2014): standardized heart rate, relatives who joined the procession but did not walk",
+      "value": 0.15,
+      "sd": 0.73,
+      "n": 21,
+      "source": "Fischer et al. 2014, PLoS ONE, Results. Check: 22 people were in this group but one monitor failed, so the heart-rate mean rests on 21 (inferred from the 68 analysed). The paper calls them low-ordeal participants: kin of the walkers who joined the procession.",
+      "confidence": "high",
+      "checked": "corrected"
+    },
+    {
+      "what": "Mauritius fire-walk (Fischer 2014): standardized heart rate, unrelated spectators",
+      "value": 0.19,
+      "sd": 0.44,
+      "n": 19,
+      "source": "Fischer et al. 2014, PLoS ONE, Results. Check: 20 spectators were recruited but one monitor failed, so the heart-rate mean rests on 19 (inferred from the 68 analysed).",
+      "confidence": "high",
+      "checked": "corrected"
+    }
+  ],
+  "effects": [
+    {
+      "what": "Pairs: main effect of relatedness on the four shared-dynamics scores together (3 x 2 mixed MANOVA). F(8,24) = 3.508. This is the headline result. Follow-up tests: related and tangentially related pairs did not differ; both shared more than unrelated pairs.",
+      "d": null,
+      "ci": null,
+      "p": "< 0.008",
+      "source": "paper, Results. No effect size reported. Multivariate partial eta squared of about 0.54 computed from F and its degrees of freedom.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "F, df and p confirmed in the paper. Partial eta squared recomputed: 0.54."
+    },
+    {
+      "what": "Pairs: main effect of epoch, ritual against baseline. F(4,12) = 9.473. Shared dynamics were higher in the ritual.",
+      "d": null,
+      "ci": null,
+      "p": "< 0.001",
+      "source": "paper, Results. Partial eta squared of about 0.76 computed from F.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed partial eta squared: 0.76."
+    },
+    {
+      "what": "Pairs: relatedness x epoch interaction. Only marginal. So the paper cannot firmly say the ritual raised synchrony more in related pairs; related pairs were already more alike at baseline.",
+      "d": null,
+      "ci": null,
+      "p": "0.079",
+      "source": "paper, Results and Discussion. F not given in the text (it is in SI Table S2, which I could not open).",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Individuals: main effect of group (walker, related, unrelated) on the four structure scores. F(8,64) = 2.75.",
+      "d": null,
+      "ci": null,
+      "p": "< 0.011",
+      "source": "paper, Results. Partial eta squared of about 0.26 computed from F.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed partial eta squared: 0.26."
+    },
+    {
+      "what": "Individuals: group x epoch interaction. F(8,64) = 3.869, for three of the four scores (not Entropy). Walkers' heart rates became more structured in the ritual. Unrelated spectators' did not, or went the other way.",
+      "d": null,
+      "ci": null,
+      "p": "< 0.001",
+      "source": "paper, Results and Discussion. Partial eta squared of about 0.33 computed from F.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Recomputed partial eta squared: 0.33."
+    },
+    {
+      "what": "Individuals: main effect of epoch. Marginal.",
+      "d": null,
+      "ci": null,
+      "p": "0.077",
+      "source": "paper, Results",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Individuals, follow-up tests (Bonferroni): walkers differed from unrelated spectators on all four scores. Walkers differed from related spectators only on MAXLine.",
+      "d": null,
+      "ci": null,
+      "p": null,
+      "source": "paper, Results. Exact p values are in SI Table S1, not opened. Means and SEs are in SI Fig. S1, not opened.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Related against unrelated pairs, %DET in the ritual",
+      "d": 0.68,
+      "ci": null,
+      "p": null,
+      "source": "computed from Fig. 3 values read by eye (0.34 against 0.19, SDs 0.27 and 0.16, 6 pairs each). The paper reports no such test. Treat as a rough guide. Check: arithmetic confirmed. Note that the pair types are not independent groups: the same 6 walkers sit in the related and unrelated pairs and the same 6 spectators in the related and tangential pairs, so this d is a teaching guide, not a test the design supports.",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Related against unrelated pairs, MAXLine in the ritual",
+      "d": 0.96,
+      "ci": null,
+      "p": null,
+      "source": "computed from Fig. 3 values read by eye (6.0 against 3.2, SDs 3.7 and 1.8). Check: arithmetic confirmed. Note that the pair types are not independent groups: the same 6 walkers sit in the related and unrelated pairs and the same 6 spectators in the related and tangential pairs, so this d is a teaching guide, not a test the design supports.",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Related against unrelated pairs, Entropy in the ritual",
+      "d": 1.5,
+      "ci": null,
+      "p": null,
+      "source": "computed from Fig. 3 values read by eye (0.67 against 0.19, SDs 0.34 and 0.29). Check: arithmetic confirmed. Note that the pair types are not independent groups: the same 6 walkers sit in the related and unrelated pairs and the same 6 spectators in the related and tangential pairs, so this d is a teaching guide, not a test the design supports.",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Related against unrelated pairs, Laminarity in the ritual",
+      "d": 0.59,
+      "ci": null,
+      "p": null,
+      "source": "computed from Fig. 3 values read by eye (0.46 against 0.27, SDs 0.37 and 0.27). Check: arithmetic confirmed. Note that the pair types are not independent groups: the same 6 walkers sit in the related and unrelated pairs and the same 6 spectators in the related and tangential pairs, so this d is a teaching guide, not a test the design supports.",
+      "confidence": "low",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Mauritius fire-walk (Fischer 2014): effect of ritual role on heart-rate rise during the fire-walk. F(1,62) = 4.33, partial eta squared 0.123. A planned contrast, walkers against the other two groups, gave F(2,61) = 4.11, partial eta squared 0.119. Walkers rose most. Relatives who joined the procession did not rise more than strangers.",
+      "d": null,
+      "ci": null,
+      "p": "< .05",
+      "source": "Fischer et al. 2014, PLoS ONE, Results",
+      "confidence": "high",
+      "checked": "corrected",
+      "checkNote": "Second test added; the paper prints both with different degrees of freedom and does not explain the gap."
+    },
+    {
+      "what": "Stadium against TV (Baranowski-Pinto 2022): group heart-rate synchrony, determinism. t(22.2) = 2.768.",
+      "d": 1.089,
+      "ci": null,
+      "p": "0.011",
+      "source": "Baranowski-Pinto et al. 2022, Scientific Reports, Results. Check: confirmed. The degrees of freedom (about 22) show the unit is the game (16 stadium, 10 remote), not the 182 people.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Stadium against TV (Baranowski-Pinto 2022): group heart-rate synchrony, average diagonal line length. t(23.5) = 3.213.",
+      "d": 1.207,
+      "ci": null,
+      "p": "0.004",
+      "source": "Baranowski-Pinto et al. 2022, Scientific Reports, Results. Check: confirmed. Unit is the game, as above.",
+      "confidence": "high",
+      "checked": "confirmed"
+    }
+  ],
+  "replications": [
+    {
+      "who": "Xygalatas, Konvalinka, Roepstorff, Bulbulia (addendum, Communicative and Integrative Biology)",
+      "year": 2011,
+      "n": 38,
+      "result": "Not a new study: the same data and the same statistics, restated, with one more figure that shows a walker, his sister, a tangentially related spectator and a stranger.",
+      "id": "",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306345/",
+      "checked": "confirmed"
+    },
+    {
+      "who": "Xygalatas, Schjodt, Bulbulia, Konvalinka, Jegindo (Journal of Cognition and Culture)",
+      "year": 2013,
+      "n": null,
+      "result": "Same ritual: walkers recalled little right after the walk, grew more confident and less accurate two months later, and their self-reported arousal was far from their measured heart rate (abstract only; sample size and bpm values not seen).",
+      "id": "",
+      "source": "https://muni.cz/en/research/publications/1093851",
+      "checked": "confirmed",
+      "checkNote": "Abstract confirmed on the Masaryk University record. Sample size still not seen."
+    },
+    {
+      "who": "Fischer, Xygalatas, Mitkidis, Reddish, Tok, Konvalinka, Bulbulia (PLoS ONE)",
+      "year": 2014,
+      "n": 70,
+      "result": "At a Hindu fire-walk in Mauritius, heart rate rose most in the 28 walkers, but relatives' heart rate rose no more than strangers' (0.15 against 0.19 in z units), and synchrony between people was not tested, so this is not a replication of the pairing result.",
+      "id": "fischer2014",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088355",
+      "checked": "confirmed",
+      "checkNote": "70 people confirmed; heart-rate analyses used 68 of them (two monitors failed). No synchrony analysis, confirmed."
+    },
+    {
+      "who": "Baranowski-Pinto, Profeta, Newson, Whitehouse, Xygalatas (Scientific Reports)",
+      "year": 2022,
+      "n": 182,
+      "result": "A conceptual follow-up with basketball fans: heart-rate synchrony was higher among fans in the stadium (147 people, 16 games) than among fans watching on a screen (35 people, 10 games), d about 1.1 to 1.2, and synchrony tracked how transformative the game felt (r about 0.21).",
+      "id": "",
+      "source": "https://www.nature.com/articles/s41598-021-04548-2",
+      "checked": "confirmed",
+      "checkNote": "182 analysed (147 stadium, 35 remote), 26 games, r = 0.213 and 0.217 confirmed in the paper."
+    }
+  ],
+  "verdict": "The finding rests on one night, 38 people and only 6 pairs per pair type, and I found no repeat of it at another fire-walk; a larger stadium study by the same group supports the wider idea that shared arousing events align heart rates, while the Mauritius fire-walk study measured arousal, not synchrony, and saw no extra rise in relatives.",
+  "simulate": "Two layers. Layer 1, watch: generate three heart-rate traces at one value per 5 seconds for 325 points (about 27 minutes), with 28 walk events about 58 seconds apart. Walker: level near 125 bpm with slow swings, one peak near 180 at his own walk, a smaller peak near 160 at a brother's walk. Relative: seated level near 90, spikes to 130 to 140 at the walks of people she knows, small bumps at other walks. Stranger: flat near 70 with noise, range 55 to 90, no response to walks. These shapes come from one example of each in Fig. 1A, so label them as illustrations, not group averages. Layer 2, test: the student draws 6 related pairs and 6 unrelated pairs and compares a pair synchrony score. Outcome: %DET in the ritual. Related pairs: normal, mean 0.34, SD 0.27. Unrelated pairs: normal, mean 0.19, SD 0.16. Clip draws to 0 to 1. Default sample size 6 pairs per group, as in the paper. With these numbers a plain two-group t test reaches p < .05 in only about 1 run in 5 (computed), which is the lesson: the paper needed all four scores and both epochs in one MANOVA to get p < .008. Let the student switch the outcome to Entropy (0.67 SD 0.34 against 0.19 SD 0.29, about 2 runs in 3 significant) and raise the number of pairs to see how many are needed. Add a third group, tangentially related pairs (%DET mean 0.31, SD 0.21), to show that knowing any walker was enough. All Layer 2 means and SDs were read off Fig. 3 by eye, so mark them as approximate. Check note for the builder: the three pair types reuse the same people (the 6 walkers appear in related and unrelated pairs, the 6 spectators in related and tangential pairs), so drawing independent groups is a simplification and the page should say so. The power figures were recomputed in the check: about 19 to 20 percent for %DET and about 66 percent for Entropy at 6 pairs per group.",
+  "selfTest": "You are the unrelated spectator. Tap the space bar once per heartbeat for 20 seconds while you feel your pulse at the wrist or neck; the page turns the taps into beats per minute. Then watch about 60 seconds of fire-walk footage and tap for another 20 seconds. Compare your change with the stranger in the paper, whose heart rate stayed near 65 to 75 and did not move at the walks. This is honest about arousal only. It cannot test synchrony, because that needs a second person you love on the coals. Pulse tapping is rough, give or take several beats per minute.",
+  "discuss": [
+    "The relatives' hearts already resembled the walkers' hearts hours before the ritual, and the relatedness by epoch interaction was only marginal (p = .079). What would you need to measure to tell 'the ritual synchronizes people' apart from 'people who are close have similar heart rhythms, or were both nervous all day'?",
+    "Walkers peaked near 180 beats per minute, yet in later interviews they said they felt calm. The study measured arousal and never asked about feeling. On what grounds, if any, could this count as evidence for awe or for Durkheim's collective effervescence?",
+    "Spectators chose their own seats in life: nobody was assigned to be a wife or a tourist, and the tourists were also outsiders to the village. With 6 pairs per group, design a better version of this study. What would you add: more pairs, a local who knows no walker, a walk-by-walk analysis, a question about feeling?"
+  ],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100954/",
+    "https://pure.au.dk/ws/files/48888383/pnas201016955_1..6.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306345/",
+    "https://pure.au.dk/ws/files/48691093/Communicative_Integrative_Biology_2011_Xygalatas.pdf",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088355",
+    "https://www.nature.com/articles/s41598-021-04548-2",
+    "https://muni.cz/en/research/publications/1093851",
+    "https://aeon.co/essays/how-extreme-rituals-forge-intense-social-bonds",
+    "https://www.nationalgeographic.com/science/article/110504-fire-walking-hearts-beat-science-health-heartbeats",
+    "https://www.nbcnews.com/health/body-odd/fire-walking-inspires-real-heart-heart-study-shows-flna1C6437415",
+    "https://rcc.au.dk/5/religion/nyheder/firewalk"
+  ],
+  "audit": {
+    "date": "2026-11-30",
+    "by": "independent check",
+    "read": "Full PNAS paper (text and figures, from the open copy at pure.au.dk), the companion addendum with its Fig. 1, Fischer 2014 (PLOS ONE), Baranowski-Pinto 2022 (PMC8755740), the Xygalatas 2013 abstract and the Aeon essay.",
+    "taskMatchesMethod": "yes. Polar Team belts hidden under clothes, 5 s averaging, belts synced through an interface unit, five video cameras, 290 and 325 points, z-scored series, 2 percent recurrence rate and the pairing rule are all in the Methods.",
+    "recomputed": "All SDs from SE x sqrt(6); the four Cohen's d values; partial eta squared from each F; epoch lengths; walk spacing; simulation power.",
+    "figureReadings": "Fig. 1A and Fig. 3 were re-read independently and agree with the file. They remain eye readings, so confidence stays low or medium.",
+    "stillUnknown": "No group bpm statistics exist in print. SI tables and figures were not opened. Year of the ritual."
+  }
+}

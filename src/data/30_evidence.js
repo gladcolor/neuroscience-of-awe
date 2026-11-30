@@ -23,6 +23,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "aguilar2025",
+  "authors": "Aguilar LA, Miller-Crews I, Dobris JM, Tracy JA, Macklin P, Dixit S, Jacobson RA, Evans RL, McGuire EL, Beverly DP, Reichard DG, Rosvall KA",
+  "year": 2025,
+  "title": "Total solar eclipse triggers dawn behavior in birds: Insights from acoustic recordings and community science",
+  "journal": "Science",
+  "volume_pages": "390(6769):152-155",
+  "doi": "10.1126/science.adx3025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12925511",
+  "kind": "animal experiment",
+  "design": "A natural experiment on wild birds during the total solar eclipse of 8 April 2024, when totality lasted about four minutes in southern Indiana. Automatic recorders at 14 sites near Bloomington captured bird calls, which software sorted by species (52 species; nearly 100,000 calls analyzed in all). A phone app collected more than 10,000 observations from the public. Calling in the hour before and after totality was compared with the same times on afternoons without an eclipse. Nothing was manipulated by the researchers.",
+  "finding": "More than half of the species changed their behavior. During totality 12 species changed their calling, half calling less and half calling more. The largest change came afterwards: 19 species changed their calling, nearly all of them calling more, which the authors read as a dawn chorus. American robins called at about six times their normal rate just after totality, and barred owls gave four times as many calls as on other afternoons. The authors conclude that even four minutes of 'night' produce robust changes in behavior.",
+  "limits": "One region, one eclipse, in spring when birds sing most. Software identification of species makes errors. The study measures calls, not what the birds experience, and human crowds may have affected some sites.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "light",
+   "method",
+   "geo"
+  ]
+ },
+ {
   "id": "fact_mor",
   "authors": "Al-Hasani R, Bruchas MR",
   "year": 2011,
@@ -62,6 +83,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "algoe2009",
+  "authors": "Algoe SB, Haidt J",
+  "year": 2009,
+  "title": "Witnessing excellence in action: the 'other-praising' emotions of elevation, gratitude, and admiration",
+  "journal": "The Journal of Positive Psychology",
+  "volume_pages": "4(2):105-127",
+  "doi": "10.1080/17439760802650519",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2689844/",
+  "kind": "human experiment",
+  "design": "Three studies with university students: recalled episodes (165 took part, 135 analysed), videos chosen to produce elevation, admiration or amusement (130 people) followed by a three-week diary, and a letter-writing task (109 people). Elevation was defined as the response to moral excellence, admiration as the response to skill or talent, and gratitude as the response to a benefit received.",
+  "finding": "The three 'other-praising' emotions differed from joy and amusement and from each other. Elevation made people want to help others and be better people, gratitude made them want to repay and move closer to the giver, and admiration made them want to improve themselves. In their own words, 61% of people who saw the admiration video reported awe or admiration, against 8% after the elevation video and 0% after the amusement video. Chills were reported mainly after the admiration video (22%, against 5% for elevation and 2% for amusement). Warm feelings in the chest were the most common sensation in elevation but were never significantly more frequent than in admiration.",
+  "limits": "Students at two universities in the United States, and mostly self-reported motives, not behavior. Awe was not a condition of its own: it appears only as a word that participants used or rated. Gratitude could not be produced by video and was left out of the second study.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "amuse",
+   "theory",
+   "method"
+  ]
+ },
+ {
   "id": "anderson2016",
   "authors": "Anderson CL",
   "year": 2016,
@@ -79,6 +121,26 @@ window.AWE.evidence = [
    "awe",
    "wonder",
    "method"
+  ]
+ },
+ {
+  "id": "anderson2020",
+  "authors": "Anderson CL, Dixson DD, Monroy M, Keltner D",
+  "year": 2020,
+  "title": "Are awe-prone people more curious? The relationship between dispositional awe, curiosity, and academic outcomes",
+  "journal": "Journal of Personality",
+  "volume_pages": "88(4):762-779",
+  "doi": "10.1111/jopy.12524",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31705660/",
+  "kind": "human correlational",
+  "design": "Three studies: a self-report survey of 1,005 people, ratings of 100 participants by their friends, and a survey of 447 high school students that also recorded academic outcomes.",
+  "finding": "People who often feel awe rated themselves as more curious and were rated as more curious by friends. Of seven positive emotion dispositions, awe explained a share of curiosity that the others did not. Among the students, trait awe was related to academic outcomes through curiosity.",
+  "limits": "Correlations between traits, so the direction of cause is open. Curious people may simply notice more that is awe-inspiring. The path to academic outcomes is a statistical model on one sample.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "apply"
   ]
  },
  {
@@ -138,6 +200,26 @@ window.AWE.evidence = [
    "sound",
    "fear",
    "arch",
+   "method"
+  ]
+ },
+ {
+  "id": "aono2008",
+  "authors": "Aono Y, Kazui K",
+  "year": 2008,
+  "title": "Phenological data series of cherry tree flowering in Kyoto, Japan, and its application to reconstruction of springtime temperatures since the 9th century",
+  "journal": "International Journal of Climatology",
+  "volume_pages": "28(7):905-914",
+  "doi": "10.1002/joc.1594",
+  "url": "https://doi.org/10.1002/joc.1594",
+  "kind": "fact",
+  "design": "Dates of full flowering of the cherry tree Prunus jamasakura in Kyoto were collected from old diaries and chronicles and joined with earlier compilations, giving 732 years of dates since the 9th century. The dates were matched to measured March temperatures after 1880 and then used to estimate temperatures for earlier centuries. Phenology is the study of the timing of yearly events in nature.",
+  "finding": "The date of full flowering follows the temperature of February and March. After smoothing over 31 years, the reconstruction matches measured March temperature to within 0.1 degrees Celsius. It shows four cold periods (1330 to 1350, 1520 to 1550, 1670 to 1700 and 1825 to 1830) when March in Kyoto was about 3 to 4 degrees colder than now.",
+  "limits": "A climate paper. It says nothing about what viewers felt. The record exists because people wrote the flowering date down year after year, which shows sustained attention to a short event, but that is this reviewer's inference and not a finding of the paper. Many years are missing, and the paper was published online in 2007.",
+  "verified": "yes",
+  "topics": [
+   "geo",
+   "culture",
    "method"
   ]
  },
@@ -237,6 +319,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "ballerini2008",
+  "authors": "Ballerini M, Cabibbo N, Candelier R, Cavagna A, Cisbani E, Giardina I, Lecomte V, Orlandi A, Parisi G, Procaccini A, Viale M, Zdravkovic V",
+  "year": 2008,
+  "title": "Interaction ruling animal collective behavior depends on topological rather than metric distance: Evidence from a field study",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume_pages": "105(4):1232-1237",
+  "doi": "10.1073/pnas.0711437105",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234121/",
+  "kind": "animal experiment",
+  "design": "Field observation, with no manipulation, of wild European starlings above their evening roost near Termini railway station in Rome, December 2005 to February 2006. Paired cameras and computer vision gave the three-dimensional position of each bird in flocks of up to 2,600 birds. Ten flocking events were analyzed out of about 500 recorded.",
+  "finding": "Each bird interacts with a fixed number of nearest neighbors, six to seven on average (6.5 with a standard error of 0.9), and not with all birds inside a fixed distance. The authors call this a topological rule, as opposed to a metric one, and show in a simulation that it keeps a flock together better when its density changes, as under attack.",
+  "limits": "Ten events at one roost, one species. About 88 percent of birds were matched between cameras, and the method needs large compact flocks. That the rule works through vision and helps against predators is the authors' interpretation; the supporting simulation was in two dimensions.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "method",
+   "theory",
+   "geo"
+  ]
+ },
+ {
   "id": "ballew2018",
   "authors": "Ballew MT, Omoto AM",
   "year": 2018,
@@ -252,6 +355,26 @@ window.AWE.evidence = [
   "verified": "yes",
   "topics": [
    "space"
+  ]
+ },
+ {
+  "id": "balling1982",
+  "authors": "Balling JD, Falk JH",
+  "year": 1982,
+  "title": "Development of Visual Preference for Natural Environments",
+  "journal": "Environment and Behavior",
+  "volume_pages": "14(1):5-28",
+  "doi": "10.1177/0013916582141001",
+  "url": "https://doi.org/10.1177/0013916582141001",
+  "kind": "human correlational",
+  "design": "People in seven groups (third, sixth and ninth graders, college students, adults, senior citizens and professional foresters) rated 20 slides: four each of tropical rain forest, temperate deciduous forest, coniferous forest, savanna and desert. Each slide was rated twice on a 6-point scale, once for how much the person would like to live in such a place and once for how much they would like to visit it.",
+  "finding": "Elementary school children (the third and sixth graders) preferred savanna over all the other biomes. From mid-adolescence on, familiar natural environments were liked as much as savanna. The authors read this as limited support for an inborn preference for savanna-like settings.",
+  "limits": "American participants and 20 slides. The outcome is where people would like to live or visit, which is not awe. The abstract does not report where desert ranked among adults, and the savanna idea remains disputed.",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "geo",
+   "theory"
   ]
  },
  {
@@ -298,6 +421,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "barnes2024",
+  "authors": "Barnes C, Passmore HA",
+  "year": 2024,
+  "title": "Development and testing of the Night Sky Connectedness Index (NSCI)",
+  "journal": "Journal of Environmental Psychology",
+  "volume_pages": "93:102198",
+  "doi": "10.1016/j.jenvp.2023.102198",
+  "url": "https://doi.org/10.1016/j.jenvp.2023.102198",
+  "kind": "human correlational",
+  "design": "Development of a questionnaire that measures how connected a person feels to the night sky. Items were written from theory, from similar scales and from consultation with interested groups. The scale was tested on 406 people from the general population with any level of interest in the night sky; 115 of them filled it in a second time to check stability.",
+  "finding": "The final scale has 12 items in two parts: connection to the night sky and wish to protect it. It was internally consistent and stable over time. People who felt more connected to the night sky reported better mental health and more happiness. People living in more light-polluted areas felt less connected and less ready to protect the night sky.",
+  "limits": "A single survey, so it cannot show that seeing stars improves mental health or that light pollution weakens the bond. Awe was not measured. The abstract gives no effect sizes and does not say how the sample was recruited or how light pollution at each home was measured.",
+  "verified": "yes",
+  "topics": [
+   "light",
+   "geo",
+   "method",
+   "wonder"
+  ]
+ },
+ {
   "id": "barragan2024",
   "authors": "Barragan RC, Meltzoff AN",
   "year": 2024,
@@ -316,6 +460,26 @@ window.AWE.evidence = [
    "light",
    "geo",
    "ethics"
+  ]
+ },
+ {
+  "id": "barrett2006",
+  "authors": "Barrett LF",
+  "year": 2006,
+  "title": "Are Emotions Natural Kinds?",
+  "journal": "Perspectives on Psychological Science",
+  "volume_pages": "1(1):28-58",
+  "doi": "10.1111/j.1745-6916.2006.00003.x",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26151184/",
+  "kind": "review or theory",
+  "design": "Review of the evidence for the assumption that emotions such as anger, sadness and fear are natural kinds: categories with their own brain mechanism and their own measurable signature in the face, the voice, the body or experience.",
+  "finding": "Barrett concludes that the accumulated evidence is 'inconsistent with the view that there are kinds of emotion with boundaries that are carved in nature', and asks what the science of emotion would look like without that assumption. If she is right, a question such as 'what is awe?' has no answer waiting to be discovered in the brain; the answer depends partly on how a language community uses the concept.",
+  "limits": "The abstract names anger, sadness and fear, not awe. Applying the argument to awe is this module's extension. The position is contested: other researchers map many distinct emotions joined by gradients (cowen2020 in the module).",
+  "verified": "yes",
+  "topics": [
+   "theory",
+   "method",
+   "fear"
   ]
  },
  {
@@ -339,6 +503,28 @@ window.AWE.evidence = [
    "ethics"
   ],
   "discipline": "anthropology"
+ },
+ {
+  "id": "barth2025",
+  "authors": "Barth LL, Mostajeran F, Steinicke F, Riecke BE, Kühn S",
+  "year": 2025,
+  "title": "Immersive videos of natural and urban environments can enhance awe and psychological well-being",
+  "journal": "Frontiers in Virtual Reality",
+  "volume_pages": "6:1532991",
+  "doi": "10.3389/frvir.2025.1532991",
+  "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1532991/full",
+  "kind": "human experiment",
+  "design": "Within-person experiment with 36 healthy adults wearing a virtual reality headset (23 took part in person, in a university laboratory room or a private home, and 13 took part remotely at a time and place of their own choice). Everyone first saw a plain computer-modelled room, then three aerial 360-degree videos of 2.25 minutes each in balanced order: Mount Elbrus, Angel Falls in forest, and a sunset over Central Park in Manhattan. After each they filled in the Situational Awe Scale (range -3 to +3) and scales for mood, anxiety, depression, beauty and presence.",
+  "finding": "All three videos raised awe above the plain room (mean -1.56 for the room; -0.86 mountain, -0.79 forest, -0.78 city), and the city did not differ from the two nature videos. All three raised positive mood and lowered state depression. Only the two nature videos lowered anxiety and negative mood. The forest was rated more beautiful than the city.",
+  "limits": "Awe scores stayed below the midpoint of the scale, so the awe was mild. The baseline room always came first and was computer-made, unlike the filmed videos. The city video showed sky, a river and a sunset, so it was not free of nature. Small healthy sample, short exposure, mixed in-person and remote testing.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "arch",
+   "geo",
+   "space",
+   "method"
+  ]
  },
  {
   "id": "bartolomei2019",
@@ -844,6 +1030,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "carlson2022",
+  "authors": "Carlson KM, Mora C, Xu J, Setter RO, Harangody M, Franklin EC, Kantar MB, Lucas M, Menzo ZM, Spirandelli D, Schanzenbach D, Warr CC, Wong AE, Businger S",
+  "year": 2022,
+  "title": "Global rainbow distribution under current and future climates",
+  "journal": "Global Environmental Change",
+  "volume_pages": "77:102604",
+  "doi": "10.1016/j.gloenvcha.2022.102604",
+  "url": "https://doi.org/10.1016/j.gloenvcha.2022.102604",
+  "kind": "fact",
+  "design": "The authors built a worldwide database of rainbow photographs taken by the public, trained a statistical model that predicts rainbow occurrence from climate conditions, and applied it to today's climate and to three scenarios for the future.",
+  "finding": "An average land location now has 117 days a year (plus or minus 71) with conditions suitable for a rainbow. By 2100 the model gives a net rise of 4.0 to 4.9% in rainbow-days worldwide. About 21 to 34% of land areas lose rainbow-days and 66 to 79% gain them. The gains are mostly at high latitudes and high elevations where few people live.",
+  "limits": "The paper opens by saying that rainbows contribute to human wellbeing, but it does not test this. The model learns from photos that people chose to take and upload, so it also reflects where people with cameras are. 'Conditions suitable' is not the same as a rainbow that someone saw. The detail that the photos came from Flickr is from a University of Hawaii news release, not the abstract.",
+  "verified": "yes",
+  "topics": [
+   "light",
+   "geo",
+   "method"
+  ]
+ },
+ {
   "id": "fact_visualfield",
   "authors": "Carroll JN, Johnson CA",
   "year": 2013,
@@ -902,6 +1108,28 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "chaudhury2022",
+  "authors": "Chaudhury SH, Garg N, Jiang Z",
+  "year": 2022,
+  "title": "The curious case of threat-awe: A theoretical and empirical reconceptualization",
+  "journal": "Emotion",
+  "volume_pages": "22(7):1653-1669",
+  "doi": "10.1037/emo0000984",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34582240/",
+  "kind": "human experiment",
+  "design": "Five studies with 1,140 participants in total. Threat-based awe was compared with positive awe, pride, happiness and fear, using profiles of cognitive appraisals and three measures of mixed feeling that ask separately how positive and how negative a state is.",
+  "finding": "Threat-awe 'is felt as awe and fear in concert'. The authors argue that it is 'a mixed emotion rather than a negatively valenced subaspect of awe'. Its appraisal profile differed from both positive awe and fear on vastness, pleasantness and situational control.",
+  "limits": "The abstract gives no effect sizes. The authors start from the view that awe is a positive emotion, which is the very point that cross-cultural work disputes (stellar2024 in the module). The authors work in a marketing school; where the participants came from was not seen.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "theory",
+   "method",
+   "pleasure"
+  ]
+ },
+ {
   "id": "chirico2017",
   "authors": "Chirico A, Cipresso P, Yaden DB, Biassoni F, Riva G, Gaggioli A",
   "year": 2017,
@@ -939,6 +1167,106 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "chirico2018b",
+  "authors": "Chirico A, Yaden DB",
+  "year": 2018,
+  "title": "Awe: A Self-Transcendent and Sometimes Transformative Emotion",
+  "journal": "In: Lench HC (ed.), The Function of Emotions: When and Why Emotions Help Us. Springer",
+  "volume_pages": "pp. 221-233",
+  "doi": "10.1007/978-3-319-77619-4_11",
+  "url": "https://publicatt.unicatt.it/handle/10807/144963",
+  "kind": "review or theory",
+  "design": "Book chapter. It reviews experimental work on awe, the methods used to induce awe in the laboratory, and theories of what awe is for.",
+  "finding": "The chapter defines awe in one line: 'Awe is a complex emotion arising from the perception of literal or figurative vastness.' It adds that feelings of connectedness and self-diminishment make awe 'a form of self-transcendent experience', and that awe has been linked to well-being and altruistic behavior.",
+  "limits": "Only the abstract was read. The one-line definition keeps vastness, stretched to 'figurative' vastness, and does not name the need for accommodation; whether the chapter body restores it was not checked.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory"
+  ]
+ },
+ {
+  "id": "chirico2016",
+  "authors": "Chirico A, Yaden DB, Riva G, Gaggioli A",
+  "year": 2016,
+  "title": "The Potential of Virtual Reality for the Investigation of Awe",
+  "journal": "Frontiers in Psychology",
+  "volume_pages": "7:1766",
+  "doi": "10.3389/fpsyg.2016.01766",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5101419/",
+  "kind": "review or theory",
+  "design": "Perspective article. It reviews how awe had been induced and measured up to 2016 and argues that virtual reality is a better tool.",
+  "finding": "The authors state that most research focuses on perceptual vastness and on pleasant awe, while 'conceptual vastness, negative experiences of awe, and the need for accommodation have only rarely been addressed'. They add that the need for accommodation 'has only rarely been investigated, maybe due to difficulties in its operationalization', and that an early critic (Sundararajan 2002) noted that Keltner and Haidt themselves struggled to give an example of it. They report that in one study that did measure it (schurtz2012 in the module) the need for accommodation did not predict the occurrence of awe.",
+  "limits": "An opinion piece by a group that promotes virtual reality, and a picture of the literature as it stood in 2016. Its summary of the 2012 study was not checked against that paper. The article number is taken from the DOI.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "method"
+  ]
+ },
+ {
+  "id": "clewis2021",
+  "authors": "Clewis RR",
+  "year": 2021,
+  "title": "Why the Sublime Is Aesthetic Awe",
+  "journal": "The Journal of Aesthetics and Art Criticism",
+  "volume_pages": "79(3):301-314",
+  "doi": "10.1093/jaac/kpab023",
+  "url": "https://doi.org/10.1093/jaac/kpab023",
+  "kind": "review or theory",
+  "design": "Philosophical argument. It lists the main ways awe and the experience of the sublime could be related and weighs each, drawing on historical theories of the sublime and on recent empirical psychology.",
+  "finding": "Clewis argues that 'the experience of the sublime is best conceived as a species of awe, namely, as aesthetic awe', and that every other option has serious shortcomings. On this view the psychology of awe and two and a half centuries of writing on the sublime are about overlapping things.",
+  "limits": "Only the abstract was read. A conceptual argument with no data. Other philosophers list seven possible relations and do not settle on this one (arcangeli2020 in the module).",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "culture"
+  ]
+ },
+ {
+  "id": "clewis2022",
+  "authors": "Clewis RR, Yaden DB, Chirico A",
+  "year": 2022,
+  "title": "Intersections between awe and the sublime: A preliminary empirical study",
+  "journal": "Empirical Studies of the Arts",
+  "volume_pages": "40(2):143-173",
+  "doi": "10.1177/0276237421994694",
+  "url": "https://doi.org/10.1177/0276237421994694",
+  "kind": "human correlational",
+  "design": "The authors wrote questionnaire items for features of the sublime taken from major philosophical theories, grouped the items by exploratory factor analysis, and correlated them with three awe measures: the awe item set of the modified Differential Emotions Scale, the awe subscale of the Dispositional Positive Emotion Scale, and the Awe Experience Scale (AWE-S).",
+  "finding": "The sublime items correlated highly with all three awe measures, most of all with the self-loss and connectedness parts of the AWE-S. The authors conclude that awe and the sublime overlap to a large degree and that the two literatures can inform each other.",
+  "limits": "The authors call the study preliminary. It is a questionnaire study, so overlap may partly reflect similar wording. The abstract gives no sample size and no correlation values.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "theory",
+   "method"
+  ]
+ },
+ {
+  "id": "clingingsmith2009",
+  "authors": "Clingingsmith D, Khwaja AI, Kremer M",
+  "year": 2009,
+  "title": "Estimating the Impact of the Hajj: Religion and Tolerance in Islam's Global Gathering",
+  "journal": "Quarterly Journal of Economics",
+  "volume_pages": "124(3):1133-1170",
+  "doi": "10.1162/qjec.2009.124.3.1133",
+  "url": "https://www.hks.harvard.edu/publications/estimating-impact-hajj-religion-and-tolerance-islams-global-gathering-0",
+  "kind": "human experiment",
+  "design": "Natural experiment. Pakistan allocates Hajj visas (for the pilgrimage to Mecca) by lottery. The authors surveyed applicants afterwards and compared those who won a visa with those who lost. Because chance decided who went, differences between the groups can be read as effects of the pilgrimage.",
+  "finding": "Going on the Hajj increased the practice of observances shared across the Muslim world, such as prayer and fasting, and reduced local practices such as the use of amulets and dowries. Pilgrims expressed more belief in equality and harmony among ethnic groups and Islamic sects and more favourable views of women's education and employment. Greater unity among Muslims did not come with hostility to non-Muslims: pilgrims expressed more belief in peace and in harmony between religions. The authors attribute the changes mainly to contact with pilgrims from around the world.",
+  "limits": "One country and one pilgrimage. Outcomes are survey answers some months later, not behaviour. No emotion was measured, so the study shows that a pilgrimage changes views but not that awe is the reason.",
+  "verified": "yes",
+  "topics": [
+   "culture",
+   "method",
+   "theory"
+  ]
+ },
+ {
   "id": "coburn2020",
   "authors": "Coburn A, Vartanian O, Kenett YN, Nadal M, Hartung F, Hayn-Leichsenring G, et al.",
   "year": 2020,
@@ -955,6 +1283,47 @@ window.AWE.evidence = [
   "topics": [
    "arch"
   ]
+ },
+ {
+  "id": "collado2020",
+  "authors": "Collado S, Manrique HM",
+  "year": 2020,
+  "title": "Exposure to Awe-Evoking Natural and Built Scenes Has Positive Effects on Cognitive Performance and Affect",
+  "journal": "Environment and Behavior",
+  "volume_pages": "52(10):1105-1132",
+  "doi": "10.1177/0013916519868733",
+  "url": "https://doi.org/10.1177/0013916519868733",
+  "kind": "human experiment",
+  "design": "Experiment with 250 participants after a careful selection of pictures. Half were first given a tiring mental task. Each person then watched one of four slideshows: awe-evoking nature, awe-evoking built scenes, ordinary nature or ordinary built scenes. An attention task and positive mood were measured before and after. People also rated how restored they felt and how awe-evoking and familiar the slideshow was.",
+  "finding": "The authors report positive effects of the awe-evoking slideshows, built as well as natural, on attention performance and mood. The tiring task did not lower attention at the start, so the authors say they cannot claim that restoration took place, and they offer other explanations for the gains.",
+  "limits": "Still pictures on a screen. The manipulation of mental fatigue failed. The abstract gives no effect sizes and does not say how built and natural awe compared, so that detail is not reported here.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "arch",
+   "geo",
+   "apply"
+  ]
+ },
+ {
+  "id": "collins2004",
+  "authors": "Collins R",
+  "year": 2004,
+  "title": "Interaction Ritual Chains",
+  "journal": "Princeton University Press",
+  "volume_pages": "464 pages, ISBN 9780691123899 (paperback 2005)",
+  "doi": "10.1515/9781400851744",
+  "url": "https://press.princeton.edu/books/paperback/9780691123899/interaction-ritual-chains",
+  "kind": "book",
+  "design": "Sociological theory that builds on Durkheim and Goffman and treats every face-to-face encounter as a ritual of some strength. The second half applies the model to sex, smoking and social rank.",
+  "finding": "A ritual works when people who are physically together share one focus of attention and fall into a common rhythm and mood. Collins calls the second part emotional entrainment and says it runs through 'bodily synchronization' and mutual arousal. The results are a feeling of membership attached to symbols, and emotional energy: confidence and enthusiasm that each person carries to the next encounter. Rituals can fail, and the strength of the ingredients decides how much solidarity results.",
+  "limits": "A general theory with few measurements of its own. Emotional energy is hard to measure. Collins says he sees rituals almost everywhere, which makes the theory broad and hard to refute. The book concerns solidarity, not awe.",
+  "verified": "yes",
+  "topics": [
+   "culture",
+   "theory"
+  ],
+  "discipline": "sociology"
  },
  {
   "id": "cordaro2016",
@@ -1000,6 +1369,73 @@ window.AWE.evidence = [
    "method"
   ],
   "discipline": "anthropology"
+ },
+ {
+  "id": "cosgrove1994",
+  "authors": "Cosgrove D",
+  "year": 1994,
+  "title": "Contested Global Visions: One-World, Whole-Earth, and the Apollo Space Photographs",
+  "journal": "Annals of the Association of American Geographers",
+  "volume_pages": "84(2):270-294",
+  "doi": "10.1111/j.1467-8306.1994.tb01738.x",
+  "url": "https://doi.org/10.1111/j.1467-8306.1994.tb01738.x",
+  "kind": "review or theory",
+  "design": "Essay in cultural geography on two photographs of the Earth from the Apollo programme: Earthrise (1968) and the full-disc image AS17-148-22727 (1972). It covers how they were taken, what they show, and how they were read at the time.",
+  "finding": "The meaning of the photographs was not given by the images alone. It was shaped by a long Western habit of linking the globe with Christianity and empire, by the 'mastering gaze' of military and civil aerial views, and by texts from the poet Archibald MacLeish, the astronauts and the American press. Two readings resulted: 'One-world' (a single connected human space) and 'Whole-earth' (a fragile living planet).",
+  "limits": "Interpretation of images and texts, mostly American. It does not measure what viewers feel, and it does not mention awe as a variable.",
+  "verified": "partly",
+  "topics": [
+   "geo",
+   "culture",
+   "theory",
+   "space",
+   "ethics"
+  ]
+ },
+ {
+  "id": "costa2016",
+  "authors": "Costa M, Bonetti L",
+  "year": 2016,
+  "title": "Geometrical Factors in the Perception of Sacredness",
+  "journal": "Perception",
+  "volume_pages": "45(11):1240-1266",
+  "doi": "10.1177/0301006616654159",
+  "url": "https://doi.org/10.1177/0301006616654159",
+  "kind": "human experiment",
+  "design": "Five tests with 137 participants. People chose between or rated simple geometric figures and landscape drawings that differed in shape, verticality, size, symmetry and accessibility. They judged each for sacredness, dominance and attractiveness, and in one test marked the point on a surface that felt most sacred.",
+  "finding": "Vertical, symmetrical and convex shapes were judged more sacred. The top and the centre of a surface were chosen as most sacred, dominant and attractive. Peaks and raised ground were rated above valleys. A vertical figure was rated more sacred than a horizontal figure of the same area. Secluded and hard-to-reach spaces were judged more sacred. The features behind sacredness, dominance and attractiveness largely overlapped.",
+  "limits": "The stimuli were abstract figures and drawings, not buildings, so applying the result to churches or temples is an inference. One sample from one country. Awe was not measured.",
+  "verified": "yes",
+  "topics": [
+   "arch",
+   "space",
+   "culture",
+   "theory"
+  ]
+ },
+ {
+  "id": "cowen2017",
+  "authors": "Cowen AS, Keltner D",
+  "year": 2017,
+  "title": "Self-report captures 27 distinct categories of emotion bridged by continuous gradients",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume_pages": "114(38):E7900-E7909",
+  "doi": "10.1073/pnas.1702247114",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5617253/",
+  "kind": "human correlational",
+  "design": "853 English-speaking adults in the United States, recruited online, watched 2,185 short video clips. Separate groups described their feeling in their own words, rated each clip on 34 emotion words, or rated it on 14 general scales such as pleasantness and arousal. The authors then asked how many kinds of reported feeling these judgments could reliably tell apart.",
+  "finding": "The reports separated into 27 kinds of feeling, among them awe, admiration, adoration, aesthetic appreciation, amusement, entrancement, fear, horror, interest, nostalgia and surprise. The kinds were joined by smooth gradients and not walled off: one gradient ran from calmness through aesthetic appreciation to awe, and another linked admiration, awe and aesthetic appreciation. Category words described the reports better than general scales: the general scales explained at most 61% of the reliable variation in the category ratings, while the categories explained 78% of the variation in the general scales.",
+  "limits": "One country and one language, very short clips, and self-report only. The list of 34 words had no wonder, amazement, astonishment or elevation, so the study cannot say where those feelings sit. The authors say 27 is an estimate and not a final list.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "pleasure",
+   "fear",
+   "amaze",
+   "amuse",
+   "theory",
+   "method"
+  ]
  },
  {
   "id": "cowen2020",
@@ -1068,6 +1504,27 @@ window.AWE.evidence = [
   "discipline": "ethics"
  },
  {
+  "id": "cui2026",
+  "authors": "Cui X",
+  "year": 2026,
+  "title": "The awe-some paradox: The contrary effects of science media events' modality on audience's intention of science information-seeking",
+  "journal": "Journal of Science Communication",
+  "volume_pages": "25(4):A02",
+  "doi": "10.22323/347420260322081637",
+  "url": "https://jcom.sissa.it/article/pubid/JCOM_2504_2026_A02/",
+  "kind": "human experiment",
+  "design": "Online experiment with 356 adults (about 90 percent in the United States) recruited through Prolific in July 2023. People were assigned to watch the first eight minutes of the live broadcast of the first Falcon Heavy rocket launch (6 February 2018), from countdown to the landing of the two boosters, or to read a 1,012-word account with 13 still images. Awe was measured with a single item on a 5-point scale, followed by scales for a small self, for finding the event thought-provoking, for confidence in one's own ability to understand science, and for the intention to look for science information.",
+  "finding": "Video produced more awe than text (standardized path .33), and awe went with a smaller sense of self. Awe then worked in two opposite directions. It raised the intention to seek science information by making the event thought-provoking, and lowered it by reducing confidence in one's ability to understand science. Both indirect effects were very small (about .009 and minus .008) and they cancelled, so the format had no net effect.",
+  "limits": "Awe was one question. The video took eight minutes and the text about five, so format and exposure time are mixed. One event only. Intentions were measured, not behavior, and the paths come from a statistical model of data collected at one sitting.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "apply",
+   "method",
+   "culture"
+  ]
+ },
+ {
   "id": "cummings2016",
   "authors": "Cummings JJ, Bailenson JN",
   "year": 2016,
@@ -1103,6 +1560,46 @@ window.AWE.evidence = [
   "verified": "yes",
   "topics": [
    "light"
+  ]
+ },
+ {
+  "id": "danvers2017",
+  "authors": "Danvers AF, Shiota MN",
+  "year": 2017,
+  "title": "Going off script: Effects of awe on memory for script-typical and -irrelevant narrative detail",
+  "journal": "Emotion",
+  "volume_pages": "17(6):938-952",
+  "doi": "10.1037/emo0000277",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28230393/",
+  "kind": "human experiment",
+  "design": "Three experiments. After an awe induction or a comparison condition, participants heard a short story about a romantic dinner and answered true or false questions about its details. A script is the mental template for how such an event usually goes. Sample sizes are not in the abstract.",
+  "finding": "Awe consistently reduced the tendency to 'remember' details that fit the usual script but were not in the story. Evidence that awe improves memory for unexpected details was less consistent. The effects were partly explained by how much awe people felt and did not depend on other feelings. The authors conclude that awe 'reduces reliance on internal knowledge in processing new events'.",
+  "limits": "This is the nearest thing to a behavioral test of accommodation, and it is indirect: it shows less use of an existing template, not that people felt a need to revise their thinking. Laboratory stories; sample sizes and effect sizes are not in the abstract.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "method"
+  ]
+ },
+ {
+  "id": "dao2016",
+  "authors": "Dao A",
+  "year": 2016,
+  "title": "Emotional and Social Responses to Stargazing: What Does It Mean To Lose the Dark?",
+  "journal": "Honors project, Department of Psychology, Illinois Wesleyan University (Psychology Honors Projects, no. 180)",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://digitalcommons.iwu.edu/psych_honproj/180",
+  "kind": "human experiment",
+  "design": "Laboratory experiment by an undergraduate honors student. Participants watched slideshows of the night sky and, as a control, slideshows of geometric figures. Half were randomly given intact images and half were given degraded versions, such as skies washed out by light pollution.",
+  "finding": "After the night-sky slides participants reported less stress, a more positive mood and stronger awe than after the geometric figures. Effects on helping and sharing were mixed. Against the author's prediction, it made little difference whether the sky images were dark or light-polluted.",
+  "limits": "An unpublished student project that was not peer reviewed. The full text is not available online (the repository page says the author asked that it not be offered for download), so the sample size, the awe measure and the effect sizes could not be checked. Slides on a screen are not a real sky.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "light",
+   "method"
   ]
  },
  {
@@ -1146,6 +1643,27 @@ window.AWE.evidence = [
    "culture"
   ],
   "discipline": "history of science"
+ },
+ {
+  "id": "davis2013",
+  "authors": "Davis N, Gatersleben B",
+  "year": 2013,
+  "title": "Transcendent Experiences in Wild and Manicured Settings: The Influence of the Trait 'Connectedness to Nature'",
+  "journal": "Ecopsychology",
+  "volume_pages": "5(2):92-102",
+  "doi": "10.1089/eco.2013.0016",
+  "url": "https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/Transcendent-Experiences-in-Wild-and-Manicured/99512389602346",
+  "kind": "human correlational",
+  "design": "Survey of 253 visitors at two natural settings: wild cliffs and manicured gardens. Visitors rated the setting (awe-inspiring, calming, disturbing, boring), two kinds of transcendent experience (feeling small, which the authors call diminutive, and deep flow) and their trait connectedness to nature, a questionnaire measure of how much a person feels part of the natural world.",
+  "finding": "Visitors at the wild cliffs reported more awe-inspiring, disturbing and diminutive experience. Visitors at the gardens reported more calm, more boredom and more deep flow. People high in connectedness to nature reported more awe and transcendence, especially at the cliffs.",
+  "limits": "Visitors chose which site to go to, so the two groups may differ in ways other than the setting. Two sites only, and the outcome is the rating 'awe-inspiring', not a full awe scale. Site names, the country and the sample at each site were not seen.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "space",
+   "geo"
+  ]
  },
  {
   "id": "dawkins1998",
@@ -1267,6 +1785,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "dunkel2023",
+  "authors": "Dunkel A, Hartmann MC, Hauthal E, Burghardt D, Purves RS",
+  "year": 2023,
+  "title": "From sunrise to sunset: Exploring landscape preference through global reactions to ephemeral events captured in georeferenced social media",
+  "journal": "PLOS ONE",
+  "volume_pages": "18(2):e0280423",
+  "doi": "10.1371/journal.pone.0280423",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946259/",
+  "kind": "human correlational",
+  "design": "Analysis of public social media posts that mention sunset or sunrise: about 3.3 million Flickr posts from 2007 to 2018 and about 21.2 million Instagram posts from 1 August 2017 to 4 January 2018. For each 100 km grid cell and each country, the number of sunset and sunrise posts was compared with the number expected from all posts there (a signed chi-square measure). Counts were made with a privacy-preserving estimation method.",
+  "finding": "Sunset drew about 2.9 times as many posts as sunrise on Flickr and about 3.7 times as many on Instagram. The places where these events are over-represented are coasts with a distant horizon and mountains, together with religious landmarks and famous rock formations; the west coasts of Maui and Oahu were peak cells for sunset. The two platforms gave broadly similar world patterns, with differences in some countries.",
+  "limits": "Posts show what people photograph and share, not what they feel, and awe was not measured. Platform users are not a sample of the population, and about 97% of the posts (96.7% on Instagram, 96.9% on Flickr) used the English words 'sunset' or 'sunrise'. All counts are estimates, with stated error bounds of plus or minus 2.3%. Sunrise may be under-counted simply because fewer people are awake and outdoors.",
+  "verified": "yes",
+  "topics": [
+   "light",
+   "geo",
+   "method",
+   "pleasure"
+  ]
+ },
+ {
   "id": "durkheim1912",
   "authors": "Durkheim E",
   "year": 1912,
@@ -1286,6 +1825,28 @@ window.AWE.evidence = [
    "theory"
   ],
   "discipline": "sociology"
+ },
+ {
+  "id": "ekman2016",
+  "authors": "Ekman P",
+  "year": 2016,
+  "title": "What scientists who study emotion agree about",
+  "journal": "Perspectives on Psychological Science",
+  "volume_pages": "11(1):31-34",
+  "doi": "10.1177/1745691615596992",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26817724/",
+  "kind": "human correlational",
+  "design": "An email survey sent in June 2014 to 248 scientists who publish quantitative research on emotion; 60% responded. One question, put to the 74% who accepted discrete emotions (alone or together with dimensions), asked which of 18 emotion labels should be considered empirically established.",
+  "finding": "Agreement was high for five emotions: anger (91%), fear (90%), disgust (86%), sadness (80%) and happiness (76%). Shame, surprise and embarrassment were endorsed by 40% to 50%. Awe was endorsed by 31%, close to love (32%) and contempt (34%) and above compassion (20%), pride (9%) and gratitude (6%).",
+  "limits": "A short opinion poll run by a leading advocate of basic emotions. The percentages are shares of those who were asked the question, about three quarters of the respondents. It measures what researchers believed in 2014, not what is true, and most awe experiments were published after it.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "amaze",
+   "theory",
+   "method"
+  ]
  },
  {
   "id": "epstein1998",
@@ -1344,6 +1905,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "fazenda2017",
+  "authors": "Fazenda B, Scarre C, Till R, Pasalodos RJ, Guerra MR, Tejedor C, Peredo RO, Watson A, Wyatt S, Benito CG, Drinkall H, Foulds F",
+  "year": 2017,
+  "title": "Cave acoustics in prehistory: Exploring the association of Palaeolithic visual motifs and acoustic response",
+  "journal": "The Journal of the Acoustical Society of America",
+  "volume_pages": "142(3):1332-1349",
+  "doi": "10.1121/1.4998721",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28964077/",
+  "kind": "human correlational",
+  "design": "Acoustic measurements at many positions in five decorated caves in northern Spain (La Garma, Las Chimeneas, La Pasiega, El Castillo and Tito Bustillo), followed by a statistical test of whether positions with Palaeolithic motifs, some up to 40,000 years old, differ in their acoustics from positions without them.",
+  "finding": "Motifs in general, and lines and dots in particular, were more likely to be found where reverberation was moderate and where low frequencies showed resonance. The authors call the link between motif location and acoustics 'a statistically weak but tenable hypothesis'.",
+  "limits": "An association in five caves of one region. Caves have changed over tens of thousands of years, and painted places may share other properties such as access or wall shape. Nothing here measures what anyone felt.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "space",
+   "culture",
+   "geo"
+  ]
+ },
+ {
   "id": "feinstein2011",
   "authors": "Feinstein JS, Adolphs R, Damasio A, Tranel D",
   "year": 2011,
@@ -1359,6 +1941,27 @@ window.AWE.evidence = [
   "verified": "yes",
   "topics": [
    "fear"
+  ]
+ },
+ {
+  "id": "feliusoler2024",
+  "authors": "Feliu-Soler A, Royuela-Colomer E, Navarrete J, Jørgensen NN, Mariño M, Demarzo M, Soler J, García-Campayo J, Montero-Marín J, Luciano JV",
+  "year": 2024,
+  "title": "Assessing the Impact of the Way of Saint James on Psychological Distress and Subjective Well-being: The Ultreya Study",
+  "journal": "Journal of Happiness Studies",
+  "volume_pages": "25(7):105",
+  "doi": "10.1007/s10902-024-00820-0",
+  "url": "https://doi.org/10.1007/s10902-024-00820-0",
+  "kind": "human correlational",
+  "design": "Before-and-after study without random assignment. 444 people who walked the Way of Saint James (the Camino de Santiago, a pilgrimage route to Santiago de Compostela in Spain) and 124 people on ordinary holidays filled in questionnaires on distress, well-being, mindfulness and living by one's values, before and after the trip. Pilgrims were asked again three months later. Registered at ClinicalTrials.gov (NCT04141813).",
+  "finding": "Compared with the holiday group, pilgrims showed larger rises in positive mood and life satisfaction and larger falls in anxiety, depression and perceived stress. Most gains in the pilgrim group were still present at three months. A rise in 'valued living' (acting in line with what one cares about) statistically explained part or all of several effects.",
+  "limits": "People chose to be pilgrims, so the two groups may differ in ways that matter, and the holiday group had no three-month follow-up. All measures are self-reports. Awe was not measured. The authors themselves call for stronger designs.",
+  "verified": "yes",
+  "topics": [
+   "culture",
+   "apply",
+   "geo",
+   "method"
   ]
  },
  {
@@ -1380,6 +1983,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "ferraro2020",
+  "authors": "Ferraro DM, Miller ZD, Ferguson LA, Taff BD, Barber JR, Newman P, Francis CD",
+  "year": 2020,
+  "title": "The phantom chorus: birdsong boosts human well-being in protected areas",
+  "journal": "Proceedings of the Royal Society B: Biological Sciences",
+  "volume_pages": "287(1941):20201811",
+  "doi": "10.1098/rspb.2020.1811",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7779501/",
+  "kind": "human experiment",
+  "design": "Field experiment on two hiking trails in protected areas. Hidden loudspeakers played extra birdsong (a 'phantom chorus') in some time blocks and were switched off in others. Hikers who passed through filled in a survey about how restored they felt and how many kinds of birds they thought lived there.",
+  "finding": "Hikers who walked through the added birdsong reported more restoration than hikers in normal conditions, on both trails. On one trail the link was direct. On the other it ran through the hikers' impression that more kinds of birds were present.",
+  "limits": "Self-reports from hikers who chose to be there. The two trails gave different pathways. The outcome was restoration, not awe. A correction was published in 2021 (Proceedings of the Royal Society B 288(1943):20210037) and was not read.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "geo",
+   "apply",
+   "method"
+  ]
+ },
+ {
   "id": "ferreri2019",
   "authors": "Ferreri L, Mas-Herrero E, Zatorre RJ, Ripollés P, Gomez-Andres A, Alicart H, et al.",
   "year": 2019,
@@ -1396,6 +2020,46 @@ window.AWE.evidence = [
   "topics": [
    "pleasure"
   ]
+ },
+ {
+  "id": "fingerhut2018",
+  "authors": "Fingerhut J, Prinz JJ",
+  "year": 2018,
+  "title": "Wonder, appreciation, and the value of art",
+  "journal": "Progress in Brain Research",
+  "volume_pages": "237:107-128",
+  "doi": "10.1016/bs.pbr.2018.03.004",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29779731/",
+  "kind": "review or theory",
+  "design": "Philosophical paper that draws on experimental aesthetics. It asks which feeling registers that an artwork is good as art, and compares wonder with beauty, interest and being moved.",
+  "finding": "The authors propose that wonder is the emotion that registers the value of art. They divide wonder into three parts: cognitive perplexity (not understanding), perceptual engagement (close, absorbed looking) and a sense of reverence.",
+  "limits": "A proposal with no new data, about art and not about nature or buildings. The three parts are close to common descriptions of awe, and the paper does not test whether wonder and awe can be told apart.",
+  "verified": "yes",
+  "topics": [
+   "wonder",
+   "awe",
+   "theory"
+  ]
+ },
+ {
+  "id": "fischer2014",
+  "authors": "Fischer R, Xygalatas D, Mitkidis P, Reddish P, Tok P, Konvalinka I, Bulbulia J",
+  "year": 2014,
+  "title": "The fire-walker's high: Affect and physiological responses in an extreme collective ritual",
+  "journal": "PLoS ONE",
+  "volume_pages": "9(2):e88355",
+  "doi": "10.1371/journal.pone.0088355",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930548/",
+  "kind": "human correlational",
+  "design": "Field study at a Hindu fire-walking festival for Kali at Pointe aux Piments, Mauritius. Seventy people took part: 28 fire-walkers, 22 relatives who joined the procession without walking on fire, and 20 unrelated spectators. Each wore a hidden chest-strap heart monitor and marked happiness and fatigue on a 20 cm line before and after the ritual.",
+  "finding": "Heart rate rose most in the fire-walkers during the 18-minute fire-walk (standardized mean 0.59, against 0.15 for relatives and 0.19 for spectators). Afterwards the fire-walkers were the happiest (adjusted means 18.48, 16.75 and 14.65 on the 20 cm line). Fatigue rose significantly only in the relatives (from 4.30 to 8.33). The authors conclude that watching a loved one suffer may be more tiring than suffering oneself.",
+  "limits": "Roles were chosen, not assigned. One ritual, 70 people, and only two feelings were rated, happiness and fatigue. Nothing could be asked during the fire-walk itself. Several group differences are at or near p = .05 to .10. Awe was not measured.",
+  "verified": "yes",
+  "topics": [
+   "culture",
+   "method"
+  ],
+  "discipline": "anthropology"
  },
  {
   "id": "fact_reverb",
@@ -1415,6 +2079,28 @@ window.AWE.evidence = [
    "arch"
   ],
   "label": "acoustic measurements; Foteinou et al., 2025"
+ },
+ {
+  "id": "foy2025",
+  "authors": "Foy EM, Weedman M, Marr J, Castanheira BG, Tsang J, Rowatt WC",
+  "year": 2025,
+  "title": "We're 'awe' in this together: collective solar eclipse viewing amplifies awe",
+  "journal": "The Journal of Positive Psychology",
+  "volume_pages": "21(5):946-957",
+  "doi": "10.1080/17439760.2025.2587864",
+  "url": "https://doi.org/10.1080/17439760.2025.2587864",
+  "kind": "human correlational",
+  "design": "Three survey studies of adults in the United States around the total solar eclipse of April 2024. After viewing, participants reported positive and negative feeling, awe, connectedness, and whether they watched alone or with others. Studies 2 and 3 also measured people before the eclipse.",
+  "finding": "Viewers reported moderate positive feeling, awe and connectedness, and little negative feeling. Positive feeling and awe were higher after viewing than before, and higher in people who watched with others than in people who watched alone. Those who watched with others reported the most positive feeling.",
+  "limits": "The authors themselves call the findings correlational: people chose whether to watch alone or in company. The abstract gives no sample sizes or effect sizes, and there was no comparison group outside the eclipse path. A university news release says more than 750 adults took part; that figure was not confirmed from the article. The article went online in November 2025; the printed issue is dated 2026.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "light",
+   "geo",
+   "culture",
+   "method"
+  ]
  },
  {
   "id": "french2009",
@@ -1477,6 +2163,47 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "gallagher2015",
+  "authors": "Gallagher S, Reinerman-Jones L, Janz B, Bockelman P, Trempler J",
+  "year": 2015,
+  "title": "A Neurophenomenology of Awe and Wonder: Towards a Non-Reductionist Cognitive Science",
+  "journal": "Palgrave Macmillan",
+  "volume_pages": "",
+  "doi": "10.1057/9781137496058",
+  "url": "https://doi.org/10.1057/9781137496058",
+  "kind": "book",
+  "design": "Book reporting two interdisciplinary studies that began from astronauts' reports of awe and wonder. Volunteers watched simulated views from space while brain and body signals were recorded, and were then interviewed in detail about what they experienced.",
+  "finding": "The team's working definitions separate two things that the standard psychological definition joins. Awe is 'a direct and initial feeling when faced with something incomprehensible or sublime'. Wonder is 'a more reflective feeling one has when unable to put things into a familiar conceptual framework'. Awe comes first and may lead to wonder. Vastness is not part of either definition.",
+  "limits": "The book itself was not opened. The definitions are quoted from the team's 2013 methods paper, which credits the awe definition to the then forthcoming book. A simulation study with small samples; the definitions were chosen for that study and were not tested against rivals.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "wonder",
+   "theory",
+   "method"
+  ]
+ },
+ {
+  "id": "gee2023",
+  "authors": "Gee KL, Hart GW, Cunningham CF, Anderson MC, Bassett MS, Mathews LT, Durrant JT, Moats LT, Coyle WL, Kellison MS, Kuffskie MJ",
+  "year": 2023,
+  "title": "Space Launch System acoustics: Far-field noise measurements of the Artemis-I launch",
+  "journal": "JASA Express Letters",
+  "volume_pages": "3(2):023601",
+  "doi": "10.1121/10.0016878",
+  "url": "https://doi.org/10.1121/10.0016878",
+  "kind": "fact",
+  "design": "Sound measurements at five stations 1.5 to 5.2 km from the pad during the first launch of NASA's Space Launch System (Artemis I, November 2022). All stations were outside the blast danger area.",
+  "finding": "Maximum levels after liftoff ranged from 127 to 136 decibels across the stations, higher than predicted before launch. The publisher's summary gives 136 decibels at 1.5 km and 129 decibels at 5.2 km, the latter nearly 20 decibels above the prediction. The spectrum peaked on average at 20 Hz, the lower edge of human hearing, so levels weighted for human hearing are much lower than unweighted ones; weighted, the level at 5.2 km was about as loud as a chainsaw. The noise had a strong crackling quality caused by shock waves, and the solid rocket boosters were probably the main source at liftoff.",
+  "limits": "One launch, five stations, one set of weather conditions. Decibel values depend on the weighting and the averaging time, which were not checked in the paper. The delay between sight and sound quoted on this site (about 15 seconds at 5.2 km) is our own arithmetic from the speed of sound.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "amaze",
+   "method"
+  ]
+ },
+ {
   "id": "geertz1980",
   "authors": "Geertz C",
   "year": 1980,
@@ -1515,6 +2242,25 @@ window.AWE.evidence = [
    "awe",
    "amaze",
    "theory"
+  ]
+ },
+ {
+  "id": "goldbogen2019",
+  "authors": "Goldbogen JA, Cade DE, Calambokidis J, Czapanskiy MF, Fahlbusch J, Friedlaender AS, Gough WT, Kahane-Rapport SR, Savoca MS, Ponganis KV, Ponganis PJ",
+  "year": 2019,
+  "title": "Extreme bradycardia and tachycardia in the world's largest animal",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume_pages": "116(50):25329-25332",
+  "doi": "10.1073/pnas.1914273116",
+  "url": "https://doi.org/10.1073/pnas.1914273116",
+  "kind": "animal experiment",
+  "design": "Field measurement on a wild blue whale: a tag recorded the heart's electrical signal and the depth during feeding dives as deep as 184 m and as long as 16.5 minutes. The abstract does not give the number of animals.",
+  "finding": "During dives the heart beat 4 to 8 times a minute and as slowly as twice a minute. At the surface after a dive it beat 25 to 37 times a minute, close to the estimated maximum. The authors argue that this explains the very elastic main artery of these whales and that the animal works near a physiological limit on body size.",
+  "limits": "Very few recordings, as far as the abstract shows, and the limit on body size is an inference. The measurements say nothing about people who meet a whale.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "method"
   ]
  },
  {
@@ -1561,6 +2307,25 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "goodenough2017",
+  "authors": "Goodenough AE, Little N, Carpenter WS, Hart AG",
+  "year": 2017,
+  "title": "Birds of a feather flock together: Insights into starling murmuration behaviour revealed using citizen science",
+  "journal": "PLoS ONE",
+  "volume_pages": "12(6):e0179277",
+  "doi": "10.1371/journal.pone.0179277",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179277",
+  "kind": "fact",
+  "design": "Citizen science. Volunteers sent in 3,211 records of starling murmurations (the swirling flocks that form before the birds roost) from 23 countries, mostly the United Kingdom, with estimates of flock size and duration and notes on habitat, temperature and predators. More than 1,000 records were complete enough to analyse.",
+  "finding": "Mean flock size was 30,082 birds and the largest reported was 750,000. Displays lasted 26 minutes on average. Birds of prey were seen at 29.6% of murmurations. Models built on which predators were present explained 35% of the variation in flock size and 12% of the variation in duration. Models that also used what the predators were doing (flying near or engaging the flock) explained 40% and 26%, and these are the R squared values given in the abstract. The authors conclude that murmurations are mainly a defence against predators.",
+  "limits": "Untrained observers estimated flock sizes, records could not be checked, and reports cluster where people are. Larger displays may attract predators, so cause could run either way. The paper calls murmurations spectacular but has no data on what watchers feel.",
+  "verified": "yes",
+  "topics": [
+   "geo",
+   "method"
+  ]
+ },
+ {
   "id": "gordon2017",
   "authors": "Gordon AM, Stellar JE, Anderson CL, McNeil GD, Loew D, Keltner D",
   "year": 2017,
@@ -1577,6 +2342,27 @@ window.AWE.evidence = [
   "topics": [
    "awe",
    "fear"
+  ]
+ },
+ {
+  "id": "goto2013",
+  "authors": "Goto S, Park BJ, Tsunetsugu Y, Herrup K, Miyazaki Y",
+  "year": 2013,
+  "title": "The Effect of Garden Designs on Mood and Heart Output in Older Adults Residing in an Assisted Living Facility",
+  "journal": "HERD: Health Environments Research & Design Journal",
+  "volume_pages": "6(2):27-42",
+  "doi": "10.1177/193758671300600204",
+  "url": "https://doi.org/10.1177/193758671300600204",
+  "kind": "human experiment",
+  "design": "Nineteen older residents of an assisted living facility, all without cognitive impairment, each sat for a short time facing three planted spaces: a Japanese-style garden, a herb garden and a plain area with a single tree. Mood was measured before and after with the Profile of Mood States questionnaire, and heart activity was recorded with a portable electrocardiograph.",
+  "finding": "Mood scores improved after viewing the two designed gardens compared with the single-tree space. While viewing the Japanese-style garden, heart rate was significantly lower than in the other two spaces, and so was a measure of sympathetic ('fight or flight') activity.",
+  "limits": "Nineteen people in one facility. The gardens differed in many ways at once, so the study cannot say which feature mattered. The outcomes were mood and heart rate, not awe.",
+  "verified": "yes",
+  "topics": [
+   "arch",
+   "space",
+   "apply",
+   "culture"
   ]
  },
  {
@@ -1618,6 +2404,26 @@ window.AWE.evidence = [
    "method"
   ],
   "discipline": "religion"
+ },
+ {
+  "id": "graziosi2021",
+  "authors": "Graziosi M, Yaden DB",
+  "year": 2021,
+  "title": "Interpersonal awe: Exploring the social domain of awe elicitors",
+  "journal": "The Journal of Positive Psychology",
+  "volume_pages": "16(2):263-271",
+  "doi": "10.1080/17439760.2019.1689422",
+  "url": "https://doi.org/10.1080/17439760.2019.1689422",
+  "kind": "human experiment",
+  "design": "Mixed-methods study with 636 participants. Awe ratings were compared across three conditions (a close other, nature and a neutral control), and written accounts were coded for themes. How people were allocated to conditions was not seen.",
+  "finding": "Close others elicited awe compared with the neutral control, but this interpersonal awe was less intense than awe caused by nature. Accounts of awe in nature centered on beauty. Accounts of interpersonal awe centered on virtue or excellence of character.",
+  "limits": "Published online in 2019 and in print in 2021. Self-report on recalled or described experiences. In the 2003 definition a response to virtue without vastness is called elevation, not awe, so the result can be read either as awe without physical vastness or as a neighboring emotion that people also call awe.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "culture"
+  ]
  },
  {
   "id": "grewe2007",
@@ -1931,6 +2737,27 @@ window.AWE.evidence = [
   "label": "Hernández-Andrés et al., 1999"
  },
  {
+  "id": "hershfield2014",
+  "authors": "Hershfield HE, Bang HM, Weber EU",
+  "year": 2014,
+  "title": "National differences in environmental concern and performance are predicted by country age",
+  "journal": "Psychological Science",
+  "volume_pages": "25(1):152-160",
+  "doi": "10.1177/0956797613501522",
+  "url": "https://doi.org/10.1177/0956797613501522",
+  "kind": "human experiment",
+  "design": "Two studies. Study 1 related the age of countries (years since founding) to their scores on an index of environmental performance, controlling for national income and quality of government; a secondary summary gives 131 countries. Study 2 was an experiment: participants in the United States saw their country presented as old or as young and could then donate to an environmental organization.",
+  "finding": "Older countries scored higher on environmental performance. People who saw the United States framed as an old country were willing to donate more to the environmental organization. The authors' reading: a long past leads people to expect a long future, which makes care for the future seem worthwhile.",
+  "limits": "The country comparison is correlational, and country age is tied to many other things. The experiment concerns a nation's age of a few centuries, not geological time, so its link to 'deep time' is an analogy. Sample size and effect size of Study 2 are not in the abstract.",
+  "verified": "yes",
+  "topics": [
+   "apply",
+   "culture",
+   "theory",
+   "geo"
+  ]
+ },
+ {
   "id": "hobbes1651",
   "authors": "Hobbes T",
   "year": 1651,
@@ -1951,6 +2778,26 @@ window.AWE.evidence = [
    "ethics"
   ],
   "discipline": "politics"
+ },
+ {
+  "id": "hobson2018",
+  "authors": "Hobson NM, Schroeder J, Risen JL, Xygalatas D, Inzlicht M",
+  "year": 2018,
+  "title": "The psychology of rituals: An integrative review and process-based framework",
+  "journal": "Personality and Social Psychology Review",
+  "volume_pages": "22(3):260-284",
+  "doi": "10.1177/1088868317734944",
+  "url": "https://doi.org/10.1177/1088868317734944",
+  "kind": "review or theory",
+  "design": "Narrative review that organizes empirical work on ritual from social psychology, cognitive science, anthropology, behavioral economics and neuroscience.",
+  "finding": "Rituals regulate three things: emotions, states that affect performance toward a goal, and social connection. Each works through two routes. Bottom-up processes come from the physical features of the ritual. Top-down processes come from what the ritual means to the person.",
+  "limits": "A framework, not a meta-analysis: it gives no pooled effect sizes and its selection of studies is not systematic. It treats private rituals and collective ones together. Awe is not one of its outcomes.",
+  "verified": "yes",
+  "topics": [
+   "theory",
+   "method"
+  ],
+  "discipline": "anthropology"
  },
  {
   "id": "fact_heights",
@@ -2009,6 +2856,28 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "hur2020",
+  "authors": "Hur YJ, Gerger G, Leder H, McManus IC",
+  "year": 2020,
+  "title": "Facing the sublime: Physiological correlates of the relationship between fear and the sublime",
+  "journal": "Psychology of Aesthetics, Creativity, and the Arts",
+  "volume_pages": "14(3):253-263",
+  "doi": "10.1037/aca0000204",
+  "url": "https://doi.org/10.1037/aca0000204",
+  "kind": "human experiment",
+  "design": "Two studies with photographs of nature (192 in the first, 72 in the second; about 120 people in total). The pictures were rated for sublimity, beauty, fear, happiness and arousal; in the second study facial muscle activity (facial EMG) and skin conductance were recorded while people viewed them.",
+  "finding": "Pictures rated as more sublime were also rated as more frightening, in both studies. The body did not agree: more sublime pictures went with less frowning, with no change in the smiling muscle and no change in the brow muscle that marks fear, and skin conductance was predicted by none of the ratings. Higher fear ratings did go with more frowning and brow raising and less smiling.",
+  "limits": "Photographs on a screen are weak triggers of the sublime. The authors suggest that people may report fear that they do not bodily feel, or that safe distance damps the response. The abstract gives only the total of about 120 people, not the number in each study.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "theory",
+   "method",
+   "geo"
+  ]
+ },
+ {
   "id": "huron2006",
   "authors": "Huron D",
   "year": 2006,
@@ -2030,6 +2899,27 @@ window.AWE.evidence = [
    "amuse"
   ],
   "discipline": "music"
+ },
+ {
+  "id": "ihle2006",
+  "authors": "Ihle EC, Ritsher JB, Kanas N",
+  "year": 2006,
+  "title": "Positive psychological outcomes of spaceflight: an empirical study",
+  "journal": "Aviation, Space, and Environmental Medicine",
+  "volume_pages": "77(2):93-101",
+  "doi": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16491575/",
+  "kind": "human correlational",
+  "design": "An anonymous questionnaire on the positive effects of being in space was sent to 175 astronauts and cosmonauts who had flown at least one mission; 39 returned it. Part of it was adapted from a standard inventory of personal growth after trauma, and part was written for experiences special to spaceflight.",
+  "finding": "Every respondent reported a positive reaction to being in space. The strongest reactions concerned the beauty and fragility of the Earth. Respondents reported changes in attitudes and in behaviour, and fell into two groups by how strong the changes were. The pattern did not differ by demographic group, number of missions or total time in space.",
+  "limits": "Only 39 of 175 replied (22%), and those who were moved may have been more willing to answer. Reports were made after the fact by a highly selected group. The abstract does not use the word awe, and there was no comparison group.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "space",
+   "method",
+   "geo"
+  ]
  },
  {
   "id": "ishizu2014",
@@ -2070,6 +2960,27 @@ window.AWE.evidence = [
    "culture"
   ],
   "discipline": "religion"
+ },
+ {
+  "id": "jiang2024",
+  "authors": "Jiang T, Hicks JA, Yuan W, Yin Y, Needy L, Vess M",
+  "year": 2024,
+  "title": "The unique nature and psychosocial implications of awe",
+  "journal": "Nature Reviews Psychology",
+  "volume_pages": "3(7):475-488",
+  "doi": "10.1038/s44159-024-00322-z",
+  "url": "https://www.nature.com/articles/s44159-024-00322-z",
+  "kind": "review or theory",
+  "design": "Narrative review of psychological research on awe with 139 references. It proposes one framework for how awe affects the self.",
+  "finding": "The review begins by 'introducing awe as defined by an established theoretical model' and by examining the methodological challenges of studying awe. It finds discrepancies in research on how awe affects the self and puts forward an alternative approach in which awe promotes 'a broad, non-egocentric perspective on the self'. It also reviews what cultures share and where they differ. The journal's summary says that awe's 'multifaceted nature has hindered researchers in understanding the underlying processes'.",
+  "limits": "The article is behind a paywall. Only the abstract and the reference list were read, so the exact wording of its definition was not seen. The reference list opens with Shiota, Keltner and Mossman 2007 and includes Keltner and Haidt 2003, which is why the 'established theoretical model' is taken here to be the two-appraisal account. A narrative review, not a meta-analysis.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "method",
+   "culture"
+  ]
  },
  {
   "id": "johansen2011",
@@ -2144,6 +3055,49 @@ window.AWE.evidence = [
   "verified": "partly",
   "topics": [
    "arch"
+  ]
+ },
+ {
+  "id": "joye2013",
+  "authors": "Joye Y, Verpooten J",
+  "year": 2013,
+  "title": "An Exploration of the Functions of Religious Monumental Architecture from a Darwinian Perspective",
+  "journal": "Review of General Psychology",
+  "volume_pages": "17(1):53-68",
+  "doi": "10.1037/a0029920",
+  "url": "https://doi.org/10.1037/a0029920",
+  "kind": "review or theory",
+  "design": "Theoretical paper. It starts from the common view that monuments are costly signals, that is, displays whose expense shows the power of those who paid. It adds a second idea from biology, sensory exploitation: a signal can work by tapping a bias the receiver already has.",
+  "finding": "The authors propose that religious monuments tap an evolved 'sensitivity for bigness'. When a building strongly triggers that sensitivity, and ordinary people know how much it cost to build, the result may be awe. They argue that this awe promotes and regulates cooperation among followers and makes them more open to supernatural beliefs.",
+  "limits": "A hypothesis, not a test. The 'sensitivity for bigness' is assumed. The later finding that awe raises supernatural belief did not hold up in a larger direct replication (graziosi2026 in this Library).",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "arch",
+   "theory",
+   "culture",
+   "ethics"
+  ]
+ },
+ {
+  "id": "johannesson2017",
+  "authors": "Jóhannesson GT, Lund KA",
+  "year": 2017,
+  "title": "Aurora Borealis: Choreographies of darkness and light",
+  "journal": "Annals of Tourism Research",
+  "volume_pages": "63:183-190",
+  "doi": "10.1016/j.annals.2017.02.001",
+  "url": "https://doi.org/10.1016/j.annals.2017.02.001",
+  "kind": "human correlational",
+  "design": "Ethnography, meaning that the researchers took part in and observed the activity they describe. The paper draws on fieldwork from one Northern Lights tour and asks how the experience is put together.",
+  "finding": "The authors describe an aurora tour as an improvised 'choreography' of darkness and light. Tourists, tour operators and non-human elements together create the mood of the trip, which the authors call an affective lightscape. Bodies, rhythms and surroundings shape the experience and the emotional character of the destination.",
+  "limits": "One tour, described and interpreted by the researchers. Nothing was measured, and awe is not tested. It is included because no study was found that measures awe in people watching a real aurora.",
+  "verified": "partly",
+  "topics": [
+   "light",
+   "geo",
+   "culture",
+   "method"
   ]
  },
  {
@@ -2290,6 +3244,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "katz2026",
+  "authors": "Katz TLC, Franz DJ",
+  "year": 2026,
+  "title": "What is awe? On an uncontested definition, conceptual ambiguities, and cultural limitations",
+  "journal": "American Psychologist",
+  "volume_pages": "81(1):82-93",
+  "doi": "10.1037/amp0001520",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40146576/",
+  "kind": "review or theory",
+  "design": "Conceptual review of 168 publications on awe (online March 2025, in print January 2026). The authors look at how the papers define awe, how they evoke it and how they measure it.",
+  "finding": "Most publications on awe rest on Keltner and Haidt's 2003 approach 'without putting it to the test'. Studies lean heavily on the word 'awe' both to evoke and to measure the emotion, so it is often hard to say what the data represent. Some studies use methods that do not match their stated theory. Very little is known about how awe differs across languages, cultures and periods. The authors conclude that the field 'lacks a reasonably clear understanding of the phenomenon'. A published commentary (Friedman and Bonner 2026, doi 10.1037/amp0001618) puts the share at 'more than three fourths' of the examined research resting on one theoretical approach, and the first author's reply (doi 10.1037/amp0001649) stresses 'the need to test the dominant definition of awe'.",
+  "limits": "Only the abstracts were read, so the coding method, the exact share and the proposed solutions are not reported here. It is one team's reading of the literature, and it brings no new data on awe itself.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "method",
+   "culture"
+  ]
+ },
+ {
   "id": "keltner2023book",
   "authors": "Keltner D",
   "year": 2023,
@@ -2365,6 +3340,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "kjaer2025",
+  "authors": "Kjaer CL, Schaffer V, Campton J, Kannis-Dymand L",
+  "year": 2025,
+  "title": "Exploring the impacts of the soundscape, awe and knowledge on pro-environmental intent",
+  "journal": "Journal of Environmental Psychology",
+  "volume_pages": "102:102524",
+  "doi": "10.1016/j.jenvp.2025.102524",
+  "url": "https://doi.org/10.1016/j.jenvp.2025.102524",
+  "kind": "human correlational",
+  "design": "Field study of whale watchers in Queensland, Australia. Passengers on tours with the natural soundscape or with recorded whale vocalizations filled in surveys on awe, whale knowledge and pro-environmental intentions (what they say they plan to do for the environment). The analysis was framed by value-belief-norm theory.",
+  "finding": "More awe went with stronger pro-environmental intentions, mainly through a greater sense of connection with nature. Awe did not differ between the natural soundscape and the recorded whale song. Whale knowledge rose after the tour and also predicted intentions. The sound condition changed only one part of the intention measure, recycling and reuse.",
+  "limits": "Self-selected paying tourists, self-report, and intentions stated on the day, not behaviour. The sound manipulation did not change awe. Sample size and effect sizes were not seen.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "sound",
+   "geo",
+   "apply"
+  ]
+ },
+ {
   "id": "klatzky2017",
   "authors": "Klatzky RL, Thompson WB, Stefanucci JK, Gill D, McGee DK",
   "year": 2017,
@@ -2380,6 +3376,27 @@ window.AWE.evidence = [
   "verified": "yes",
   "topics": [
    "space"
+  ]
+ },
+ {
+  "id": "knoll2024",
+  "authors": "Knoll AL, Barrière T, Weigand R, Jacobsen T, Leder H, Specker E",
+  "year": 2024,
+  "title": "Experiencing beauty in everyday life",
+  "journal": "Scientific Reports",
+  "volume_pages": "14:9463",
+  "doi": "10.1038/s41598-024-60091-w",
+  "url": "https://doi.org/10.1038/s41598-024-60091-w",
+  "kind": "human correlational",
+  "design": "Three experience sampling studies, a method in which a phone prompts people at random moments in daily life. Study 1 re-analysed earlier data. In Studies 2 and 3 a notification asked participants to photograph their surroundings and rate how beautiful they were, and to rate their mood (pleasant or unpleasant, calm or aroused). People could also report beauty at other times.",
+  "finding": "People met beauty often in everyday life, and they found it in nature in particular, more than in human-made things. Encounters with beauty went with better mood. Results on personality differences were inconclusive.",
+  "limits": "The outcome is beauty, a neighbour of awe, not awe. Self-selected volunteers. The abstract gives no sample sizes or frequencies, so none are reported here. A correction was published in May 2024 (Scientific Reports 14:11803) and was not read.",
+  "verified": "yes",
+  "topics": [
+   "pleasure",
+   "geo",
+   "method",
+   "apply"
   ]
  },
  {
@@ -2422,6 +3439,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "krenzer2020",
+  "authors": "Krenzer WLD, Krogh-Jespersen S, Greenslit J, Price CA, Quinn KA",
+  "year": 2020,
+  "title": "Assessing the Experience of Awe: Validating the Situational Awe Scale",
+  "journal": "PsyArXiv (preprint)",
+  "volume_pages": "",
+  "doi": "10.31234/osf.io/dsytn",
+  "url": "https://doi.org/10.31234/osf.io/dsytn",
+  "kind": "human correlational",
+  "design": "Four studies that build a questionnaire for awe in the moment: an exploratory factor analysis (a statistical way to find which items go together), a confirmation in a new sample, a test that scores rise in situations that evoke more awe, and a field study in the Museum of Science and Industry, Chicago. Sample sizes are not in the abstract.",
+  "finding": "Four factors emerged: connection, oppression, chills and diminished self. Neither part of the standard definition, vastness or need for accommodation, appears as a factor of its own. A second scale built by a different team (yaden2019 in the module) found six factors, so the structure of awe depends on which items a team writes.",
+  "limits": "A preprint; no peer-reviewed version was found in this search. The items were not seen, so vastness items may sit inside the diminished self factor. The comparison with the six-factor scale is this module's reading.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "method",
+   "theory"
+  ]
+ },
+ {
   "id": "kringelbach2005",
   "authors": "Kringelbach ML",
   "year": 2005,
@@ -2437,6 +3474,90 @@ window.AWE.evidence = [
   "verified": "yes",
   "topics": [
    "pleasure"
+  ]
+ },
+ {
+  "id": "kristjansson2017",
+  "authors": "Kristjánsson K",
+  "year": 2017,
+  "title": "Awe: An Aristotelian Analysis of a non-Aristotelian Virtuous Emotion",
+  "journal": "Philosophia",
+  "volume_pages": "45(1):125-142",
+  "doi": "10.1007/s11406-016-9741-8",
+  "url": "https://research.birmingham.ac.uk/en/publications/awe-an-aristotelian-analysis-of-a-non-aristotelian-virtuous-emoti",
+  "kind": "review or theory",
+  "design": "Philosophical analysis. It gives awe the treatment that Aristotle's followers give any emotion: what it is about, what it involves and whether it is morally fitting. Aristotle himself did not name awe.",
+  "finding": "The author notes that philosophers had not yet devoted 'a single self-standing article' to awe's concept and moral standing. The article 'critiques and proposes to improve upon existing psychological conceptual analyses of awe', asks why Aristotle ignored the emotion, and examines the often assumed link between awe and humility. In the book that grew from this work (Virtuous Emotions, 2018), a reviewer describes awe as the one emotion whose target is not a person but is 'transpersonal', directed at ideals of beauty, truth or goodness.",
+  "limits": "Only the abstract was read, so the specific objections to the vastness and accommodation definition were not seen. The description of awe's object comes from a published review of the later book, not from the article. Argument, not data.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "ethics"
+  ]
+ },
+ {
+  "id": "kroghjespersen2020",
+  "authors": "Krogh-Jespersen S, Quinn KA, Krenzer WLD, Nguyen C, Greenslit J, Price CA",
+  "year": 2020,
+  "title": "Exploring the awe-some: Mobile eye-tracking insights into awe in a science museum",
+  "journal": "PLoS ONE",
+  "volume_pages": "15(9):e0239204",
+  "doi": "10.1371/journal.pone.0239204",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7526894/",
+  "kind": "human correlational",
+  "design": "Exploratory field study at the Museum of Science and Industry in Chicago. 31 visitors (mean age about 22) wore eye-tracking glasses while they walked freely through one of two spaces: the domed Rotunda, chosen as a likely source of positive awe (15 people), or the exhibit of U-505, a captured German submarine reached through a darkening tunnel, chosen as a likely source of negative awe (16 people). On leaving they filled in the 18-item Situational Awe Scale, which has four parts: connection, oppression, chills and a diminished sense of self.",
+  "finding": "In the Rotunda, more time looking up at the dome went with more connection and a more diminished sense of self. In the submarine exhibit visitors spent 64% of their looking time on information signs and 36% on the boat, and more looking at the boat went with a more diminished self, more oppression and less connection. Visits lasted about 2 minutes on average in the Rotunda and about 11 minutes in the submarine exhibit.",
+  "limits": "Only 31 people, so the authors do not report correlation coefficients in the main text and warn that correlations from so small a sample are unstable. Awe was rated once on leaving, so it cannot be tied to a moment or a feature. Families with small children, large groups and people wearing glasses were not recruited.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "arch",
+   "method",
+   "apply",
+   "fear"
+  ]
+ },
+ {
+  "id": "kuitert2015",
+  "authors": "Kuitert W",
+  "year": 2015,
+  "title": "Borrowing scenery and the landscape that lends: the final chapter of Yuanye",
+  "journal": "Journal of Landscape Architecture",
+  "volume_pages": "10(2):32-43",
+  "doi": "10.1080/18626033.2015.1058570",
+  "url": "https://doi.org/10.1080/18626033.2015.1058570",
+  "kind": "review or theory",
+  "design": "Close reading, by a garden historian and garden maker, of the last chapter of Yuanye (The Craft of Gardens), a Chinese treatise on garden making by Ji Cheng. Kuitert dates its publication to 1635 or shortly after; some reference works date the book to 1631. The chapter is titled Jiejing, 'borrowing scenery'. The article prints the chapter with the original Chinese characters.",
+  "finding": "'Borrowed scenery' became a named design idea among modernist architects in the 1960s, but Ji Cheng proposed it first. Kuitert argues that in Yuanye jiejing is not one design trick, such as framing a distant hill, but the summary of a whole philosophy of landscape design, and that Western translations miss this.",
+  "limits": "Interpretation of one historical text. It reports no measurement of what a borrowed view does to a visitor.",
+  "verified": "partly",
+  "topics": [
+   "arch",
+   "space",
+   "culture",
+   "theory",
+   "geo"
+  ]
+ },
+ {
+  "id": "kurtz2008",
+  "authors": "Kurtz JL",
+  "year": 2008,
+  "title": "Looking to the future to appreciate the present: the benefits of perceived temporal scarcity",
+  "journal": "Psychological Science",
+  "volume_pages": "19(12):1238-1241",
+  "doi": "10.1111/j.1467-9280.2008.02231.x",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19121130/",
+  "kind": "human experiment",
+  "design": "College students wrote about their college life twice a week for two weeks. The instructions made graduation seem either very near or still far away.",
+  "finding": "Students who were led to think of graduation as near took part in more college-related activities and reported a larger rise in well-being over the two weeks. The author concludes that thinking about the end of a good experience can raise enjoyment of it now.",
+  "limits": "The study is about the end of college, not about blossom or autumn colour, and awe was not measured. The abstract gives no sample size or effect sizes. It is a single study at one college, and no check was made here for later replications.",
+  "verified": "yes",
+  "topics": [
+   "pleasure",
+   "theory",
+   "method"
   ]
  },
  {
@@ -2478,6 +3599,27 @@ window.AWE.evidence = [
    "pleasure",
    "sound",
    "pharm"
+  ]
+ },
+ {
+  "id": "laine2016",
+  "authors": "Laine UK",
+  "year": 2016,
+  "title": "Auroral Acoustics project: a progress report with a new hypothesis",
+  "journal": "Proceedings of the Baltic-Nordic Acoustic Meeting (BNAM 2016), Stockholm",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://www.aalto.fi/en/news/acoustics-researcher-finds-explanation-for-auroral-sounds",
+  "kind": "fact",
+  "design": "Sound recordings made with separated microphones at Fiskars in southern Finland during a geomagnetic storm on 17 to 18 March 2013, at about minus 20 degrees Celsius, compared with magnetic field data and with temperature profiles from the Finnish Meteorological Institute. Of hundreds of recorded sound events, the 60 loudest were analyzed. Presented at a conference on 22 June 2016.",
+  "finding": "The sounds were popping and crackling, and their sources were about 75 m above the ground, the height of a layer of warmer air (a temperature inversion) measured that night. Laine proposes that on calm, clear, very cold nights electric charge collects in this layer and a geomagnetic storm sets off small discharges that make the sounds. In 2022 he reported similar sounds on nights with no visible aurora.",
+  "limits": "One researcher's hypothesis, presented at acoustics conferences and not in a peer-reviewed journal as far as this search found. One site and one night. Many scientists doubt that auroral sound exists at all. Even a light wind prevents the conditions.",
+  "verified": "partly",
+  "topics": [
+   "sound",
+   "light",
+   "method",
+   "geo"
   ]
  },
  {
@@ -2651,6 +3793,47 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "lopes2020",
+  "authors": "Lopes S, Lima M, Silva K",
+  "year": 2020,
+  "title": "Nature can get it out of your mind: The rumination reducing effects of contact with nature and the mediating role of awe and mood",
+  "journal": "Journal of Environmental Psychology",
+  "volume_pages": "71:101489",
+  "doi": "10.1016/j.jenvp.2020.101489",
+  "url": "https://doi.org/10.1016/j.jenvp.2020.101489",
+  "kind": "human experiment",
+  "design": "Experiment comparing a 30-minute walk in an urban park with a 30-minute walk along a city route without natural elements, in healthy adults. Rumination (repetitive negative thinking about oneself), mood, awe and the direction of thoughts were measured.",
+  "finding": "The park walk lowered rumination and negative mood and produced more awe and more outward-directed thoughts. The city walk did not lower rumination. In the mediation analysis, more awe went with a larger drop in negative mood, which went with less rumination. But nature also lowered rumination through mood alone, in the authors' words 'irrespective of awe'.",
+  "limits": "Sample size, city and the way people were assigned to walks were not seen. Self-report, one walk, healthy participants. Mediation is a statistical pattern, not proof of a causal chain.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "geo",
+   "apply"
+  ]
+ },
+ {
+  "id": "lu2017",
+  "authors": "Lu D, Liu Y, Lai I, Yang L",
+  "year": 2017,
+  "title": "Awe: An Important Emotional Experience in Sustainable Tourism",
+  "journal": "Sustainability",
+  "volume_pages": "9(12):2189",
+  "doi": "10.3390/su9122189",
+  "url": "https://www.mdpi.com/2071-1050/9/12/2189",
+  "kind": "human correlational",
+  "design": "On-site survey of tourists who had just finished a visit to Mount Emei, a Buddhist sacred mountain in Sichuan, China, on 1 to 10 August 2015. Of 350 questionnaires, 296 were complete. Seven-point items measured the perceived vastness of the natural environment, the perceived sanctity of the religious setting, awe (four word pairs such as usual to unusual and arrogant to humbling) and satisfaction. The answers were analysed with a structural equation model, a method that estimates several linked regressions at once.",
+  "finding": "Perceived natural vastness predicted awe more strongly (path 0.51) than religious sanctity did (path 0.20), and awe predicted satisfaction with the visit (path 0.59). The vastness path was stronger for secular tourists and the sanctity path was stronger for pilgrims.",
+  "limits": "One survey at one moment, so the direction of cause is assumed, not shown. Awe was measured with four word pairs that include 'exciting' and 'unexpected', which is not a validated awe scale. Almost all respondents were Chinese and only a Buddhist site was studied.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "space",
+   "geo",
+   "culture"
+  ]
+ },
+ {
   "id": "lucht2024",
   "authors": "Lucht A, van Schie HT",
   "year": 2024,
@@ -2667,6 +3850,48 @@ window.AWE.evidence = [
   "topics": [
    "awe",
    "theory"
+  ]
+ },
+ {
+  "id": "luke2021",
+  "authors": "Luke JJ",
+  "year": 2021,
+  "title": "\"The Bloody Hell and Holy Cow Moment:\" Feeling Awe in the Art Museum",
+  "journal": "Curator: The Museum Journal",
+  "volume_pages": "64(1):41-55",
+  "doi": "10.1111/cura.12397",
+  "url": "https://doi.org/10.1111/cura.12397",
+  "kind": "human correlational",
+  "design": "Interviews with 132 adult visitors at two art museums in London. The study asked whether and how people feel awe during a visit.",
+  "finding": "Visitors said that they felt awe, and their awe may be correlated with several other positive emotions. They reported some dimensions of awe more strongly than others. Most attributed the feeling to aspects of the art work itself. The author notes that before this study there was almost no evidence that art museum visitors feel awe.",
+  "limits": "Self-reports from people who agreed to be interviewed, with no comparison group. The abstract gives no numbers beyond the sample size and does not say which dimensions were strongest.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "apply",
+   "culture"
+  ]
+ },
+ {
+  "id": "lovoll2022",
+  "authors": "Løvoll HS, Sæther K-W",
+  "year": 2022,
+  "title": "Awe experiences, the sublime, and spiritual well-being in Arctic wilderness",
+  "journal": "Frontiers in Psychology",
+  "volume_pages": "13:973922",
+  "doi": "10.3389/fpsyg.2022.973922",
+  "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.973922/full",
+  "kind": "human correlational",
+  "design": "Qualitative study. 27 of 34 nature-guide students on an eight-day glacier course in Svalbard, Norway, in August each wrote two short narratives right after the trip: one about a moment of interest and one about a strong experience of nature. The 54 texts were coded by reflexive thematic analysis.",
+  "finding": "Three main themes: context, human responses to encounters with nature, and transformation. Wonder, vastness and power were among the most frequent codes, and eleven students named watching a polar bear swim as one of their strongest experiences. The authors separate a 'thin' sublime of immediate feeling from a 'thick' sublime that involves reflection and change.",
+  "limits": "A small group of trainee guides, Norwegian and other European students, who chose an Arctic course. One author was present as an assistant teacher. No awe scale was used, and there was no comparison setting and no follow-up.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "space",
+   "geo",
+   "culture"
   ]
  },
  {
@@ -2762,6 +3987,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "maruskin2012",
+  "authors": "Maruskin LA, Thrash TM, Elliot AJ",
+  "year": 2012,
+  "title": "The chills as a psychological construct: content universe, factor structure, affective composition, elicitors, trait antecedents, and consequences",
+  "journal": "Journal of Personality and Social Psychology",
+  "volume_pages": "103(1):135-157",
+  "doi": "10.1037/a0028117",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22564010/",
+  "kind": "human correlational",
+  "design": "Five studies: people's own descriptions of 'the chills' sorted by similarity, a questionnaire, written narratives, a diary, and one experiment that exposed people to themes of self-fulfilment or of death.",
+  "finding": "'The chills' are two things. 'Goosetingles' (goosebumps and tingling) came with awe, surprise and enjoyment, were set off by things people wanted to approach, and brought people closer to others. 'Coldshivers' (coldness and shivers) came with fear, disgust and sadness, were set off by things people wanted to avoid, and pushed people apart. The authors say that mixing the two explains earlier contradictory results.",
+  "limits": "All sensations were self-reported, and later work with cameras shows that people report goosebumps far more often than goosebumps occur. The abstract gives no sample sizes.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "pleasure",
+   "method"
+  ]
+ },
+ {
   "id": "masherrero2023",
   "authors": "Mas-Herrero E, Ferreri L, Cardona G, Zatorre RJ, Pla-Juncà F, Antonijoan RM, Riba J, Valle M, Rodriguez-Fornells A",
   "year": 2023,
@@ -2779,6 +4025,27 @@ window.AWE.evidence = [
    "pleasure",
    "sound",
    "pharm",
+   "method"
+  ]
+ },
+ {
+  "id": "mazumder2022",
+  "authors": "Mazumder R, Spiers HJ, Ellard CG",
+  "year": 2022,
+  "title": "Exposure to high-rise buildings negatively influences affect: evidence from real world and 360-degree video",
+  "journal": "Cities & Health",
+  "volume_pages": "6(6):1081-1093",
+  "doi": "10.1080/23748834.2020.1839302",
+  "url": "https://doi.org/10.1080/23748834.2020.1839302",
+  "kind": "human experiment",
+  "design": "Within-person comparison in central London. Each participant was exposed to a low-rise and a high-rise building, either on the street (16 people) or in 360-degree video (121 people). Skin conductance was recorded, and people rated their feelings on the Self-Assessment Manikin and answered questions about how they judged the place.",
+  "finding": "Next to the high-rise building people rated the place as less open and less friendly, and rated themselves as less happy and less in control, than next to the low-rise building. The pattern was the same on the street and in video.",
+  "limits": "One pair of sites in one city, and only 16 people in the street study. Awe was not measured. The abstract describes being in the presence of the buildings, not viewing a skyline from far away, so the result does not speak to distant views.",
+  "verified": "partly",
+  "topics": [
+   "arch",
+   "space",
+   "geo",
    "method"
   ]
  },
@@ -2840,6 +4107,48 @@ window.AWE.evidence = [
    "awe",
    "method",
    "amaze"
+  ]
+ },
+ {
+  "id": "mcshane2018",
+  "authors": "McShane K",
+  "year": 2018,
+  "title": "The Role of Awe in Environmental Ethics",
+  "journal": "The Journal of Aesthetics and Art Criticism",
+  "volume_pages": "76(4):473-484",
+  "doi": "10.1111/jaac.12595",
+  "url": "https://doi.org/10.1111/jaac.12595",
+  "kind": "review or theory",
+  "design": "Philosophical essay. It reads the psychological evidence on what awe does to people and asks whether awe should be a foundation for our moral stance toward nature.",
+  "finding": "Awe can inspire environmentalist attitudes and commitments. There are also legitimate worries about building environmentalism on it: awe can be a tool of manipulation, a way around careful deliberation, and a force that undermines democratic and egalitarian relations between people.",
+  "limits": "Only the abstract was read. As far as the abstract shows, the essay takes the psychologists' account of awe as given and does not propose a definition of its own. No data.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "ethics",
+   "geo",
+   "theory"
+  ]
+ },
+ {
+  "id": "menninghaus2015",
+  "authors": "Menninghaus W, Wagner V, Hanich J, Wassiliwizky E, Kuehnast M, Jacobsen T",
+  "year": 2015,
+  "title": "Towards a psychological construct of being moved",
+  "journal": "PLoS ONE",
+  "volume_pages": "10(6):e0128451",
+  "doi": "10.1371/journal.pone.0128451",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4456364/",
+  "kind": "human correlational",
+  "design": "Three studies of what sets off being moved, which emotions it contains, how people appraise the events and how the state feels, for events from one's own life, from the news and from fiction.",
+  "finding": "Most moving events were about important relationships and turning points in life, especially death, birth, marriage, separation and reunion. Sadness and joy were the two main ingredients, and both the sad and the joyful kind mixed positive and negative feeling. Being moved was felt as highly intense although arousal was only low to medium. People rated the events as not caused by themselves, not in their power to change, and in line with social norms and their own ideals.",
+  "limits": "German-language studies based on recalled or described episodes. Awe was not a comparison condition: the authors write that their German-language data do not speak to awe at all. They argue, without testing it, that being moved belongs with attachment and bonding feelings while awe implies a distance in power between the person and the object. The abstract gives no sample sizes.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "pleasure",
+   "theory",
+   "method"
   ]
  },
  {
@@ -2918,6 +4227,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "mogan2017",
+  "authors": "Mogan R, Fischer R, Bulbulia JA",
+  "year": 2017,
+  "title": "To be in synchrony or not? A meta-analysis of synchrony's effects on behavior, perception, cognition and affect",
+  "journal": "Journal of Experimental Social Psychology",
+  "volume_pages": "72:13-20",
+  "doi": "10.1016/j.jesp.2017.03.009",
+  "url": "https://doi.org/10.1016/j.jesp.2017.03.009",
+  "kind": "review or theory",
+  "design": "Meta-analysis of experiments that compared acting in synchrony with a control condition, with four outcomes: prosocial behavior, perceived social bonding, social cognition and positive feeling. Secondary sources give the number of studies as 42.",
+  "finding": "Synchrony had a positive effect on all four outcomes: medium for prosocial behavior, small to medium for bonding and social cognition, and small for positive feeling. In larger groups synchrony raised prosocial behavior and positive feeling more. Group size made no difference for bonding or social cognition.",
+  "limits": "It pools small laboratory studies with short tasks, and it did not separate studies by whether the experimenter was blind to the condition. A second meta-analysis that did so found the behavioral effect only where experimenters were not blind (rennung2016). No outcome is awe.",
+  "verified": "partly",
+  "topics": [
+   "method",
+   "culture"
+  ],
+  "discipline": "music"
+ },
+ {
   "id": "monroy2025",
   "authors": "Monroy M, Amster M, Eagle J, Zerwas FK, Keltner D, Lopez JE",
   "year": 2025,
@@ -2971,6 +4300,50 @@ window.AWE.evidence = [
   "limits": "Conceptual scheme with limited direct tests; class depends on projective size, so Earth seen from an airplane counts as vista space.",
   "verified": "yes",
   "topics": [
+   "space"
+  ]
+ },
+ {
+  "id": "moyes2017",
+  "authors": "Moyes H, Rigoli L, Huette S, Montello DR, Matlock T, Spivey MJ",
+  "year": 2017,
+  "title": "Darkness and the Imagination: The Role of Environment in the Development of Spiritual Beliefs",
+  "journal": "The Oxford Handbook of Light in Archaeology (Oxford University Press)",
+  "volume_pages": "pp. 84-104",
+  "doi": "10.1093/oxfordhb/9780198788218.013.4",
+  "url": "https://doi.org/10.1093/oxfordhb/9780198788218.013.4",
+  "kind": "review or theory",
+  "design": "Book chapter by an archaeologist, a geographer and cognitive scientists. It reviews research on how darkness affects mood, perception and thinking, draws on cross-cultural evidence that the dark zones of caves have been used for ritual since the first modern humans, and reports an experiment by the authors.",
+  "finding": "The authors argue that shared human reactions to darkness, bodily reactions included, stir the imagination in similar ways across cultures and lead to what they call transcendental or imaginary thinking. On this view the natural environment 'is not a passive player but a causative agent' in the rise of supernatural beliefs.",
+  "limits": "An argument supported by a review and by one experiment whose design and results were not seen for this record. Awe is not measured. The ritual use of caves has other possible explanations, such as shelter, rarity and difficulty of access.",
+  "verified": "partly",
+  "topics": [
+   "light",
+   "space",
+   "culture",
+   "theory",
+   "geo"
+  ]
+ },
+ {
+  "id": "mulvey2026",
+  "authors": "Mulvey KL, Deutsch AR, Cooper C, Absher R, Atkinson N, Wilson B, Cerda-Smith J, Batul M, Martens LL, Hartstone-Rose A",
+  "year": 2026,
+  "title": "Awe in nature fosters science identity and belonging in participatory scientists during an eclipse",
+  "journal": "People and Nature",
+  "volume_pages": "8(7):2295-2303",
+  "doi": "10.1002/pan3.70347",
+  "url": "https://doi.org/10.1002/pan3.70347",
+  "kind": "human correlational",
+  "design": "A citizen science project in which 528 volunteers aged 8 to 80 recorded animal behavior during the total solar eclipse of 8 April 2024 in North America. Afterwards they answered a survey about awe, about seeing themselves as a science person (science identity) and about feeling they belong in science. The survey asked them to look back; there was no measurement before the eclipse.",
+  "finding": "Volunteers who saw totality reported more awe than those who saw only a partial eclipse. Seeing larger changes in animal behavior went with more awe. Awe predicted gains in science identity and belonging, and statistically carried the effect of seeing totality.",
+  "limits": "A look-back survey of volunteers who had signed up for a science project, so the sample is not typical and memory may color the answers. Where a person stood (totality or partial) was not assigned at random. No effect sizes were seen.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "apply",
+   "method",
    "space"
   ]
  },
@@ -3033,6 +4406,27 @@ window.AWE.evidence = [
   "topics": [
    "space",
    "geo"
+  ]
+ },
+ {
+  "id": "negami2020",
+  "authors": "Negami HR",
+  "year": 2020,
+  "title": "Investigating positive and threat-based awe in natural and built environments",
+  "journal": "University of Waterloo (thesis, Department of Psychology)",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://uwspace.uwaterloo.ca/handle/10012/16318",
+  "kind": "human experiment",
+  "design": "Three online studies with videos. Study 1 (116 people) used videos of natural phenomena meant to give positive awe, threat-based awe or no awe. Study 2 (100 people) did the same with videos of architecture. Study 3 (85 people) compared positive awe from nature and from architecture with a control video.",
+  "finding": "In Study 1 threat-based awe brought more powerlessness and fear than positive awe, and both kinds made people rate their own size as smaller. In Study 2 both architecture videos also made the self feel smaller, but the video meant to give threat-based awe mostly gave positive awe. In Study 3 positive awe from nature and from architecture both raised feelings of universality and of connection with people around the world, compared with the control.",
+  "limits": "A thesis, not a peer-reviewed article. Online videos, so effects are mild. The attempt to produce threat-based awe with architecture failed, so nothing here shows that buildings can or cannot frighten.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "arch",
+   "fear",
+   "space"
   ]
  },
  {
@@ -3130,6 +4524,49 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "noordewier2024",
+  "authors": "Noordewier MK, Gocłowska MA",
+  "year": 2024,
+  "title": "Shared and unique features of epistemic emotions: Awe, surprise, curiosity, interest, confusion, and boredom",
+  "journal": "Emotion",
+  "volume_pages": "24(4):1029-1048",
+  "doi": "10.1037/emo0001314",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38095942/",
+  "kind": "human experiment",
+  "design": "Two experiments in which each participant recalled an episode of one emotion: awe, surprise, curiosity, interest, confusion or boredom. They then rated what set it off, how it felt and what it made them want to do. The ratings were analysed as a network and compared between emotions.",
+  "finding": "Awe, surprise and interest were relatively positive; with curiosity they went with arousal, a sense of being able to cope, and approach. Awe was tied to exceeded expectations, while surprise was tied to both exceeded and contradicted expectations. Curiosity and confusion went with having too little information, while awe and interest went with having enough. All except boredom went with exploring, and this was strongest for curiosity and interest.",
+  "limits": "Recalled episodes and self-report, so the study describes how people remember and label these feelings. The abstract gives no sample sizes. Wonder was not included.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "amaze",
+   "theory",
+   "method"
+  ]
+ },
+ {
+  "id": "norton2014",
+  "authors": "Norton MI, Gino F",
+  "year": 2014,
+  "title": "Rituals alleviate grieving for loved ones, lovers, and lotteries",
+  "journal": "Journal of Experimental Psychology: General",
+  "volume_pages": "143(1):266-272",
+  "doi": "10.1037/a0031772",
+  "url": "https://doi.org/10.1037/a0031772",
+  "kind": "human experiment",
+  "design": "Three experiments on mourning rituals after a loss: the death of a loved one, the end of a relationship, or losing a lottery. Participants were asked to reflect on rituals they had performed in the past, or were assigned to carry out a new ritual after a loss.",
+  "finding": "People who recalled or performed a ritual reported less grief. A stronger feeling of control explained the link. The benefit appeared 'not only to individuals who professed a belief in rituals' effectiveness but also to those who did not'.",
+  "limits": "Grief was self-reported, and losing a lottery in a laboratory is a mild loss. These are private rituals, not collective ceremonies, and awe was not measured. One author, Francesca Gino, later had other papers retracted after a data-misconduct inquiry and lost her tenure at Harvard in 2025. This paper carried no retraction notice in PubMed or OpenAlex when checked, but treat it with care until it is independently replicated.",
+  "verified": "yes",
+  "topics": [
+   "theory",
+   "method",
+   "apply"
+  ],
+  "discipline": "anthropology"
+ },
+ {
   "id": "nye1994",
   "authors": "Nye DE",
   "year": 1994,
@@ -3169,6 +4606,27 @@ window.AWE.evidence = [
    "sound",
    "culture",
    "method"
+  ]
+ },
+ {
+  "id": "obi2024",
+  "authors": "O'Bi A, Yang F",
+  "year": 2024,
+  "title": "Seeing awe: How children perceive awe-inspiring visual experiences",
+  "journal": "Child Development",
+  "volume_pages": "95(4):1271-1286",
+  "doi": "10.1111/cdev.14069",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38294048/",
+  "kind": "human experiment",
+  "design": "Four preregistered studies with 444 US children aged 4 to 9, tested in 2020 to 2023. Children watched awe-inspiring scenes (expansive nature, natural disasters and, in Study 4, slow-motion films of objects) and everyday scenes, and reported what they perceived and felt.",
+  "finding": "Expansive nature and natural disaster scenes raised perceived vastness, the wish to explore and awareness of the unknown more than everyday scenes did (effect sizes d from 0.32 to 1.76). In Study 4 all three kinds of awe scene, the slow-motion objects included, drew more awe and more motivation to learn than everyday scenes.",
+  "limits": "Video clips and simple self-report by young children. Slow motion stretches time, not size, so this is only indirect evidence for awe at small things. The abstract does not say what the slow-motion clips showed.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "method",
+   "apply"
   ]
  },
  {
@@ -3306,6 +4764,49 @@ window.AWE.evidence = [
   "verified": "partly",
   "topics": [
    "awe"
+  ]
+ },
+ {
+  "id": "passmore2017",
+  "authors": "Passmore H-A, Holder MD",
+  "year": 2017,
+  "title": "Noticing nature: Individual and social benefits of a two-week intervention",
+  "journal": "The Journal of Positive Psychology",
+  "volume_pages": "12(6):537-546",
+  "doi": "10.1080/17439760.2016.1221126",
+  "url": "https://doi.org/10.1080/17439760.2016.1221126",
+  "kind": "human experiment",
+  "design": "Two-week randomized intervention with 395 undergraduates in three groups. One group paid attention to how nature in their everyday surroundings made them feel, photographed it and described the emotion. One did the same for human-built objects. One carried on as usual.",
+  "finding": "Afterwards the nature group was higher than both other groups in net positive feeling, in elevating experiences, in a general sense of connectedness (to other people, to nature and to life as a whole) and in prosocial orientation. Trait connectedness to nature and engagement with beauty did not change the size of the benefit.",
+  "limits": "Students, self-report and two weeks, with no follow-up mentioned in the abstract. 'Elevating experiences' is a broader category than awe. Participants knew which group they were in. First published online in 2016.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "pleasure",
+   "geo",
+   "apply"
+  ]
+ },
+ {
+  "id": "pearce2017",
+  "authors": "Pearce J, Strickland-Munro J, Moore SA",
+  "year": 2017,
+  "title": "What fosters awe-inspiring experiences in nature-based tourism destinations?",
+  "journal": "Journal of Sustainable Tourism",
+  "volume_pages": "25(3):362-378",
+  "doi": "10.1080/09669582.2016.1213270",
+  "url": "https://doi.org/10.1080/09669582.2016.1213270",
+  "kind": "human correlational",
+  "design": "Forty-nine interviews with tourists in the remote Kimberley region of north-western Australia. Each was asked: 'what has been your most awe-inspiring experience and why?' The answers were sorted into themes.",
+  "finding": "Five kinds of thing lay behind the awe-inspiring experiences: marine animals, beauty (aesthetics), ecological phenomena, vast geological landscapes, and moments of reflection that put things in perspective.",
+  "limits": "Forty-nine interviews in one remote region, recalling events afterwards. The question itself supplied the word 'awe-inspiring', and no rating scale was used. Only the abstract was read, so it is not confirmed here which sites or events fall under 'ecological phenomena' or 'geological landscapes'. The article was published online in 2016.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "geo",
+   "space",
+   "method",
+   "apply"
   ]
  },
  {
@@ -3488,6 +4989,70 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "pizarro2021",
+  "authors": "Pizarro JJ, Basabe N, Fernández I, Carrera P, Apodaca P, Man Ging CI, Cusi O, Páez D",
+  "year": 2021,
+  "title": "Self-transcendent emotions and their social effects: Awe, elevation and kama muta promote a human identification and motivations to help others",
+  "journal": "Frontiers in Psychology",
+  "volume_pages": "12:709859",
+  "doi": "10.3389/fpsyg.2021.709859",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8473748/",
+  "kind": "human correlational",
+  "design": "1,064 university students in Spain and Ecuador each filled in one of three questionnaires (awe, elevation, or kama muta, the feeling of being moved) after each of three videos: horse riders in vast Mongolian grassland (for awe), the life of Nelson Mandela (for elevation) and a doctor who cancels a patient's bill out of gratitude (for kama muta).",
+  "finding": "All three emotions were related to feeling one with all humanity and to wanting to help others, with elevation strongest for helping. The questionnaires did not stay with their own videos: all three, the awe questionnaire included, gave their highest scores for the video about the doctor. The authors write that they were 'not able to fully distinguish these three emotions'.",
+  "limits": "No control video, so the authors treat the study as correlational. No participant filled in more than one questionnaire, so the overlap between the scales could not be measured directly. Students only.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "culture",
+   "method"
+  ]
+ },
+ {
+  "id": "playfair1805",
+  "authors": "Playfair J",
+  "year": 1805,
+  "title": "Biographical Account of the late Dr James Hutton, F.R.S. Edin.",
+  "journal": "Transactions of the Royal Society of Edinburgh; reprinted in 1997 in Earth and Environmental Science Transactions of the Royal Society of Edinburgh",
+  "volume_pages": "reprint: 88(S1):39-99",
+  "doi": "10.1017/S0263593300090039",
+  "url": "https://science.nasa.gov/earth/earth-observatory/the-abyss-of-time-92598",
+  "kind": "book",
+  "design": "A memoir of the geologist James Hutton by his friend John Playfair. It includes Playfair's account of a boat trip in 1788 with Hutton to Siccar Point on the coast of Scotland, where gently sloping sandstone lies on top of older, nearly vertical grey rock. Hutton's own theory was printed in 1788, the year of the trip (Transactions of the Royal Society of Edinburgh 1(2):209-304, DOI 10.1017/S0080456800029227).",
+  "finding": "Playfair wrote of that day: 'The mind seemed to grow giddy by looking so far into the abyss of time' (wording as given by NASA Earth Observatory). It is an early first-person report of a strong feeling set off by the length of time that rocks imply, not by their size. Geologists now estimate that tens of millions of years separate the two rock units.",
+  "limits": "One man's memory, published about 17 years after the day and in praise of a dead friend. It shows that such a feeling was reported, not that people in general feel awe at geological time. The wording differs between sources ('so far into' on the NASA page, 'so far back into' on the Scottish Geology Trust page), and the original page was not opened.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "wonder",
+   "geo",
+   "theory",
+   "culture"
+  ]
+ },
+ {
+  "id": "powell2012",
+  "authors": "Powell RB, Brownlee MTJ, Kellert SR, Ham SH",
+  "year": 2012,
+  "title": "From awe to satisfaction: immediate affective responses to the Antarctic tourism experience",
+  "journal": "Polar Record",
+  "volume_pages": "48(2):145-156",
+  "doi": "10.1017/S0032247410000720",
+  "url": "https://doi.org/10.1017/S0032247410000720",
+  "kind": "human correlational",
+  "design": "On-site survey of Antarctic tourists at the end of their trip. Besides satisfaction ratings, tourists answered the open question 'How did this Antarctic experience affect you?'. The answers were coded with themes from Kellert's typology of environmental values, and each was checked for signs of an awe experience.",
+  "finding": "Tourists described five sub-dimensions of awe: the relationship between nature and humans, spiritual connection, transformative experience, goal clarification and a sense of feeling humbled. Many described more than one.",
+  "limits": "Self-selected, paying visitors asked on the spot, with no comparison group and no follow-up. The sample size and the share of answers coded as awe were not seen. First published online in 2011.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "space",
+   "geo",
+   "apply"
+  ]
+ },
+ {
   "id": "prade2023",
   "authors": "Prade C, Saroglou V",
   "year": 2023,
@@ -3549,6 +5114,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "price2021",
+  "authors": "Price CA, Greenslit JN, Applebaum L, Harris N, Segovia G, Quinn KA, Krogh-Jespersen S",
+  "year": 2021,
+  "title": "Awe & Memories of Learning in Science and Art Museums",
+  "journal": "Visitor Studies",
+  "volume_pages": "24(2):137-165",
+  "doi": "10.1080/10645578.2021.1907152",
+  "url": "https://doi.org/10.1080/10645578.2021.1907152",
+  "kind": "human correlational",
+  "design": "Survey of 899 visitors as they left art and science museums of different sizes, with 550 of them surveyed again about one week later. The survey used a scale of positive and negative awe-related perceptions and asked what people remembered learning.",
+  "finding": "Awe-related perceptions were much the same across institutions, with only one significant difference, and this held when the museums were grouped as art or science. Memories of deep learning or emotional experiences were only weakly related to how much awe people reported. The strongest links were with memories of emotional connection and of being surprised. Prior knowledge was a strong and consistent predictor of positive awe.",
+  "limits": "Visitors chose to come and to answer. Everything is self-report, and the link between knowledge and awe is a correlation. The abstract does not name the museums or give effect sizes.",
+  "verified": "partly",
+  "topics": [
+   "awe",
+   "wonder",
+   "apply",
+   "method"
+  ]
+ },
+ {
   "id": "putkinen2025",
   "authors": "Putkinen V, Seppälä K, Harju H, Hirvonen J, Karlsson HK, Nummenmaa L",
   "year": 2025,
@@ -3568,6 +5154,27 @@ window.AWE.evidence = [
    "pharm",
    "method"
   ]
+ },
+ {
+  "id": "paez2015",
+  "authors": "Páez D, Rimé B, Basabe N, Wlodarczyk A, Zumeta L",
+  "year": 2015,
+  "title": "Psychosocial effects of perceived emotional synchrony in collective gatherings",
+  "journal": "Journal of Personality and Social Psychology",
+  "volume_pages": "108(5):711-729",
+  "doi": "10.1037/pspi0000014",
+  "url": "https://doi.org/10.1037/pspi0000014",
+  "kind": "human correlational",
+  "design": "Four studies of people who took part in folkloric marches or protest demonstrations: two correlational, one that followed people over time, and one experiment. The key measure is perceived emotional synchrony, a questionnaire about feeling the same emotion as the people around you.",
+  "finding": "Taking part strengthened collective identity, identity fusion and social integration, and raised self-esteem, sense of efficacy, positive feeling and positive beliefs about society. Perceived emotional synchrony statistically carried these effects. The authors present this as the first test of Durkheim's account of collective effervescence as a whole.",
+  "limits": "Three of the four studies cannot show cause. Synchrony is what people say they felt, not a measured alignment of bodies or feelings. People chose to attend. Awe was not among the measures named in the abstract.",
+  "verified": "yes",
+  "topics": [
+   "culture",
+   "theory",
+   "method"
+  ],
+  "discipline": "sociology"
  },
  {
   "id": "perez2023",
@@ -3609,6 +5216,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "rappaport1999",
+  "authors": "Rappaport RA",
+  "year": 1999,
+  "title": "Ritual and Religion in the Making of Humanity",
+  "journal": "Cambridge University Press",
+  "volume_pages": "ISBN 9780511814686 (online edition)",
+  "doi": "10.1017/CBO9780511814686",
+  "url": "https://doi.org/10.1017/CBO9780511814686",
+  "kind": "book",
+  "design": "A long work of theory that joins ecological and cognitive anthropology, with examples from anthropology, history, philosophy and comparative religion.",
+  "finding": "Rappaport defines ritual as 'the performance of more or less invariant sequences of formal acts and utterances not entirely encoded by the performers' (page 24). Two things follow in his account. The form is fixed and comes from outside the performers, and by performing it they publicly accept an order they did not write, whatever they privately believe. The publisher's summary says ritual 'constructs the conceptions which we take to be religious'.",
+  "limits": "A theory, not a set of findings. It makes ritual the foundation of religion and of social trust, which is hard to test. The publisher notes that the book is itself partly religious in aim. Strong feeling is not required by the definition: a dull ritual still counts.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "theory"
+  ],
+  "discipline": "anthropology"
+ },
+ {
   "id": "reinermanjones2013",
   "authors": "Reinerman-Jones L, Sollins B, Gallagher S, Janz B",
   "year": 2013,
@@ -3628,6 +5255,87 @@ window.AWE.evidence = [
    "space",
    "method"
   ]
+ },
+ {
+  "id": "rennung2016",
+  "authors": "Rennung M, Göritz AS",
+  "year": 2016,
+  "title": "Prosocial consequences of interpersonal synchrony: A meta-analysis",
+  "journal": "Zeitschrift für Psychologie",
+  "volume_pages": "224(3):168-189",
+  "doi": "10.1027/2151-2604/a000252",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137339/",
+  "kind": "review or theory",
+  "design": "Meta-analysis of 60 published and unpublished experiments from 42 articles. Each compared a synchrony condition with at least one control. The authors coded whether the experimenter was blind to the hypothesis or condition and whether the synchrony was intended by the participants.",
+  "finding": "Synchrony had a medium effect on prosocial attitudes and on prosocial behavior (behavior: g = 0.45, or 0.31 after a correction for missing studies). The effect depended on the experimenter. For behavior, g was larger by 0.52 when the experimenter was not blind. In the nine experiments with a blind experimenter the behavioral effect could not be told apart from zero (p = .58). The effect on attitudes was smaller with blind experimenters but remained.",
+  "limits": "Only nine experiments had a blind experimenter, so the null result for behavior is itself uncertain. Some studies gave no information on blinding. The experiments are short laboratory tasks, far from a real ceremony. The authors call practical recommendations premature.",
+  "verified": "yes",
+  "topics": [
+   "method",
+   "culture"
+  ],
+  "discipline": "music"
+ },
+ {
+  "id": "resnick2017",
+  "authors": "Resnick I, Newcombe NS, Shipley TF",
+  "year": 2017,
+  "title": "Dealing with Big Numbers: Representation and Understanding of Magnitudes Outside of Human Experience",
+  "journal": "Cognitive Science",
+  "volume_pages": "41(4):1020-1041",
+  "doi": "10.1111/cogs.12388",
+  "url": "https://doi.org/10.1111/cogs.12388",
+  "kind": "human experiment",
+  "design": "The study looked at the errors people make when they estimate very large sizes and very long times, such as geologic time, and tested a teaching activity called hierarchical alignment, which relates unfamiliar scales step by step to familiar ones.",
+  "finding": "People have difficulty reasoning about magnitudes outside direct human experience. The activity made estimates of large times and large distances more accurate, and the gain carried over to estimates of the numbers attached to events and objects. Performance differed between time, space and number, which suggests people store different rough categories for each.",
+  "limits": "The abstract gives no sample size or effect sizes. The outcome is accuracy of estimates, not feeling, and awe was not measured. The description of hierarchical alignment given here is a plain-language gloss, since the abstract only names the method. The article was published online in 2016.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "method",
+   "apply"
+  ]
+ },
+ {
+  "id": "reynolds1987",
+  "authors": "Reynolds CW",
+  "year": 1987,
+  "title": "Flocks, herds and schools: A distributed behavioral model",
+  "journal": "ACM SIGGRAPH Computer Graphics",
+  "volume_pages": "21(4):25-34",
+  "doi": "10.1145/37402.37406",
+  "url": "https://www.red3d.com/cwr/boids/",
+  "kind": "review or theory",
+  "design": "A computer model made for animation, developed in 1986 and presented at the SIGGRAPH conference in 1987. Each simulated bird ('boid') steers by three rules that use only nearby flockmates: separation (avoid crowding them), alignment (steer toward their average heading) and cohesion (move toward their average position). The neighborhood is set by a distance and an angle around the direction of flight.",
+  "finding": "Lifelike flocking appears from the three local rules, with no leader and no global plan. The author reports that the film Batman Returns (1992) was the first to use the model, for swarms of bats and flocks of penguins.",
+  "limits": "A model built to look right, not fitted to measurements of birds. Its neighborhood is a fixed distance, while real starlings were later found to track a fixed number of neighbors (ballerini2008). The murmuration scene on this site uses this kind of model as an illustration.",
+  "verified": "partly",
+  "topics": [
+   "theory",
+   "method",
+   "space"
+  ]
+ },
+ {
+  "id": "rincon2025",
+  "authors": "Rincón-Unigarro C, da Costa-Dutra S, Cisneros-Rodríguez MJ, Díaz-Fuentes L, Giraldo-Castillo N, Murcia-Infante A, Páez D, Vargas-López M, Vásquez-Velásquez S",
+  "year": 2025,
+  "title": "Ritual's collective effervescence, awe, and social identity: Psychosocial effects of the Pasto carnival",
+  "journal": "Frontiers in Psychology",
+  "volume_pages": "16:1566499",
+  "doi": "10.3389/fpsyg.2025.1566499",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643837/",
+  "kind": "human correlational",
+  "design": "Survey of 163 performers in the 2023 Carnaval de Negros y Blancos in Pasto, Colombia: 73 dancers, 47 players and 43 other artists. They rated the quality of their experience (shared attention, moving together, perceived emotional synchrony, identity fusion), the awe they felt, and how strongly they identified with their community, their nation and all humanity.",
+  "finding": "A stronger experience of collective effervescence went with more awe (path coefficient 0.70). Awe in turn was linked to helping one's own group (0.40) and to identifying with the community (0.18). It was not reliably linked to identifying with the nation or with all humanity. This is one of the few studies that measured awe by name in a traditional festival.",
+  "limits": "The survey was taken 7 months after the carnival, so it measures remembered awe. The sample is small and was recruited by snowball through group leaders. Everything is self-report at one time point, so the mediation is a statistical pattern and not proof of cause. Performers only, not spectators.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "culture",
+   "method"
+  ],
+  "discipline": "sociology"
  },
  {
   "id": "rogan1997",
@@ -3666,6 +5374,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "sagan1977",
+  "authors": "Sagan C",
+  "year": 1977,
+  "title": "The Dragons of Eden: Speculations on the Evolution of Human Intelligence",
+  "journal": "Random House",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://cse.iitk.ac.in/users/amit/books/sagan-1977-dragons-of-eden.html",
+  "kind": "book",
+  "design": "Popular science book by an astronomer. Its first chapter introduces the 'Cosmic Calendar', which maps the whole history of the universe onto one calendar year. Sagan used the age then accepted, about 15 billion years.",
+  "finding": "On Sagan's scale one second stands for about 476 years, and 'All of recorded history occupies the last ten seconds of December 31.' With today's age of 13.787 billion years, one second stands for about 437 years, our species appears about 12 minutes before midnight, and writing about 12 seconds before midnight.",
+  "limits": "A teaching device, not a study. The dates of events have been revised since 1977, so the numbers on this site are recalculated. Whether the calendar produces awe or only a shrug has not been tested, as far as this search found.",
+  "verified": "partly",
+  "topics": [
+   "theory",
+   "wonder",
+   "apply",
+   "culture"
+  ]
+ },
+ {
   "id": "salimpoor2011",
   "authors": "Salimpoor VN, Benovoy M, Larcher K, Dagher A, Zatorre RJ",
   "year": 2011,
@@ -3699,6 +5428,51 @@ window.AWE.evidence = [
   "verified": "yes",
   "topics": [
    "light"
+  ]
+ },
+ {
+  "id": "schindler2017",
+  "authors": "Schindler I, Hosoya G, Menninghaus W, Beermann U, Wagner V, Eid M, Scherer KR",
+  "year": 2017,
+  "title": "Measuring aesthetic emotions: A review of the literature and a new assessment tool",
+  "journal": "PLoS ONE",
+  "volume_pages": "12(6):e0178899",
+  "doi": "10.1371/journal.pone.0178899",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459466/",
+  "kind": "human correlational",
+  "design": "The authors reviewed earlier questionnaires about feelings in response to music, literature, film, painting, advertisements, design and architecture. From this they built the Aesthetic Emotions Scale (Aesthemos): 21 feelings with two items each. The German version was tested on 494 people who had just attended one of 25 events such as concerts, plays, exhibitions and films.",
+  "finding": "In the factor analysis, the awe items grouped with the feeling of beauty, fascination, being moved and enchantment in a factor the authors call 'prototypical aesthetic emotions'. Knowledge feelings (interest, intellectual challenge, insight) formed a separate factor, and so did humor and joy; the surprise items loaded mainly with the prototypical group. The awe score, made of the items 'Felt awe' and 'I found it sublime', correlated .46 with fascination, .46 with enchantment, .39 with being moved, .34 with nostalgia, .33 with beauty and liking, .32 with interest, .30 with surprise and -.04 with humor.",
+  "limits": "The two awe items did not hang together well: reliability (Cronbach's alpha) was .55, the lowest of the 21 scales. The sample was German-speaking and highly educated, all at arts events, and feelings were reported afterward, not moment by moment. Nature and buildings were not tested in this study.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "amaze",
+   "amuse",
+   "pleasure",
+   "arch",
+   "sound",
+   "method"
+  ]
+ },
+ {
+  "id": "schindler2013",
+  "authors": "Schindler I, Zink V, Windrich J, Menninghaus W",
+  "year": 2013,
+  "title": "Admiration and adoration: Their different ways of showing and shaping who we are",
+  "journal": "Cognition and Emotion",
+  "volume_pages": "27(1):85-118",
+  "doi": "10.1080/02699931.2012.698253",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22780565/",
+  "kind": "review or theory",
+  "design": "Theoretical paper that draws on several disciplines. It builds prototype descriptions of admiration and of adoration, which the authors say has also been called worship or reverence, and compares how people appraise the object and what they are moved to do.",
+  "finding": "Admiration makes people take up and imitate the ideals of an outstanding role model, so its main function is individual learning and change. Adoration makes people hold to the teachings and expectations of a figure seen as superhuman or sacred, so its main function is to bind communities together.",
+  "limits": "A conceptual account with no new data. Awe is not the subject, and the paper does not test where reverence ends and awe begins.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "culture"
   ]
  },
  {
@@ -3843,6 +5617,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "severin2022",
+  "authors": "Severin MI, Raes F, Notebaert E, Lambrecht L, Everaert G, Buysse A",
+  "year": 2022,
+  "title": "A Qualitative Study on Emotions Experienced at the Coast and Their Influence on Well-Being",
+  "journal": "Frontiers in Psychology",
+  "volume_pages": "13:902122",
+  "doi": "10.3389/fpsyg.2022.902122",
+  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.902122/full",
+  "kind": "human correlational",
+  "design": "Preregistered interview study. Eight residents of the Belgian coast aged 21 to 25 were interviewed by video call between October and December 2020. The transcripts were analysed with interpretative phenomenological analysis, a method for the close reading of individual experience.",
+  "finding": "Five themes emerged: the coast as a safe haven, emotional restoration, awe, nostalgia, and ways of handling emotion such as reflection. Participants tied awe to the size and power of the sea, to storms and high waves, to the tides and to what lies beyond the horizon. One called the sea 'such a large body of water that we do not control'.",
+  "limits": "Eight young people from one coast, interviewed online during a pandemic wave. The study describes experience. It cannot show how common that experience is or what causes it.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "space",
+   "geo"
+  ]
+ },
+ {
   "id": "shiota2003",
   "authors": "Shiota MN, Campos B, Keltner D",
   "year": 2003,
@@ -3935,6 +5730,25 @@ window.AWE.evidence = [
    "pleasure",
    "pharm",
    "method"
+  ]
+ },
+ {
+  "id": "silvia2008",
+  "authors": "Silvia PJ",
+  "year": 2008,
+  "title": "Interest: The curious emotion",
+  "journal": "Current Directions in Psychological Science",
+  "volume_pages": "17(1):57-60",
+  "doi": "10.1111/j.1467-8721.2008.00548.x",
+  "url": "https://doi.org/10.1111/j.1467-8721.2008.00548.x",
+  "kind": "review or theory",
+  "design": "Short review of research on interest as an emotion. It asks whether interest is like other emotions, what it is for, what makes something interesting, and whether interest is only another word for happiness.",
+  "finding": "Interest is treated as an emotion in its own right, different from happiness, whose job is to build knowledge and skill. In his open textbook chapter 'Knowledge emotions: Feelings that foster learning, exploring, and reflecting' (Noba), Silvia writes that interest follows two judgments (that something is new, and that one can cope with or understand it) and names four knowledge emotions: surprise, interest, confusion and awe. There he describes awe as coming from two judgments, vastness and accommodation, and as the deepest and probably least common of the four.",
+  "limits": "A brief overview with no new data. Only the abstract of the 2008 paper was read; the two-judgment account and the grouping of awe with the 'knowledge emotions' are reported from Silvia's own textbook chapter, not from this paper.",
+  "verified": "partly",
+  "topics": [
+   "wonder",
+   "theory"
   ]
  },
  {
@@ -4101,6 +5915,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "stack2011",
+  "authors": "Stack DW, Peter N, Manning RE, Fristrup KM",
+  "year": 2011,
+  "title": "Reducing visitor noise levels at Muir Woods National Monument using experimental management",
+  "journal": "The Journal of the Acoustical Society of America",
+  "volume_pages": "129(3):1375-1380",
+  "doi": "10.1121/1.3531803",
+  "url": "https://doi.org/10.1121/1.3531803",
+  "kind": "human experiment",
+  "design": "Field experiment in an old-growth redwood park near San Francisco. Signs declaring a 'quiet zone' in Cathedral Grove, or a 'quiet day' for the whole park, were posted on a randomized schedule that included control days without signs. Sound levels were measured and visitors were surveyed.",
+  "finding": "Sound levels fell substantially on days with signs. Visitors strongly supported the signs and said they had deliberately made less noise. The National Park Service reports the drop in the quiet zone as 3 decibels, which it equates to about 1,200 fewer visitors.",
+  "limits": "One park. The study measured noise and approval, not awe or any other emotion. The abstract gives no numbers; the 3 decibel figure comes from a Park Service summary.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "apply",
+   "geo",
+   "method"
+  ]
+ },
+ {
   "id": "stamkou2023",
   "authors": "Stamkou E, Brummelman E, Dunham R, Nikolic M, Keltner D",
   "year": 2023,
@@ -4143,6 +5978,45 @@ window.AWE.evidence = [
    "method"
   ],
   "discipline": "anthropology"
+ },
+ {
+  "id": "stellar2018",
+  "authors": "Stellar JE, Gordon A, Anderson CL, Piff PK, McNeil GD, Keltner D",
+  "year": 2018,
+  "title": "Awe and humility",
+  "journal": "Journal of Personality and Social Psychology",
+  "volume_pages": "114(2):258-269",
+  "doi": "10.1037/pspi0000109",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28857578/",
+  "kind": "human experiment",
+  "design": "Five studies: ratings of participants' humility by their friends, a two-week diary, two experiments that induced awe and compared it with neutral and positive control conditions, and a study that compared an expansive, awe-inducing view with a neutral view.",
+  "finding": "People who often feel awe were rated as more humble by friends and reported more humility over two weeks, with other positive emotions controlled. Induced awe led people to give a more balanced account of their strengths and weaknesses and to credit outside forces for their achievements. A smaller sense of self explained the link between awe and humility.",
+  "limits": "Humility is treated as an outcome of awe, not as a feeling next to it. The mediation is statistical. The abstract gives no sample sizes or effect sizes.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory",
+   "ethics"
+  ]
+ },
+ {
+  "id": "stellar2017",
+  "authors": "Stellar JE, Gordon AM, Piff PK, Cordaro D, Anderson CL, Bai Y, Maruskin LA, Keltner D",
+  "year": 2017,
+  "title": "Self-transcendent emotions and their social functions: Compassion, gratitude, and awe bind us to others through prosociality",
+  "journal": "Emotion Review",
+  "volume_pages": "9(3):200-207",
+  "doi": "10.1177/1754073916684557",
+  "url": "https://doi.org/10.1177/1754073916684557",
+  "kind": "review or theory",
+  "design": "Review with no new data. It sets out what defines the self-transcendent emotions as a group, then examines compassion, gratitude and awe: their expressive behavior, physiology and likely evolutionary origins.",
+  "finding": "Awe is placed in a family with compassion and gratitude and is described by what it does: these emotions bind people to others through helpful behavior. The authors propose that they 'emerged to help humans solve unique problems related to caretaking, cooperation, and group coordination in social interactions'. This defines awe by its social function, not by what triggers it.",
+  "limits": "Only the abstract was read, so the paper's own wording of the defining features and of awe is not quoted. A theory paper from the research group that also wrote the standard definition.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "theory"
+  ]
  },
  {
   "id": "stellar2015",
@@ -4278,6 +6152,69 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "tarr2015",
+  "authors": "Tarr B, Launay J, Cohen E, Dunbar R",
+  "year": 2015,
+  "title": "Synchrony and exertion during dance independently raise pain threshold and encourage social bonding",
+  "journal": "Biology Letters",
+  "volume_pages": "11(10):20150767",
+  "doi": "10.1098/rsbl.2015.0767",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4650190/",
+  "kind": "human experiment",
+  "design": "Experiment with 264 school students on Marajó Island, Brazil, in groups of three. Groups were randomly given one of four conditions for 10 minutes of movement to music: the same moves or different moves, and full-body dancing or small seated gestures. Pain threshold was measured with a blood pressure cuff before and after, and closeness was rated on questionnaires.",
+  "finding": "Moving in synchrony and moving with effort each raised pain threshold (p < 0.001 and p = 0.001) and each raised closeness to the two other dancers (p = 0.015 and p = 0.016). The two effects were independent. Closeness to absent classmates did not change by condition, and mood did not change by condition.",
+  "limits": "Pain threshold is a stand-in for endorphin release. No opioid was measured or blocked. Teenagers in one place, ten minutes, self-rated closeness. The bond reached only the people who danced together.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "culture",
+   "method"
+  ],
+  "discipline": "music"
+ },
+ {
+  "id": "taylor2019",
+  "authors": "Taylor PM, Uchida Y",
+  "year": 2019,
+  "title": "Awe or horror: differentiating two emotional responses to schema incongruence",
+  "journal": "Cognition and Emotion",
+  "volume_pages": "33(8):1548-1561",
+  "doi": "10.1080/02699931.2019.1578194",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30727825/",
+  "kind": "human correlational",
+  "design": "Two studies comparing recalled experiences of awe and of horror. Study 1 compared cognitive appraisals, that is, how people judged the event. Study 2 measured schema incongruence (the event does not fit one's mental framework) and the felt need for accommodation in awe, in horror and in a contrast emotion. Sample sizes are not in the abstract.",
+  "finding": "Schema incongruence and the need for accommodation stood out in both awe and horror and not in the contrast emotion. The two differed in kind: awe was elicited 'by spiritual vastness, horror by extremity'. The need for accommodation and uncertainty 'were significantly lower in awe than in horror', so awe-producing events seemed easier to take in. The need for accommodation is therefore present in awe but is not what sets awe apart.",
+  "limits": "Recalled episodes and self-report. The authors are based in Japan, and the abstract does not say where participants came from or give sample sizes or effect sizes. The last sentence of the finding is this module's reading, not the authors' wording.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "fear",
+   "theory",
+   "method",
+   "culture"
+  ]
+ },
+ {
+  "id": "taylor2022",
+  "authors": "Taylor PM, Uchida Y",
+  "year": 2022,
+  "title": "Horror, fear, and moral disgust are differentially elicited by different types of harm",
+  "journal": "Emotion",
+  "volume_pages": "22(2):346-361",
+  "doi": "10.1037/emo0001061",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35073109/",
+  "kind": "human experiment",
+  "design": "Three studies: a survey of personal experiences of horror, fear and moral disgust, then two experiments that varied features of a harmful event (abnormal or common, already happened or only threatened, relevant to oneself or not, extreme or mild, with or without someone to blame) and measured ratings of each emotion.",
+  "finding": "The three emotions answered to different aspects of harm. Horror rose with harm that was severe or abnormal and had already happened. Fear rose with harm that concerned oneself. Moral disgust rose when there was someone to blame. People also reported more disbelief and more sense that the event did not fit their mental framework during horror than during fear or moral disgust.",
+  "limits": "Self-report on recalled events and written scenarios. Awe was not measured here. The abstract gives no sample sizes.",
+  "verified": "yes",
+  "topics": [
+   "fear",
+   "theory",
+   "method"
+  ]
+ },
+ {
   "id": "taylor2011",
   "authors": "Taylor RP, Spehar B, Van Donkelaar P, Hagerhall CM",
   "year": 2011,
@@ -4317,6 +6254,27 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "trigger1990",
+  "authors": "Trigger BG",
+  "year": 1990,
+  "title": "Monumental architecture: A thermodynamic explanation of symbolic behaviour",
+  "journal": "World Archaeology",
+  "volume_pages": "22(2):119-132",
+  "doi": "10.1080/00438243.1990.9980135",
+  "url": "https://doi.org/10.1080/00438243.1990.9980135",
+  "kind": "review or theory",
+  "design": "Theoretical essay in archaeology that compares early civilizations. No participants.",
+  "finding": "People try to save energy when they produce and distribute goods, but the basic way they symbolize power is by spending energy conspicuously, because control of energy is the fundamental measure of power. This spending takes the form of monumental building, support of many non-producers, costly luxury goods and 'non-useful movement' such as processions and needlessly large rooms. This is why monuments become more prominent as inequality grows.",
+  "limits": "An argument from the archaeological record about what rulers built. It says nothing direct about what onlookers felt, and critics note that not every monument was built by a ruling elite.",
+  "verified": "partly",
+  "topics": [
+   "arch",
+   "theory",
+   "culture",
+   "ethics"
+  ]
+ },
+ {
   "id": "troscianko2012",
   "authors": "Troscianko T, Meese TS, Hinde S",
   "year": 2012,
@@ -4336,6 +6294,26 @@ window.AWE.evidence = [
    "culture",
    "apply"
   ]
+ },
+ {
+  "id": "turner1969",
+  "authors": "Turner V",
+  "year": 1969,
+  "title": "The Ritual Process: Structure and Anti-Structure",
+  "journal": "Routledge (reissue of the 1969 first edition)",
+  "volume_pages": "232 pages",
+  "doi": "10.4324/9781315134666",
+  "url": "https://www.routledge.com/The-Ritual-Process-Structure-and-Anti-Structure/Turner-Abrahams-Harris/p/book/9780202011905",
+  "kind": "book",
+  "design": "Fieldwork on the rituals of the Ndembu of Zambia, followed by comparative essays that carry van Gennep's middle phase over to other settings.",
+  "finding": "People in the middle phase of a ritual stand outside ordinary rank and role. Turner calls this condition liminality. Those who pass through it together can feel a direct bond as equals, which he calls communitas and sets against everyday social structure. On this view a ritual does not only confirm the social order. It also suspends it for a time.",
+  "limits": "An interpretation built on one society and on chosen comparisons, with no measurement. Later ethnography of Christian pilgrimage (Eade and Sallnow, Contesting the Sacred, 1991) found rival groups and competing meanings at shrines, so communitas is one possible outcome and not a rule.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "theory"
+  ],
+  "discipline": "anthropology"
  },
  {
   "id": "ullman1996",
@@ -4499,6 +6477,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "vandoren2018",
+  "authors": "Van Doren BM, Horton KG",
+  "year": 2018,
+  "title": "A continental system for forecasting bird migration",
+  "journal": "Science",
+  "volume_pages": "361(6407):1115-1118",
+  "doi": "10.1126/science.aat7526",
+  "url": "https://doi.org/10.1126/science.aat7526",
+  "kind": "fact",
+  "design": "The authors related 23 years of spring observations of migrating birds across the United States to atmospheric conditions, and built a model that forecasts how intense migration will be on a given night. The journal's summary says the observations came from radar.",
+  "finding": "The models explained up to 81% of the variation in migration intensity at heights from 0 to 3,000 meters, and 62 to 76% when forecasting 1 to 7 days ahead. On peak nights more than 500 million birds are probably in flight over the United States.",
+  "limits": "A study of birds, not of people. Most of this movement happens at night and overhead, so it passes unseen unless a forecast points to it. The paper covers spring only. The public BirdCast migration dashboard gives nightly estimates by county in spring and fall; that was confirmed on the BirdCast website, not in the paper.",
+  "verified": "yes",
+  "topics": [
+   "geo",
+   "method",
+   "apply"
+  ]
+ },
+ {
   "id": "vanelk2019",
   "authors": "van Elk M, Arciniegas Gomez MA, van der Zwaag W, van Schie HT, Sauter D",
   "year": 2019,
@@ -4556,6 +6554,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "vangennep1909",
+  "authors": "van Gennep A",
+  "year": 1909,
+  "title": "Les rites de passage (English: The Rites of Passage, translated by M. B. Vizedom and G. L. Caffee, 1960; second edition 2019)",
+  "journal": "University of Chicago Press (English editions); first published in French in 1909",
+  "volume_pages": "Second edition, 256 pages, ISBN 9780226629490",
+  "doi": "10.7208/chicago/9780226629520.001.0001",
+  "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo38180827.html",
+  "kind": "book",
+  "design": "A comparison of ceremonies that mark a change of place, age or status, such as birth, initiation, marriage, funerals and the crossing of a border or a doorway. The material is published ethnography from many societies.",
+  "finding": "These ceremonies share one structure in three phases. The publisher's page names them 'separation, liminality, and incorporation': leaving the old state, a middle phase on the threshold (Latin limen), and entry into the new state. Chapter II, 'The Territorial Passage', ties the pattern to physical crossings such as frontiers and doors.",
+  "limits": "A scheme for sorting rites, not a test of anything. It rests on second-hand reports and says nothing about what participants feel, so linking the threshold phase to awe is a later reading, not van Gennep's claim.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "theory"
+  ],
+  "discipline": "anthropology"
+ },
+ {
   "id": "vanhoren2024",
   "authors": "van Horen F, Meijers MHC, Zhang Y, Delaney M, Nezami A, Van Lange PAM",
   "year": 2024,
@@ -4594,6 +6612,27 @@ window.AWE.evidence = [
    "awe",
    "space",
    "geo",
+   "method"
+  ]
+ },
+ {
+  "id": "vantonder2002",
+  "authors": "Van Tonder GJ, Lyons MJ, Ejima Y",
+  "year": 2002,
+  "title": "Visual structure of a Japanese Zen garden",
+  "journal": "Nature",
+  "volume_pages": "419(6905):359-360",
+  "doi": "10.1038/419359a",
+  "url": "https://doi.org/10.1038/419359a",
+  "kind": "review or theory",
+  "design": "Computational analysis of the dry rock garden at Ryoanji temple in Kyoto. The authors applied a model of how early vision analyses shape to the layout of the rocks and to the empty gravel between them. No participants.",
+  "finding": "The 'empty' space of the garden has an implicit structure, and that structure is aligned with the temple's architecture. The authors propose that this hidden design is what makes the garden appealing and that it was probably intended by its makers.",
+  "limits": "A model of a layout, with no measurement of what visitors feel. The claim about the makers' intention is an inference. Crossref lists a correction to the article, which was not read.",
+  "verified": "yes",
+  "topics": [
+   "arch",
+   "space",
+   "culture",
    "method"
   ]
  },
@@ -4769,6 +6808,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "weber2013",
+  "authors": "Weber J, Sultana S",
+  "year": 2013,
+  "title": "Why Do So Few Minority People Visit National Parks? Visitation and the Accessibility of 'America's Best Idea'",
+  "journal": "Annals of the Association of American Geographers",
+  "volume_pages": "103(3):437-464",
+  "doi": "10.1080/00045608.2012.689240",
+  "url": "https://doi.org/10.1080/00045608.2012.689240",
+  "kind": "human correlational",
+  "design": "Geographic accessibility study. Driving times were computed between each of 285 US national park units and county populations, and the results were compared with a visitation database compiled for 51 park units.",
+  "finding": "Visitors to national parks are overwhelmingly white. Location explains part of this: racial and ethnic minorities are disproportionately represented at park units that are closer to where they live and smaller.",
+  "limits": "County populations and drive times, not individual trips. Distance is one barrier among several that the authors list, such as low income, different cultural norms and the legacy of discrimination. Visits are counted; what visitors felt is not measured. First published online in 2012.",
+  "verified": "partly",
+  "topics": [
+   "geo",
+   "ethics",
+   "method"
+  ]
+ },
+ {
   "id": "weber1922",
   "authors": "Weber M",
   "year": 1922,
@@ -4788,6 +6847,48 @@ window.AWE.evidence = [
    "culture"
   ],
   "discipline": "sociology"
+ },
+ {
+  "id": "weger2021",
+  "authors": "Weger U, Wagemann J",
+  "year": 2021,
+  "title": "Towards a conceptual clarification of awe and wonder: A first person phenomenological enquiry",
+  "journal": "Current Psychology",
+  "volume_pages": "40(3):1386-1401",
+  "doi": "10.1007/s12144-018-0057-7",
+  "url": "https://doi.org/10.1007/s12144-018-0057-7",
+  "kind": "review or theory",
+  "design": "A first person phenomenological enquiry, which means a study built on careful description of one's own lived experience, combined with a literature review. The two authors were the only participants. Published online in November 2018 and in print in March 2021.",
+  "finding": "The authors note that awe 'is typically described as a state in which vastness and the need to adjust to new information is experienced'. From the literature and from their own observations they propose that 'vastness and need to adjust are not necessary, only possible characteristics of awe and wonder'. Both states have other important attributes, such as receptiveness and quality of attention. Awe and wonder can be told apart on several dimensions, for example by how far each evokes the experience of a divide between subject and object.",
+  "limits": "Only the abstract was read, so the detailed differences between awe and wonder are not reported here. The evidence is two researchers examining their own experience. It can show that the two appraisals were not needed in their cases; it cannot show how common such cases are. There is no comparison group and there are no statistics.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "wonder",
+   "theory",
+   "method"
+  ]
+ },
+ {
+  "id": "weinstein2016",
+  "authors": "Weinstein D, Launay J, Pearce E, Dunbar RIM, Stewart L",
+  "year": 2016,
+  "title": "Singing and social bonding: Changes in connectivity and pain threshold as a function of group size",
+  "journal": "Evolution and Human Behavior",
+  "volume_pages": "37(2):152-158",
+  "doi": "10.1016/j.evolhumbehav.2015.10.002",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856205/",
+  "kind": "human correlational",
+  "design": "Members of a community choir were tested before and after 90 minutes of singing, either in their usual small choirs of 20 to 80 singers or in a combined 'megachoir' of 232. The data table lists 133 respondents for the small choirs and 80 for the megachoir. Measures were questionnaires on closeness and mood and a pain threshold test.",
+  "finding": "Feelings of inclusion, connection and positive mood rose after singing, and so did pain threshold, by a similar amount in small and large choirs. Closeness was higher in the small choirs before and after, but it grew more in the megachoir, where most singers did not know one another.",
+  "limits": "There was no control activity, so the study cannot separate singing from simply meeting, standing and breathing together. Pain threshold is a stand-in for endorphins. The singers were volunteers who already liked singing. Awe was not measured.",
+  "verified": "yes",
+  "topics": [
+   "sound",
+   "culture",
+   "method"
+  ],
+  "discipline": "music"
  },
  {
   "id": "wellman2014",
@@ -4831,6 +6932,67 @@ window.AWE.evidence = [
    "theory",
    "culture"
   ]
+ },
+ {
+  "id": "white2010",
+  "authors": "White M, Smith A, Humphryes K, Pahl S, Snelling D, Depledge M",
+  "year": 2010,
+  "title": "Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes",
+  "journal": "Journal of Environmental Psychology",
+  "volume_pages": "30(4):482-493",
+  "doi": "10.1016/j.jenvp.2010.04.004",
+  "url": "https://doi.org/10.1016/j.jenvp.2010.04.004",
+  "kind": "human experiment",
+  "design": "Two studies in which people rated 120 photographs of natural and built scenes. Half of the photographs contained water, and the proportions of water, green and built content were standardized so that water was no longer mixed up with 'natural'. Ratings covered preference (attractiveness, willingness to visit, willingness to pay for a hotel room with that view), feelings and perceived restorativeness.",
+  "finding": "Natural and built scenes with water were preferred, felt more positive and were rated more restorative than scenes without water. The abstract calls the effect sizes consistently large. Built scenes with water were rated about as positively as natural green scenes.",
+  "limits": "Photographs on a screen, with no sound, motion, smell or weather. Awe was not measured. The number of participants is not in the abstract.",
+  "verified": "yes",
+  "topics": [
+   "pleasure",
+   "space",
+   "geo",
+   "method"
+  ]
+ },
+ {
+  "id": "whitehouse2004",
+  "authors": "Whitehouse H",
+  "year": 2004,
+  "title": "Modes of Religiosity: A Cognitive Theory of Religious Transmission",
+  "journal": "AltaMira Press",
+  "volume_pages": "208 pages, ISBN 9780759106154",
+  "doi": "",
+  "url": "https://www.bloomsbury.com/us/9780759106154/Modes-of-Religiosity-A-Cognitive-Theory-of-Religious-Transmission",
+  "kind": "book",
+  "design": "A theory of how rituals are remembered and passed on, argued from ethnographic and historical cases.",
+  "finding": "Rituals tend toward one of two forms. Imagistic rituals are rare, in the model case once in a lifetime or once in a generation, and highly arousing, often through pain or terror. Doctrinal rituals are frequent and calm, sometimes tedious. The theory links the first to tight small groups and the second to large communities held together by shared teaching.",
+  "limits": "A tendency, not a law. A later paper by Whitehouse's own group describes the pattern as probabilistic, with notable exceptions (Kapitany, Kavanagh and Whitehouse 2020, doi 10.1098/rstb.2019.0436). That paper reports that in a database of 651 rituals from 74 cultures, rarer rituals were more arousing (rho = -0.40), clearly so for painful or frightening arousal (-0.41) and hardly at all for joyful arousal (-0.08). It also found that painful and joyful elements vary independently, so one ritual can hold both.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "theory"
+  ],
+  "discipline": "religion"
+ },
+ {
+  "id": "whitehouse2014",
+  "authors": "Whitehouse H, Lanman JA",
+  "year": 2014,
+  "title": "The ties that bind us: Ritual, fusion, and identification",
+  "journal": "Current Anthropology",
+  "volume_pages": "55(6):674-695",
+  "doi": "10.1086/678698",
+  "url": "https://doi.org/10.1086/678698",
+  "kind": "review or theory",
+  "design": "A theory paper. It splits the loose claim that ritual promotes social cohesion into parts that can be tested, and reports on studies then under way in experiments, ethnography, archaeology and history.",
+  "finding": "The authors connect particular elements of ritual, such as emotional arousal and causal opacity (actions with no evident practical reason), to two different bonds: group identification and identity fusion. In identity fusion the personal self and the group are felt as one. They add an evolutionary argument that different ritual styles suit societies that get their resources in different ways.",
+  "limits": "A program, not a result: the abstract calls the supporting investigations ongoing. It is about cohesion and cooperation and does not mention awe.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "theory"
+  ],
+  "discipline": "anthropology"
  },
  {
   "id": "wiener2007",
@@ -4890,6 +7052,108 @@ window.AWE.evidence = [
    "wonder",
    "awe"
   ]
+ },
+ {
+  "id": "wiltermuth2009",
+  "authors": "Wiltermuth SS, Heath C",
+  "year": 2009,
+  "title": "Synchrony and cooperation",
+  "journal": "Psychological Science",
+  "volume_pages": "20(1):1-5",
+  "doi": "10.1111/j.1467-9280.2008.02253.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02253.x",
+  "kind": "human experiment",
+  "design": "Three laboratory experiments. People either acted in time with others or did not, and then played group economic games in which cooperating could cost them money.",
+  "finding": "People who had acted in synchrony cooperated more afterwards, 'even in situations requiring personal sacrifice'. Good feeling was not needed for the effect: the abstract says that 'positive emotions need not be generated for synchrony to foster cooperation'.",
+  "limits": "Short laboratory tasks; the abstract gives no sample sizes. A later meta-analysis found that the effect of synchrony on behavior disappears in the experiments where the experimenter was blind (rennung2016). Awe was not measured.",
+  "verified": "yes",
+  "topics": [
+   "culture",
+   "method"
+  ],
+  "discipline": "music"
+ },
+ {
+  "id": "wright2013",
+  "authors": "Wright KP Jr, McHill AW, Birks BR, Griffin BR, Rusterholz T, Chinoy ED",
+  "year": 2013,
+  "title": "Entrainment of the human circadian clock to the natural light-dark cycle",
+  "journal": "Current Biology",
+  "volume_pages": "23(16):1554-1558",
+  "doi": "10.1016/j.cub.2013.06.039",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020279/",
+  "kind": "human experiment",
+  "design": "Eight adults (two women, mean age about 30) were studied for one week in their normal life with electric lighting and then for one week of summer camping in tents in the Rocky Mountains of Colorado with natural light only (14 hours 40 minutes of light, 9 hours 20 minutes of dark). Light exposure and the timing of the internal body clock were compared between the two weeks.",
+  "finding": "In ordinary life people got less sunlight by day and more light after sunset, and their body clock ran later. After the week outdoors the measured markers of internal time were about 2 hours earlier and the clock lined up with the sun: the internal biological night began at sunset and ended before waking, just after sunrise. People with late habits ('night owls') shifted the most and became more like early risers.",
+  "limits": "Only eight participants, a number given in the full text and not in the abstract. The study measured clock timing, not mood or awe, and it has no control group that camped with electric light. A follow-up from the same laboratory (Stothard and colleagues 2017, Current Biology 27(4):508-513, DOI 10.1016/j.cub.2016.12.041) found a longer biological night after a week of winter camping, and found that one summer weekend of camping gave about 69% of the one-week shift.",
+  "verified": "yes",
+  "topics": [
+   "light",
+   "method",
+   "geo"
+  ]
+ },
+ {
+  "id": "xu2012",
+  "authors": "Xu S, Stanis SW, Barbieri C, Chen J",
+  "year": 2012,
+  "title": "Motivations and sensation seeking characteristics of recreational storm chasers",
+  "journal": "Proceedings of the 2010 Northeastern Recreation Research Symposium, General Technical Report NRS-P-94, USDA Forest Service, Northern Research Station",
+  "volume_pages": "23-29",
+  "doi": "",
+  "url": "https://research.fs.usda.gov/treesearch/40327",
+  "kind": "human correlational",
+  "design": "Questionnaire handed out at the end of guided storm chasing tours run by five tour companies in the United States in spring 2009. Of 115 tour participants, 50 returned valid questionnaires (43.5%). It contained 21 items on motives, rated from 1 (very unimportant) to 5 (very important), and 16 items on sensation seeking, the trait of looking for new and intense experiences.",
+  "finding": "The top motives were 'to enjoy the sights of nature' (mean 4.46), 'to experience the power of nature' (4.44) and 'to learn more about tornados/storms' (4.39). The lowest were 'to show others I can do it' (2.37) and 'to be recognized for doing it' (2.50). 'To have thrills and excitement' scored 3.96. Enjoying nature and learning ranked above achievement and risk taking. On sensation seeking, respondents scored highest on experience seeking and lowest on boredom susceptibility.",
+  "limits": "Fifty people who paid for a guided tour, 62% men and almost all White, with a mean age of about 42. They are not the storm chasers who go alone. Awe was not asked about, and people may under-report thrill seeking. A conference paper, not a journal article.",
+  "verified": "yes",
+  "topics": [
+   "fear",
+   "geo",
+   "method",
+   "pleasure"
+  ]
+ },
+ {
+  "id": "xygalatas2019",
+  "authors": "Xygalatas D, Khan S, Lang M, Kundt R, Kundtová-Klocová E, Krátký J, Shaver J",
+  "year": 2019,
+  "title": "Effects of extreme ritual practices on psychophysiological well-being",
+  "journal": "Current Anthropology",
+  "volume_pages": "60(5):699-707",
+  "doi": "10.1086/705665",
+  "url": "https://doi.org/10.1086/705665",
+  "kind": "human correlational",
+  "design": "Ethnography combined with body monitoring around the kavadi ritual of Thaipusam in a Tamil Hindu community in Quatre Bornes, Mauritius. The publisher's press release gives 37 participants, wearable monitors for stress, sleep and activity over three weekly periods (before, during and after the ritual), and well-being surveys before and after.",
+  "finding": "The ordeal 'had no detrimental effects on physiological health' and was followed by better self-rated health. The gain was larger in those who took part more intensely. People with health problems or low socioeconomic status chose more painful forms of participation.",
+  "limits": "A small sample from one community, with no random assignment. The improvements are self-rated. The two explanations offered, a bodily response to pain and a social one through support and standing, are proposals and were not tested against each other. A news report gives a different split of the sample (19 performers and 20 others), so the exact numbers need the full text. Awe was not measured.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "method",
+   "apply"
+  ],
+  "discipline": "anthropology"
+ },
+ {
+  "id": "xygalatas2013",
+  "authors": "Xygalatas D, Mitkidis P, Fischer R, Reddish P, Skewes J, Geertz AW, Roepstorff A, Bulbulia J",
+  "year": 2013,
+  "title": "Extreme rituals promote prosociality",
+  "journal": "Psychological Science",
+  "volume_pages": "24(8):1602-1605",
+  "doi": "10.1177/0956797612472910",
+  "url": "https://doi.org/10.1177/0956797612472910",
+  "kind": "human correlational",
+  "design": "Field study with 86 men at the Hindu festival of Thaipusam in Mauritius. It compared a low-ordeal ritual of singing and collective prayer with the high-ordeal Kavadi, in which devotees are pierced with needles and skewers and carry heavy loads. Nineteen of the men performed the Kavadi; others watched it. Afterwards each man could give money to the temple.",
+  "finding": "Men who performed or watched the painful ritual gave more to the temple than men who took part in the prayer ritual. The more pain a man reported, the more he gave. In the lead author's own later summary, the effect 'also extended to those who merely watched them get pierced'.",
+  "limits": "Nobody was assigned to a ritual at random, so people who choose the Kavadi may differ beforehand. Men only, one festival, one community. The gift went to the participants' own temple, so this is generosity toward the in-group, not toward strangers. No emotion was measured as awe. The amounts given are left out here because the full text could not be opened.",
+  "verified": "partly",
+  "topics": [
+   "culture",
+   "method"
+  ],
+  "discipline": "anthropology"
  },
  {
   "id": "yaden2017",

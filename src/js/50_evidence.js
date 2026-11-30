@@ -2,6 +2,7 @@
 (function(){
   'use strict';
   const A = window.AWE, { $, $$, esc } = A;
+  const labOf = id => (A.labOrder || []).find(k => k === id || ((A.labData[k] || {}).ids || [])[0] === id);
   const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
   /* ---------- evidence ---------- */
@@ -16,7 +17,7 @@
     $('#eCount').textContent = shown.length < rows.length ? 'Showing ' + shown.length + ' of ' + rows.length + (rows.length < A.evidence.length ? ' matching records' : ' records') : rows.length + ' of ' + A.evidence.length + ' records';
     $('#eList').innerHTML = (shown.map(e => `<article class="panel-c e-rec${e === first ? ' hit' : ''}" id="ev-${esc(e.id)}">${e === first ? '<p class="e-pin">The source you opened</p>' : ''}<h3>${esc(e.authors)} (${e.year}). ${esc(e.title)}${/[.?!]$/.test(e.title) ? '' : '.'}</h3>`
       + `<p class="e-src"><i>${esc(e.journal)}</i>${e.volume_pages ? ', ' + esc(e.volume_pages) : ''}.${e.url ? ` <a href="${esc(e.url)}" target="_blank" rel="noopener">${e.doi ? 'doi:' + esc(e.doi) : 'source'}</a>` : ''}</p>`
-      + `<p class="e-tags"><span class="tag ${KCLS[e.kind] || ''}">${esc(e.kind)}</span>${e.verified !== 'yes' ? '<span class="e-warn" title="Details confirmed from the abstract or from secondary sources, not from the full text">◐ check the full text</span>' : ''}</p>`
+      + `<p class="e-tags"><span class="tag ${KCLS[e.kind] || ''}">${esc(e.kind)}</span>${e.verified !== 'yes' ? '<span class="e-warn" title="Details confirmed from the abstract or from secondary sources, not from the full text">◐ check the full text</span>' : ''}${labOf(e.id) ? `<button type="button" class="btn sm primary e-run" data-go="lab-${esc(labOf(e.id))}">▶ Run this study in the Lab</button>` : ''}</p>`
       + `<div class="e-cols"><div><b>${e.kind === 'fact' ? 'How it is known' : 'What they did'}</b>${esc(e.design)}</div><div><b>${e.kind === 'fact' ? 'The numbers' : 'What they found'}</b>${esc(e.finding)}</div><div><b>Read critically</b>${esc(e.limits)}</div></div></article>`).join('')
       || '<p class="e-none">No record matches. Try a shorter word or another topic.</p>')
       + (shown.length < rows.length ? `<p class="e-more"><button type="button" class="btn" id="eMore">Show all ${rows.length}</button><span class="note">Or narrow the list with the search box and the topics above.</span></p>` : '');
@@ -29,7 +30,7 @@
     pin = id; whole = false; renderEv();
     const el = document.getElementById('ev-' + id); if (!el) return;
     setTimeout(() => {   // stop with the record just below the search tools, which stay at the top of the window on wide screens
-      const tools = $('#evidence .e-tools'), cs = getComputedStyle(tools), back = $('#eBack'), top = $('.top').offsetHeight;
+      const tools = $('#evidence .e-tools'), cs = getComputedStyle(tools), back = $('#eBack'), top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--top')) || $('.top').offsetHeight;   // the part of the header that stays stuck (on a phone only the row of views)
       const cover = cs.position === 'sticky' ? (parseFloat(cs.top) || top) + tools.offsetHeight : top + (back && !back.hidden ? back.offsetHeight + 8 : 0);
       window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - cover - 14), behavior: A.reduced ? 'auto' : 'smooth' });
     }, 30);

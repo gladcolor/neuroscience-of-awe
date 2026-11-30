@@ -117,7 +117,7 @@ window.AWE.accounts = [
 /* claim checkers: each set is a list of [statement, verdict, why]. verdict: 'yes' supported, 'part' overstated, 'no' not supported */
 window.AWE.claims = {
   theory: [
-    ['Awe gives you goosebumps.', 'part', 'People say so. With cameras on the skin, awe videos did not raise real goosebumps in 210 people {mcphetres2021}, and only 31.8 percent of reported goosebumps could be seen {mcphetres2024}.'],
+    ['Awe gives you goosebumps.', 'part', 'People say so. With cameras on the skin, awe videos did not raise real goosebumps in 210 people {mcphetres2021}, and felt and filmed goosebumps matched in only 31.8 percent of cases {mcphetres2024}.'],
     ['Awe is a positive emotion.', 'part', 'Often, in American samples. It is mixed with fear more in China {stellar2024}, a threat-based kind exists {gordon2017}, and for centuries the English word meant terror.'],
     ['Awe is what you feel when a prediction fails.', 'no', 'A broken expectation alone is not enough. In 823 people, awe followed outcomes that exceeded expectations, not outcomes that merely contradicted them {goclowska2023}.'],
     ['Awe switches off the default mode network, the seat of the self.', 'part', 'One study of 32 people found less activity there during awe videos {vanelk2019}. It has not been repeated, and being moved by a painting shows a different pattern {vessel2012}.'],

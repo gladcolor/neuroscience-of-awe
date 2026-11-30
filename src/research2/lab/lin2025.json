@@ -1,0 +1,2223 @@
+{
+  "key": "lin2025",
+  "ids": [
+    "lin2025",
+    "perez2023",
+    "piff2015",
+    "bai2017",
+    "goldy2022",
+    "joye2015",
+    "rudd2012",
+    "sturm2022",
+    "prade2023"
+  ],
+  "title": "Does awe make people kinder?",
+  "question": "Across every study the authors could find, does awe go with more prosocial behavior, how large is the link, and what makes it larger or smaller?",
+  "participants": "This is a study of studies. Lin and colleagues pooled 110 articles from 2012 to 2023: 221 separate samples, 620 effect sizes and 2,961,227 people (99.91% adults, 59.17% women). 69 samples were surveys of trait awe (161 effects) and 152 were experiments that induced awe (459 effects). 50 articles were in Chinese and 60 in English, and about half of the experimental effects came from unpublished theses, preprints and conference papers (237 of 459). A second analysis of the mechanism used 33 articles, 42 samples and 30,045 people. Perez and colleagues pooled 84 experiments, 487 effects and 17,801 people, with awe itself and other outcomes as the target.",
+  "task": "There is no single task, because each pooled experiment had its own. A typical participant was assigned by chance to an awe condition or a control condition. In the awe condition they most often watched an awe video (239 of 459 effects), wrote about a past awe experience (130), or looked at a set of awe pictures (52). In the control condition they did the same kind of task with neutral content or another positive emotion. Then came a prosocial measure: a questionnaire about willingness to help or donate, a laboratory choice such as how much money to give a stranger in a dictator game, or a real act such as picking up pens the experimenter dropped. The meta-analysts turned each awe versus control difference into Hedges g and each survey result into a correlation r. The length of the videos, the exact control content and the group sizes differ by study and are not summarized in the paper.",
+  "conditions": [
+    {
+      "name": "Awe induction",
+      "what": "Six methods were coded: video, recall of a personal awe event, a series of pictures, music, a text passage, or being placed in a real awe setting. Virtual reality is not a separate category."
+    },
+    {
+      "name": "Control",
+      "what": "A neutral emotion group or another positive emotion group. The paper requires a control group but does not split results by type of control."
+    },
+    {
+      "name": "Survey design (no manipulation)",
+      "what": "People filled in a trait awe scale and a prosocial measure once. The result is a correlation, so it cannot show cause."
+    },
+    {
+      "name": "Moderators coded for each effect",
+      "what": "Publication status, student or non-student sample, culture (Hofstede individualism score above or below 50), valence of the awe, source of the awe (physical, social, cognitive), induction method, how prosocial behavior was measured, its type, who benefits, and whether it cost time, money or effort."
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Prosocial behavior after induced awe",
+      "unit": "Hedges g (difference between awe and control in pooled standard deviations)",
+      "howMeasured": "Computed from each experiment's group sizes, means and standard deviations, or converted from t, chi-square or odds ratios. Pooled with a three-level model: sampling error, effects inside one study, and differences between studies."
+    },
+    {
+      "name": "Link between trait awe and prosocial behavior",
+      "unit": "correlation r (pooled as Fisher z, then converted back)",
+      "howMeasured": "Taken from each survey's reported correlation or converted from other statistics. Same three-level model."
+    },
+    {
+      "name": "Kind of prosocial measure",
+      "unit": "three categories",
+      "howMeasured": "Self-report scale, laboratory behavior (scenario or economic game), or objective behavior in a real situation."
+    },
+    {
+      "name": "Publication bias",
+      "unit": "Egger-MLMA z and intercept; trim-and-fill corrected estimate",
+      "howMeasured": "Contour-enhanced funnel plot, Egger-MLMA regression, then trim and fill when the test was significant."
+    },
+    {
+      "name": "Mechanism (Study 2)",
+      "unit": "standardized path coefficients",
+      "howMeasured": "Two-stage meta-analytic structural equation model with small self (self-diminishment) and self-transcendence as parallel mediators."
+    }
+  ],
+  "numbers": [
+    {
+      "what": "Lin 2025: records found by the search",
+      "value": 7661,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.1.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: records left after removing duplicates",
+      "value": 4446,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.1.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: articles included in Study 1 (50 in Chinese, 60 in English)",
+      "value": 110,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.1.2 and English abstract",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: independent studies (samples) in Study 1",
+      "value": 221,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: survey (correlational) studies",
+      "value": 69,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1 and Appendix Table 1 caption",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: experimental studies",
+      "value": 152,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1 and Appendix Table 2 caption",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: effect sizes in Study 1",
+      "value": 620,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: effect sizes from surveys",
+      "value": 161,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.5 (original k = 161) and Table 2 row sums",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: effect sizes from experiments",
+      "value": 459,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.5 (original k = 459) and Table 3 row sums",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: total participants in Study 1",
+      "value": 2961227,
+      "sd": null,
+      "n": 2961227,
+      "source": "paper, section 2.2.1 and English abstract. The split between surveys and experiments is not reported. The pool includes the Goldy 2022 Twitter study, which the Library lists at 2,891,611 users, so one study probably supplies most of this total. That link is my inference, not a statement in the paper.",
+      "confidence": "high",
+      "checked": "confirmed",
+      "checkNote": "Total confirmed in section 2.2.1 and the Chinese abstract. The Goldy link remains the first reader's inference; the Library gives 2,891,611 users for that study."
+    },
+    {
+      "what": "Lin 2025: share of participants who were adults, percent",
+      "value": 99.91,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: share of participants who were women, percent",
+      "value": 59.17,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: fewest effect sizes taken from one study",
+      "value": 1,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: most effect sizes taken from one study",
+      "value": 30,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: publication years covered, first",
+      "value": 2012,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: publication years covered, last (search ended June 2023)",
+      "value": 2023,
+      "sd": null,
+      "n": null,
+      "source": "paper, sections 2.1.1 and 2.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: study quality score of surveys, mean (NIH 14-item tool, range 7 to 12)",
+      "value": 7.93,
+      "sd": 1.18,
+      "n": 69,
+      "source": "paper, section 2.1.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: study quality score of experiments, mean (NIH 14-item tool, range 5 to 12)",
+      "value": 8.19,
+      "sd": 0.97,
+      "n": 152,
+      "source": "paper, section 2.1.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025: agreement between coders on moderators, mean kappa (range 0.62 to 1)",
+      "value": 0.81,
+      "sd": 0.11,
+      "n": null,
+      "source": "paper, section 2.1.4",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: heterogeneity Q (df = 458, p < .001)",
+      "value": 5248.26,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: variance between effects inside one study (level 2), in g units squared",
+      "value": 0.071,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: variance between studies (level 3), in g units squared",
+      "value": 0.377,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: share of total variance that is sampling error (level 1), percent",
+      "value": 0.94,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: share of total variance inside studies (level 2), percent",
+      "value": 15.69,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: share of total variance between studies (level 3), percent",
+      "value": 83.37,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: standard deviation of true effects between studies (square root of 0.377)",
+      "value": 0.61,
+      "sd": null,
+      "n": null,
+      "source": "computed from the level 3 variance in section 2.2.2",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: sqrt(0.377) = 0.61."
+    },
+    {
+      "what": "Experiments: standard deviation of true effects inside one study (square root of 0.071)",
+      "value": 0.27,
+      "sd": null,
+      "n": null,
+      "source": "computed from the level 2 variance in section 2.2.2",
+      "confidence": "medium",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: sqrt(0.071) = 0.27."
+    },
+    {
+      "what": "Experiments: rough 95% prediction interval for the true effect of a new study, lower bound",
+      "value": -0.72,
+      "sd": null,
+      "n": null,
+      "source": "computed: 0.59 minus 1.96 times the square root of (0.377 + 0.071). The paper does not report a prediction interval.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 0.59 - 1.96 x sqrt(0.448) = -0.72."
+    },
+    {
+      "what": "Experiments: rough 95% prediction interval for the true effect of a new study, upper bound",
+      "value": 1.9,
+      "sd": null,
+      "n": null,
+      "source": "computed: 0.59 plus 1.96 times the square root of (0.377 + 0.071). The paper does not report a prediction interval.",
+      "confidence": "low",
+      "checked": "confirmed",
+      "checkNote": "Recomputed: 0.59 + 1.96 x sqrt(0.448) = 1.90."
+    },
+    {
+      "what": "Surveys: heterogeneity Q (df = 160, p < .001)",
+      "value": 3224.13,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: variance between effects inside one study (level 2), Fisher z units squared",
+      "value": 0.015,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: variance between studies (level 3), Fisher z units squared",
+      "value": 0.024,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: share of total variance that is sampling error (level 1), percent",
+      "value": 3.74,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: share of total variance inside studies (level 2), percent",
+      "value": 36.77,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: share of total variance between studies (level 3), percent",
+      "value": 59.48,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: outlying effect sizes (studentized deleted residual beyond 1.96)",
+      "value": 23,
+      "sd": null,
+      "n": 459,
+      "source": "paper, section 2.2.4",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: outlying effect sizes (studentized deleted residual beyond 1.96)",
+      "value": 5,
+      "sd": null,
+      "n": 161,
+      "source": "paper, section 2.2.4",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: Egger-MLMA test, z (df = 457, p = .027)",
+      "value": 2.22,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: Egger-MLMA intercept",
+      "value": 0.24,
+      "sd": 0.11,
+      "n": null,
+      "source": "paper, section 2.2.5. The value in the sd field is the standard error (0.11), not a standard deviation.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: effect sizes added by trim and fill (459 became 602)",
+      "value": 143,
+      "sd": null,
+      "n": 602,
+      "source": "paper, section 2.2.5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments: effect sizes added by trim and fill after dropping the 23 outliers (436 became 565)",
+      "value": 129,
+      "sd": null,
+      "n": 565,
+      "source": "paper, section 2.2.5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: Egger-MLMA test, z (df = 159, p < .001)",
+      "value": 6.03,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: Egger-MLMA intercept",
+      "value": 0.31,
+      "sd": 0.05,
+      "n": null,
+      "source": "paper, section 2.2.5. The value in the sd field is the standard error (0.05), not a standard deviation.",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: effect sizes added by trim and fill (161 became 184)",
+      "value": 23,
+      "sd": null,
+      "n": 184,
+      "source": "paper, section 2.2.5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys: effect sizes added by trim and fill after dropping the 5 outliers (156 became 177)",
+      "value": 21,
+      "sd": null,
+      "n": 177,
+      "source": "paper, section 2.2.5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, publication status: F(1, 457), not significant",
+      "value": 1.12,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, student versus non-student sample: F(1, 455), not significant",
+      "value": 0.6,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, culture: F(1, 453), p < .001",
+      "value": 20.65,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3 and section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, valence of the awe: F(1, 425), p = .048",
+      "value": 3.95,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3 and section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, source of the awe (physical, social, cognitive): F(2, 383), not significant. Social versus physical p = .092, social versus cognitive p = .057",
+      "value": 1.98,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3 with its note",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, induction method (six methods): F(5, 453), not significant",
+      "value": 0.82,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, how prosocial behavior was measured: F(2, 456), p = .058",
+      "value": 2.87,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3 with its note",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, type of prosocial behavior: F(3, 430), p = .009",
+      "value": 3.91,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3 and section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, who benefits: F(3, 381), p < .001",
+      "value": 8.56,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3 and section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, costly versus cost-free act: F(1, 449), not significant",
+      "value": 2.17,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, moderator test, kind of cost (time, money, effort): F(2, 203), not significant",
+      "value": 0.34,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, meta-regression slope for mean age of the sample, change in g per year of age (95% CI -0.036 to -0.003)",
+      "value": -0.019,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, meta-regression slope for share of women (95% CI -0.909 to 0.925, not significant)",
+      "value": 0.008,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, publication status: F(1, 159), not significant",
+      "value": 0.08,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, student versus non-student sample: F(1, 159), not significant",
+      "value": 1.91,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, culture: F(1, 159), p = .030",
+      "value": 4.79,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2 and section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, how prosocial behavior was measured: F(1, 159), p = .007",
+      "value": 7.54,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2 and section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, type of prosocial behavior: F(3, 121), p = .053",
+      "value": 2.63,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2 with its note",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, who benefits: F(3, 88), not significant",
+      "value": 1.87,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, costly versus cost-free act: F(1, 159), not significant",
+      "value": 1.14,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, moderator test, kind of cost (money versus effort, no time studies): F(1, 32), not significant",
+      "value": 0.12,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, meta-regression slope for mean age, change in Fisher z per year (95% CI -0.010 to -0.001)",
+      "value": -0.005,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, meta-regression slope for share of women (95% CI -0.927 to -0.140)",
+      "value": -0.533,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.3",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys versus experiments on a common r scale: F(1, 618), p = .005",
+      "value": 7.95,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2 (mediation model): articles",
+      "value": 33,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 3.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: studies and correlation matrices",
+      "value": 42,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 3.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: participants",
+      "value": 30045,
+      "sd": null,
+      "n": 30045,
+      "source": "paper, section 3.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: studies with small self as mediator",
+      "value": 12,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 3.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: studies with self-transcendence as mediator",
+      "value": 26,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 3.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: studies with both mediators",
+      "value": 4,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 3.2.1",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: heterogeneity of the correlation matrices, Q (df = 129, p < .001)",
+      "value": 1539.36,
+      "sd": null,
+      "n": null,
+      "source": "paper, section 3.2.2",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: total effect of awe on prosocial behavior (standardized)",
+      "value": 0.33,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: share of the total effect that is direct, percent",
+      "value": 55.2,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: share carried by the small self, percent",
+      "value": 18.2,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: share carried by self-transcendence, percent",
+      "value": 21.2,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Lin 2025 Study 2: share carried by the chain small self then self-transcendence, percent (not significant)",
+      "value": 5.2,
+      "sd": null,
+      "n": null,
+      "source": "paper, Table 5",
+      "confidence": "high",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Perez 2023: studies in the meta-analysis",
+      "value": 84,
+      "sd": null,
+      "n": null,
+      "source": "abstract (PubMed record 36331080). The full text is behind a paywall and was not read. Check: the abstract prints '(84; 487 effects; 17,801 participants)' without the word studies; 84 as the study count is the natural reading.",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Perez 2023: effect sizes",
+      "value": 487,
+      "sd": null,
+      "n": null,
+      "source": "abstract (PubMed record 36331080)",
+      "confidence": "medium",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Perez 2023: participants",
+      "value": 17801,
+      "sd": null,
+      "n": 17801,
+      "source": "abstract (PubMed record 36331080)",
+      "confidence": "medium",
+      "checked": "confirmed"
+    }
+  ],
+  "effects": [
+    {
+      "what": "Experiments overall: induced awe versus control, prosocial behavior",
+      "d": 0.59,
+      "ci": [
+        0.48,
+        0.69
+      ],
+      "p": "< .05 (interval excludes zero; exact p not given)",
+      "source": "paper, section 2.2.2 and English abstract",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 459,
+      "moderator": "overall",
+      "level": "All experiments",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments overall after trim and fill (143 effects added, k = 602)",
+      "d": 0.2,
+      "ci": [
+        0.11,
+        0.28
+      ],
+      "p": "< .001",
+      "source": "paper, section 2.2.5. z(601) = 4.55.",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 602,
+      "moderator": "publication bias",
+      "level": "Trim and fill",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments overall after dropping 23 outliers and trim and fill (129 added, k = 565)",
+      "d": 0.19,
+      "ci": [
+        0.15,
+        0.24
+      ],
+      "p": "< .001",
+      "source": "paper, section 2.2.5. z(564) = 8.37.",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 565,
+      "moderator": "publication bias",
+      "level": "Trim and fill, outliers removed",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments overall, expressed by the authors as a correlation",
+      "d": null,
+      "ci": [
+        0.23,
+        0.31
+      ],
+      "p": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "r",
+      "k": 459,
+      "moderator": "overall",
+      "level": "All experiments, r scale",
+      "r": 0.27,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, induction method: Images (a set of awe pictures)",
+      "d": 0.83,
+      "ci": [
+        0.54,
+        1.13
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 52,
+      "moderator": "Induction method",
+      "level": "Images (a set of awe pictures)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, induction method: Video",
+      "d": 0.59,
+      "ci": [
+        0.44,
+        0.74
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 239,
+      "moderator": "Induction method",
+      "level": "Video",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, induction method: Recall (write about a past awe event)",
+      "d": 0.5,
+      "ci": [
+        0.31,
+        0.69
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 130,
+      "moderator": "Induction method",
+      "level": "Recall (write about a past awe event)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, induction method: Text (read an awe passage)",
+      "d": 0.49,
+      "ci": [
+        -0.03,
+        1.0
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 5,
+      "moderator": "Induction method",
+      "level": "Text (read an awe passage)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, induction method: Real situations (be in a real awe setting)",
+      "d": 0.47,
+      "ci": [
+        -0.03,
+        0.97
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 15,
+      "moderator": "Induction method",
+      "level": "Real situations (be in a real awe setting)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, induction method: Music",
+      "d": 0.43,
+      "ci": [
+        -0.3,
+        1.17
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 18,
+      "moderator": "Induction method",
+      "level": "Music",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, how prosocial behavior was measured: Self-report (for example a prosocial scale)",
+      "d": 0.6,
+      "ci": [
+        0.48,
+        0.72
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 219,
+      "moderator": "How prosocial behavior was measured",
+      "level": "Self-report (for example a prosocial scale)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, how prosocial behavior was measured: Laboratory behavior (for example money given in a dictator game)",
+      "d": 0.61,
+      "ci": [
+        0.49,
+        0.73
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 196,
+      "moderator": "How prosocial behavior was measured",
+      "level": "Laboratory behavior (for example money given in a dictator game)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, how prosocial behavior was measured: Objective behavior in a real situation (for example picking up the experimenter's dropped pens)",
+      "d": 0.34,
+      "ci": [
+        0.11,
+        0.57
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 44,
+      "moderator": "How prosocial behavior was measured",
+      "level": "Objective behavior in a real situation (for example picking up the experimenter's dropped pens)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, culture: Collectivist countries (Hofstede individualism score below 50)",
+      "d": 0.75,
+      "ci": [
+        0.63,
+        0.87
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 274,
+      "moderator": "Culture",
+      "level": "Collectivist countries (Hofstede individualism score below 50)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, culture: Individualist countries (Hofstede individualism score above 50)",
+      "d": 0.28,
+      "ci": [
+        0.12,
+        0.45
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 181,
+      "moderator": "Culture",
+      "level": "Individualist countries (Hofstede individualism score above 50)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, sample: Students",
+      "d": 0.62,
+      "ci": [
+        0.49,
+        0.75
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 320,
+      "moderator": "Sample",
+      "level": "Students",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, sample: Non-students",
+      "d": 0.53,
+      "ci": [
+        0.35,
+        0.71
+      ],
+      "p": null,
+      "source": "paper, Table 3. The lower bound is printed as \"035\"; read as 0.35.",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 137,
+      "moderator": "Sample",
+      "level": "Non-students",
+      "checked": "confirmed",
+      "checkNote": "The table does print '035'; 0.35 is the only sensible reading."
+    },
+    {
+      "what": "Experiments, publication status: Published journal articles",
+      "d": 0.52,
+      "ci": [
+        0.37,
+        0.68
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 222,
+      "moderator": "Publication status",
+      "level": "Published journal articles",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, publication status: Unpublished (preprints, theses, conference papers)",
+      "d": 0.64,
+      "ci": [
+        0.5,
+        0.79
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 237,
+      "moderator": "Publication status",
+      "level": "Unpublished (preprints, theses, conference papers)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, valence of the awe: Positive awe",
+      "d": 0.61,
+      "ci": [
+        0.49,
+        0.72
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 386,
+      "moderator": "Valence of the awe",
+      "level": "Positive awe",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, valence of the awe: Negative (threat) awe",
+      "d": 0.46,
+      "ci": [
+        0.28,
+        0.63
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 41,
+      "moderator": "Valence of the awe",
+      "level": "Negative (threat) awe",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, source of the awe: Physical (nature, vast objects)",
+      "d": 0.62,
+      "ci": [
+        0.49,
+        0.75
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 259,
+      "moderator": "Source of the awe",
+      "level": "Physical (nature, vast objects)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, source of the awe: Social (people, moral greatness)",
+      "d": 0.84,
+      "ci": [
+        0.58,
+        1.12
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 64,
+      "moderator": "Source of the awe",
+      "level": "Social (people, moral greatness)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, source of the awe: Cognitive (ideas)",
+      "d": 0.48,
+      "ci": [
+        0.2,
+        0.76
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 63,
+      "moderator": "Source of the awe",
+      "level": "Cognitive (ideas)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, type of prosocial behavior: Altruism (donating, helping)",
+      "d": 0.58,
+      "ci": [
+        0.43,
+        0.74
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 87,
+      "moderator": "Type of prosocial behavior",
+      "level": "Altruism (donating, helping)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, type of prosocial behavior: Rule-keeping and public good (for example green behavior)",
+      "d": 0.73,
+      "ci": [
+        0.58,
+        0.88
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 113,
+      "moderator": "Type of prosocial behavior",
+      "level": "Rule-keeping and public good (for example green behavior)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, type of prosocial behavior: Relationship (cooperating, sharing)",
+      "d": 0.59,
+      "ci": [
+        0.44,
+        0.73
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 156,
+      "moderator": "Type of prosocial behavior",
+      "level": "Relationship (cooperating, sharing)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, type of prosocial behavior: Trait-like (tolerance, generosity)",
+      "d": 0.41,
+      "ci": [
+        0.25,
+        0.57
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 78,
+      "moderator": "Type of prosocial behavior",
+      "level": "Trait-like (tolerance, generosity)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, who benefits: One person (for example helping a researcher)",
+      "d": 0.44,
+      "ci": [
+        0.29,
+        0.6
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 147,
+      "moderator": "Who benefits",
+      "level": "One person (for example helping a researcher)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, who benefits: A group (for example disaster victims)",
+      "d": 0.47,
+      "ci": [
+        0.31,
+        0.63
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 143,
+      "moderator": "Who benefits",
+      "level": "A group (for example disaster victims)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, who benefits: The environment (for example an environmental charity)",
+      "d": 1.12,
+      "ci": [
+        0.89,
+        1.35
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 75,
+      "moderator": "Who benefits",
+      "level": "The environment (for example an environmental charity)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, who benefits: All humanity",
+      "d": 0.57,
+      "ci": [
+        0.31,
+        0.83
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 20,
+      "moderator": "Who benefits",
+      "level": "All humanity",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, cost of the act: No cost",
+      "d": 0.51,
+      "ci": [
+        0.42,
+        0.61
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 220,
+      "moderator": "Cost of the act",
+      "level": "No cost",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, cost of the act: Some cost",
+      "d": 0.57,
+      "ci": [
+        0.48,
+        0.67
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 231,
+      "moderator": "Cost of the act",
+      "level": "Some cost",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, kind of cost: Time (for example volunteering)",
+      "d": 0.62,
+      "ci": [
+        0.4,
+        0.85
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 28,
+      "moderator": "Kind of cost",
+      "level": "Time (for example volunteering)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, kind of cost: Money (donating)",
+      "d": 0.63,
+      "ci": [
+        0.48,
+        0.78
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 130,
+      "moderator": "Kind of cost",
+      "level": "Money (donating)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Experiments, kind of cost: Effort (for example saving electricity)",
+      "d": 0.55,
+      "ci": [
+        0.36,
+        0.74
+      ],
+      "p": null,
+      "source": "paper, Table 3",
+      "confidence": "high",
+      "design": "experiment",
+      "metric": "g",
+      "k": 48,
+      "moderator": "Kind of cost",
+      "level": "Effort (for example saving electricity)",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys overall: trait awe and prosocial behavior",
+      "d": null,
+      "ci": [
+        0.33,
+        0.41
+      ],
+      "p": "< .05 (interval excludes zero; exact p not given)",
+      "source": "paper, section 2.2.2 and English abstract",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 161,
+      "moderator": "overall",
+      "level": "All surveys",
+      "r": 0.37,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys overall after trim and fill (23 effects added, k = 184), Fisher z",
+      "d": null,
+      "ci": [
+        0.3,
+        0.36
+      ],
+      "p": "< .001",
+      "source": "paper, section 2.2.5. Reported as Fisher z = 0.33, z(183) = 19.79. Converting 0.33 back gives r of about 0.32 (computed).",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "Fisher z",
+      "k": 184,
+      "moderator": "publication bias",
+      "level": "Trim and fill",
+      "r": 0.33,
+      "checked": "confirmed",
+      "checkNote": "Recomputed: tanh(0.33) = 0.32."
+    },
+    {
+      "what": "Surveys overall after dropping 5 outliers and trim and fill (21 added, k = 177), Fisher z",
+      "d": null,
+      "ci": [
+        0.31,
+        0.37
+      ],
+      "p": "< .001",
+      "source": "paper, section 2.2.5. Reported as Fisher z = 0.34, z(176) = 21.98. Converting 0.34 back gives r of about 0.33 (computed).",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "Fisher z",
+      "k": 177,
+      "moderator": "publication bias",
+      "level": "Trim and fill, outliers removed",
+      "r": 0.34,
+      "checked": "confirmed",
+      "checkNote": "Recomputed: tanh(0.34) = 0.33."
+    },
+    {
+      "what": "Surveys and experiments combined on the r scale",
+      "d": null,
+      "ci": [
+        0.27,
+        0.34
+      ],
+      "p": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "design": "both",
+      "metric": "r",
+      "k": 620,
+      "moderator": "overall",
+      "level": "All 620 effects",
+      "r": 0.31,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys overall, from the model that compares surveys with experiments",
+      "d": null,
+      "ci": [
+        0.32,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, section 2.2.2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 161,
+      "moderator": "overall",
+      "level": "All surveys, comparison model",
+      "r": 0.37,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, culture: Collectivist countries",
+      "d": null,
+      "ci": [
+        0.35,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 139,
+      "moderator": "Culture",
+      "level": "Collectivist countries",
+      "r": 0.39,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, culture: Individualist countries",
+      "d": null,
+      "ci": [
+        0.16,
+        0.39
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 22,
+      "moderator": "Culture",
+      "level": "Individualist countries",
+      "r": 0.27,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, how prosocial behavior was measured: Self-report scale",
+      "d": null,
+      "ci": [
+        0.35,
+        0.42
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 150,
+      "moderator": "How prosocial behavior was measured",
+      "level": "Self-report scale",
+      "r": 0.39,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, how prosocial behavior was measured: Laboratory behavior (for example money given in a dictator game)",
+      "d": null,
+      "ci": [
+        0.12,
+        0.34
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 11,
+      "moderator": "How prosocial behavior was measured",
+      "level": "Laboratory behavior (for example money given in a dictator game)",
+      "r": 0.23,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, sample: Students",
+      "d": null,
+      "ci": [
+        0.29,
+        0.4
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 92,
+      "moderator": "Sample",
+      "level": "Students",
+      "r": 0.35,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, sample: Non-students",
+      "d": null,
+      "ci": [
+        0.35,
+        0.46
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 69,
+      "moderator": "Sample",
+      "level": "Non-students",
+      "r": 0.4,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, publication status: Published journal articles",
+      "d": null,
+      "ci": [
+        0.31,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 88,
+      "moderator": "Publication status",
+      "level": "Published journal articles",
+      "r": 0.37,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, publication status: Unpublished (preprints, theses, conference papers)",
+      "d": null,
+      "ci": [
+        0.33,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 73,
+      "moderator": "Publication status",
+      "level": "Unpublished (preprints, theses, conference papers)",
+      "r": 0.38,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, type of prosocial behavior: Altruism",
+      "d": null,
+      "ci": [
+        0.25,
+        0.44
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 15,
+      "moderator": "Type of prosocial behavior",
+      "level": "Altruism",
+      "r": 0.35,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, type of prosocial behavior: Rule-keeping and public good",
+      "d": null,
+      "ci": [
+        0.38,
+        0.51
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 50,
+      "moderator": "Type of prosocial behavior",
+      "level": "Rule-keeping and public good",
+      "r": 0.45,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, type of prosocial behavior: Relationship",
+      "d": null,
+      "ci": [
+        0.25,
+        0.39
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 35,
+      "moderator": "Type of prosocial behavior",
+      "level": "Relationship",
+      "r": 0.32,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, type of prosocial behavior: Trait-like",
+      "d": null,
+      "ci": [
+        0.31,
+        0.45
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 25,
+      "moderator": "Type of prosocial behavior",
+      "level": "Trait-like",
+      "r": 0.38,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, who benefits: One person",
+      "d": null,
+      "ci": [
+        0.27,
+        0.47
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 16,
+      "moderator": "Who benefits",
+      "level": "One person",
+      "r": 0.37,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, who benefits: A group",
+      "d": null,
+      "ci": [
+        0.27,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 44,
+      "moderator": "Who benefits",
+      "level": "A group",
+      "r": 0.35,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, who benefits: The environment",
+      "d": null,
+      "ci": [
+        0.35,
+        0.54
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 23,
+      "moderator": "Who benefits",
+      "level": "The environment",
+      "r": 0.45,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, who benefits: All humanity",
+      "d": null,
+      "ci": [
+        0.18,
+        0.4
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 9,
+      "moderator": "Who benefits",
+      "level": "All humanity",
+      "r": 0.29,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, cost of the act: No cost",
+      "d": null,
+      "ci": [
+        0.34,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 86,
+      "moderator": "Cost of the act",
+      "level": "No cost",
+      "r": 0.39,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, cost of the act: Some cost",
+      "d": null,
+      "ci": [
+        0.31,
+        0.41
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 75,
+      "moderator": "Cost of the act",
+      "level": "Some cost",
+      "r": 0.36,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, kind of cost: Money",
+      "d": null,
+      "ci": [
+        0.15,
+        0.46
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 9,
+      "moderator": "Kind of cost",
+      "level": "Money",
+      "r": 0.31,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Surveys, kind of cost: Effort",
+      "d": null,
+      "ci": [
+        0.25,
+        0.43
+      ],
+      "p": null,
+      "source": "paper, Table 2",
+      "confidence": "high",
+      "design": "survey",
+      "metric": "r",
+      "k": 25,
+      "moderator": "Kind of cost",
+      "level": "Effort",
+      "r": 0.34,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pooled correlation, awe with prosocial behavior (mediation data set)",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "paper, Table 4. k is the number of studies. The second number in the table's brackets is a fail-safe N, not a sample size. Fail-safe N = 44,617.",
+      "confidence": "high",
+      "design": "survey and experiment",
+      "metric": "r",
+      "k": 42,
+      "moderator": "mediation model",
+      "level": "awe with prosocial",
+      "r": 0.38,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pooled correlation, awe with small self",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "paper, Table 4. k is the number of studies. The second number in the table's brackets is a fail-safe N, not a sample size. Fail-safe N = 4,523.",
+      "confidence": "high",
+      "design": "survey and experiment",
+      "metric": "r",
+      "k": 16,
+      "moderator": "mediation model",
+      "level": "awe with small self",
+      "r": 0.29,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pooled correlation, awe with self-transcendence",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "paper, Table 4. k is the number of studies. The second number in the table's brackets is a fail-safe N, not a sample size. Fail-safe N = 38,178.",
+      "confidence": "high",
+      "design": "survey and experiment",
+      "metric": "r",
+      "k": 30,
+      "moderator": "mediation model",
+      "level": "awe with self-transcendence",
+      "r": 0.3,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pooled correlation, small self with self-transcendence",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "paper, Table 4. k is the number of studies. The second number in the table's brackets is a fail-safe N, not a sample size. The table prints 137,885 as the fail-safe N for only 4 studies, which looks odd.",
+      "confidence": "high",
+      "design": "survey and experiment",
+      "metric": "r",
+      "k": 4,
+      "moderator": "mediation model",
+      "level": "small self with self-transcendence",
+      "r": 0.35,
+      "checked": "confirmed",
+      "checkNote": "The table does print 137,885 for 4 studies."
+    },
+    {
+      "what": "Pooled correlation, small self with prosocial behavior",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "paper, Table 4. k is the number of studies. The second number in the table's brackets is a fail-safe N, not a sample size. Fail-safe N = 2,726.",
+      "confidence": "high",
+      "design": "survey and experiment",
+      "metric": "r",
+      "k": 16,
+      "moderator": "mediation model",
+      "level": "small self with prosocial",
+      "r": 0.36,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Pooled correlation, self-transcendence with prosocial behavior",
+      "d": null,
+      "ci": null,
+      "p": "< .001",
+      "source": "paper, Table 4. k is the number of studies. The second number in the table's brackets is a fail-safe N, not a sample size. Fail-safe N = 37,579.",
+      "confidence": "high",
+      "design": "survey and experiment",
+      "metric": "r",
+      "k": 30,
+      "moderator": "mediation model",
+      "level": "self-transcendence with prosocial",
+      "r": 0.33,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Path: awe to prosocial behavior, direct (standardized beta 0.182, SE 0.033)",
+      "d": null,
+      "ci": [
+        0.117,
+        0.247
+      ],
+      "p": null,
+      "source": "paper, Table 5 (standardized path, not a d)",
+      "confidence": "high",
+      "design": "mediation model",
+      "metric": "beta",
+      "k": 42,
+      "moderator": "mediation model",
+      "level": "direct",
+      "r": 0.182,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Path: awe to small self to prosocial behavior (beta 0.060, SE 0.023)",
+      "d": null,
+      "ci": [
+        0.017,
+        0.105
+      ],
+      "p": null,
+      "source": "paper, Table 5 (standardized path, not a d)",
+      "confidence": "high",
+      "design": "mediation model",
+      "metric": "beta",
+      "k": 42,
+      "moderator": "mediation model",
+      "level": "via small self",
+      "r": 0.06,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Path: awe to self-transcendence to prosocial behavior (beta 0.070, SE 0.026)",
+      "d": null,
+      "ci": [
+        0.035,
+        0.12
+      ],
+      "p": null,
+      "source": "paper, Table 5 (standardized path, not a d)",
+      "confidence": "high",
+      "design": "mediation model",
+      "metric": "beta",
+      "k": 42,
+      "moderator": "mediation model",
+      "level": "via self-transcendence",
+      "r": 0.07,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Path: awe to small self to self-transcendence to prosocial behavior (beta 0.017, SE 0.013), not significant",
+      "d": null,
+      "ci": [
+        -0.01,
+        0.043
+      ],
+      "p": null,
+      "source": "paper, Table 5 (standardized path, not a d)",
+      "confidence": "high",
+      "design": "mediation model",
+      "metric": "beta",
+      "k": 42,
+      "moderator": "mediation model",
+      "level": "chain",
+      "r": 0.017,
+      "checked": "confirmed"
+    },
+    {
+      "what": "Difference between the two single mediators (0.060 versus 0.070), Z = -0.29",
+      "d": null,
+      "ci": null,
+      "p": 0.387,
+      "source": "paper, section 3.2.3",
+      "confidence": "high",
+      "design": "mediation model",
+      "metric": "Z test",
+      "k": null,
+      "moderator": "mediation model",
+      "level": "small self versus self-transcendence",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Perez 2023: induced awe versus other positive emotions and versus control conditions, on experience, judgment and behavior",
+      "d": null,
+      "ci": null,
+      "p": null,
+      "source": "abstract only. It says the effects were reliable and gives no effect size, interval or count per comparison. Check: the abstract says 'other positive emotions and control conditions'; it does not say the controls were neutral.",
+      "confidence": "medium",
+      "design": "experiment",
+      "metric": "g (value not available)",
+      "k": null,
+      "moderator": "Perez 2023",
+      "level": "direction only",
+      "checked": "corrected"
+    },
+    {
+      "what": "Perez 2023: awe from pleasant sources versus awe from threatening sources",
+      "d": null,
+      "ci": null,
+      "p": null,
+      "source": "abstract only. It says the effects were similar and gives no numbers.",
+      "confidence": "medium",
+      "design": "experiment",
+      "metric": "g (value not available)",
+      "k": null,
+      "moderator": "Perez 2023",
+      "level": "direction only",
+      "checked": "confirmed"
+    },
+    {
+      "what": "Perez 2023: images, videos, recall of a personal memory and exposure to a real setting each produced awe",
+      "d": null,
+      "ci": null,
+      "p": null,
+      "source": "abstract only. No effect size per method is given. Virtual reality, music and text are not named. Check: the abstract's words are images, videos, autobiographical recall and naturalistic exposure.",
+      "confidence": "medium",
+      "design": "experiment",
+      "metric": "g (value not available)",
+      "k": null,
+      "moderator": "Perez 2023",
+      "level": "direction only",
+      "checked": "confirmed"
+    }
+  ],
+  "replications": [
+    {
+      "who": "Perez, Lench, Thompson and North",
+      "year": 2023,
+      "n": 17801,
+      "result": "An independent meta-analysis of 84 awe experiments found that induced awe changed experience, judgment and behavior compared with other positive emotions and control conditions, with similar effects for positive and threatening contexts; it does not report a prosocial estimate or any effect size in the abstract.",
+      "id": "perez2023",
+      "source": "abstract (PubMed record 36331080); full text not read",
+      "checked": "corrected",
+      "checkNote": "'Neutral controls' changed to 'control conditions' to match the abstract."
+    },
+    {
+      "who": "Piff, Dietze, Feinberg, Stancato and Keltner",
+      "year": 2015,
+      "n": 2078,
+      "result": "The best known primary study in the pool: five studies in which awe went with more generosity, more ethical choices and more helping, including picking up dropped pens after looking up at tall trees.",
+      "id": "piff2015",
+      "source": "Lin 2025 reference list (marked as included) and the Library record; the pen task is named in Lin 2025 Table 3 as the example of objective behavior",
+      "checked": "unconfirmed",
+      "checkNote": "Sample size matches the Library record; the Piff paper was not re-read in this check (it has its own lab file)."
+    },
+    {
+      "who": "Goldy, Jones and Piff",
+      "year": 2022,
+      "n": 2891611,
+      "result": "A Twitter study of the 2017 solar eclipse in the pool; people in the eclipse path used more awe words and more prosocial and collective words, and this one study probably supplies most of the 2.96 million participants.",
+      "id": "goldy2022",
+      "source": "Lin 2025 reference list (marked as included) and the Library record; the sample-size link is my inference",
+      "checked": "unconfirmed",
+      "checkNote": "Sample size matches the Library record; paper not re-read. The claim that it supplies most of the 2.96 million is an inference."
+    },
+    {
+      "who": "Bai and colleagues",
+      "year": 2017,
+      "n": 2137,
+      "result": "A cross-cultural primary study in the pool showing that awe shrinks the sense of self in both China and the United States, which is the small-self path that Lin 2025 tests as a mediator.",
+      "id": "bai2017",
+      "source": "Lin 2025 reference list (marked as included) and the Library record",
+      "checked": "unconfirmed",
+      "checkNote": "Sample size matches the Library record; paper not re-read in this check (it has its own lab file)."
+    },
+    {
+      "who": "Ejova and colleagues",
+      "year": 2021,
+      "n": null,
+      "result": "A primary study in the pool whose title reports that the awe and prosociality link depends on context; Lin 2025 cites it when explaining why the cost of the act did not matter, and I did not read its numbers.",
+      "id": "",
+      "source": "Lin 2025 reference list and discussion section 4.2",
+      "checked": "unconfirmed",
+      "checkNote": "Named in Lin 2025 as an inconsistent result; its numbers were not read."
+    }
+  ],
+  "verdict": "The direction holds across 620 effects, but the size does not: the experimental estimate falls from g = 0.59 to about 0.20 after trim and fill, true effects vary widely between studies, and the effect is weaker for real-world behavior (0.34) and in individualist countries (0.28).",
+  "simulate": "Let the student run a small literature, not one study. Outcome: prosocial behavior in standard units, awe group versus control group. For each simulated study, draw a true effect from a normal distribution with mean 0.59 and standard deviation 0.61 (the paper's between-study variance of 0.377), then draw two groups of participants from normal distributions with standard deviation 1 and means 0 and that true effect. Compute Hedges g and its 95% interval and add the row to a live forest plot with the pooled diamond. Default 50 people per group and 20 studies; the paper does not report a typical group size, so 50 is a teaching default and the student should be able to change it. Add a file drawer switch that hides non-significant studies with a chosen probability, and a second slider for the true mean, so the student can see that a true effect near 0.20 plus a file drawer also produces a pooled estimate near 0.59 and a lopsided funnel plot. Offer presets that swap the mean for a subgroup from Table 3, for example images 0.83, music 0.43, field behavior 0.34, collectivist 0.75, individualist 0.28. Say on the page that the file drawer rule is an illustration; the paper reports only the trim-and-fill result, not a selection model.",
+  "selfTest": "A two-minute prediction game. Before any data appear, the student drags a diamond on an empty forest plot to guess the pooled effect of induced awe, then ranks the six induction methods from strongest to weakest and guesses whether laboratory or real-world behavior shows the larger effect. The page then reveals the real estimates with their intervals and scores the guesses. A last step asks the student to guess the bias-corrected estimate before showing 0.20. This tests the student's intuition, not their own prosocial behavior, so it is honest.",
+  "discuss": [
+    "The authors write that the result is little affected by publication bias, yet trim and fill cut the experimental estimate from 0.59 to 0.20, from medium to small on the paper's own scale. Which number would you report in a lecture, and why?",
+    "Images gave the largest estimate (0.83) and music the smallest (0.43), but the test across methods was not significant and three intervals include zero. What can we honestly say about which induction method works best, and what would a fair head-to-head study look like?",
+    "The effect is 0.75 in collectivist countries and 0.28 in individualist ones, and 0.34 for real-world acts against about 0.60 for questionnaires and laboratory games. Does awe change behavior, or mostly what people say they would do, and how much of the culture gap could come from where and how the studies were run?"
+  ],
+  "sources": [
+    "https://journal.psych.ac.cn/xlxb/CN/article/downloadArticleFile.do?attachType=PDF&id=16011",
+    "https://journal.psych.ac.cn/acps/EN/10.3724/SP.J.1041.2025.0631",
+    "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.0631",
+    "https://opaj.napstic.cn/periodicalArticle/0120250402749330",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36331080&rettype=abstract&retmode=text",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:36331080%20AND%20src:med&resultType=core&format=json",
+    "https://api.openalex.org/works/doi:10.1080/02699931.2022.2140126",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/02699931.2022.2140126"
+  ],
+  "notes": {
+    "effectFields": "Each row in effects keeps the required keys and adds design, metric, k (number of effect sizes, not studies), moderator and level so the forest plot can group rows. When metric is r, Fisher z or beta, d is null and the value is in the extra field r.",
+    "reading": "Lin 2025 was read in full in the publisher's open-access Chinese PDF; section and table numbers refer to it. Perez 2023 is not open access (the publisher page returned 403 and no repository copy is indexed), so only its abstract was read.",
+    "kSums": "Levels inside one moderator do not always add up to 459 or 161, because effects coded as uncertain were left out of that moderator test. For example culture has 274 + 181 = 455 experimental effects.",
+    "missing": [
+      "Perez 2023: every pooled effect size, interval, count per comparison, per outcome and per induction method, heterogeneity and bias tests. Only the abstract totals are available.",
+      "Lin 2025: number of studies and participants behind each moderator level (only the number of effect sizes is given).",
+      "Lin 2025: participants split by surveys versus experiments, and typical group size.",
+      "Lin 2025: the effect size of each included study. Appendix Tables 1 and 2 are images in the PDF.",
+      "Lin 2025: I-squared as a single number, a prediction interval, and exact p values for the overall effects.",
+      "Lin 2025: which model the trim and fill used, and any other bias correction such as PET-PEESE, p-curve or a selection model.",
+      "Lin 2025: results by type of control condition, and a virtual reality category.",
+      "Lin 2025: counts at each step of the screening flow chart (Figure 1 is an image)."
+    ]
+  },
+  "audit": {
+    "date": "2026-11-30",
+    "by": "independent check",
+    "read": "Publisher's open-access Chinese PDF, text of pages 1 to 12 (abstract, Methods, Results, Tables 2 to 5, bias section) read line by line. Perez 2023: PubMed abstract only.",
+    "taskMatchesMethod": "yes. Six induction methods, three kinds of prosocial measure, Hedges g for experiments, r through Fisher z for surveys, three-level model, Egger-MLMA and trim and fill all match section 2.1.",
+    "recomputed": "Square roots of the variance components, the rough prediction interval, Fisher z to r conversions. Every one of the 76 effect rows and 84 numbers was compared with the PDF text; no transcription error was found.",
+    "note": "The authors' own sentence that the experimental result is 'little affected by publication bias' sits next to a trim-and-fill estimate of 0.20. The file reports both correctly."
+  }
+}

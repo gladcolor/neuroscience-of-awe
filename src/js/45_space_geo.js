@@ -34,7 +34,7 @@
   }
   function draw(){
     const r = viewshed(ox, oy, eyeH, 900, vis), img = g.createImageData(NX, NY), d = img.data; vis[oy * NX + ox] = 1;
-    for (let i = 0; i < NX * NY; i++){ const v = vis[i], k = i * 3; d[i * 4] = base[k] * (v ? 1.12 : 0.34); d[i * 4 + 1] = base[k + 1] * (v ? 1.1 : 0.36); d[i * 4 + 2] = base[k + 2] * (v ? 1 : 0.46); d[i * 4 + 3] = 255; }
+    for (let i = 0; i < NX * NY; i++){ const v = vis[i], k = i * 3; d[i * 4] = base[k] * (v ? 1.12 : 0.56); d[i * 4 + 1] = base[k + 1] * (v ? 1.1 : 0.58); d[i * 4 + 2] = base[k + 2] * (v ? 1 : 0.68); d[i * 4 + 3] = 255; }
     const off = draw.off || (draw.off = Object.assign(document.createElement('canvas'), { width: NX, height: NY })); off.getContext('2d').putImageData(img, 0, 0);
     g.imageSmoothingEnabled = true; g.drawImage(off, 0, 0, cv.width, cv.height);
     const sx = cv.width / NX, sy = cv.height / NY;

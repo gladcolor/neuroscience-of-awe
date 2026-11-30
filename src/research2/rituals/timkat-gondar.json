@@ -1,0 +1,49 @@
+{
+  "id": "timkat-gondar",
+  "name": "Timkat (Epiphany)",
+  "place": "Fasilides' Bath, Gondar, Ethiopia",
+  "tradition": "Ethiopian Orthodox Tewahedo Christianity",
+  "when": "19 January (20 January in a Gregorian leap year); the procession to the water takes place on the eve, called Ketera",
+  "what": "Timkat marks the baptism of Jesus in the Jordan. On the eve, priests carry their church's tabot, a consecrated tablet that stands for the Ark of the Covenant, wrapped in cloth and in procession to a pool or river; after a night of prayer and chant the water is blessed around dawn, and people are sprinkled with it or go into it.",
+  "how": "In Gondar the water is a stone pool attributed to the 17th-century emperor Fasilides, which is reported to be filled for the feast, and the crowd lines its sides while young men jump in after the blessing. The levers are a long procession, a cold night of waiting, chant with drums and sistra, and a very large crowd, many in white, moving to the water together.",
+  "levers": {
+    "scale": 2,
+    "threshold": 2,
+    "light": 1,
+    "sound": 2,
+    "together": 3,
+    "ordeal": 1
+  },
+  "sensitivity": "The tabot is carried wrapped in cloth and is not shown uncovered. The photo was taken at 9:42 in the morning, after the dawn blessing, so it shows the crowd and bathers rather than the liturgy. The photographer brightened it and the file is only 1.0 MB, so check sharpness at display size. Avoid crops on individual bathers. UNESCO's film on Meskel shows a different feast, so it was not attached.",
+  "image": {
+    "ritual": "Timkat (Epiphany)",
+    "tradition": "Ethiopian Orthodox Tewahedo Christianity",
+    "place": "Fasilides' Bath, Gondar, Ethiopia",
+    "kind": "image",
+    "title": "File:Fasilides Bath Timkat.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fasilides_Bath_Timkat.JPG",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Fasilides_Bath_Timkat.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fasilides_Bath_Timkat.JPG/1920px-Fasilides_Bath_Timkat.JPG",
+    "thumbWidth": 1600,
+    "thumbHeight": 1292,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Brian Dell (Bdell555)",
+    "credit": "Brian Dell (Bdell555), \"Fasilides Bath Timkat.JPG\" (Wikimedia Commons), CC0",
+    "mime": "image/jpeg",
+    "width": 2860,
+    "height": 2310,
+    "sizeBytes": 1021974,
+    "dateTaken": "2011-01-19",
+    "shows": "Large crowds are still at Fasilides' Bath in Gondar at 9:42 on the morning of the Timkat ceremony, 19 January 2011.",
+    "lever": "acting together; scale",
+    "cautions": "CC0 (Creative Commons Zero, Public Domain Dedication); credit is not required but is given. The photographer brightened the file from the original, taken with a Sanyo CS1 camcorder, and it is only 1.0 MB at 2860 by 2310 pixels, so check quality before use. Nearly square (about 5:4), not a wide landscape. The Commons API answers a 1600-pixel request with the 1920px rendition URL and reports the display size as 1600 by 1292."
+  },
+  "sources": [
+    "https://ich.unesco.org/en/RL/ethiopian-epiphany-01491",
+    "https://blogs.loc.gov/international-collections/2022/01/epiphany-and-timkat-in-ethiopia-the-city-of-gondar-hosts-annual-epiphany-celebrations/",
+    "https://en.wikipedia.org/wiki/Timkat",
+    "https://www.aljazeera.com/gallery/2024/1/23/ethiopian-regional-conflict-dims-celebration-of-orthodox-epiphany"
+  ],
+  "checkedOn": "2026-11-30"
+}

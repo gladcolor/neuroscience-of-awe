@@ -1,0 +1,847 @@
+{
+ "eclipse": {
+  "numbers": [
+   {
+    "text": "The Sun is about 400 times wider than the Moon and about 400 times farther away, so the two disks look almost the same size. The Moon's dark inner shadow (the umbra) is a cone roughly 30 Earth diameters long, which NASA calls barely enough to reach the Earth.",
+    "url": "https://svs.gsfc.nasa.gov/5186/",
+    "verified": "yes"
+   },
+   {
+    "text": "The path of totality on 8 April 2024 was 108 to 122 miles wide (about 174 to 196 km) over North America. On 21 August 2017 it was about 62 to 71 miles wide (100 to 114 km), because the Moon was farther from Earth.",
+    "url": "https://science.nasa.gov/solar-system/skywatching/how-is-the-2024-total-solar-eclipse-different-than-the-2017-eclipse/",
+    "verified": "yes"
+   },
+   {
+    "text": "The shadow crossed the ground in 2024 at more than 1,500 miles per hour (2,400 km per hour), faster than the speed of sound. It would move faster still if the Earth did not turn in the same direction.",
+    "url": "https://svs.gsfc.nasa.gov/5186/",
+    "verified": "yes"
+   },
+   {
+    "text": "Totality lasted up to 4 minutes 28 seconds in 2024 and at most 2 minutes 42 seconds in 2017 (near Carbondale, Illinois). The longest total eclipse in NASA's catalog, which runs from 4000 BCE to 6000 CE, will last 7 minutes 29 seconds, on 16 July 2186 (catalog page: https://eclipse.gsfc.nasa.gov/SEcatmax/SEcatmax.html).",
+    "url": "https://science.nasa.gov/solar-system/skywatching/how-is-the-2024-total-solar-eclipse-different-than-the-2017-eclipse/",
+    "verified": "yes; re-checked. The catalog page covers 10,000 years, not 5,000 as an earlier draft said"
+   },
+   {
+    "text": "About 31.6 million people lived inside the 2024 path, against about 12 million in 2017.",
+    "url": "https://science.nasa.gov/solar-system/skywatching/how-is-the-2024-total-solar-eclipse-different-than-the-2017-eclipse/",
+    "verified": "yes"
+   },
+   {
+    "text": "A given place on Earth sees a total solar eclipse on average once every 373 years (plus or minus 7), by a 2026 recalculation that repeats a 1982 statistical study by Jean Meeus with modern computing. The figure usually quoted from Meeus is about 375 years. This is an average over the whole globe; the wait at any one place can be far shorter or far longer.",
+    "url": "https://arxiv.org/abs/2602.04797",
+    "verified": "yes for 373 plus or minus 7 (abstract read twice); the 375-year figure is not in the abstract and was not confirmed on a primary page"
+   },
+   {
+    "text": "Air temperature fell by as much as 10 degrees Fahrenheit (about 5.5 degrees Celsius) within an hour around the 2017 eclipse in eastern Tennessee, and the size of the drop varied a great deal from place to place.",
+    "url": "https://www.weather.gov/mrx/eclipsetempcurves",
+    "verified": "yes"
+   },
+   {
+    "text": "In 2024 the eclipse fell near the peak of the Sun's activity cycle, so streamers were expected all around the corona. In 2017, near the quiet part of the cycle, they were confined to the Sun's equator.",
+    "url": "https://science.nasa.gov/solar-system/skywatching/how-is-the-2024-total-solar-eclipse-different-than-the-2017-eclipse/",
+    "verified": "yes"
+   }
+  ],
+  "awe": [
+   {
+    "text": "The best-known study counted words, not feelings: Twitter users inside the 2017 path used more awe words and more 'we' language than users outside it {goldy2022}. Nobody was asked what they felt.",
+    "url": "https://doi.org/10.1177/09567976221085501",
+    "verified": "library record"
+   },
+   {
+    "text": "For 2024 there are now surveys. Three studies of adults in the United States (more than 750 people in all, by the university's summary) found more awe and more positive feeling after the eclipse than before, and people who watched with others reported more awe and more positive feeling than people who watched alone {foy2025}. The authors themselves call the findings correlational.",
+    "url": "https://doi.org/10.1080/17439760.2025.2587864",
+    "verified": "partly: the abstract was read through a scholarly index because the publisher page refused requests; the sample size comes from a university news release"
+   },
+   {
+    "text": "In a citizen science project with 528 people aged 8 to 80, those who saw totality reported more awe than those who saw a partial eclipse, and awe predicted changes in how far they saw themselves as science people and felt they belong in science {mulvey2026}. The survey looked back after the event; nothing was measured beforehand.",
+    "url": "https://doi.org/10.1002/pan3.70347",
+    "verified": "yes: abstract read in the publisher's record at Crossref"
+   },
+   {
+    "text": "All three are self-report or language studies of people who were there, most of them by choice. None has a control group that expected an eclipse and did not get one. Durkheim's idea of shared excitement in a gathered crowd is the usual interpretation {durkheim1912}.",
+    "url": "https://iep.utm.edu/emile-durkheim/",
+    "verified": "interpretation"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "History: Herodotus reports that a battle between the Lydians and the Medes stopped when day turned to night, and that both sides then hurried to make peace. NASA's list of historical eclipses matches the story to the eclipse of 28 May 585 BCE, and adds that listing an event does not vouch for the story.",
+    "url": "https://eclipse.gsfc.nasa.gov/SEhistory/SEhistory.html",
+    "verified": "yes"
+   },
+   {
+    "text": "History of science: on 29 May 1919 Arthur Eddington's expeditions measured starlight bending near the eclipsed Sun, the first test passed by Einstein's general relativity. Darkness made the measurement possible.",
+    "url": "https://science.nasa.gov/eclipses/history/",
+    "verified": "yes"
+   },
+   {
+    "text": "Religion and Indigenous studies: for many Diné (Navajo) people an eclipse is a time for stillness indoors, not for watching. The Navajo Nation closed Monument Valley for five hours during the annular eclipse of 14 October 2023 out of respect for that tradition.",
+    "url": "https://navajotimes.com/reznews/monument-valley-park-closed-out-of-respect-for-solar-eclipse/",
+    "verified": "yes"
+   },
+   {
+    "text": "Archaeology and politics: court scribes at Anyang in China recorded eclipses on oracle bones around 1200 BCE with the words 'The Sun has been eaten'. Astronomers later used such records to measure the slowing of the Earth's rotation.",
+    "url": "https://science.nasa.gov/eclipses/history/",
+    "verified": "yes"
+   }
+  ],
+  "ask": [
+   "The eclipse was predicted to the second, centuries ahead. If awe needs a failed prediction, why does this event produce so much of it? Which prediction fails: the astronomer's or the body's?",
+   "People who watched with others reported more awe than people who watched alone. How would you separate the effect of the crowd from the effect of the kind of person who seeks a crowd?",
+   "For some Diné families the respectful response is to stay indoors and not look. Is that awe? What does the answer say about a definition built on 'vastness' and looking?"
+  ],
+  "sound": [
+   {
+    "text": "The eclipse itself makes no sound. Everything heard comes from animals, people and wind.",
+    "url": "",
+    "verified": "inference"
+   },
+   {
+    "text": "Birds do not simply fall silent. Researchers ran software over nearly 100,000 bird calls recorded at 14 sites in southern Indiana around the 2024 eclipse and followed 52 species. During totality 12 species changed their calling, half calling less and half calling more. The largest change came afterwards: 19 species changed their calling, nearly all of them calling more, in what the authors describe as a dawn chorus. American robins called at about six times their normal rate just after totality {aguilar2025}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12925511",
+    "verified": "yes: abstract and full text re-read through PubMed and PubMed Central"
+   },
+   {
+    "text": "Insects: observers of the 1932 eclipse reported that crickets began to chirp as they do at dusk near totality. NASA's Eclipse Soundscapes project was set up to repeat that study with recorders in 2023 and 2024.",
+    "url": "https://science.nasa.gov/solar-system/skywatching/eclipses/observe-how-eclipses-impact-wildlife-with-the-eclipse-soundscapes-project",
+    "verified": "yes for the crickets and the project; the page says 'almost 100 years ago' and does not give the year 1932, which is the usual date for that study"
+   },
+   {
+    "text": "Zoo animals: during the 2017 eclipse in Columbia, South Carolina, 13 of 17 observed species behaved differently, and most of those started their evening routines. Five showed signs of anxiety (Hartstone-Rose and colleagues 2020, in the journal Animals).",
+    "url": "https://doi.org/10.3390/ani10040587",
+    "verified": "yes"
+   },
+   {
+    "text": "People: a radio report from Headlands Beach State Park, Ohio, on 8 April 2024 was read by the first researcher as having the crowd exclaim and then cheer at totality, and press reports from Texas also describe loud cheers. The page could not be reopened for this check, so no wording is quoted here. No source was found for a hush or for gasps, so do not present them as documented.",
+    "url": "https://www.npr.org/2024/04/08/1243511422/millions-of-americans-witnessed-todays-solar-eclipse",
+    "verified": "partly: the page timed out on re-check, so the quotation was removed"
+   },
+   {
+    "text": "Sound design guide: thinning daytime birdsong, a cooling breeze if any (temperature fell by up to 10 degrees Fahrenheit in 2017), crickets starting, then crowd voices at totality, then a burst of birdsong as the light returns.",
+    "url": "https://www.weather.gov/mrx/eclipsetempcurves",
+    "verified": "summary of items above"
+   }
+  ]
+ },
+ "aurora": {
+  "numbers": [
+   {
+    "text": "Auroras form 80 to 500 km above the ground, far above clouds and aircraft.",
+    "url": "https://www.spaceweather.gov/phenomena/aurora",
+    "verified": "yes"
+   },
+   {
+    "text": "Green, the commonest color, comes from oxygen atoms between about 100 and 200 km up. Red comes from oxygen above about 200 km. Blue comes from nitrogen at 100 to 200 km, and nitrogen below about 100 km gives the pink lower edge.",
+    "url": "https://science.nasa.gov/sun/auroras/",
+    "verified": "yes"
+   },
+   {
+    "text": "The best viewing zone is an oval around each magnetic pole, between about 60 and 75 degrees of latitude.",
+    "url": "https://www.spaceweather.gov/phenomena/aurora",
+    "verified": "yes"
+   },
+   {
+    "text": "The number of sunspots rises and falls over about 11 years. Solar cycles have been numbered since cycle 1 in 1755.",
+    "url": "https://www.spaceweather.gov/phenomena/sunspotssolar-cycle",
+    "verified": "yes"
+   },
+   {
+    "text": "The particles come from the Sun, 150 million km away. A fast eruption from the Sun (a coronal mass ejection) can cross that distance in as little as 15 hours.",
+    "url": "https://science.nasa.gov/sun/auroras/",
+    "verified": "yes"
+   },
+   {
+    "text": "In May 2024 the strongest solar storm to reach Earth in two decades produced auroras as far from the poles as the southern United States and northern India. NASA says it may be among the strongest auroral displays in the past 500 years.",
+    "url": "https://science.nasa.gov/science-research/heliophysics/how-nasa-tracked-the-most-intense-solar-storm-in-decades/",
+    "verified": "yes"
+   },
+   {
+    "text": "The name is about four hundred years old: 'aurora borealis' (northern dawn) was first used by Galileo in 1619.",
+    "url": "https://www.gi.alaska.edu/alaska-science-forum/names-and-definition-aurora",
+    "verified": "yes"
+   }
+  ],
+  "awe": [
+   {
+    "text": "No experiment was found that measures awe in people watching a real aurora. The tourism literature is ethnographic: one study followed a single Northern Lights tour and describes the experience as something guides, visitors, darkness and light make together through improvised movement and timing {johannesson2017}.",
+    "url": "https://doi.org/10.1016/j.annals.2017.02.001",
+    "verified": "partly"
+   },
+   {
+    "text": "The nearest quantitative evidence is about dark skies in general. In a survey across the United States, people in states with less light pollution reported more wonder about the universe {barragan2024}.",
+    "url": "https://doi.org/10.1038/s41598-024-69920-4",
+    "verified": "library record"
+   },
+   {
+    "text": "A 2025 review counted 41 empirical studies of awe in tourism from 2012 to 2023. About two thirds used questionnaires and statistics, and the review found gaps in theory and little variety of method. Its abstract names natural environments and cultural sites as the two main sources of awe; it does not single out the aurora.",
+    "url": "https://doi.org/10.1177/21582440251326337",
+    "verified": "yes: abstract read in the publisher's record at Crossref"
+   },
+   {
+    "text": "So the claim that the aurora is a classic trigger of awe rests on testimony and on stock video clips used in laboratories, not on field measurement.",
+    "url": "",
+    "verified": "interpretation"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "Art and politics: Frederic Church painted Aurora Borealis in 1865. The Smithsonian notes that during the Civil War auroras seen unusually far south were widely read as signs of divine displeasure with the Confederacy, and that viewers understood the painting that way.",
+    "url": "https://americanart.si.edu/artwork/aurora-borealis-4806",
+    "verified": "yes"
+   },
+   {
+    "text": "Anthropology: a commonly reported account from Arctic peoples says the lights are spirits playing ball with a walrus head. Other groups feared the lights, and in Alaska it was said that whistling brings the aurora closer. The source is a university outreach article from 1977 that uses the dated term 'Eskimo' and does not name its informants, so check an ethnography before quoting.",
+    "url": "https://www.gi.alaska.edu/alaska-science-forum/aurora-eskimo-legend",
+    "verified": "yes for what the page says; the page is dated 21 November 1977, not 1980 as an earlier draft said"
+   },
+   {
+    "text": "Tourism studies: an ethnography of one Northern Lights tour describes the experience as made jointly by guides, visitors, darkness and light, not delivered by the sky alone {johannesson2017}.",
+    "url": "https://doi.org/10.1016/j.annals.2017.02.001",
+    "verified": "partly"
+   },
+   {
+    "text": "Engineering and risk: the same storms that draw the lights are tracked by the United States space weather center as hazards to power grids, satellite navigation and radio.",
+    "url": "https://www.spaceweather.gov/phenomena/aurora",
+    "verified": "yes"
+   }
+  ],
+  "ask": [
+   "Phone cameras now show more color in the aurora than the eye does. If the awe arrives through the screen in your hand, is the stimulus the sky or the photograph?",
+   "Aurora tours often end with no aurora. Design a study that uses those failed nights as a control group. What would it still not control?",
+   "The aurora is 100 km up and silent, yet many cultures report hearing it. What would count as evidence that a sound is real and not expected?"
+  ],
+  "sound": [
+   {
+    "text": "The light itself is 80 to 500 km up, where the air is far too thin to carry audible sound to the ground. For most viewers the aurora is silent.",
+    "url": "https://www.spaceweather.gov/phenomena/aurora",
+    "verified": "inference from the altitude"
+   },
+   {
+    "text": "Reports of faint crackling are old and persistent. Unto Laine at Aalto University recorded popping and crackling sounds during a geomagnetic storm on 17 to 18 March 2013 at Fiskars, Finland, at minus 20 degrees Celsius, and located the 60 loudest about 70 to 75 m above the ground {laine2016}.",
+    "url": "https://www.aalto.fi/en/news/acoustics-researcher-finds-explanation-for-auroral-sounds",
+    "verified": "yes; re-checked. The news article gives both 70 m and 75 m"
+   },
+   {
+    "text": "Laine's hypothesis: on calm, clear, very cold nights a layer of warmer air forms above the ground and traps electric charge. A geomagnetic storm triggers small discharges in that layer, which make the sounds. Even a light wind prevents it. This is one researcher's hypothesis presented at conferences, not an accepted result.",
+    "url": "https://www.aalto.fi/en/news/acoustics-researcher-finds-explanation-for-auroral-sounds",
+    "verified": "yes"
+   },
+   {
+    "text": "In 2022 Laine reported hundreds of candidate sounds on nights with no visible aurora; the 60 best matched changes in the geomagnetic field. He notes that people often mistake such sounds for cracking ice or animals.",
+    "url": "https://www.aalto.fi/en/news/the-aurora-borealis-can-be-heard-even-when-they-cant-be-seen",
+    "verified": "yes"
+   },
+   {
+    "text": "Sound design guide: near silence, wind, the listener's own breath and clothing. A few faint, dry clicks or pops are defensible if labeled as rare and disputed. A continuous shimmer, hum or whoosh that follows the curtains is film convention with no evidence. Cracking lake ice is plausible on a cold night but no source was checked for it.",
+    "url": "https://www.aalto.fi/en/news/the-aurora-borealis-can-be-heard-even-when-they-cant-be-seen",
+    "verified": "summary"
+   }
+  ]
+ },
+ "trees": {
+  "numbers": [
+   {
+    "text": "The tallest known living tree is a coast redwood in Redwood National Park. It was measured at 379.1 feet (115.5 m) in 2006 by a climber who lowered a tape from the top. The Park Service gives 379 feet and keeps the location closed.",
+    "url": "https://now.humboldt.edu/news/hsu-prof-confirms-worlds-tallest-tree",
+    "verified": "yes; re-checked. A secondary page mentions a newer, slightly higher measurement, which was not checked"
+   },
+   {
+    "text": "That is about 68 times the height of a person 1.7 m tall, or a building of about 35 stories. Coast redwoods can be 22 feet (7 m) wide at the base.",
+    "url": "https://www.nps.gov/redw/learn/nature/about-the-trees.htm",
+    "verified": "yes for 35 stories and 22 feet; the ratio is computed"
+   },
+   {
+    "text": "Coast redwoods live up to about 2,000 years; the average old tree is 500 to 700 years old. The oldest living trees were seedlings in the time of the early Roman Empire.",
+    "url": "https://www.nps.gov/redw/faqs.htm",
+    "verified": "yes for the ages; the comparison is added"
+   },
+   {
+    "text": "The seed is no bigger than a tomato seed, and the roots go down only 10 to 13 feet (3 to 4 m) before spreading outward 60 to 80 feet (20 to 27 m).",
+    "url": "https://www.nps.gov/redw/learn/nature/about-the-trees.htm",
+    "verified": "yes; re-checked on the cited page"
+   },
+   {
+    "text": "About 96 percent of the original old-growth coast redwood forest has been logged. Redwood National and State Parks hold 38,982 acres of old growth (about 15,800 hectares), which is 45 percent of what remains in California.",
+    "url": "https://www.nps.gov/redw/faqs.htm",
+    "verified": "yes"
+   },
+   {
+    "text": "The forest once covered more than 2 million acres (about 810,000 hectares) in a narrow band from central California to southern Oregon. About 5 percent remains as old growth.",
+    "url": "https://www.savetheredwoods.org/redwoods/coast-redwoods/",
+    "verified": "yes"
+   },
+   {
+    "text": "Fog is part of the water supply. Over three years at a northern California site, 34 percent of the yearly water input was fog dripping off the redwoods themselves. Where trees were absent the fog share was 17 percent.",
+    "url": "https://doi.org/10.1007/s004420050683",
+    "verified": "yes"
+   },
+   {
+    "text": "Researchers have documented 136 redwoods taller than 350 feet (107 m). In the 1990s about 25 were known.",
+    "url": "https://now.humboldt.edu/news/hsu-prof-confirms-worlds-tallest-tree",
+    "verified": "yes"
+   },
+   {
+    "text": "A 2016 study of eleven one-hectare plots reports that old redwood forests hold the largest biomass (up to 5,190 metric tons per hectare) and the largest leaf area measured in any forest on Earth.",
+    "url": "https://doi.org/10.1016/j.foreco.2016.05.018",
+    "verified": "yes for the abstract, which was read through a scholarly index; the publisher page was not opened"
+   }
+  ],
+  "awe": [
+   {
+    "text": "The famous tree experiment did not use redwoods. Students looked up for one minute into a grove of tall eucalyptus trees on the Berkeley campus, or at the front of a science building from the same spot. Those who looked at the trees picked up more of the pens that a person working with the researchers then dropped, and scored lower on entitlement {piff2015}. One site, one minute, one small helping measure.",
+    "url": "https://greatergood.berkeley.edu/article/item/why_do_we_feel_awe",
+    "verified": "partly: the paper's abstract says only 'a grove of towering trees'. The eucalyptus, the one minute, the building and the dropped pens were read in an article by one of the authors (the page cited) and, for the eucalyptus, a university news release (https://news.uci.edu/faculty/awe-promotes-altruistic-behavior-uci-led-study-finds). The paper's method section was not read"
+   },
+   {
+    "text": "Sitting 15 minutes in an arboretum raised awe more than sitting in a built setting, and absorption in the scene explained the difference {ballew2018}.",
+    "url": "https://doi.org/10.1089/eco.2017.0044",
+    "verified": "library record"
+   },
+   {
+    "text": "Weekly 15-minute 'awe walks' over 8 weeks raised awe and joy in older adults {sturm2022}. None of these studies measured what tree height adds beyond being outdoors.",
+    "url": "https://doi.org/10.1037/emo0000876",
+    "verified": "library record"
+   },
+   {
+    "text": "At Muir Woods, a redwood park near San Francisco, signs asking for quiet lowered sound levels in the grove by 3 decibels and visitors supported the rule {stack2011}. The study measured noise, not awe.",
+    "url": "https://www.nps.gov/subjects/sound/difference.htm",
+    "verified": "yes"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "Environmental history: the group that saved many of these groves, Save the Redwoods League, was founded in 1918 by men who were also leading advocates of eugenics. The League published an account of this in 2020.",
+    "url": "https://www.savetheredwoods.org/blog/reckoning-with-the-league-founders-eugenics-past",
+    "verified": "yes"
+   },
+   {
+    "text": "Indigenous studies and law: the redwood region is Yurok homeland. In March 2024 the Yurok Tribe, Save the Redwoods League, the National Park Service and California State Parks signed an agreement to return 125 acres at 'O Rew to the Tribe and to care for it together as a gateway to the parks. The agreement set 2026 for the transfer; whether it has been completed was not confirmed for this sheet.",
+    "url": "https://www.nps.gov/redw/learn/news/2024-03-20-historic-agreement-to-return-tribal-land.htm",
+    "verified": "yes for the 2024 agreement, the 125 acres and the 2026 target (news release dated 19 March 2024). A completion date of 30 June 2026 in an earlier draft was removed because it could not be confirmed on any page"
+   },
+   {
+    "text": "Religion and architecture: visitors and park managers reach for church words. Muir Woods has a Cathedral Grove with a posted quiet zone, and the Park Service writes of the trees' 'ability to arouse humility'.",
+    "url": "https://www.nps.gov/redw/learn/nature/about-the-trees.htm",
+    "verified": "yes"
+   },
+   {
+    "text": "Geography: Cronon's warning applies. The 'untouched' grove is a managed park whose boundaries, trails and silence were decided by people {cronon1996}.",
+    "url": "https://faculty.washington.edu/timbillo/Readings%20and%20documents/Wilderness/Cronon%20The%20trouble%20with%20Wilderness.pdf",
+    "verified": "library record"
+   }
+  ],
+  "ask": [
+   "The classic experiment used one minute among tall eucalyptus trees on a campus. What would you need to add to claim that taller trees produce more awe?",
+   "Does it change your response to the grove to know who saved it and what else they believed? Should it?",
+   "A redwood is vast in time (2,000 years) as well as in space. Which kind of vastness did you respond to, and how could an experiment separate them?"
+  ],
+  "sound": [
+   {
+    "text": "Birds named by the Park Service for the redwood forest: thrushes, jays, woodpeckers, flycatchers, warblers, owls and grouse. In summer before sunrise one may hear the marbled murrelet, an endangered seabird that nests in old growth.",
+    "url": "https://www.nps.gov/redw/learn/nature/birds.htm",
+    "verified": "yes"
+   },
+   {
+    "text": "Water: a third of the yearly water arrives as fog drip, so slow dripping from the canopy on a foggy morning is realistic.",
+    "url": "https://doi.org/10.1007/s004420050683",
+    "verified": "inference from the measured fog drip"
+   },
+   {
+    "text": "People are the main noise. At Muir Woods visitors can be the dominant sound source, and asking them to be quiet lowered the level by 3 decibels, which the Park Service equates to about 1,200 fewer visitors.",
+    "url": "https://www.nps.gov/subjects/sound/difference.htm",
+    "verified": "yes"
+   },
+   {
+    "text": "Not verified: the common claim that thick redwood bark and deep leaf litter 'absorb sound' and make the forest unusually silent. No measurement was found, so present quiet as an impression, not a fact.",
+    "url": "",
+    "verified": "not found"
+   },
+   {
+    "text": "Sound design guide: sparse birdsong high above, a single long thrush note, drip, a creek, footsteps on soft ground, and distance. No wind roar at ground level under a closed canopy is a reasonable choice but was not checked against a source.",
+    "url": "https://www.nps.gov/redw/learn/nature/birds.htm",
+    "verified": "summary"
+   }
+  ]
+ },
+ "whale": {
+  "numbers": [
+   {
+    "text": "Blue whales reach up to 110 feet (33.5 m) and up to 330,000 pounds (about 150 metric tons). Antarctic blue whales are the largest; North Atlantic and North Pacific animals reach about 90 feet.",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+    "verified": "yes"
+   },
+   {
+    "text": "A free diver 1.8 m tall is about one nineteenth of that length. The whale usually travels at about 5 miles per hour (8 km per hour) and can exceed 20 miles per hour (32 km per hour) in bursts.",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+    "verified": "yes for the speeds; the ratio is computed"
+   },
+   {
+    "text": "Heart rate, measured with a tag on a wild blue whale: typically 4 to 8 beats per minute during dives and as low as 2 beats per minute, then 25 to 37 beats per minute at the surface, near the estimated maximum. The dives reached 184 m and lasted up to 16.5 minutes {goldbogen2019}.",
+    "url": "https://doi.org/10.1073/pnas.1914273116",
+    "verified": "yes"
+   },
+   {
+    "text": "The one preserved blue whale heart, at the Royal Ontario Museum, weighs about 400 pounds (180 kg) and stands about six and a half feet (2 m) tall with its great vessels. It is not 'the size of a car'.",
+    "url": "https://www.smithsonianmag.com/travel/painstaking-process-preserving-blue-whales-heart-180964038/",
+    "verified": "partly: the page refused requests on re-check. The mass (180 kg, 400 pounds, the largest heart known in any animal) was confirmed on a secondary page; the height was not re-checked"
+   },
+   {
+    "text": "Calls are among the lowest and most intense sounds made by any animal: typically 15 to 40 Hz, with single notes lasting 15 to 20 seconds. Human hearing starts near 20 Hz, so much of the call is below what a person can hear.",
+    "url": "https://dosits.org/galleries/audio-gallery/marine-mammals/baleen-whales/blue-whale/",
+    "verified": "yes"
+   },
+   {
+    "text": "Measured source level off Antarctica: 189 decibels (plus or minus 3) at 25 to 29 Hz, referenced to 1 micropascal at 1 m in water. Calling whales were located up to 200 km away. Underwater decibels use a different reference from decibels in air and cannot be compared directly with a jet engine or a rocket.",
+    "url": "https://doi.org/10.1121/1.2749452",
+    "verified": "yes for the numbers; the caution about units is standard acoustics, not checked on a page"
+   },
+   {
+    "text": "The largest individuals may eat up to 6 tons of krill a day. Lifespan is estimated at 80 to 90 years.",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+    "verified": "yes"
+   },
+   {
+    "text": "Before twentieth-century whaling there were about 239,000 Antarctic blue whales (the estimate's range is 202,000 to 311,000). Hunting cut them to about 360 by 1973. The 1996 estimate was about 1,700, which is 0.7 percent of the starting number, and the population was growing by roughly 7 percent a year. Blue whales received full legal protection from commercial whaling in 1966, and NOAA says today's numbers are 'only a small fraction' of the pre-whaling total (https://www.fisheries.noaa.gov/species/blue-whale).",
+    "url": "https://doi.org/10.1111/j.1748-7692.2004.tb01190.x",
+    "verified": "yes: abstract of Branch, Matsuoka and Miyashita 2004 (Marine Mammal Science 20:726-754) read in the publisher's record at Crossref; NOAA statements re-read. This replaces a rounder figure that an earlier draft took from a search summary"
+   },
+   {
+    "text": "Before whaling, baleen whales in the Southern Ocean ate an estimated 430 million tonnes of krill a year and recycled about ten times as much iron as whales do today.",
+    "url": "https://doi.org/10.1038/s41586-021-03991-5",
+    "verified": "yes"
+   }
+  ],
+  "awe": [
+   {
+    "text": "No study of awe in free divers meeting a blue whale was found. The nearest evidence is from humpback whale watching in Australia: across three seasons, passengers who reported more awe also reported stronger intentions to protect the environment, and awe was the same whether they heard live or recorded whale sound {kjaer2025}.",
+    "url": "https://doi.org/10.1016/j.jenvp.2025.102524",
+    "verified": "partly"
+   },
+   {
+    "text": "That study measured intentions on the boat, not later behavior, and its participants had paid to see whales.",
+    "url": "https://doi.org/10.1016/j.jenvp.2025.102524",
+    "verified": "partly"
+   },
+   {
+    "text": "Whale footage is a standard laboratory stimulus for awe, which says more about what researchers expect than about what divers feel. Awe in rough, real settings has been measured in white-water rafting, where it predicted better well-being a week later {anderson2018}.",
+    "url": "https://doi.org/10.1037/emo0000442",
+    "verified": "library record"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "Law and politics: the animal in the scene exists because of a treaty. Blue whales received full legal protection from commercial whaling in 1966, and a general ban on commercial whaling began in 1986.",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+    "verified": "yes"
+   },
+   {
+    "text": "Music and media: Roger Payne's 1970 record Songs of the Humpback Whale is credited with turning whales from a resource into singers in the public mind and feeding the Save the Whales movement. People were moved by a sound before most had seen the animal.",
+    "url": "https://www.nationalgeographic.com/animals/article/humpback-songs-archival-save-the-whales-ceti-roger-payne",
+    "verified": "partly: the page cited is about the copy of the recording that National Geographic issued in 1979; it does not give the 1970 date of the original record or mention the Save the Whales movement. Those rest on general knowledge and were not confirmed on a page"
+   },
+   {
+    "text": "Ecology: a dead whale that sinks feeds a community on the sea floor for years to decades. Scavengers strip the soft tissue in months and the skeleton supports life long after.",
+    "url": "https://oceanservice.noaa.gov/facts/whale-fall.html",
+    "verified": "yes"
+   },
+   {
+    "text": "Physiology: the heart rate data suggest that the blue whale works close to the limit of what a heart can do, which may be one reason no animal is larger {goldbogen2019}.",
+    "url": "https://doi.org/10.1073/pnas.1914273116",
+    "verified": "yes"
+   }
+  ],
+  "ask": [
+   "The whale's call is mostly below human hearing and its heart beats twice a minute. Much of what makes it vast cannot be sensed. Is awe a response to what you perceive or to what you know?",
+   "On the tour boats awe was the same whether passengers heard live whale sound or a recording. What does that imply for a web page that plays a recording?",
+   "Does awe at a whale oblige anything? Compare the tourist's good intentions with the treaty of 1966."
+  ],
+  "sound": [
+   {
+    "text": "Frequency: 15 to 40 Hz, single units 15 to 20 seconds long. Much of this is below the range of human hearing and far below what laptop speakers or small headphones can play.",
+    "url": "https://dosits.org/galleries/audio-gallery/marine-mammals/baleen-whales/blue-whale/",
+    "verified": "yes"
+   },
+   {
+    "text": "NOAA's public recording of a blue whale is played at 8 times normal speed so that people can hear it. Any 'blue whale song' a listener recognizes is almost certainly a sped-up recording. Say so if you use one.",
+    "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "verified": "yes"
+   },
+   {
+    "text": "Loudness and range: about 189 decibels at the source (underwater reference), and NOAA says other whales may hear the calls up to 1,000 miles (1,600 km) away under the right conditions.",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+    "verified": "yes"
+   },
+   {
+    "text": "What a diver would hear at real speed is uncertain: at most a very low throb, more felt than heard. No measurement of what a nearby human perceives was found.",
+    "url": "",
+    "verified": "not found"
+   },
+   {
+    "text": "Sound design guide: the honest options are (a) near silence with water movement and the diver's heartbeat, (b) a real recording at true speed, which will be mostly inaudible, or (c) a sped-up recording clearly labeled as such. Humpback song is a different species and should not stand in for a blue whale without a label.",
+    "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "verified": "summary"
+   }
+  ]
+ },
+ "launch": {
+  "numbers": [
+   {
+    "text": "The Saturn V Moon rocket stood 111 m (363 feet) tall, about a 36-story building, and weighed 2.8 million kg (6.2 million pounds) fueled. Its engines gave 34.5 million newtons (7.6 million pounds) of thrust at liftoff.",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v-grades-5-8/",
+    "verified": "yes"
+   },
+   {
+    "text": "NASA's Space Launch System stands 322 feet (98 m), weighs 5.75 million pounds fueled, and gives 8.8 million pounds of thrust, 15 percent more than Saturn V.",
+    "url": "https://www.nasa.gov/reference/space-launch-system/",
+    "verified": "yes"
+   },
+   {
+    "text": "Measured sound at the first Space Launch System flight (Artemis I, November 2022): maximum levels of 127 to 136 decibels at five stations 1.5 to 5.2 km from the pad, with 136 decibels at 1.5 km and 129 decibels at 5.2 km. The level at 5.2 km was nearly 20 decibels above the prediction made before launch {gee2023}.",
+    "url": "https://publishing.aip.org/publications/latest-content/the-roar-and-crackle-of-artemis-1/",
+    "verified": "yes: the range and the distances are in the paper's abstract; the two station values and the 20 decibels are in the publisher's news summary"
+   },
+   {
+    "text": "With the weighting that matches human hearing, the level at 5.2 km was about as loud as a chainsaw.",
+    "url": "https://publishing.aip.org/publications/latest-content/the-roar-and-crackle-of-artemis-1/",
+    "verified": "yes"
+   },
+   {
+    "text": "Sound travels at about 343 m per second in mild air, so viewers at 5.2 km see ignition about 15 seconds before they hear it. At 1.5 km the delay is about 4 seconds.",
+    "url": "https://doi.org/10.1121/10.0016878",
+    "verified": "computed from the distances in the study"
+   },
+   {
+    "text": "Total sound power of Saturn V, from a physics model that matched the few measurements made in the 1960s: about 204 decibels by the paper's abstract (the publisher's press release says 203). A commercial jet engine is 120 to 160. Each 10 decibels is a tenfold step, so 200 decibels equals about 10,000 jet engines. The same work shows that the stories of melted concrete are false. Paper: Gee and colleagues 2022, https://doi.org/10.1121/10.0013216.",
+    "url": "https://www.eurekalert.org/news-releases/962325",
+    "verified": "yes: abstract read in the publisher's record at Crossref (204 decibels relative to 1 picowatt); the comparisons were read in the press release"
+   },
+   {
+    "text": "An estimated one million people gathered around Kennedy Space Center to watch Apollo 11 leave on 16 July 1969.",
+    "url": "https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-one-small-step-part-1-transcript",
+    "verified": "yes"
+   },
+   {
+    "text": "The launch site is also a wildlife refuge: Merritt Island National Wildlife Refuge, 140,000 acres (about 56,700 hectares), was set up in 1963 as an overlay of the space center.",
+    "url": "https://www.fws.gov/refuge/merritt-island",
+    "verified": "yes"
+   }
+  ],
+  "awe": [
+   {
+    "text": "No field study of awe in launch spectators was found. One online experiment used the broadcast of a real launch (the first Falcon Heavy flight in 2018): 356 people watched eight minutes of video or read an illustrated text. Video produced more awe and a smaller sense of self {cui2026}.",
+    "url": "https://doi.org/10.22323/347420260322081637",
+    "verified": "yes"
+   },
+   {
+    "text": "The same study found a cost. Awe raised the wish to learn more by making the event thought-provoking, and lowered it by making people feel less able to understand science. The two effects cancelled {cui2026}.",
+    "url": "https://doi.org/10.22323/347420260322081637",
+    "verified": "yes"
+   },
+   {
+    "text": "The historian David Nye treats the Apollo launches as the last great case of a shared 'technological sublime' in the United States, and notes that the feeling had grown ambivalent since the atomic bomb {nye1994}.",
+    "url": "https://www.cambridge.org/core/journals/business-history-review/article/abs/american-technological-sublime-by-david-e-nye-cambridge-mass-the-mit-press-xx-362-pp-photos-notes-index-and-bibliography-3500-isbn-026214056x/13CB7DC0FD1F9040EBD91C5582274CDE",
+    "verified": "library record"
+   },
+   {
+    "text": "Astronauts' later reports of the overview effect come from the same event seen from the other end {white1987,yaden2016}.",
+    "url": "https://search.worldcat.org/title/The-overview-effect-:-space-exploration-and-human-evolution/oclc/16094041",
+    "verified": "library record"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "History: Americans learned to feel the sublime before their own machines, from railways to rockets {nye1994}.",
+    "url": "https://www.cambridge.org/core/journals/business-history-review/article/abs/american-technological-sublime-by-david-e-nye-cambridge-mass-the-mit-press-xx-362-pp-photos-notes-index-and-bibliography-3500-isbn-026214056x/13CB7DC0FD1F9040EBD91C5582274CDE",
+    "verified": "library record"
+   },
+   {
+    "text": "Politics: on 15 July 1969, the day before Apollo 11 left, the civil rights leader Ralph Abernathy led several hundred people of the Poor People's Campaign, with farm wagons drawn by mules, to the space center to protest the nation's spending priorities. The NASA administrator, Thomas Paine, told him that NASA's technical advances were 'child's play' compared with the 'tremendously difficult human problems' Abernathy was raising.",
+    "url": "https://www.smithsonianmag.com/history/nasa-landing-moon-many-african-americans-sought-economic-justice-instead-180972622/",
+    "verified": "partly: the page cited refused requests on re-check. The date, the several hundred marchers and Paine's words were confirmed on a secondary page (https://en.wikipedia.org/wiki/Ralph_Abernathy). A quotation attributed to Abernathy in an earlier draft was replaced by a paraphrase because it could not be found again, and the mule wagons were not re-checked"
+   },
+   {
+    "text": "Religion: on Christmas Eve 1968 the crew of Apollo 8 read the first ten verses of Genesis from lunar orbit. They had been told they would have the largest audience that had ever listened to a human voice.",
+    "url": "https://www.nasa.gov/history/apollo-8-christmas-at-the-moon/",
+    "verified": "yes"
+   },
+   {
+    "text": "Ecology: the pad sits inside a wildlife refuge for migratory birds and protected species. The same ground is managed for the nation's loudest machine and for quiet.",
+    "url": "https://www.fws.gov/refuge/merritt-island",
+    "verified": "yes"
+   }
+  ],
+  "ask": [
+   "For fifteen seconds the rocket rises in silence, then the sound arrives. Is the gap part of what moves people? How would you test a launch with the delay removed?",
+   "Abernathy and the engineers watched the same launch. Can an object be awe-inspiring and unjust at once, and does the feeling tend to hide the second judgment?",
+   "In the online experiment awe made people feel less able to understand science. When is awe a bad tool for teaching?"
+  ],
+  "sound": [
+   {
+    "text": "Silence first. Light arrives at once; sound needs about 3 seconds per kilometer. At 5 km the plume and the climbing rocket are seen for about 15 seconds before anything is heard.",
+    "url": "https://doi.org/10.1121/10.0016878",
+    "verified": "computed"
+   },
+   {
+    "text": "Then a low roar that builds, followed by crackle: sharp, irregular snaps on top of the rumble. The crackle comes from shock waves in the exhaust noise, and at Artemis I the solid boosters were likely the main source during liftoff {gee2023}.",
+    "url": "https://publishing.aip.org/publications/latest-content/the-roar-and-crackle-of-artemis-1/",
+    "verified": "yes"
+   },
+   {
+    "text": "Level: 129 decibels at 5.2 km at the peak, about as loud as a chainsaw once weighted for human hearing. Much of the energy is very low in pitch: the paper's abstract puts the average peak of the spectrum at 20 Hz, the lower edge of human hearing {gee2023}. That such sound is 'felt in the chest' is a common report and was not read in the paper.",
+    "url": "https://publishing.aip.org/publications/latest-content/the-roar-and-crackle-of-artemis-1/",
+    "verified": "yes for the level and the 20 Hz peak; the chest sensation is unverified"
+   },
+   {
+    "text": "Not verified here: recordings of crowd reactions at a launch. A crowd of about one million watched Apollo 11, so cheering is plausible, but do not present a specific reaction as documented.",
+    "url": "https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-one-small-step-part-1-transcript",
+    "verified": "not found"
+   },
+   {
+    "text": "Sound design guide: countdown voices and wind, a silent bright ignition, a 12 to 15 second wait, a rising low rumble, crackle at the peak, slow fade as the rocket climbs. Do not start the roar at ignition.",
+    "url": "https://publishing.aip.org/publications/latest-content/the-roar-and-crackle-of-artemis-1/",
+    "verified": "summary"
+   }
+  ]
+ },
+ "murmuration": {
+  "numbers": [
+   {
+    "text": "More than 3,000 murmurations reported by the public from 23 countries had an average of about 30,000 birds. The largest had 750,000. The average display lasted 26 minutes {goodenough2017}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "yes"
+   },
+   {
+    "text": "A bird of prey was present at 29.6 percent of the reported murmurations, and flocks with a hawk or falcon nearby were larger and flew longer. The authors conclude that the display is mainly a defense against predators, not a way to gather for warmth {goodenough2017}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "yes"
+   },
+   {
+    "text": "Each starling adjusts to about six or seven nearest neighbors, whatever their distance in meters. This comes from three-dimensional reconstructions of flocks of up to 2,600 birds photographed over a railway station in Rome {ballerini2008}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234121/",
+    "verified": "yes"
+   },
+   {
+    "text": "Flocks fly at about 7 to 12 m per second (25 to 43 km per hour). A change of direction passes through the flock much faster, at 20 to 40 m per second, and does not fade as it travels. A turn can cross a flock of 400 birds in little more than half a second.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4173114",
+    "verified": "yes"
+   },
+   {
+    "text": "The size of the region in which birds' movements are linked grows with the size of the flock. A change in one bird can affect all the others 'no matter how large the group is'.",
+    "url": "https://doi.org/10.1073/pnas.1005766107",
+    "verified": "yes"
+   },
+   {
+    "text": "The classic computer model needs only three rules per bird: do not crowd your neighbors (separation), steer toward their average heading (alignment), and move toward their average position (cohesion). Craig Reynolds published it in 1987, and Batman Returns (1992) was the first film to use it {reynolds1987}.",
+    "url": "https://www.red3d.com/cwr/boids/",
+    "verified": "yes"
+   },
+   {
+    "text": "Under attack by a falcon, flocks show named patterns such as the flash expansion, the wave and the split. These were classified from 182 filmed hunting sequences.",
+    "url": "https://doi.org/10.1007/s00265-018-2609-0",
+    "verified": "yes"
+   },
+   {
+    "text": "Winter roosts in the United Kingdom can exceed a million birds, yet the breeding population fell by 61 percent between 1995 and 2024 and the species is on the national Red List.",
+    "url": "https://www.bto.org/understanding-birds/birdfacts/starling",
+    "verified": "yes"
+   }
+  ],
+  "awe": [
+   {
+    "text": "No study was found that measures awe in people watching a murmuration. The public interest is plain: members of the public sent more than 3,000 reports to one science project over two winters {goodenough2017}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "yes for the reports; re-checked in the full text"
+   },
+   {
+    "text": "Keltner's survey-based book lists people moving in unison among its eight sources of awe {keltner2023book}; that is about human crowds, and the step to bird flocks is an analogy.",
+    "url": "https://www.penguinrandomhouse.com/books/622175/awe-by-dacher-keltner/",
+    "verified": "library record; the item about moving in unison is from general knowledge of the book"
+   },
+   {
+    "text": "A flock that turns 'as if of one mind' invites the viewer to see intention. In experiments awe made people more likely to see deliberate pattern in random displays {valdesolo2014}. The simulation in this scene has no leader and no plan.",
+    "url": "https://doi.org/10.1177/0956797613501884",
+    "verified": "library record"
+   },
+   {
+    "text": "In a large online experiment natural sound added to a nature film raised awe {smalley2023}. A silent flock on a screen is a weak version of the real event.",
+    "url": "https://doi.org/10.1016/j.jenvp.2023.102060",
+    "verified": "library record"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "Physics: a flock behaves like a physical system close to a tipping point, which is why a small disturbance can reach every bird. The Rome group that measured this works in the physics of disordered systems.",
+    "url": "https://doi.org/10.1073/pnas.1005766107",
+    "verified": "yes"
+   },
+   {
+    "text": "Computer graphics and film: the first artificial flock was made for animation, not biology. Three local rules were enough to fool the eye {reynolds1987}.",
+    "url": "https://www.red3d.com/cwr/boids/",
+    "verified": "yes"
+   },
+   {
+    "text": "Behavioral ecology: the beauty is a by-product of fear. Displays are larger and longer when falcons are near {goodenough2017}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "yes"
+   },
+   {
+    "text": "Conservation: the spectacle depends on abundance, and starlings in the United Kingdom have lost most of their breeding numbers within one human lifetime.",
+    "url": "https://www.bto.org/understanding-birds/birdfacts/starling",
+    "verified": "yes"
+   }
+  ],
+  "ask": [
+   "The simulation produces the same shapes from three rules. Does knowing the rules reduce the feeling, as Keats feared, or add to it, as Dawkins argues?",
+   "Viewers see one creature in the sky; the data show thousands of birds each watching seven neighbors. Is the awe a response to the flock or to an error of perception?",
+   "The display is largest when a predator is present. Does it matter for your response that you are watching animals trying not to die?"
+  ],
+  "sound": [
+   {
+    "text": "The word itself is a sound. The scientific paper on the citizen science data says murmurations are 'so-called because of the sound produced by multiple wingbeats'.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "yes"
+   },
+   {
+    "text": "Field descriptions speak of a low murmur from thousands of wingbeats with soft flight calls, heard as a rush when the flock passes overhead, and of loud chatter once the birds drop into the roost. These descriptions were seen in a search summary of popular articles, not in a measurement.",
+    "url": "https://www.nationalgeographic.com/photography/article/starling-birds-flock-cloud",
+    "verified": "partly"
+   },
+   {
+    "text": "No acoustic measurement of a murmuration (level, spectrum) was found. Do not give decibel figures.",
+    "url": "",
+    "verified": "not found"
+   },
+   {
+    "text": "Timing: displays happen at dusk and last on average 26 minutes, longest at the start and end of the winter season {goodenough2017}.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "yes"
+   },
+   {
+    "text": "Sound design guide: quiet dusk, distant single calls, then a soft broadband rush that swells and fades as the flock passes, like wind in dry leaves, and a sudden chatter at the end when the birds land. Tie the loudness of the rush to the simulated flock's distance from the viewer.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476259",
+    "verified": "summary"
+   }
+  ]
+ },
+ "deeptime": {
+  "numbers": [
+   {
+    "text": "Age of the universe: 13.787 billion years, give or take 0.020 billion (Planck satellite, 2018 results, combined with galaxy survey data). Planck data alone give 13.797.",
+    "url": "https://arxiv.org/abs/1807.06209",
+    "verified": "yes by the first researcher; on re-check the abstract does not state the age, which is in the paper's parameter tables. The values match the standard citation of this paper"
+   },
+   {
+    "text": "Age of the Earth and the solar system: 4.54 billion years, with an uncertainty of less than 1 percent, from lead isotopes in Earth rocks and meteorites. Meteorites date the solar system to between 4.53 and 4.58 billion years; NASA rounds the Sun's age to 4.6 billion (https://science.nasa.gov/sun/facts/).",
+    "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+    "verified": "yes"
+   },
+   {
+    "text": "Oldest generally accepted traces of life: layered structures built by microbes, 3.48 billion years old, in Western Australia. A 2016 report of similar structures 3.7 billion years old in Greenland is disputed.",
+    "url": "https://doi.org/10.1038/nature19355",
+    "verified": "yes for the ages as stated in the abstract; 'disputed' reflects a later critical comment listed in the record, not read"
+   },
+   {
+    "text": "First large complex organisms: the Ediacara biota, 571 to 541 million years ago. Fossil fat molecules show that one of them, Dickinsonia, was an animal.",
+    "url": "https://doi.org/10.1126/science.aat7228",
+    "verified": "yes"
+   },
+   {
+    "text": "End of the non-bird dinosaurs: about 66 million years ago. Argon dating ties the mass extinction to the Chicxulub asteroid impact to within 32,000 years.",
+    "url": "https://doi.org/10.1126/science.1230492",
+    "verified": "yes: abstract re-read (synchrony 'to within 32,000 years'); the journal's summary of the paper gives the date as around 66 million years ago"
+   },
+   {
+    "text": "Oldest known fossils of our own species: 315,000 years (give or take 34,000), from Jebel Irhoud in Morocco.",
+    "url": "https://doi.org/10.1038/nature22335",
+    "verified": "yes"
+   },
+   {
+    "text": "Writing: the earliest written tablets come from Uruk in southern Iraq and date to the end of the fourth millennium BCE, about 3300 BCE, roughly 5,300 years ago.",
+    "url": "https://en.wikipedia.org/wiki/Cuneiform",
+    "verified": "partly: read on a secondary page only. The museum essay first cited (https://www.metmuseum.org/essays/the-origins-of-writing) refused requests three times"
+   },
+   {
+    "text": "Scaled to one calendar year (the 'cosmic calendar' that Carl Sagan introduced in 1977 {sagan1977}), with the modern age of 13.787 billion years: one day is 37.8 million years, one minute is about 26,200 years, one second is about 437 years. Sagan, on his older scale, wrote: 'All of recorded history occupies the last ten seconds of December 31.'",
+    "url": "https://cse.iitk.ac.in/users/amit/books/sagan-1977-dragons-of-eden.html",
+    "verified": "computed; Sagan used 15 billion years, which gives about 476 years per second. His sentence was seen quoted on a reader's notes page about the book (the page cited), not in the book itself"
+   },
+   {
+    "text": "On that calendar the Sun forms on about 1 September and the Earth on 2 September. The oldest accepted life appears on about 30 September, the first large animals on 16 December, and the dinosaurs die out on 30 December at about 6 in the morning. Our species appears at about 23:48 on 31 December (12 minutes before midnight). Writing begins 12 seconds before midnight. A human life of 80 years lasts 0.18 seconds.",
+    "url": "https://cse.iitk.ac.in/users/amit/books/sagan-1977-dragons-of-eden.html",
+    "verified": "computed from the dates above"
+   }
+  ],
+  "awe": [
+   {
+    "text": "No experiment was found that shows people a timeline of deep time and measures awe. The link is indirect.",
+    "url": "",
+    "verified": "not found"
+   },
+   {
+    "text": "Awe changes the sense of time: in three experiments people made to feel awe said they had more time available and were less impatient {rudd2012}. An altered sense of time is one of the six parts of the standard awe questionnaire {yaden2019}.",
+    "url": "https://doi.org/10.1177/0956797612438731",
+    "verified": "library record"
+   },
+   {
+    "text": "A long past can change behavior. Countries with a longer history score higher on environmental performance, and Americans led to see their country as old gave more to an environmental group than those led to see it as young {hershfield2014}.",
+    "url": "https://doi.org/10.1177/0956797613501522",
+    "verified": "yes"
+   },
+   {
+    "text": "People who often feel awe understand the nature of science better and are more likely to reject creationism {gottlieb2018}, and awe has been proposed as a starting emotion for learning science {valdesolo2017}. Both are about traits and arguments, not about a timeline.",
+    "url": "https://doi.org/10.1111/cogs.12648",
+    "verified": "library record"
+   }
+  ],
+  "lenses": [
+   {
+    "text": "History of science and religion: James Hutton argued from rock layers in 1788 that the Earth showed 'no vestige of a beginning, no prospect of an end'. His friend John Playfair wrote of their boat trip to Siccar Point that year: 'The mind seemed to grow giddy by looking so far into the abyss of time.' That is a report of awe from a field trip. At the time many English Bibles printed a date for the Creation in the margin: 4004 BC, from Archbishop Ussher's chronology.",
+    "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+    "verified": "partly: the page cited refused requests on re-check. Both quotations and the 1788 trip were confirmed on a secondary page (https://en.wikipedia.org/wiki/James_Hutton), and Playfair's sentence was corrected: it has no word 'back'. The Ussher date is standard and was not re-checked"
+   },
+   {
+    "text": "Literature: John McPhee, who made the phrase 'deep time' common in 1981, offered a bodily scale. If the age of the Earth is the span of your outstretched arms, then 'in a single stroke with a medium-grained nail file you could eradicate human history'.",
+    "url": "https://www.hcn.org/issues/an-introduction-to-deep-time-in-the-west/",
+    "verified": "yes"
+   },
+   {
+    "text": "Geology and politics: in March 2024 a committee of geologists voted 12 to 4, with 2 abstentions, against making the 'Anthropocene' a formal epoch starting in 1952. How to mark the human moment on the timeline is still argued.",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-reject-proposal-to-define-anthropocene-180983905/",
+    "verified": "partly: the page cited refused requests on re-check. The count of 12 to 4 with 2 abstentions was confirmed on a secondary page; the start year of 1952 was not re-checked"
+   },
+   {
+    "text": "Design and art: the Long Now Foundation is building a mechanical clock inside a mountain, meant to keep time for 10,000 years. It is an attempt to produce the feeling on purpose.",
+    "url": "https://longnow.org/clock/",
+    "verified": "yes"
+   }
+  ],
+  "ask": [
+   "On the one-year calendar a human life lasts under a fifth of a second. Does that number produce awe, dread, or nothing? What decides which?",
+   "You cannot perceive a billion years; you can only be told. Is deep time evidence that awe can come from an idea alone, with no vast thing in front of the eyes?",
+   "Playfair felt giddy at Siccar Point in 1788. Many students today feel little in front of the same timeline. What has changed: the knowledge, the viewer, or the medium?"
+  ],
+  "sound": [
+   {
+    "text": "There is no recorded sound for almost any of this history. Most of space is close to a vacuum and carries no sound.",
+    "url": "https://www.nasa.gov/universe/new-nasa-black-hole-sonifications-with-a-remix/",
+    "verified": "yes"
+   },
+   {
+    "text": "One real exception: pressure waves in the hot gas of the Perseus galaxy cluster. Their pitch is about 57 octaves below middle C. NASA made them audible in 2022 by raising them 57 and 58 octaves, that is 144 quadrillion and 288 quadrillion times their true frequency.",
+    "url": "https://www.nasa.gov/universe/new-nasa-black-hole-sonifications-with-a-remix/",
+    "verified": "yes"
+   },
+   {
+    "text": "A second real signal: the first detected gravitational waves, from two black holes that merged 1.3 billion years ago. The detection is often played as a short rising 'chirp'; the frequency range of that chirp was not checked for this sheet.",
+    "url": "https://www.ligo.caltech.edu/news/ligo20160211",
+    "verified": "yes for the 1.3 billion years; the chirp description is unverified"
+   },
+   {
+    "text": "Sound design guide: say plainly that the soundtrack is composed. Honest materials are silence, a slowly rising tone as an invented time scale, the labeled Perseus sonification, and at the very end real human sounds (a voice, a pen on clay) for the last seconds of the calendar.",
+    "url": "https://www.nasa.gov/universe/new-nasa-black-hole-sonifications-with-a-remix/",
+    "verified": "summary"
+   }
+  ]
+ }
+}

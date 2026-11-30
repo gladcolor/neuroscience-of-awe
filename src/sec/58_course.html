@@ -1,7 +1,7 @@
 <section class="wrap block" id="course" hidden>
   <div id="cMap">
     <div class="sec-h"><p class="kicker">Course</p><h2>A semester in fourteen weeks</h2>
-      <p class="small">A draft plan for the semester. Each week opens with a scene, uses two or three pages of this site, reads primary papers with one guiding question each, and moves your project one step forward. Students: pick your week and start with Before class.</p></div>
+      <p class="small">A draft plan for the semester. Every week makes the same four moves: feel first, then analyze, then test, then sum up. The papers come after class, under Go deeper, each with one guiding question. Students: pick your week and start with Before class.</p></div>
     <div class="c-layout">
       <nav class="c-weeks" id="cWeeks" aria-label="Weeks"></nav>
       <article class="panel-c pad c-week" id="cWeek" aria-live="polite"></article>
@@ -12,6 +12,34 @@
       <details class="fold"><summary><span class="fold-t">Check yourself</span><span class="fold-d">Twelve questions across the brain, the molecules and the spaces. Best after week 10.</span></summary><div class="fold-b"><div class="o-quiz" id="oQuiz"></div></div></details>
     </div>
     <div class="tn"><b>讲解提示</b>这是按 14 周设计的一个学期方案（草案，可以合并、调整或删减）。每周第一行 “Before class” 是写给学生的课前准备。每周的固定结构：① 用一个沉浸式场景开场；② 用 2 到 3 个页面讲解；③ 读 2 到 4 篇原始文献，每篇配一个引导问题；④ 讨论题；⑤ 课堂活动；⑥ 学生项目的阶段任务。四个板块：Encounter（第 1 至 3 周：体验、历史、测量）、In you（第 4 至 7 周和第 10 周：大脑、分子、五种相近情绪、自我）、Around you（第 8、9 周：光与地景、建筑与声音）、Ideas 和 Society（第 11 至 13 周：宗教与主权、awe 的作用与证据、设计与伦理），最后一周汇报。点左边的周次看详情，每周下面都有中文提示。下方的折叠区 “Check yourself” 是 12 道自测题，建议第 10 周之后做。</div>
+  </div>
+  <div id="cClass" hidden>
+    <div class="sec-h"><p class="kicker">Course</p><h2>In the classroom</h2>
+      <p class="small">Every session makes the same four moves: feel first, then analyze, then test, then sum up. Here are activities for each move and three tools for the projector. Pick one activity per move and the session is planned.</p></div>
+    <div class="cl-moves" id="clMoves"></div>
+    <div class="cl-tools">
+      <div class="panel-c pad"><p class="eyebrow">Class tally</p><div class="seg" id="clTallyKind"><button type="button" data-tk="rate" aria-pressed="true">Rating 1 to 7</button><button type="button" data-tk="five" aria-pressed="false">The five words</button><button type="button" data-tk="ab" aria-pressed="false">Group A against B</button><button type="button" data-tk="claim" aria-pressed="false">A claim</button></div><div id="clTally"></div></div>
+      <div class="panel-c pad cl-timer"><p class="eyebrow">Timer</p><p class="cl-clock" id="clClock">1:00</p><div class="chips"><button type="button" class="chip" data-tm="60">One silent minute</button><button type="button" class="chip" data-tm="120">2 min in pairs</button><button type="button" class="chip" data-tm="300">5 min</button><button type="button" class="chip" data-tm="0">Stop</button></div><p class="fine">A soft bell rings at the end if sound is on.</p></div>
+    </div>
+    <div class="chips" id="clFilter" role="group" aria-label="Move"></div>
+    <div class="cards cl-cards" id="clCards"></div>
+    <div class="tn"><b>讲解提示</b>这一页是给授课老师的“课堂工具箱”。每节课固定四步：Feel（先感受，10 到 15 分钟）→ Analyze（分析，15 到 20 分钟）→ Test（检验，15 到 20 分钟）→ Sum up（总结，5 到 10 分钟）。下面按四步列出 16 个课堂活动，每个都有时间、步骤和对应的页面；每步选一个活动就是一节课的教案。投影工具：① Class tally（举手计数板，可选 1 到 7 评分、五个词、A 组对 B 组、判断题三选一），老师每看到一只手就点一下，全班的分布立刻显示在屏幕上；② 计时器（一分钟静默等）。活动设计的原则是先让学生有体验和分歧，再讨论，尽量不让学生课前读太多文献。</div>
+  </div>
+  <div id="cOut" hidden>
+    <div class="sec-h"><p class="kicker">Course</p><h2>Outdoors, around Atlanta</h2>
+      <p class="small">Screens give a mild version of awe. These outings give the real thing, within reach of the Emory campus, and each one is set up as a small field experiment: a few minutes of silence, a measurement, and an ordinary place to compare with.</p></div>
+    <div class="chips" id="coKinds" role="group" aria-label="Kind of place"></div>
+    <div class="co-list" id="coList"></div>
+    <p class="note" id="coNote">Hours, fees and access change. Check the official page linked in each card before you take a group, and never plan a summit or bare-rock outing when thunderstorms are forecast.</p>
+    <div class="tn"><b>讲解提示</b>亚特兰大周边的实地活动，每个都按“小型实地实验”来设计：先静默观察几分钟，再测量（1 到 7 的 awe 评分、代表自己的圆圈大小、时间估计、手表心率、声级、数星星估计夜空亮度等），并且有一个“普通地点”作对照，这样它就不只是一次郊游。每张卡片列出：离 Emory 的距离和车程、用到的“手段”（尺度、门槛、光、声音、众人同步、考验）、经过核对的数字、60 到 120 分钟的步骤、最佳季节和时间、开放时间和费用、风险。出发前请再点开官方链接确认开放时间；花岗岩山顶在雷雨天气不要去。</div>
+  </div>
+  <div id="cTopicsPane" hidden>
+    <div class="sec-h"><p class="kicker">Course</p><h2>Topic bank: surroundings and awe</h2>
+      <p class="small">Thirty topics on how the environment produces awe, from sunrise and dark skies to ceilings, gardens and maps. Each gives a question, what is known and how sure, something you could measure, a reading and an activity. Star the ones you want; your shortlist can be copied out.</p></div>
+    <div class="chips" id="cTopicGroups" role="group" aria-label="Group of topics"></div>
+    <p class="c-out" id="cTopicOut" hidden><button type="button" class="btn sm" id="cTopicCopy">Copy my shortlist as text</button></p>
+    <div class="c-topics" id="cTopics"></div>
+    <div class="tn"><b>讲解提示</b>这是为“环境与 awe”准备的备选专题库，共 30 个，分三组：天空、光与时间；陆地、水与生命；建筑、设计与虚拟环境。每个专题包含：驱动问题、已知证据及强度（0 到 3 格）、地理学者可以测量的变量和数据来源、1 到 2 篇带引导问题的原始文献、一个 20 分钟的课堂或实地活动、在亚特兰大附近怎么做、证据的主要局限。点 “☆ Add to my shortlist” 挑选，最后可一键复制清单，用来和教学团队讨论哪些专题放进学期安排。证据强度为 0 的专题恰好适合做学生的研究项目。</div>
   </div>
   <div id="cProjects" hidden>
     <div class="sec-h"><p class="kicker">Course</p><h2>Project studio</h2>

@@ -8,14 +8,17 @@
     const W = A.weeks.find(w => w.n === wk) || A.weeks[0], sc = W.open && A.feel.get(W.open);
     let last = '';
     $('#cWeeks').innerHTML = A.weeks.map(w => { const head = w.part !== last ? `<p class="c-part">${esc(w.part)}</p>` : ''; last = w.part; return head + `<button type="button" class="c-wk" data-wk="${w.n}" aria-current="${w.n === wk}"><span class="c-n">${done[w.n] ? '✓' : w.n}</span><span>${esc(w.title)}</span></button>`; }).join('');
+    const labs = ((A.weekLab || {})[W.n] || []).filter(k => (A.labData || {})[k]), sum = (A.weekSum || {})[W.n], M = (id, body) => { const m = (A.moves || []).find(x => x.id === id) || { name: id, mins: '', c: 'var(--rule)' }; return `<div class="c-move" style="--c:${m.c}"><h4><b>${esc(m.name)}</b><span>${esc(m.mins)}</span></h4><div>${body}</div></div>`; };
     $('#cWeek').innerHTML = `<p class="eyebrow">Week ${W.n} · ${esc(W.part)}</p><h3 class="c-title">${esc(W.title)}</h3><p class="c-q">${esc(W.q)}</p>
-      ${W.before ? `<div class="c-row c-before"><h4>Before class</h4><p>${esc(W.before.replace(/^Before class:\s*/, ''))}</p></div>` : ''}
-      <div class="c-row"><h4>Open with</h4><div>${sc ? `<button type="button" class="btn primary" data-go="feel-${sc.id}">▶ ${esc(sc.name)}</button> <span class="note">about ${sc.mins} minutes, in class: lights down, no commentary</span>` : '<span class="note">No scene this week: start from last week’s question.</span>'}</div></div>
-      <div class="c-row"><h4>Use</h4><div class="c-btns">${W.see.map(([go, t]) => `<button type="button" class="btn sm" data-go="${go}">${esc(t)} ▸</button>`).join('')}</div></div>
-      ${W.read.length ? `<div class="c-row"><h4>Read</h4><ul class="c-read">${W.read.map(([id, q]) => `<li>${A.cite(id) || esc(id)}<span>${esc(q)}</span></li>`).join('')}</ul></div>` : ''}
-      <div class="c-row"><h4>Discuss</h4><ul>${W.discuss.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>
-      <div class="c-row"><h4>In class</h4><p>${esc(W.do)}</p></div>
-      <div class="c-row"><h4>Project</h4><p>${esc(W.due)}</p></div>
+      ${W.before ? `<p class="c-before"><b>Before class.</b> ${esc(W.before.replace(/^Before class:\s*/, ''))}</p>` : ''}
+      <div class="c-moves">
+      ${M('feel', sc ? `<p><button type="button" class="btn primary" data-go="feel-${sc.id}">▶ ${esc(sc.name)}</button> <span class="note">about ${sc.mins} minutes. Lights down, no commentary, then one silent minute and a private rating.</span></p>` : '<p class="note">No new scene this week. Open with the best doubt from last week, or replay a scene and rate it again.</p>')}
+      ${M('analyze', `<div class="c-btns">${W.see.map(([go, t]) => `<button type="button" class="btn sm" data-go="${go}">${esc(t)} ▸</button>`).join('')}</div><ul>${W.discuss.map(d => `<li>${esc(d)}</li>`).join('')}</ul>`)}
+      ${M('test', `${labs.length ? `<div class="c-btns">${labs.map(k => `<button type="button" class="btn sm primary" data-go="lab-${esc(k)}">Lab: ${esc(A.labData[k].title)} ▸</button>`).join('')}</div>` : ''}<p>${esc(W.do)}</p>`)}
+      ${M('sum', `${sum ? `<p class="c-exit">${esc(sum)}</p>` : ''}<p class="note">One sentence and one doubt from each student. <button type="button" class="cite" data-go="course-class">Classroom activities</button></p>`)}
+      </div>
+      ${W.read.length ? `<details class="fold c-deep"><summary><span class="fold-t">Go deeper: the primary sources</span><span class="fold-d">${W.read.length} ${W.read.length === 1 ? 'reading' : 'readings'}, each with one guiding question. Read after class, not before.</span></summary><div class="fold-b"><ul class="c-read">${W.read.map(([id, q]) => `<li>${A.cite(id) || esc(id)}<span>${esc(q)}</span></li>`).join('')}</ul></div></details>` : ''}
+      <p class="c-proj"><b>Project.</b> ${esc(W.due)}</p>
       <div class="tn"><b>讲解提示</b>${esc(W.zh)}</div>
       <p class="c-foot"><label class="toggle"><input type="checkbox" id="cDone" ${done[W.n] ? 'checked' : ''}> Done</label><span><button type="button" class="btn sm" data-wk="${Math.max(1, wk - 1)}" ${wk === 1 ? 'disabled' : ''}>◀ Week ${Math.max(1, wk - 1)}</button> <button type="button" class="btn sm" data-wk="${Math.min(A.weeks.length, wk + 1)}" ${wk === A.weeks.length ? 'disabled' : ''}>Week ${Math.min(A.weeks.length, wk + 1)} ▶</button></span></p>`;
   }
@@ -56,7 +59,7 @@
     });
   }
   A.courseApi = { text, setWeek: n => { wk = n; week(); } };
-  const show = A.viewer('course', { map: { el: '#cMap', init: initMap }, projects: { el: '#cProjects', init: initProjects } });
+  const show = A.viewer('course', { map: { el: '#cMap', init: initMap }, class: { el: '#cClass', init: () => A.classroom && A.classroom.init() }, out: { el: '#cOut', init: () => A.classroom && A.classroom.outInit() }, topics: { el: '#cTopicsPane', init: () => A.depth && A.depth.tpInit() }, projects: { el: '#cProjects', init: initProjects } });
   A.onTab('course', null, show);
 
   /* ---- watch and listen: official pages only; nothing is copied ---- */

@@ -1,0 +1,519 @@
+[
+  {
+    "id": "st-philip-organ-and-evensong",
+    "name": "Sunday organ recital and Choral Evensong in the nave",
+    "place": "The Cathedral of St. Philip, 2744 Peachtree Road NW, Atlanta, GA 30305",
+    "area": "in the city, 20 minutes",
+    "km": 9.2,
+    "minutes": 20,
+    "kind": "buildings and sound",
+    "levers": [
+      "scale",
+      "threshold",
+      "light",
+      "sound",
+      "together"
+    ],
+    "what": "The group walks in from the parking lot in silence, sits in the nave for the 3:15 p.m. Sunday recital on the Aeolian-Skinner organ, and stays for Choral Evensong at 4:00 p.m. Students rate awe at fixed moments and time how long the last chord takes to die away.",
+    "why": "A large stone nave holds sound for seconds after the player stops, so the room itself becomes the instrument. The decay time of the final chord and the height of the vault are things students can measure on site with a phone; neither number is published on the official pages read (not confirmed).",
+    "numbers": [
+      {
+        "text": "Weekly recitals run Sundays at 3:15 p.m., September to May.",
+        "url": "https://www.cathedralatl.org/worship/music/"
+      },
+      {
+        "text": "Choral Evensong and Holy Eucharist is at 4:00 p.m. on Sundays in the Cathedral, September through May.",
+        "url": "https://www.cathedralatl.org/community/visitors-and-newcomers/"
+      },
+      {
+        "text": "The first service on the present site was held in 1933 in the small Pro-Cathedral. The Cathedral was dedicated and opened for worship in 1962 and consecrated in 1980.",
+        "url": "https://www.cathedralatl.org/about/history/"
+      },
+      {
+        "text": "The Cathedral has 3 organs: an Aeolian-Skinner in the nave, a Schoenstein in Mikell Chapel, and a Klop continuo organ. Pipe and rank counts are not on the page (not confirmed).",
+        "url": "https://www.cathedralatl.org/worship/music/organs/"
+      },
+      {
+        "text": "18 Sunday recitals are listed from January 3 to May 23, 2027, plus one on December 13, 2026. Two of the 18 are not organ recitals: February 21 is the Georgia Boy Choir and April 18 is harpsichord. No recital is listed for March 7, 21, or 28.",
+        "url": "https://www.cathedralatl.org/worship/music/concerts/recitals/"
+      }
+    ],
+    "measure": "Awe rating 1 to 7 at four set points (parking lot, doorway, seated before the music, during the loudest passage). Sound level in dB with a phone app, before and during the music. Stopwatch time for the last chord to fade to silence. Vault height estimated with a phone clinometer and paced distance. Self-size circle and a 60-second time estimate before and after.",
+    "protocol": [
+      "1. Meet in the parking lot at 2:50 p.m. Five minutes of silence, phones on airplane mode, first awe rating and self-size circle.",
+      "2. Walk in one by one. Rate awe at the doorway (the threshold) and again once seated. Estimate the vault height.",
+      "3. During the 3:15 p.m. recital, log sound level at the quietest and loudest passage with the phone in your lap and the screen dimmed, and only if the Cathedral has agreed. Time the decay of the final chord with a stopwatch.",
+      "4. Stay for the first part of 4:00 p.m. Evensong. Note the moment of strongest feeling and whether it came from the organ or the choir.",
+      "5. Outside, repeat the self-size circle and the time estimate, then talk for 15 minutes.",
+      "6. Pool the ratings by position in the building on a shared sheet."
+    ],
+    "compare": "The same organ piece heard as a recording through earbuds in a classroom the next day, with the same rating form. A second control is the low-ceiling entry hall of the same building, rated before going into the nave.",
+    "best": "September to May, Sunday afternoon. Clear winter afternoons give low sun through the west and south windows.",
+    "practical": "Recitals are on Sundays at 3:15 p.m., September to May, followed by Choral Evensong at 4:00 p.m. Check the recital list for the exact Sunday: some Sundays have no recital and some are not organ. Admission to the Sunday recitals is not stated on the pages read: not confirmed. The main parking lot entrance is at the traffic light at Peachtree and Rumson Roads; enter through the covered drop-off area. General building opening hours and tours are not listed (not confirmed), so plan around a service or recital. This is a working church: no flash, no talking, phones silent. Whether a class group must give notice is not confirmed; the visitor contact listed is 404-365-1036, so call before bringing a group. Building accessibility is not described on the pages read (not confirmed). Road distance is 9.2 km from the Emory Quadrangle by an OpenStreetMap routing query, about 14 minutes without traffic; 20 minutes is an estimate for normal Sunday traffic.",
+    "risks": "Low physical risk. Peachtree Road traffic is heavy and the service is an act of worship, so students must behave as guests, not as observers with clipboards.",
+    "sitePage": "feel-nave",
+    "sources": [
+      "https://www.cathedralatl.org/worship/music/",
+      "https://www.cathedralatl.org/worship/music/concerts/recitals/",
+      "https://www.cathedralatl.org/worship/music/organs/",
+      "https://www.cathedralatl.org/about/history/",
+      "https://www.cathedralatl.org/community/visitors-and-newcomers/",
+      "https://www.cathedralatl.org/accessibility/",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "emory-two-rooms-one-sound",
+    "name": "Two rooms on campus: the concert hall organ and the church sanctuary",
+    "place": "Schwartz Center for Performing Arts (Emerson Concert Hall), 1700 North Decatur Road, and Glenn Memorial Church, 1660 North Decatur Road, Emory University",
+    "area": "on campus",
+    "km": 0.5,
+    "minutes": 2,
+    "kind": "buildings and sound",
+    "levers": [
+      "scale",
+      "threshold",
+      "sound",
+      "together"
+    ],
+    "what": "The class walks from the Quadrangle to a concert in Emerson Concert Hall or in the Glenn Memorial sanctuary and sits in silence before the first note. On another day students visit the second room, so the same people rate two very different halls a few hundred meters apart.",
+    "why": "Emerson Hall is a designed listening room with 800 seats and an organ of 3,605 pipes that rises 36 feet above the stage. Glenn is a 1931 church sanctuary built for preaching and congregational singing, so the two rooms differ in size, shape and how long sound lingers, which students can measure.",
+    "numbers": [
+      {
+        "text": "Emerson Concert Hall is an 800-seat hall with a choral balcony and orchestra pit, in a shoebox design inspired by the Musikverein in Vienna, the Concertgebouw in Amsterdam, and Boston Symphony Hall.",
+        "url": "https://schwartz.emory.edu/explore/venues/concert-hall-organ.html"
+      },
+      {
+        "text": "The Wortsman Memorial Organ, built by Daniel Jaeckel and installed in 2005, has 54 stops and 3,605 pipes, weighs about 14 tons and rises 36 feet above the stage.",
+        "url": "https://schwartz.emory.edu/explore/venues/concert-hall-organ.html"
+      },
+      {
+        "text": "The Schwartz Center opened in 2003.",
+        "url": "https://schwartz.emory.edu/"
+      },
+      {
+        "text": "The Glenn Memorial congregation held its first service in the new sanctuary on October 4, 1931.",
+        "url": "https://www.glennumc.org/who-we-are"
+      },
+      {
+        "text": "Emory's Festival of Nine Lessons and Carols is held in Glenn Auditorium on December 4 at 8 p.m. and December 5 at 4 and 8 p.m., 2026.",
+        "url": "https://schwartz.emory.edu/"
+      },
+      {
+        "text": "Glenn holds Sunday worship in the Sanctuary at 11:00 a.m. and says services are open to everyone.",
+        "url": "https://www.glennumc.org/directions-and-faqs"
+      }
+    ],
+    "measure": "Awe rating 1 to 7 on the Quadrangle, at the door, seated in silence, and at the loudest moment. Sound level in dB (background and peak). Decay time of the last chord by stopwatch. Count of seats and an estimate of ceiling height by clinometer. Goosebump count (yes or no per piece) and heart rate from a watch if students have one.",
+    "protocol": [
+      "1. Meet on the Quadrangle 40 minutes before the concert. Five minutes of silence, first awe rating and self-size circle.",
+      "2. Walk to the hall without talking (about 8 to 10 minutes on foot, an estimate). Rate awe at the door.",
+      "3. Sit early. Log background sound level and estimate ceiling height before the audience fills in.",
+      "4. During the concert, mark the time of every chill or goosebump on the paper form. Time the decay of the final chord.",
+      "5. Afterward, repeat the self-size circle outside and talk for 10 minutes.",
+      "6. Repeat steps 1 to 5 in the second room on another date and compare the two sets of numbers."
+    ],
+    "compare": "The two rooms against each other (concert hall against church), and both against the same piece played from a laptop in the usual classroom. This separates the music from the room.",
+    "best": "Any time in the academic year. Early December for Lessons and Carols at Glenn. Evening concerts give the walk in the dark and a lit interior.",
+    "practical": "Schwartz box office is open Monday to Friday, noon to 6 p.m., phone 404.727.5050, boxoffice@emory.edu. Ticket prices are not on the pages read (not confirmed). Listed dates: Lessons and Carols at Glenn on December 4 and 5, 2026; for 2027 only a trio concert on January 28 and Emory Jazz Fest on February 4 to 6 were listed, with no venue named, so check the calendar for spring organ and choral concerts (not confirmed). Access to Emerson Hall outside of a concert, and details of the Glenn organ and its seat count, are not confirmed. Glenn says the Fishburne Parking Deck is free on weekdays after 5:00 p.m. and all day on weekends; Emory lists visitor deck fees as applying Monday to Friday, 7 a.m. to 5 p.m., from 7 dollars for up to one hour to 15 dollars for 4 to 24 hours. Glenn says all its buildings are accessible with ramps and elevators. Schwartz accessibility is on a separate page that was not read (not confirmed).",
+    "risks": "Very low. Students walking back across campus after an evening concert should go in pairs.",
+    "sitePage": "space-church",
+    "sources": [
+      "https://schwartz.emory.edu/",
+      "https://schwartz.emory.edu/explore/venues/concert-hall-organ.html",
+      "https://schwartz.emory.edu/explore/visit/index.html",
+      "https://www.glennumc.org/who-we-are",
+      "https://www.glennumc.org/directions-and-faqs",
+      "https://www.glennumc.org/home",
+      "https://transportation.emory.edu/visitor-parking"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "fox-theatre-staged-sky",
+    "name": "Under the staged night sky of the Fox Theatre",
+    "place": "Fox Theatre, 660 Peachtree Street NE, Atlanta, GA 30308",
+    "area": "in the city, 18 minutes",
+    "km": 6.9,
+    "minutes": 18,
+    "kind": "buildings and sound",
+    "levers": [
+      "scale",
+      "threshold",
+      "light",
+      "sound"
+    ],
+    "what": "The group takes a one-hour guided tour, or attends a film or show, and sits in the auditorium under a ceiling built to look like an open night sky. Students rate awe in the street, in the long entrance arcade, in the lobby and under the fake stars.",
+    "why": "The Fox is a machine for staged light: 4,665 seats sit under a painted sky with electric stars and projected clouds, and an organ of about 3,622 pipes is hidden behind the arches. Every lever is man-made and countable, which makes it a clean test of design against nature.",
+    "numbers": [
+      {
+        "text": "The Fox has 4,665 seats and hosts more than 200 performances a year.",
+        "url": "https://www.foxtheatre.org/about-us"
+      },
+      {
+        "text": "It opened on Christmas Day 1929. After it closed in 1974, Atlantans raised $3 million in the Save the Fox campaign and it reopened in 1975.",
+        "url": "https://www.foxtheatre.org/about-us/fox-history"
+      },
+      {
+        "text": "The Moller organ, called Mighty Mo, has 42 ranks and about 3,622 pipes hidden behind two arches.",
+        "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/"
+      },
+      {
+        "text": "The ceiling stars are 11-watt bulbs shining through 4-inch crystals, with projected clouds. The encyclopedia gives the auditorium as 65,000 square feet and the building cost as $2,228,670.50.",
+        "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/"
+      },
+      {
+        "text": "Fox tours are about one hour. Private tours are available for groups of any size with a 10-ticket minimum.",
+        "url": "https://www.foxtheatre.org/tours"
+      }
+    ],
+    "measure": "Awe rating 1 to 7 at five set points (sidewalk, arcade, lobby, back of the auditorium, front rows looking up). Light level in lux with a phone app at each point. Count of visible ceiling stars in a fixed patch (thumb at arm's length). Self-size circle before and after. One question: did you know it was fake, and did that matter?",
+    "protocol": [
+      "1. Meet across the street 20 minutes early. Five minutes of silence looking at the marquee, first rating and self-size circle.",
+      "2. Walk the entrance arcade slowly. Rate awe and log light level at the door and in the lobby.",
+      "3. In the auditorium, sit for three quiet minutes before the guide speaks. Rate awe and count stars in a fixed patch of ceiling.",
+      "4. Follow the tour. Note which single feature moved you most (size, light, ornament, the organ).",
+      "5. Outside, repeat the self-size circle and write one line on whether knowing the sky is staged reduced the feeling.",
+      "6. Compare the light readings with the awe ratings along the route."
+    ],
+    "compare": "A real twilight sky rated with the same form from the Emory Quadrangle or a parking deck roof on a clear evening. A second control is a plain modern multiplex auditorium.",
+    "best": "Year-round. Public tours are seasonal (Holiday tours in late fall, Haunted History tours in September and October, Film tours two hours before Coca-Cola Film Series screenings), so a private class tour is the reliable route.",
+    "practical": "Tour days, start times and prices are not listed on the tour page (not confirmed); book through the ticket links or contact tours@foxtheatre.org, 404-881-2092. Every guest needs a ticket and should arrive 10 minutes early. The Mighty Mo organ tour and the Behind-the-Scenes tour are private only. Standard tours involve walking and may include stairs; accessible tours are available on request. Routes can change because it is a working theatre. Parking information is on a separate page that was not read (not confirmed). Road distance 6.9 km from the Emory Quadrangle by an OpenStreetMap routing query, about 10 minutes without traffic; 18 minutes is an estimate for city traffic.",
+    "risks": "Low. The tour has stairs and dim light, and Midtown traffic and parking are slow on show nights.",
+    "sitePage": "space-church",
+    "sources": [
+      "https://www.foxtheatre.org/tours",
+      "https://www.foxtheatre.org/tours-at-the-fox",
+      "https://www.foxtheatre.org/about-us",
+      "https://www.foxtheatre.org/about-us/fox-history",
+      "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/",
+      "https://router.project-osrm.org/table/v1/driving/-84.3260,33.7909;-84.3864,33.8296;-84.3856,33.7726;-84.3880,33.7490;-84.3740,33.7555;-84.4008,33.7554;-84.3851,33.7892;-84.3280,33.7740;-84.3730,33.7900;-84.3713,33.7486;-84.3750,33.7607?sources=0&annotations=distance,duration"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "georgia-capitol-rotunda",
+    "name": "Looking up in the Capitol rotunda: architecture of power",
+    "place": "Georgia State Capitol and Georgia Capitol Museum, 206 State Capitol, Atlanta, GA 30334",
+    "area": "in the city, 20 minutes",
+    "km": 9.1,
+    "minutes": 20,
+    "kind": "buildings and sound",
+    "levers": [
+      "scale",
+      "threshold",
+      "light"
+    ],
+    "what": "The group approaches the gold dome on foot from the MARTA station, passes security, and stands in silence under the rotunda before taking the free guided or self-guided tour. Students rate awe along the approach and ask who the building was designed to impress.",
+    "why": "The Capitol uses height, a raised approach and gold to make the state feel larger than the person. The building rises more than 230 feet and the dome is about 75 feet across and covered in gold leaf, all numbers a visitor can check against what they feel.",
+    "numbers": [
+      {
+        "text": "The Capitol Museum gives the height as 237 feet from the top of Miss Freedom's torch to the foundation. The New Georgia Encyclopedia says just over 272 feet from the ground floor. The two sources disagree.",
+        "url": "https://www.libs.uga.edu/capitolmuseum/about"
+      },
+      {
+        "text": "The outer dome is about 75 feet in diameter. About 43 ounces of gold, milled to 1/5,000 of an inch, were estimated to cover it.",
+        "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/georgia-state-capitol/"
+      },
+      {
+        "text": "The statue Miss Freedom is 22 feet tall from head to foot, just over 26 feet with the torch, and weighs 1,600 pounds.",
+        "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/georgia-state-capitol/"
+      },
+      {
+        "text": "Construction was completed in 1889 for just under 1 million dollars, using Indiana limestone and Georgia marble. Gold from Dahlonega was added in 1958.",
+        "url": "https://www.libs.uga.edu/capitolmuseum/about"
+      },
+      {
+        "text": "Guided walk-in tours run on most weekdays at 1:00 p.m. and 2:30 p.m. from September through May, and at 10:00 a.m. and 1:00 p.m. from May through July. All tours are free.",
+        "url": "https://www.libs.uga.edu/capitol-museum/visit/tours"
+      }
+    ],
+    "measure": "Awe rating 1 to 7 at five set points with GPS (station exit, first full view of the dome, foot of the steps, after security, center of the rotunda). Head tilt angle to the top of the dome with a phone clinometer at each point. Self-size circle outside and under the dome. Two extra scales, 1 to 7: how small do you feel, and how much do you trust or fear the institution.",
+    "protocol": [
+      "1. Meet at the Georgia State MARTA station exit. Five minutes of silence, first rating and self-size circle.",
+      "2. Walk to the west front. Stop at each set point, rate awe and measure the head tilt angle to the dome.",
+      "3. Pass security, then stand in the rotunda for three silent minutes looking up. Rate awe and repeat the self-size circle.",
+      "4. Join the 1:00 p.m. guided tour or do the self-guided route, including the Capitol Museum.",
+      "5. Outside, each student writes two lines: what the building wants you to feel, and whether it worked.",
+      "6. Plot awe against head tilt angle for the whole group."
+    ],
+    "compare": "A plain modern government office building or the Emory administration building, rated with the same form. Within the visit, compare the public rotunda with an ordinary corridor on the same floor.",
+    "best": "Weekdays only, September to May, early afternoon for the 1:00 p.m. tour. A clear day shows the gold dome best. During the legislative session the building is crowded and group limits are lower.",
+    "practical": "Open Monday to Friday, 8 a.m. to 5 p.m., closed weekends and state holidays. Free. Self-guided visits need no reservation, but groups of 25 or more should call the Tour Desk at 404-463-4536 first (gacapitoltours@uga.edu). Small guided tours take up to 30 people; large group tours of 10 to 50 must be booked in advance, with a maximum of 30 when the General Assembly is in session. Check the tour calendar for the exact day. Plan 1 to 1.5 hours. All visitors pass a metal detector and bags are x-rayed; no weapons, including pocket knives. Visitors 18 and older must show a state-issued photo ID. Whether a passport or a foreign ID is accepted for international students is not confirmed, so ask the Tour Desk before the visit. Georgia State MARTA station is next to the Capitol. Buses and large vans may park on the west side of Washington Street on most weekdays; public lots nearby charge varying fees. The Georgia Building Authority publishes an accessibility guide for Capitol Hill. Road distance is 9.1 km from the Emory Quadrangle by an OpenStreetMap routing query, about 13 minutes without traffic; 20 minutes is an estimate for weekday traffic.",
+    "risks": "Low. Downtown weekday traffic and paid parking are the main problems, and a student without accepted photo ID may be turned away at security.",
+    "sitePage": "ideas-power",
+    "sources": [
+      "https://www.libs.uga.edu/capitolmuseum",
+      "https://www.libs.uga.edu/capitolmuseum/about",
+      "https://www.libs.uga.edu/capitol-museum/visit/tours",
+      "https://www.libs.uga.edu/capitolmuseum/visit/transportation",
+      "https://gba.georgia.gov/forms-publications-policies/capitol-hill-accessibility-guide-visitors-disabilities",
+      "https://www.georgiaencyclopedia.org/articles/arts-culture/georgia-state-capitol/",
+      "https://router.project-osrm.org/table/v1/driving/-84.3260,33.7909;-84.3864,33.8296;-84.3856,33.7726;-84.3880,33.7490;-84.3740,33.7555;-84.4008,33.7554;-84.3851,33.7892;-84.3280,33.7740;-84.3730,33.7900;-84.3713,33.7486;-84.3750,33.7607?sources=0&annotations=distance,duration"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mlk-park-ebenezer",
+    "name": "Sitting in Historic Ebenezer: awe at moral courage",
+    "place": "Martin Luther King, Jr. National Historical Park and The King Center, 450 Auburn Avenue NE, Atlanta, GA 30312",
+    "area": "in the city, 18 minutes",
+    "km": 7.3,
+    "minutes": 18,
+    "kind": "people together",
+    "levers": [
+      "threshold",
+      "sound",
+      "together",
+      "ordeal"
+    ],
+    "what": "The group walks Auburn Avenue to Historic Ebenezer Baptist Church, sits quietly in the restored sanctuary, and then stands at the crypt of Dr. and Mrs. King and the Eternal Flame. Students rate awe, and separately rate being moved by a person rather than by a place.",
+    "why": "This room is small and plain, so any awe here cannot come from size. It comes from what one person did in it between 1960 and 1968 and from the risk he accepted, which lets the class test awe at moral courage against awe at scale.",
+    "numbers": [
+      {
+        "text": "Dr. King was co-pastor of Ebenezer from 1960 until his death in 1968. His funeral was held in the church on April 9, 1968.",
+        "url": "https://www.nps.gov/malu/planyourvisit/ebenezer_baptist_church.htm"
+      },
+      {
+        "text": "The National Park Service began restoring the church in 2001. Phase I cost $1,885,000, and Phase II returned the sanctuary to its 1960 to 1968 appearance.",
+        "url": "https://www.nps.gov/malu/planyourvisit/ebenezer_baptist_church.htm"
+      },
+      {
+        "text": "The temporary visitor center at Historic Fire Station No. 6, Historic Ebenezer and Freedom Hall are open 9 a.m. to 5 p.m. each day, closed January 1, Thanksgiving Day and December 25.",
+        "url": "https://www.nps.gov/malu/planyourvisit/hours.htm"
+      },
+      {
+        "text": "There is no fee to enter the park, and no entrance pass is required.",
+        "url": "https://www.nps.gov/malu/planyourvisit/fees.htm"
+      },
+      {
+        "text": "The King Center campus is open 7 days a week, 10 a.m. to 5 p.m., with free admission and parking; it is closed Thanksgiving Day, Christmas Eve, Christmas Day, and New Year's Day. The crypt is Georgia marble and was rebuilt in 2006 to include Mrs. King.",
+        "url": "https://thekingcenter.org/visit/"
+      }
+    ],
+    "measure": "Awe rating 1 to 7 at four set points (parking lot, church door, seated in a pew, at the crypt). A second 1 to 7 scale for moral elevation (moved, uplifted, wanting to be a better person). Self-size circle. Chills or tears, yes or no. Estimate of the sanctuary ceiling height and seat count, to record that the room is small. One written line: who or what was the feeling about?",
+    "protocol": [
+      "1. Meet at the free visitor lot on John Wesley Dobbs Avenue. Five minutes of silence, first ratings.",
+      "2. Walk to Historic Ebenezer without talking. Rate at the door, then sit in a pew for five quiet minutes and rate again.",
+      "3. If a ranger Church Talk is on the calendar, stay for it. Otherwise watch the short video.",
+      "4. Cross to The King Center. Stand at the reflecting pool, crypt and Eternal Flame for three silent minutes and rate.",
+      "5. Sit in the rose garden. Each student writes the one sentence, image or fact that moved them most.",
+      "6. Compare awe and moral elevation scores here with scores from a large building visit."
+    ],
+    "compare": "The Capitol rotunda or the cathedral nave, where the lever is size. A within-site control is the fire station exhibit, which is about the same history but without the voice and the room.",
+    "best": "Year-round, weekday mornings for quiet. Avoid the King holiday weekend in January and April 4 to 9 if you want silence; choose those dates if you want crowds and ceremony.",
+    "practical": "Free. Park facilities are open 9 a.m. to 5 p.m. daily, closed January 1, Thanksgiving Day, and December 25. The King Center opens at 10 a.m., so start the crypt visit after 10. The main Visitor Center building is closed for renovation and the temporary visitor center is at Historic Fire Station No. 6, 39 Boulevard NE. The Birth Home is closed for renovation; rangers give a presentation in the bookstore next door. Free visitor parking at 423 John Wesley Dobbs Avenue NE. Ranger-led Church Talks at Ebenezer are offered daily, with times on the park calendar. Curriculum-based education programs can be reserved on request; call (404) 331-1401 before bringing a class. A special use permit is needed for meetings, public assemblies and special events; whether a quiet class visit counts is not confirmed, so ask on the same call. The park says Historic Ebenezer is reached by a portable metal ramp to the narthex and a wheelchair lift to the sanctuary, and that accessible parking spaces are next to the visitor center. Road distance 7.3 km from the Emory Quadrangle by an OpenStreetMap routing query, about 10 minutes without traffic; 18 minutes is an estimate.",
+    "risks": "Low physical risk, with summer heat on the open plaza. The real risk is disrespect: this is a grave site and a place of mourning, so no posed photos at the crypt and no data forms out during a ranger talk.",
+    "sitePage": "ideas-power",
+    "sources": [
+      "https://www.nps.gov/malu/planyourvisit/hours.htm",
+      "https://www.nps.gov/malu/planyourvisit/fees.htm",
+      "https://www.nps.gov/malu/planyourvisit/basicinfo.htm",
+      "https://www.nps.gov/malu/planyourvisit/permitsandreservations.htm",
+      "https://www.nps.gov/malu/planyourvisit/ebenezer_baptist_church.htm",
+      "https://www.nps.gov/malu/planyourvisit/accessibility.htm",
+      "https://www.nps.gov/malu/planyourvisit/things2do.htm",
+      "https://thekingcenter.org/visit/",
+      "https://router.project-osrm.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "stadium-match-day-crowd",
+    "name": "Tens of thousands in one voice: an Atlanta United match",
+    "place": "Mercedes-Benz Stadium, downtown Atlanta",
+    "area": "in the city, 25 minutes (or MARTA)",
+    "km": 9.8,
+    "minutes": 25,
+    "kind": "people together",
+    "levers": [
+      "scale",
+      "threshold",
+      "light",
+      "sound",
+      "together"
+    ],
+    "what": "The group takes MARTA to an Atlanta United home match, watches the supporters march, and sits together through kickoff, the chants and a goal if one comes. Students log sound level, heart rate and awe at set moments and read the announced attendance off the screen.",
+    "why": "A stadium 305 feet tall under a 58-foot-high ring of screens puts one person inside a crowd of tens of thousands who stand, clap and shout at the same instant. Crowd size and peak sound level are both numbers students can record that day.",
+    "numbers": [
+      {
+        "text": "The stadium is 305 feet tall, about 30 stories, and covers about 2 million square feet.",
+        "url": "https://www.mercedesbenzstadium.com/visit/a-to-z-guide"
+      },
+      {
+        "text": "The Halo Board is 58 feet tall and about 1,100 linear feet around. The frame uses 23,000 tons of structural steel.",
+        "url": "https://www.mercedesbenzstadium.com/visit/a-to-z-guide"
+      },
+      {
+        "text": "Gates open 90 minutes before Atlanta United matches and Falcons games.",
+        "url": "https://www.mercedesbenzstadium.com/visit/a-to-z-guide"
+      },
+      {
+        "text": "On the sample match-day timeline for a 4:30 p.m. kickoff, gates open at 3:00 p.m., the Supporters March leaves Lot 17 at 3:30 p.m., and the Golden Spike ritual happens right before kickoff.",
+        "url": "https://www.atlutd.com/matchday/"
+      },
+      {
+        "text": "10 tickets qualify for a group discount with no fees. Group tickets are bought by phone at (470) 341-1500, ext. 4.",
+        "url": "https://www.atlutd.com/tickets/group/group-faqs"
+      },
+      {
+        "text": "The stadium names MARTA's SEC District station as the preferred stop, with Vine City as the second; the fare is 2.50 dollars each way.",
+        "url": "https://www.mercedesbenzstadium.com/visit/parking-and-transportation"
+      }
+    ],
+    "measure": "Sound level in dB every 10 minutes and at each chant or goal (phone app, same phone all match). Heart rate from a watch at the same moments. Awe rating 1 to 7 at five moments (train platform, first view of the bowl, anthem and Golden Spike, a full-stadium chant, the walk out). A 1 to 7 scale for feeling part of the crowd. The announced attendance. Self-size circle before and after.",
+    "protocol": [
+      "1. Meet outside the fare gates of the SEC District MARTA station 2 hours before kickoff. Five minutes of silence watching the crowd arrive, first ratings and self-size circle.",
+      "2. Walk with the crowd to the gate. Rate awe at the first full view of the seating bowl from the concourse.",
+      "3. Before kickoff, log baseline sound level and heart rate. Record both again at the Golden Spike and the first chant.",
+      "4. During the first half, log sound level every 10 minutes and at any goal. Mark each chill on the form.",
+      "5. At halftime, write down the moment of strongest feeling and whether you were watching the pitch or the crowd.",
+      "6. On the train home, repeat the self-size circle and the belonging scale."
+    ],
+    "compare": "The same match watched on a screen in a classroom with the same forms, or a stadium tour on a non-event day when the same building is empty. This separates the building from the crowd.",
+    "best": "Atlanta United has announced a 14-match 2027 MLS Sprint Season; home dates and kickoff times could not be read on the schedule page (not confirmed). Evening kickoffs give the strongest light effect.",
+    "practical": "Home match dates for 2027 are not confirmed, so fix the date from the club schedule before planning. Seating capacity is not stated on the official pages read (not confirmed), so have students record the attendance announced in the stadium. Clear bags only, no larger than 12 by 6 by 12 inches. No re-entry on the same ticket. Gates 1 and 2 are ADA accessible. A sensory room is available in 15-minute blocks, and sensory kits with noise-reducing headphones can be borrowed free with government ID at Guest Services. Ten tickets qualify for a group discount, bought by phone at (470) 341-1500, ext. 4; group prices are not listed as text (not confirmed), tickets are mobile only and all sales are final. Non-match-day stadium tours exist; tour times and prices were not confirmed. Road distance 9.8 km from the Emory Quadrangle by an OpenStreetMap routing query, about 14 minutes without traffic; on a match day expect far longer by car, so use MARTA.",
+    "risks": "Sustained loud sound, so bring earplugs and let students leave their seats at any time; dense crowds on the concourse and on MARTA after the match. Set a meeting point, pair students up, and do not make attendance compulsory.",
+    "sitePage": "feel-voices",
+    "sources": [
+      "https://www.mercedesbenzstadium.com/visit/a-to-z-guide",
+      "https://www.mercedesbenzstadium.com/visit/parking-and-transportation",
+      "https://www.mercedesbenzstadium.com/stadium-tours",
+      "https://www.atlutd.com/matchday/",
+      "https://www.atlutd.com/tickets/group/group-faqs",
+      "https://www.atlutd.com/",
+      "https://router.project-osrm.org/table/v1/driving/-84.3260,33.7909;-84.3864,33.8296;-84.3856,33.7726;-84.3880,33.7490;-84.3740,33.7555;-84.4008,33.7554;-84.3851,33.7892;-84.3280,33.7740;-84.3730,33.7900;-84.3713,33.7486;-84.3750,33.7607?sources=0&annotations=distance,duration"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "aso-chorus-requiem",
+    "name": "Two hundred voices and an orchestra: the ASO Chorus live",
+    "place": "Atlanta Symphony Hall, Woodruff Arts Center, 1280 Peachtree Street NE, Atlanta, GA 30309",
+    "area": "in the city, 18 minutes",
+    "km": 6.9,
+    "minutes": 18,
+    "kind": "people together",
+    "levers": [
+      "scale",
+      "sound",
+      "together",
+      "light"
+    ],
+    "what": "The class attends a concert where the Atlanta Symphony Orchestra Chorus sings with the full orchestra, for example the Brahms German Requiem in April 2027. Students sit in silence before the downbeat and mark every chill on a timeline of the piece.",
+    "why": "About 200 trained voices breathing and singing together with a full orchestra is one of the largest coordinated human sounds a person can sit inside. Students can count the singers on stage and log the range between the quietest and loudest passage.",
+    "numbers": [
+      {
+        "text": "The ASO Chorus was founded in 1970 by former ASO Music Director Robert Shaw and is an auditioned ensemble made up entirely of volunteers.",
+        "url": "https://www.aso.org/about-the-aso/conductors-musicians/aso-chorus"
+      },
+      {
+        "text": "The New Georgia Encyclopedia describes it as an all-volunteer chorus of 200 voices.",
+        "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/atlanta-symphony-orchestra/"
+      },
+      {
+        "text": "Christmas with the ASO, with the Chorus, is listed for December 10 to 13, 2026. Brahms Revealed: German Requiem is listed for April 8 to 11, 2027. Stutzmann Conducts Tchaikovsky's Fourth, with the Chorus, is listed for June 3 to 6, 2027.",
+        "url": "https://www.aso.org/about-the-aso/conductors-musicians/aso-chorus"
+      },
+      {
+        "text": "The ASO College Pass costs $45 and gives Georgia college students with a .edu email access to up to 20 classical concerts, redeemed from 48 hours before a performance.",
+        "url": "https://www.aso.org/concerts-tickets/students-families/college-pass"
+      },
+      {
+        "text": "Groups of 10 or more get discounted tickets for most Delta Classical Series concerts.",
+        "url": "https://www.aso.org/concerts-tickets/special-offers/group-tickets"
+      },
+      {
+        "text": "Parking in the Woodruff Arts Center garage is 40 dollars for Atlanta Symphony events; nearby garages are listed at 18 to 22 dollars. The Arts Center MARTA station (N5) is across the street.",
+        "url": "https://www.aso.org/plan-your-visit/directions-parking"
+      }
+    ],
+    "measure": "A paper timeline of the piece on which students mark each chill, tear or held breath. Awe rating 1 to 7 before the concert, at the first full chorus entry, and at the end. Count of singers and players on stage. Sound level at the quietest and loudest passage (phone in the lap, screen dimmed, only if it does not disturb neighbors). Heart rate from a watch. A 60-second time estimate after the final silence.",
+    "protocol": [
+      "1. Meet on the plaza 45 minutes early. Five minutes of silence, first rating and self-size circle.",
+      "2. Take seats early. Count the chorus and orchestra as they come on stage.",
+      "3. During the music, mark chills on the paper timeline. Do not use a lit phone screen.",
+      "4. Note the length of the silence between the last note and the applause.",
+      "5. In the lobby, repeat the rating, the self-size circle and the time estimate.",
+      "6. Next class, overlay everyone's chill marks on one timeline and look for moments that hit the whole group."
+    ],
+    "compare": "The same movement on good headphones alone, rated with the same timeline form, a week before or after. A second contrast is an orchestra-only concert without the chorus.",
+    "best": "The 2026/27 season; April 8 to 11, 2027 for the Brahms Requiem. Christmas with the ASO runs December 10 to 13, 2026.",
+    "practical": "Box office 404.733.4800. Seat count of Symphony Hall is not stated on the pages read (not confirmed). College Pass is $45 with some restrictions on eligible concerts. Group seats for 10 or more can be reserved in advance without a deposit through the group request form. Woodruff Arts Center garage is $40 for ASO events; other garages nearby are listed at $18 to $22. Accessibility and late seating rules are on separate pages that were not read (not confirmed). Road distance 6.9 km from the Emory Quadrangle by an OpenStreetMap routing query, about 11 minutes without traffic; 18 minutes is an estimate for evening traffic.",
+    "risks": "Low. Evening driving and costly parking in Midtown, so MARTA or carpooling is easier.",
+    "sitePage": "feel-voices",
+    "sources": [
+      "https://www.aso.org/about-the-aso/conductors-musicians/aso-chorus",
+      "https://www.aso.org/about-the-aso/mission-history",
+      "https://www.aso.org/concerts-tickets/students-families/college-pass",
+      "https://www.aso.org/concerts-tickets/special-offers/group-tickets",
+      "https://www.aso.org/plan-your-visit/directions-parking",
+      "https://www.aso.org/plan-your-visit",
+      "https://www.georgiaencyclopedia.org/articles/arts-culture/atlanta-symphony-orchestra/",
+      "https://router.project-osrm.org/table/v1/driving/-84.3260,33.7909;-84.3864,33.8296;-84.3856,33.7726;-84.3880,33.7490;-84.3740,33.7555;-84.4008,33.7554;-84.3851,33.7892;-84.3280,33.7740;-84.3730,33.7900;-84.3713,33.7486;-84.3750,33.7607?sources=0&annotations=distance,duration"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "fernbank-giants-of-the-mesozoic",
+    "name": "Standing under a 123-foot dinosaur",
+    "place": "Fernbank Museum of Natural History, 767 Clifton Road, Atlanta, GA 30307",
+    "area": "next to campus, 8 minutes",
+    "km": 3.3,
+    "minutes": 8,
+    "kind": "living things",
+    "levers": [
+      "scale",
+      "threshold",
+      "light"
+    ],
+    "what": "The group enters the museum atrium in silence and stands under the Argentinosaurus skeleton, then views it again from the upper level. Students rate awe from each position and try to pace out the animal's length on the floor.",
+    "why": "The atrium holds a cast of an animal more than 123 feet long and over 100 tons that lived 90 million years ago. Body length, neck height and age are all numbers a student can compare with their own body and lifetime.",
+    "numbers": [
+      {
+        "text": "Argentinosaurus measured more than 123 feet long, weighed over 100 tons and lived 90 million years ago.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/indoor-exhibits/giants-of-the-mesozoic/"
+      },
+      {
+        "text": "Giganotosaurus was 47 feet long and 8 to 10 tons, with a 6-foot skull and 8-inch teeth, and lived 95 million years ago.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/indoor-exhibits/giants-of-the-mesozoic/"
+      },
+      {
+        "text": "A flock of 21 pterosaurs hangs above the atrium. Anhanguera had a wingspan of 18 to 19 feet.",
+        "url": "https://www.fernbankmuseum.org/experiences/exhibits/indoor-exhibits/giants-of-the-mesozoic/"
+      },
+      {
+        "text": "The museum is open daily from 10 a.m. to 5 p.m. Fernbank Forest closes at 4:30 p.m. The outdoor WildWoods and Fernbank Forest cover 75 acres.",
+        "url": "https://www.fernbankmuseum.org/visit/plan-your-visit/"
+      },
+      {
+        "text": "Online adult admission is $25.95 Monday to Friday and $27.95 on weekends. Group rates for 10 or more are $21.95 and $23.95 per adult, plus tax.",
+        "url": "https://www.fernbankmuseum.org/visit/get-tickets/group-experiences/"
+      }
+    ],
+    "measure": "Awe rating 1 to 7 at four set points (parking lot, ticket lobby, floor under the skeleton, upper balcony). Head tilt angle to the skull with a phone clinometer. Self-size circle at the lobby and under the skeleton. Number of paces from tail tip to snout. One deep-time item: mark where 90 million years falls on a blank line running from today to the origin of the Earth.",
+    "protocol": [
+      "1. Meet outside at 10 a.m. opening. Five minutes of silence, first rating and self-size circle.",
+      "2. Enter one at a time. Rate awe in the lobby, then walk into the atrium and stand under the skeleton for three quiet minutes.",
+      "3. Measure head tilt angle to the skull and pace out the body length. Repeat the self-size circle.",
+      "4. Go to the upper level and rate awe again looking across at the skeleton at eye height.",
+      "5. Fill in the deep-time line, then check it against the exhibit dates.",
+      "6. If time allows, walk 20 minutes in Fernbank Forest and rate awe under the tallest tree you can find."
+    ],
+    "compare": "The same skeleton from two positions (looking up from the floor against looking across from the balcony), which changes apparent size while everything else stays equal. An outside control is a small fossil in a case in the same museum.",
+    "best": "Year-round and weather-proof. Weekday at 10 a.m. opening is quietest and cheapest. Good backup for a rained-out outdoor trip.",
+    "practical": "Open daily 10 a.m. to 5 p.m.; closed Thanksgiving Day and December 25, closed December 7, 2026 for a private event, and closing at 2 p.m. on December 24. Free on-site parking, but space is limited and there is no parking on Clifton Road. Tickets at the counter or by phone cost $3 more each, and the museum is cashless. Group tickets need advance purchase and go on sale about one month ahead; Group Sales 404.929.6320. Tickets are nonrefundable. The group page does not list colleges, so a rate for a university class is not confirmed. The museum says it strives to be accessible to everyone; specific features were not on the pages read (not confirmed). Hall dimensions are not published on the exhibit page (not confirmed), so students estimate them. Road distance 3.3 km from the Emory Quadrangle by an OpenStreetMap routing query, about 6 minutes without traffic; 8 minutes is an estimate.",
+    "risks": "Very low indoors. School groups can make the atrium loud on weekday mornings, and the forest trails are uneven and can be slick after rain.",
+    "sitePage": "feel-deeptime",
+    "sources": [
+      "https://www.fernbankmuseum.org/experiences/exhibits/indoor-exhibits/giants-of-the-mesozoic/",
+      "https://www.fernbankmuseum.org/visit/",
+      "https://www.fernbankmuseum.org/visit/plan-your-visit/",
+      "https://www.fernbankmuseum.org/visit/buy-tickets/",
+      "https://www.fernbankmuseum.org/visit/get-tickets/group-experiences/",
+      "https://router.project-osrm.org/table/v1/driving/-84.3260,33.7909;-84.3864,33.8296;-84.3856,33.7726;-84.3880,33.7490;-84.3740,33.7555;-84.4008,33.7554;-84.3851,33.7892;-84.3280,33.7740;-84.3730,33.7900;-84.3713,33.7486;-84.3750,33.7607?sources=0&annotations=distance,duration"
+    ],
+    "confidence": "high"
+  }
+]

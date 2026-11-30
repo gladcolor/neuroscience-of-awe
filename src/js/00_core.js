@@ -19,12 +19,13 @@
   /* The menu: seven parts, each with a few views. A view is a section (#brain) or a view inside a section (#space-sun).
      tip: what the part holds, shown when the pointer rests on its button. */
   A.nav = [
-    { id: 'feel', label: 'Experience', tip: 'Six scenes with sound', items: [['feel', 'Scenes']] },
+    { id: 'feel', label: 'Experience', tip: 'Thirteen scenes with sound', items: [['feel', 'Scenes']] },
     { id: 'you', label: 'In you', tip: 'Body, brain and molecules', items: [['awe', 'What awe is'], ['faces', 'Face and body'], ['brain', 'Brain'], ['mol', 'Molecules']] },
     { id: 'world', label: 'Around you', tip: 'Light, buildings, landscapes', items: [['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'Seven other places']] },
     { id: 'ideas', label: 'Ideas', tip: 'History, other disciplines, theories', items: [['ideas-history', 'History'], ['ideas-lenses', 'Many lenses'], ['ideas-power', 'Religion and sovereignty'], ['ideas-theory', 'Theories']] },
     { id: 'society', label: 'Society', tip: 'Effects, health, ethics', items: [['society-effects', 'What awe does'], ['society-health', 'Health and therapy'], ['society-ethics', 'Ethics']] },
-    { id: 'course', label: 'Course', tip: 'Semester plan and projects', items: [['course-map', 'Semester'], ['course-projects', 'Projects']] },
+    { id: 'lab', label: 'Lab', tip: 'Run the landmark studies yourself', items: [['lab', 'Experiments']] },
+    { id: 'course', label: 'Course', tip: 'Semester plan and projects', items: [['course-map', 'Semester'], ['course-class', 'Classroom'], ['course-out', 'Outdoors'], ['course-topics', 'Topic bank'], ['course-projects', 'Projects']] },
     { id: 'library', label: 'Library', tip: 'Sources, glossary, things to watch', items: [['evidence', 'Evidence'], ['glossary', 'Glossary'], ['watch', 'Watch and listen']] }
   ];
   const SECTIONS = ['home'], groupOf = {}, firstView = {}, viewsOf = {};
@@ -37,12 +38,15 @@
   A.onTab = (t, init, onSub) => { inits[t] = init; subs[t] = onSub; };
   A.tab = () => cur; A.sub = () => curSub;
 
+  /* --top: the height of the header that stays stuck. On a phone the first row (name and the eight parts) scrolls away and only the row of views stays, so --bar holds the height that leaves */
+  function setTop(){ const st = document.documentElement.style, b = matchMedia('(max-width:640px)').matches ? $('.bar').offsetHeight : 0; st.setProperty('--bar', b + 'px'); st.setProperty('--top', ($('.top').offsetHeight - b) + 'px'); }
   function drawNav(){
     const g = groupOf[cur];
     $('#nav').innerHTML = A.nav.map(x => `<button type="button" role="tab" data-group="${x.id}" aria-selected="${x === g}" tabindex="${x === g ? 0 : -1}"${x.tip ? ` title="${esc(x.tip)}"` : ''}>${esc(x.label)}</button>`).join('');
     const wrap = $('#subnavWrap'), show = !!g && g.items.length > 1; wrap.hidden = !show;
     if (show) $('#subnav').innerHTML = g.items.map(([go, label]) => { const [t, s] = go.split('-'), on = t === cur && (!s || s === curSub); return `<button type="button" role="tab" data-go="${go}" aria-selected="${on}">${esc(label)}</button>`; }).join('');
-    document.documentElement.style.setProperty('--top', $('.top').offsetHeight + 'px');
+    setTop();
+    const sn = $('#subnav'), on = show && $('[aria-selected="true"]', sn); if (on) sn.scrollLeft = on.offsetLeft - (sn.clientWidth - on.offsetWidth) / 2;   // on a phone the row scrolls sideways: keep the selected view in sight
   }
   /* at the end of the heading of the page on screen: the weeks of the semester plan that use it, as a link to the plan */
   const NOWEEK = ['home', 'feel', 'course', 'evidence', 'glossary', 'watch'];
@@ -94,7 +98,8 @@
   });
   window.addEventListener('hashchange', fromHash);
   window.addEventListener('popstate', e => { quiet = true; try { fromHash(); } finally { quiet = false; } const y = e.state && e.state.y; if (y > 0) A.jumpTo(y); });
-  window.addEventListener('resize', () => document.documentElement.style.setProperty('--top', $('.top').offsetHeight + 'px'));
+  window.addEventListener('resize', setTop);
+  if (window.ResizeObserver) new ResizeObserver(setTop).observe($('.top'));   // the header also changes height when the web fonts arrive or a row of it wraps
 
   /* teacher mode: Chinese teaching notes and Chinese names next to key terms */
   const tt = $('#teachTog');
@@ -113,7 +118,11 @@
     return (etal ? names[0] + ' et al.' : names.join(' and ')) + ', ' + e.year; };
   A.cite = (...ids) => ids.map(id => EV()[id] ? `<button type="button" class="cite" data-cite="${esc(id)}" title="Open this source in the Library">${esc(A.short(id))}</button>` : '').filter(Boolean).join('; ');
   /* text with citations written as {id} or {id1,id2} */
-  A.rich = s => esc(s).replace(/ ?\{([a-z0-9_,]+)\}/g, (m, ids) => { const c = A.cite(...ids.split(',')); return c ? ' (' + c + ')' : ''; });
+  /* citations in brackets: each one is kept on a line with its bracket or semicolon, so a line never ends in a lone "(" */
+  A.paren = (...ids) => { const p = ids.map(id => A.cite(id)).filter(Boolean); return p.map((c, i) => `<span class="nw">${i ? '' : '('}${c}${i < p.length - 1 ? ';' : ')'}</span>`).join(' '); };
+  A.rich = s => esc(s).replace(/ ?\{([a-z0-9_,]+)\}/g, (m, ids) => { const c = A.paren(...ids.split(',')); return c ? ' ' + c : ''; });
+  /* the same, for a line that is only a list of sources: no brackets around the citations */
+  A.bare = s => esc(s).replace(/ ?\{([a-z0-9_,]+)\}/g, (m, ids) => { const p = ids.split(',').map(id => A.cite(id)).filter(Boolean); return p.length ? ' ' + p.map((c, i) => `<span class="nw">${c}${i < p.length - 1 ? ';' : ''}</span>`).join(' ') : ''; }).trim();
 
   /* a name key: the words of a name with their meanings and sources, the name put together, and one memory line */
   A.nk = (k, opts) => {
