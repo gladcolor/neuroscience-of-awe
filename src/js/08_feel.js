@@ -39,7 +39,7 @@
   function loop(now){
     raf = requestAnimationFrame(loop); const dt = Math.max(0, Math.min(0.06, (now - last) / 1000)); last = now;
     if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); } catch (e){ A.fail('scene ' + F.cur.id, e); cancelAnimationFrame(raf); }
-    if (now - idleT > 4200) P().classList.add('idle');
+    if (now - idleT > 6000) P().classList.add('idle');
   }
   const barSize = () => { const p = P(); if (p && !p.hidden) p.style.setProperty('--barH', $('#fBar').offsetHeight + 'px'); };
   window.addEventListener('resize', barSize);

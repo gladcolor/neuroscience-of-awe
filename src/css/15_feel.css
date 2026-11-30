@@ -43,7 +43,7 @@ button.h-door:hover{border-color:var(--ink-2)}
 /* the player: the scene fills the window; one thin bar at the bottom */
 body.immersed{overflow:hidden}
 .f-player{position:fixed; inset:0; z-index:200; background:#000; color:#fff; overflow:hidden; font-family:var(--f)}
-.f-stage{position:absolute; inset:0; overflow:hidden; touch-action:none}
+.f-stage{position:absolute; inset:0; overflow:hidden; touch-action:none; isolation:isolate}   /* the picture layers carry z-index 0 to 4; isolation keeps them inside the stage, so later layers (sunrise, totality) never paint over the controls, read-out or captions */
 .f-stage img.f-layer{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; will-change:opacity, transform; user-select:none; -webkit-user-drag:none; pointer-events:none}
 .f-stage canvas{position:absolute; inset:0; width:100%; height:100%; display:block}
 .f-vig{position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)}
@@ -53,9 +53,12 @@ body.immersed{overflow:hidden}
 .f-read{position:absolute; left:18px; top:16px; font:500 0.8125rem/1.5 var(--f); color:#e9ecfa; text-shadow:0 1px 3px rgba(0,0,0,0.9); font-variant-numeric:tabular-nums; pointer-events:none; display:grid; gap:1px}
 .f-read b{font:600 1.0625rem/1.3 var(--f)}
 .f-read .big{font:600 clamp(1.5rem, 3.4vw, 2.6rem)/1.1 var(--serif)}
-.f-bar{position:absolute; left:0; right:0; bottom:0; display:flex; align-items:center; gap:10px; padding:12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,0.72)); transition:opacity .6s}
-.f-player.idle .f-bar{opacity:0.16}
-.f-player.idle .f-read{opacity:0.5}
+.f-bar{position:absolute; left:0; right:0; bottom:0; display:flex; align-items:center; gap:10px; padding:12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,0.5) 35%, rgba(0,0,0,0.78)); transition:opacity .6s}
+/* after a few still seconds the controls step back a little but stay readable, also on bright scenes such as sunrise;
+   they return in full on any movement, when the pointer rests on them, or when one has the keyboard focus */
+.f-player.idle .f-bar{opacity:0.7}
+.f-player.idle .f-bar:hover, .f-player.idle .f-bar:focus-within{opacity:1}
+.f-player.idle .f-read{opacity:0.85}
 .f-title{font:600 0.9375rem/1.2 var(--serif); white-space:nowrap; color:#fff}
 .f-btn{font:500 0.8125rem/1.2 var(--f); color:#fff; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.28); border-radius:999px; padding:8px 13px; cursor:pointer; white-space:nowrap; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
 .f-btn:hover{background:rgba(255,255,255,0.24)}
