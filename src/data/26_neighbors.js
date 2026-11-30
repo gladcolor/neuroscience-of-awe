@@ -37,7 +37,6 @@ window.AWE.neighbors = {
   {
    "id": "wonder",
    "name": "Wonder",
-   "zh": "惊奇",
    "family": "knowledge",
    "oneLine": "Wonder is the feeling of being held by something you cannot yet explain and wanting to understand it.",
    "shares": "Both begin when something does not fit what you know, and both turn attention outward to the thing itself.",
@@ -59,7 +58,6 @@ window.AWE.neighbors = {
   {
    "id": "curiosity",
    "name": "Curiosity and interest",
-   "zh": "好奇与兴趣",
    "family": "knowledge",
    "oneLine": "Curiosity is the wish to close a gap in what you know, and interest is the pull toward something new and complex that you feel able to understand.",
    "shares": "Like awe they respond to novelty and lead people to explore, and people who often feel awe are also rated as more curious.",
@@ -82,7 +80,6 @@ window.AWE.neighbors = {
   {
    "id": "amazement",
    "name": "Surprise, astonishment and amazement",
-   "zh": "惊讶与惊叹",
    "family": "knowledge",
    "oneLine": "Surprise is the brief jolt when something unexpected happens, and astonishment and amazement are everyday words for strong surprise.",
    "shares": "Awe usually opens with this jolt, and the surprised face (raised brows, wide eyes, open mouth) shades into the awe face.",
@@ -104,7 +101,6 @@ window.AWE.neighbors = {
   {
    "id": "admiration",
    "name": "Admiration",
-   "zh": "钦佩",
    "family": "social",
    "oneLine": "Admiration is the looking-up feeling toward a person who shows outstanding skill, talent or achievement.",
    "shares": "Both answer to something exceptional, both can bring chills, and in large rating studies the two shade into each other.",
@@ -124,7 +120,6 @@ window.AWE.neighbors = {
   {
    "id": "elevation",
    "name": "Elevation",
-   "zh": "道德提升感",
    "family": "social",
    "oneLine": "Elevation is the warm, uplifted feeling of seeing someone act with unusual kindness, courage or virtue.",
    "shares": "Both lift people out of everyday self-interest and make them more willing to help, and Keltner's collection of awe stories from 26 countries names other people's moral beauty as the most common source of awe.",
@@ -144,7 +139,6 @@ window.AWE.neighbors = {
   {
    "id": "being-moved",
    "name": "Being moved (kama muta)",
-   "zh": "感动",
    "family": "social",
    "oneLine": "Being moved is the tender, often tearful feeling when people suddenly come closer, as at a reunion, a wedding or an act of loyalty.",
    "shares": "Both can bring chills or goosebumps, both can mix pleasant and unpleasant feeling, and both leave people feeling more connected to others.",
@@ -164,7 +158,6 @@ window.AWE.neighbors = {
   {
    "id": "gratitude",
    "name": "Gratitude and compassion",
-   "zh": "感恩与同情",
    "family": "social",
    "oneLine": "Gratitude is the feeling of having received a kindness you were not owed, and compassion is the concern you feel at another's suffering.",
    "shares": "Stellar and colleagues group both with awe as self-transcendent emotions, because all three bind people to others and make them more generous.",
@@ -183,7 +176,6 @@ window.AWE.neighbors = {
   {
    "id": "reverence",
    "name": "Reverence and adoration",
-   "zh": "崇敬",
    "family": "social",
    "oneLine": "Reverence is deep respect for something held sacred or far above you, such as a deity, an ancestor, a teacher or a tradition.",
    "shares": "It is the looking-up side of awe, which the Chinese word 敬畏 shows directly: 敬 is respect and 畏 is fear.",
@@ -203,7 +195,6 @@ window.AWE.neighbors = {
   {
    "id": "sublime",
    "name": "The sublime",
-   "zh": "崇高",
    "family": "aesthetic",
    "oneLine": "The sublime is the philosophers' name for the mixed thrill of facing something overwhelmingly large or powerful from a safe place.",
    "shares": "Its classic triggers (mountains, storms, the night sky, huge buildings) are the same things psychologists use to produce awe, and questionnaire scores for the two overlap strongly.",
@@ -226,7 +217,6 @@ window.AWE.neighbors = {
   {
    "id": "beauty",
    "name": "Beauty and aesthetic appreciation",
-   "zh": "美感与审美欣赏",
    "family": "aesthetic",
    "oneLine": "The feeling of beauty is the calm pleasure of finding something lovely to look at or listen to.",
    "shares": "Much positive awe is awe at beautiful things, and in rating studies calmness, aesthetic appreciation and awe lie along one smooth gradient.",
@@ -247,7 +237,6 @@ window.AWE.neighbors = {
   {
    "id": "chills",
    "name": "Chills, goosebumps and frisson",
-   "zh": "战栗感（起鸡皮疙瘩）",
    "family": "aesthetic",
    "oneLine": "Chills are a bodily sensation of shivers, tingling or goosebumps, often felt during music, films or speeches, and frisson is the French word used for the pleasant kind.",
    "shares": "People list chills among the typical signs of awe, and in a four-week diary awe was the second most common cause of goosebumps after cold.",
@@ -268,7 +257,6 @@ window.AWE.neighbors = {
   {
    "id": "fear",
    "name": "Fear",
-   "zh": "恐惧",
    "family": "threat",
    "oneLine": "Fear is the alarm set off by a threat to you, which readies the body to freeze, flee or fight.",
    "shares": "Both answer to something more powerful than you, and some awe (at storms, at heights, before a god) has real fear in it.",
@@ -290,7 +278,6 @@ window.AWE.neighbors = {
   {
    "id": "horror",
    "name": "Horror and dread",
-   "zh": "惊骇与畏惧",
    "family": "threat",
    "oneLine": "Horror is the shocked reaction to extreme or abnormal harm that has already happened, and dread is the heavy expectation of harm to come.",
    "shares": "Like awe, horror arises when an event breaks your basic picture of the world and leaves you struggling to take it in.",
@@ -311,7 +298,6 @@ window.AWE.neighbors = {
   {
    "id": "mystical",
    "name": "Mystical, peak and flow experiences",
-   "zh": "神秘体验、高峰体验与心流",
    "family": "selfloss",
    "oneLine": "These are states in which the sense of a separate self fades: a feeling of unity with everything (mystical experience), a rare moment of highest happiness and meaning (peak experience), or full absorption in a task (flow).",
    "shares": "Yaden and colleagues place awe in the same family of self-transcendent experiences, because in all of them the self becomes less prominent and the sense of connection grows.",
@@ -331,7 +317,6 @@ window.AWE.neighbors = {
   {
    "id": "amusement",
    "name": "Amusement",
-   "zh": "好笑（逗乐）",
    "family": "hedonic",
    "oneLine": "Amusement is the light, playful feeling of finding something funny, usually shown by laughing.",
    "shares": "Both are positive feelings, and both can begin when something breaks an expectation.",
@@ -355,7 +340,6 @@ window.AWE.neighbors = {
   {
    "id": "pleasure",
    "name": "Pleasure",
-   "zh": "愉悦",
    "family": "hedonic",
    "oneLine": "Pleasure is the plain sense that something feels good, the 'liking' that food, warmth, music and beauty have in common.",
    "shares": "Most awe is pleasant, so pleasure is usually one ingredient of it.",
@@ -380,7 +364,7 @@ window.AWE.neighbors = {
   "amazement": "Amazement and astonishment are everyday words for strong surprise and are rarely studied as separate emotions. Surprise is the brief opening jolt; awe follows when expectations are exceeded and the thing is vast.",
   "amusement": "Amusement is not close to awe. It appears in the literature mainly as the control condition: a positive feeling without vastness, against which the effects of awe are measured."
  },
- "notes": "What the map shows. The five words in the course blurb are not five neighbors of the same kind. Wonder is a close neighbor. Pleasure is an ingredient and a dimension. Fear is the partner of one variety of awe. Amazement names the opening moment. Amusement is the usual contrast. In the compiler's reading, the literature places several feelings closer to awe than three of those five, and the blurb leaves them out: admiration, the sublime, reverence, elevation, beauty and being moved. It also adds curiosity and interest on the knowledge side, horror on the threat side, and mystical, peak and flow experiences as states of self-loss. Where the map comes from. Two sources were used as maps. Cowen and Keltner (2017) had 853 Americans judge 2,185 short videos and found 27 kinds of reported feeling joined by gradients; awe sat on gradients with aesthetic appreciation, calmness and admiration. Their word list had no wonder, amazement, astonishment or elevation, so the map is silent on those. Schindler and colleagues (2017) built the Aesthetic Emotions Scale on 494 German-speaking event visitors; awe grouped with beauty, fascination, being moved and enchantment, and correlated .46 with fascination and enchantment, .39 with being moved, .33 with beauty and liking, .32 with interest, .30 with surprise and -.04 with humor. Three cautions. First, the borders are gradients and not walls: questionnaires for awe, elevation and kama muta all gave their highest scores for the same video, the one chosen for kama muta (Pizarro and colleagues 2021). Second, the 'need for accommodation' is not unique to awe: Taylor and Uchida (2019) found more of it in horror, which matters for the formula 'vastness plus need for accommodation equals awe'. Third, awe itself is not a settled category: in Ekman's (2016) survey only 31% of the emotion scientists who were asked counted awe as empirically established, against 90% for fear (the question went to the roughly three quarters of respondents who accepted discrete emotions at all). Two uses of one word. 'Self-transcendent' has two meanings in this literature. Stellar and colleagues (2017) use it for emotions that bind people to others (compassion, gratitude, awe). Yaden and colleagues (2017) use it for states in which the self fades (flow, peak and mystical experience, awe). The families 'social' and 'selfloss' keep the two apart. Left out of the 16. Humility is treated as an effect of awe more than a neighbor: Stellar and colleagues (2018) found that awe-prone people were rated as more humble by friends and that induced awe led to a more balanced view of one's strengths and weaknesses, through a smaller sense of self. Nostalgia is a separate category in both maps (it correlated .34 with awe on the Aesthetic Emotions Scale), and no study that compared it with awe directly was found. How to read the fields. 'closeness' (3 = closest) is a reading of the literature by the compiler and not a measured quantity. The Chinese terms are common translations; usage varies, and the site already uses 惊奇与好奇 for wonder, 惊叹 for amazement and 愉快与好笑 for amusement. The site's own ids for the five blurb feelings are pleasure, wonder, fear, amaze and amuse; here amazement and amusement are spelled out, and the field 'siteId' gives the site id. Not confirmed. The full texts of Stellar (2017, 2018), Taylor and Uchida (2019, 2022), Noordewier and Gocłowska (2024), Anderson (2020), Maruskin (2012), Chaudhury (2022), Clewis (2022), Hur (2020), Fingerhut and Prinz (2018) and Schindler (2013) were not opened; statements about them rest on their abstracts. Keltner and Haidt's (2003) treatment of admiration and elevation as states related to awe is taken from their abstract. Independent check. A second reader re-checked the numbers from Cowen and Keltner (2017), Schindler and colleagues (2017), Algoe and Haidt (2009), Pizarro and colleagues (2021) and Ekman (2016) against the full texts, and the other new records against their abstracts. Two points are weaker than the neighbor entries may suggest. Warm feelings in the chest were reported by about half of the people in every condition of Algoe and Haidt's first study, so that sensation does not mark elevation off from its neighbors. Menninghaus and colleagues (2015) say that their German-language data do not speak to awe, so the border between being moved and awe rests on argument and on the .39 correlation, not on a direct test.",
+ "notes": "What the map shows. The five words in the course blurb are not five neighbors of the same kind. Wonder is a close neighbor. Pleasure is an ingredient and a dimension. Fear is the partner of one variety of awe. Amazement names the opening moment. Amusement is the usual contrast. In the compiler's reading, the literature places several feelings closer to awe than three of those five, and the blurb leaves them out: admiration, the sublime, reverence, elevation, beauty and being moved. It also adds curiosity and interest on the knowledge side, horror on the threat side, and mystical, peak and flow experiences as states of self-loss. Where the map comes from. Two sources were used as maps. Cowen and Keltner (2017) had 853 Americans judge 2,185 short videos and found 27 kinds of reported feeling joined by gradients; awe sat on gradients with aesthetic appreciation, calmness and admiration. Their word list had no wonder, amazement, astonishment or elevation, so the map is silent on those. Schindler and colleagues (2017) built the Aesthetic Emotions Scale on 494 German-speaking event visitors; awe grouped with beauty, fascination, being moved and enchantment, and correlated .46 with fascination and enchantment, .39 with being moved, .33 with beauty and liking, .32 with interest, .30 with surprise and -.04 with humor. Three cautions. First, the borders are gradients and not walls: questionnaires for awe, elevation and kama muta all gave their highest scores for the same video, the one chosen for kama muta (Pizarro and colleagues 2021). Second, the 'need for accommodation' is not unique to awe: Taylor and Uchida (2019) found more of it in horror, which matters for the formula 'vastness plus need for accommodation equals awe'. Third, awe itself is not a settled category: in Ekman's (2016) survey only 31% of the emotion scientists who were asked counted awe as empirically established, against 90% for fear (the question went to the roughly three quarters of respondents who accepted discrete emotions at all). Two uses of one word. 'Self-transcendent' has two meanings in this literature. Stellar and colleagues (2017) use it for emotions that bind people to others (compassion, gratitude, awe). Yaden and colleagues (2017) use it for states in which the self fades (flow, peak and mystical experience, awe). The families 'social' and 'selfloss' keep the two apart. Left out of the 16. Humility is treated as an effect of awe more than a neighbor: Stellar and colleagues (2018) found that awe-prone people were rated as more humble by friends and that induced awe led to a more balanced view of one's strengths and weaknesses, through a smaller sense of self. Nostalgia is a separate category in both maps (it correlated .34 with awe on the Aesthetic Emotions Scale), and no study that compared it with awe directly was found. How to read the fields. 'closeness' (3 = closest) is a reading of the literature by the compiler and not a measured quantity. The site's own ids for the five blurb feelings are pleasure, wonder, fear, amaze and amuse; here amazement and amusement are spelled out, and the field 'siteId' gives the site id. Not confirmed. The full texts of Stellar (2017, 2018), Taylor and Uchida (2019, 2022), Noordewier and Gocłowska (2024), Anderson (2020), Maruskin (2012), Chaudhury (2022), Clewis (2022), Hur (2020), Fingerhut and Prinz (2018) and Schindler (2013) were not opened; statements about them rest on their abstracts. Keltner and Haidt's (2003) treatment of admiration and elevation as states related to awe is taken from their abstract. Independent check. A second reader re-checked the numbers from Cowen and Keltner (2017), Schindler and colleagues (2017), Algoe and Haidt (2009), Pizarro and colleagues (2021) and Ekman (2016) against the full texts, and the other new records against their abstracts. Two points are weaker than the neighbor entries may suggest. Warm feelings in the chest were reported by about half of the people in every condition of Algoe and Haidt's first study, so that sensation does not mark elevation off from its neighbors. Menninghaus and colleagues (2015) say that their German-language data do not speak to awe, so the border between being moved and awe rests on argument and on the .39 correlation, not on a direct test.",
  "noteIds": [
   "cowen2017",
   "schindler2017",

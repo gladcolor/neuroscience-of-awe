@@ -45,7 +45,7 @@
   }
   function renderCard(){
     const e = A.EM(pick);
-    $('#oCard').innerHTML = `<h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><p class="o-tagline">“${esc(e.tag)}”</p><dl>`
+    $('#oCard').innerHTML = `<h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}</h3><p class="o-tagline">“${esc(e.tag)}”</p><dl>`
       + `<div><dt>What it is</dt><dd>${A.rich(e.what)}</dd></div>`
       + (pick === 'awe' ? `<div><dt>How it relates to the other five</dt><dd>${A.rich(e.share)}</dd></div><div><dt>What makes it awe</dt><dd>${A.rich(e.differ)}</dd></div>` : `<div><dt>Shared with awe</dt><dd>${A.rich(e.share)}</dd></div><div><dt>Different from awe</dt><dd>${A.rich(e.differ)}</dd></div>`)
       + `<div><dt>In the body</dt><dd>${A.rich(e.body)}</dd></div></dl>`

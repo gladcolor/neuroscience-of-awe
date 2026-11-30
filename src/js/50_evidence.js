@@ -55,16 +55,16 @@
   let gq = '', gg = '', all = null;
   function terms(){
     if (all) return all;
-    const reg = Object.values(A.regions).map(r => ({ t: r.name, zh: r.zh, ipa: r.ipa, d: r.where, k: r.key, g: 'brain' }));
+    const reg = Object.values(A.regions).map(r => ({ t: r.name, ipa: r.ipa, d: r.where, k: r.key, g: 'brain' }));
     all = A.terms.concat(reg).sort((a, b) => a.t.localeCompare(b.t, 'en', { sensitivity: 'base' })); return all;
   }
   function renderGl(){
     const nq = norm(gq.trim()), T = terms();
-    const hit = x => !nq || norm([x.t, x.zh, x.d, x.k ? (x.k.p || []).map(p => p.join(' ')).join(' ') + ' ' + (x.k.lit || '') + ' ' + (x.k.tip || '') : ''].join(' ')).includes(nq);
+    const hit = x => !nq || norm([x.t, x.d, x.k ? (x.k.p || []).map(p => p.join(' ')).join(' ') + ' ' + (x.k.lit || '') + ' ' + (x.k.tip || '') : ''].join(' ')).includes(nq);
     $('#gGroups').innerHTML = [['', 'All']].concat(GROUPS).map(([k, n]) => `<button type="button" class="chip" data-g="${k}" aria-pressed="${k === gg}">${esc(n)}</button>`).join('');
     let n = 0;
     $('#gList').innerHTML = GROUPS.filter(([k]) => !gg || k === gg).map(([k, name]) => { const rows = T.filter(x => x.g === k && hit(x)); n += rows.length; if (!rows.length) return '';
-      return `<section class="g-group"><h3>${esc(name)}</h3><div class="g-grid">${rows.map(x => `<div class="panel-c g-term"><h4>${esc(x.t)}<span class="zh">${esc(x.zh)}</span><span class="ipa">${esc(x.ipa)}</span></h4><p>${esc(x.d)}</p>${A.nk(x.k)}</div>`).join('')}</div></section>`; }).join('')
+      return `<section class="g-group"><h3>${esc(name)}</h3><div class="g-grid">${rows.map(x => `<div class="panel-c g-term"><h4>${esc(x.t)}<span class="ipa">${esc(x.ipa)}</span></h4><p>${esc(x.d)}</p>${A.nk(x.k)}</div>`).join('')}</div></section>`; }).join('')
       || '<p class="e-none">No term matches. Try a shorter word.</p>';
     $('#gCount').textContent = n + ' of ' + T.length + ' terms';
   }

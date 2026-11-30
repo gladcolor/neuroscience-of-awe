@@ -19,7 +19,7 @@
       </div>
       ${W.read.length ? `<details class="fold c-deep"><summary><span class="fold-t">Go deeper: the primary sources</span><span class="fold-d">${W.read.length} ${W.read.length === 1 ? 'reading' : 'readings'}, each with one guiding question. Read after class, not before.</span></summary><div class="fold-b"><ul class="c-read">${W.read.map(([id, q]) => `<li>${A.cite(id) || esc(id)}<span>${esc(q)}</span></li>`).join('')}</ul></div></details>` : ''}
       <p class="c-proj"><b>Project.</b> ${esc(W.due)}</p>
-      <div class="tn"><b>讲解提示</b>${esc(W.zh)}</div>
+      ${W.tn ? `<div class="tn"><b>Teaching note</b>${esc(W.tn)}</div>` : ''}
       <p class="c-foot"><label class="toggle"><input type="checkbox" id="cDone" ${done[W.n] ? 'checked' : ''}> Done</label><span><button type="button" class="btn sm" data-wk="${Math.max(1, wk - 1)}" ${wk === 1 ? 'disabled' : ''}>◀ Week ${Math.max(1, wk - 1)}</button> <button type="button" class="btn sm" data-wk="${Math.min(A.weeks.length, wk + 1)}" ${wk === A.weeks.length ? 'disabled' : ''}>Week ${Math.min(A.weeks.length, wk + 1)} ▶</button></span></p>`;
   }
   function initMap(){

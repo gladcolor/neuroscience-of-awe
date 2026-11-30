@@ -28,7 +28,7 @@
   /* ---- the six feelings side by side (In you, Molecules) ---- */
   function renderCompare(){
     const host = $('#mCmp'); if (!host) return;
-    host.innerHTML = `<div class="m-scroll"><table class="m-cmp"><thead><tr><th scope="col"></th>${A.emotions.map(e => `<th scope="col" style="--c:${e.color}"><button type="button" class="m-cmp-h" data-go="mol-${e.id}" title="Open this synapse"><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button></th>`).join('')}</tr></thead><tbody>`
+    host.innerHTML = `<div class="m-scroll"><table class="m-cmp"><thead><tr><th scope="col"></th>${A.emotions.map(e => `<th scope="col" style="--c:${e.color}"><button type="button" class="m-cmp-h" data-go="mol-${e.id}" title="Open this synapse"><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}</button></th>`).join('')}</tr></thead><tbody>`
       + A.compareRows.map(([k, label]) => `<tr><th scope="row">${esc(label)}</th>${A.emotions.map(e => `<td>${k === 'ev' ? A.compare[e.id][k].slice(1, -1).split(',').map(id => A.cite(id)).join('<br>') : A.rich(A.compare[e.id][k])}</td>`).join('')}</tr>`).join('') + '</tbody></table></div>';
   }
   window.addEventListener('awe:tab', e => { if (e.detail === 'mol' && !renderCompare.done){ renderCompare.done = true; try { renderCompare(); } catch (x){ A.fail('compare', x); } } });

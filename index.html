@@ -128,8 +128,6 @@ input[type=range]{width:100%; accent-color:var(--brand); margin:0}
 .tn{display:none}
 body.teacher .tn{display:grid; gap:4px; background:var(--teach-soft); border:1px dashed var(--teach-rule); border-radius:8px; padding:9px 12px; font-size:0.875rem; line-height:1.6; color:var(--ink); margin-top:12px}
 body.teacher .tn > b:first-child{font-size:0.75rem; letter-spacing:0.04em; color:var(--teach)}
-.zh{display:none}
-body.teacher .zh{display:inline; color:var(--teach); font-size:0.9em; font-weight:500}
 
 /* name key: a name decoded word by word */
 .nk{font-size:0.8125rem; line-height:1.42; text-align:start; padding:7px 10px; border-radius:10px; background:var(--sunk)}
@@ -1243,7 +1241,7 @@ details.s-more > summary + *{margin-top:8px}
     <nav class="tabs" id="nav" aria-label="Parts of the course"></nav>
     <div class="tools">
       <button type="button" class="snd" id="sndTog" aria-pressed="false" title="Sound is made in your browser. Headphones recommended."><span class="snd-i" aria-hidden="true"></span><span class="snd-t">Sound off</span></button>
-      <label class="toggle teach"><input type="checkbox" id="teachTog"> Teacher 中文</label>
+      <label class="toggle teach"><input type="checkbox" id="teachTog"> Teacher notes</label>
     </div>
   </div>
   <div class="subnav-wrap" id="subnavWrap" hidden><div class="wrap subnav" id="subnav" role="tablist" aria-label="Views in this part"></div></div>
@@ -1285,7 +1283,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="r-panel"><button type="button" class="r-x" id="rClose" aria-label="Close">✕</button><div class="r-body" id="rBody"></div></div>
   </div>
   <div class="wrap">
-    <div class="tn"><b>讲解提示</b>这是整个学期的主体材料，不是一节课的内容。首页下方的 “Awe is staged” 收集了世界各地的仪式和典礼（真实照片、录音和官方视频，均为开放许可或官方嵌入），点开每一项可以看到它用了哪些“制造 awe 的手段”：尺度与高度、行进与门槛、光、声音、众人同步、考验。可在第 1 周、第 9 周或第 11 周用作导入。结构分三层：① Experience：十三个带声音的沉浸式场景，先让学生“感受到” awe，再讨论；② In you / Around you / Ideas：分别从身体与大脑、环境与空间、人文社科三个方向解释；③ Society / Course：awe 的作用与证据强度、每周教学安排、学生的研究项目。每周怎样使用这些材料，见 Course → Semester。右上角的 Teacher 中文 开关会显示每页的中文讲解提示。</div>
+    <div class="tn"><b>Teaching note</b>This is the main material for the whole semester, not the content of a single class. Further down this page, “Awe is staged” collects rituals and ceremonies from around the world (real photographs, recordings and official videos, all openly licensed or embedded from the official source). Open any one to see which awe-making levers it uses: scale and height, approach and threshold, light, sound, many acting together, ordeal. It works as an opener in week 1, 9 or 11. The site has three layers. ① Experience: thirteen immersive scenes with sound, so students feel awe first and discuss it afterwards. ② In you, Around you and Ideas: explanations from three directions, the body and brain, the environment and space, and the humanities and social sciences. ③ Society and Course: what awe does and how strong the evidence is, the weekly plan, and student research projects. How to use the material each week is in Course → Semester. The Teacher notes switch at the top right shows a teaching note like this one on every page.</div>
   </div>
 </section>
 
@@ -1301,7 +1299,7 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold" id="fMineFold"><summary><span class="fold-t">Your ratings so far</span><span class="fold-d">The scenes you have rated, side by side. Rate a scene again and both ratings are shown. Kept only in this browser.</span></summary><div class="fold-b" id="fMine"></div></details>
       <details class="fold"><summary><span class="fold-t">How these scenes were made, and why that matters</span><span class="fold-d">Generated pictures, synthesized sound, and the design rules behind them.</span></summary><div class="fold-b" id="fMade"></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>建议第一周就用这一页：关灯、接音响或让学生戴耳机，先完整播放一个场景（推荐 Dawn 或 The nave），过程中不要讲解。结束后让每位学生先独立完成屏幕上的自评（awe 的六个维度：时间感、自我变小、连接感、宽广、身体反应、难以理解），再讨论：“你刚才的感受是 pleasure、wonder、fear、amazement 还是 amusement？”全班的评分差异本身就是很好的讨论材料：同一个刺激，不同的人感受不同。之后每一周都可以用一个场景开场（见 Course → Semester）。同一个场景再次评分时，第一次的评分会保留，“Your ratings so far” 里会同时显示第一次和最近一次，可用于第 6 周的前后比较。The storm 场景用来讨论“安全距离”：Burke 和 Kant 都认为，恐惧只有在安全时才会变成崇高感。</div>
+    <div class="tn"><b>Teaching note</b>Use this page in the first week. Turn off the lights, use speakers or ask students to wear headphones, and play one scene all the way through (Dawn or The nave works well) without commentary. Afterwards each student first completes the on-screen self-rating alone (six aspects of awe: sense of time, a smaller self, connection, vastness, bodily response, struggling to take it in), and only then do you discuss: “Was what you just felt pleasure, wonder, fear, amazement or amusement?” The spread of ratings across the class is itself good material: the same stimulus, felt differently by different people. Any later week can open with a scene (see Course → Semester). When a student rates the same scene again, the first rating is kept and “Your ratings so far” shows both the first and the latest, which supports the before-and-after comparison in week 6. Use The storm to discuss “safe distance”: Burke and Kant both held that fear turns into the sublime only when we are safe.</div>
   </div>
   <div class="f-player" id="fPlayer" hidden>
     <div class="f-stage" id="fStage"></div>
@@ -1341,7 +1339,7 @@ details.s-more > summary + *{margin-top:8px}
     </div><div id="oBlurb"></div></div></details>
     <details class="fold"><summary><span class="fold-t">Where awe comes from: eight sources</span><span class="fold-d">Nature is only one. In stories collected around the world, the most common source was other people.</span></summary><div class="fold-b"><div class="o-eight" id="oEight"></div><p class="note">The eight kinds are Dacher Keltner’s sorting of stories of awe collected in 26 countries <button type="button" class="cite" data-cite="keltner2023book">Keltner, 2023</button>. The pictures are AI-generated illustrations.</p></div></details>
     <details class="fold"><summary><span class="fold-t">Fleeting or lasting?</span><span class="fold-d">What has been measured seconds, minutes, days and weeks after awe.</span></summary><div class="fold-b"><p class="small">The feeling itself passes in seconds to minutes. Each column says when an effect was measured, not how long it lasted. The further right, the weaker the evidence tends to be. For how well each effect has held up, see <a href="#society-effects" data-go="society-effects">Society, What awe does</a>.</p><div class="panel-c pad o-time" id="oTime"></div></div></details>  </div>
-  <div class="tn"><b>讲解提示</b>这一页给出 awe 的工作定义：两个要素，“宽广” (vastness) 和“装不下” (need for accommodation)。注意：这个“二要素”定义是目前最常用的工作定义，但并非定论，折叠栏 “How well accepted is this definition?” 列出了争议点和其他几种定义。接着是“awe 的邻居”：文献里与 awe 相邻的情绪不止课程简介里的五个词，这里按“家族”分组（认知类、自我超越与社会类、审美类、威胁类、享乐类），每个都说明与 awe 的共同点、区别、当下如何分辨、有哪些比较研究。课程简介的五个词（pleasure、wonder、fear、amazement、amusement）放在折叠栏里，仍可链接到各自的脑区和分子页面。折叠部分：① awe 的八类来源（Keltner 根据 26 个国家的故事归纳：道德之美、集体欢腾、自然、音乐、视觉设计、灵性与宗教、生与死、重大思想的顿悟），注意最常见的来源是“别人的善举”而不是自然；② awe 的效应是短暂还是持久（证据越往右越弱）。</div>
+  <div class="tn"><b>Teaching note</b>This page gives the working definition of awe: two ingredients, vastness and the need for accommodation (“it does not fit”). Note that this two-ingredient definition is the most widely used working definition, not a settled one; the fold “How well accepted is this definition?” lists the disputes and several rival definitions. Next come “the neighbors of awe”: the literature places more emotions next to awe than the five words in the course blurb. Here they are grouped into families (knowledge, self-transcendent and social, aesthetic, threat, pleasure), and each shows what it shares with awe, how it differs, how to tell them apart in the moment, and which studies compare them. The five words of the blurb (pleasure, wonder, fear, amazement, amusement) sit in a fold and still link to their brain and molecule pages. Further folds: ① the eight sources of awe (Keltner's grouping of stories from 26 countries: moral beauty, collective effervescence, nature, music, visual design, spirituality and religion, life and death, epiphany about a big idea); note that the most common source is other people's goodness, not nature; ② whether the effects of awe are brief or lasting (the evidence gets weaker toward the right).</div>
 </section>
 
 <section class="wrap block" id="faces" hidden>
@@ -1362,7 +1360,7 @@ details.s-more > summary + *{margin-top:8px}
     <details class="fold"><summary><span class="fold-t">The body: chills, goosebumps, pupils and heart</span><span class="fold-d">What can be measured from outside, and why goosebumps turned out to be a poor marker.</span></summary><div class="fold-b" id="xBody"></div></details>
     <details class="fold"><summary><span class="fold-t">Why a face is weak evidence</span><span class="fold-d">The case against reading feelings from faces, and what that means for studies of awe.</span></summary><div class="fold-b" id="xWhy"></div></details>
   </div>
-  <div class="tn"><b>讲解提示</b>这一页回答课程简介里的问题：“awe 是 pleasure、wonder、fear、amazement 还是 amusement？”先让学生看六种情绪各三张脸（AI 生成，按文献中的描述绘制），再点开“Test yourself”做识别游戏：全班的混淆矩阵 (confusion matrix) 通常显示 awe、fear、amazement 三者最容易混淆，因为它们共用“抬眉、睁大眼、张嘴”这组动作 (AU1+2, AU5, AU25/26)。由此引出两点：① 面部表情不能单独作为 awe 的证据 (Barrett et al. 2019)；② 文献对 awe 是否带微笑并不一致（美国样本的摆拍没有笑，五个文化的核心模式里有笑）。“Build an expression” 可以让学生自己调肌肉动作 (action units)。“The body” 一栏强调一个重要更正：自我报告的“起鸡皮疙瘩”只有约 32% 能被摄像头证实，实验室里的 awe 刺激并不能可靠地引起真正的竖毛反应 (McPhetres 2021, 2024)。</div>
+  <div class="tn"><b>Teaching note</b>This page answers the question from the course blurb: “Is awe pleasure, wonder, fear, amazement or amusement?” First let students look at three faces for each of the six emotions (AI-generated, drawn from the descriptions in the literature), then open “Test yourself” for the recognition game. The class confusion matrix usually shows that awe, fear and amazement are confused most often, because they share one set of movements: raised brows, widened eyes, open mouth (AU1+2, AU5, AU25/26). This leads to two points: ① a facial expression alone cannot count as evidence of awe (Barrett et al. 2019); ② the literature disagrees on whether awe includes a smile (posed expressions in a US sample did not smile; the core pattern across five cultures did). “Build an expression” lets students set the muscle movements (action units) themselves. “The body” stresses an important correction: felt goosebumps matched filmed goosebumps in only about 32 percent of cases, and awe stimuli in the lab do not reliably produce real piloerection (McPhetres 2021, 2024).</div>
 </section>
 
 <section class="wrap block" id="brain" hidden>
@@ -1390,7 +1388,7 @@ details.s-more > summary + *{margin-top:8px}
     </aside>
   </div>
   <div class="folds"><details class="fold"><summary><span class="fold-t">How to read this view</span><span class="fold-d">What the colors, the marks and the evidence labels mean, and which small nuclei are drawn larger than life.</span></summary><div class="fold-b"><p class="small">Regions are colored only to show that they take part; a region is never “the center” of a feeling, and each one does many other jobs. “Measured in people” means evidence from humans: brain imaging, PET, or patients with brain lesions; the citation says which; “measured in animals” means recordings or drug microinjections, mostly in rats, mice or monkeys; “inferred” means reasoned from related states and not yet tested for this feeling. Small nuclei (nucleus accumbens, ventral pallidum, VTA, locus coeruleus, periaqueductal gray, suprachiasmatic nucleus, lateral geniculate nucleus) are drawn as simple shapes, some larger than life so that they can be seen. For Awe the view starts with labels on the quieter regions and on three others measured in people; press “Show all regions” to label the rest. The list beside the view always names every region.</p><p class="small">For awe itself the brain evidence is thin: a handful of small studies, none repeated.</p><p><button type="button" class="btn sm" data-go="ideas-theory">The brain evidence, study by study ▸</button></p></div></details></div>
-  <div class="tn"><b>讲解提示</b>先让学生猜：“敬畏 (awe) 在大脑里有没有一个专门的中心？”然后依次点 Pleasure、Wonder、Fear、Amazement、Amusement，再点 Awe。重点让学生看到两件事：一是同一个脑区（如杏仁核 amygdala、伏隔核 nucleus accumbens、蓝斑 locus coeruleus）在多种情绪里反复出现；二是 Awe 的特别之处是默认模式网络 (default mode network) 变安静（▼），也就是“自我变小” (small self)。每个脑区卡片下面标了证据等级：人体测量、动物实验，还是推测。提醒学生：关于 awe 的脑成像研究很少，样本也小。</div>
+  <div class="tn"><b>Teaching note</b>Start by asking students to guess: “Does awe have a dedicated center in the brain?” Then click Pleasure, Wonder, Fear, Amazement and Amusement in turn, and then Awe. Make sure students see two things. First, the same regions (such as the amygdala, the nucleus accumbens and the locus coeruleus) recur across several emotions. Second, what sets awe apart is a quieter default mode network (▼), that is, the “small self”. Each region card is marked with its level of evidence: measured in people, from animal studies, or inferred. Remind students that brain-imaging studies of awe are few and their samples small.</div>
 </section>
 
 <section class="wrap block" id="mol" hidden>
@@ -1433,7 +1431,7 @@ details.s-more > summary + *{margin-top:8px}
     <details class="fold"><summary><span class="fold-t">Supported, overstated, or not supported?</span><span class="fold-d">Twelve statements about the chemistry of awe.</span></summary><div class="fold-b"><div id="mCheck"></div></div></details>
     <details class="fold"><summary><span class="fold-t">Four ways to run the first molecular study of awe</span><span class="fold-d">The search for this course found no study that measured a transmitter in the brain during awe. How would you do it?</span></summary><div class="fold-b"><div class="cards" id="mDesigns"></div><p class="note">How two of the methods work. <b>PET displacement:</b> a weakly radioactive tracer sticks to a receptor; when the brain releases its own transmitter, the tracer is pushed off and the signal falls. It needs a state held for most of an hour. <b>Drug challenge:</b> block or boost one transmitter with a drug and see whether the feeling changes. The runner’s high is the warning: opioid release can be seen by PET, yet blocking opioid receptors does not remove the euphoria.</p></div></details>
   </div>
-  <div class="tn"><b>讲解提示</b>这一页讲“分子层面” (molecular level)。页面默认先打开 Pleasure。先打开折叠栏 “How to read the picture”，让学生看懂图例：上面是突触前末梢 (presynaptic terminal)，下面是突触后细胞，受体 (receptor) 分两类：离子通道 (ion channel，快) 和 G 蛋白偶联受体 (GPCR，慢)。三种 G 蛋白记法：Gs = speed up（cAMP 升高），Gi = inhibit（cAMP 降低、钾通道打开），Gq = 释放钙 (Ca²⁺)。然后比较五种情绪：Pleasure 用阿片肽和内源性大麻素（“喜欢” liking）加多巴胺（“想要” wanting）；Wonder 的主流模型是多巴胺把记忆“存下来”（主要来自啮齿类实验，人体只有脑成像的间接证据）；Fear 用谷氨酸和去甲肾上腺素改写杏仁核突触；Amazement 用去甲肾上腺素提高皮层“增益” (gain)；Amusement 涉及奖赏系统（多巴胺是推测，没有直接测量）和阿片肽（PET 测到）。最后看 Awe：本模块的文献检索没有找到直接测量 awe 时大脑神经递质的研究，所以页面用“起鸡皮疙瘩” (goosebumps) 这个看得见的分子事件，候选分子的表格放在折叠栏 “What drug and PET studies in people show” 的最上面，标出每个候选分子的证据等级。这是让学生练习批判性阅读的好机会。</div>
+  <div class="tn"><b>Teaching note</b>This page covers the molecular level. It opens on Pleasure. First open the fold “How to read the picture” so students can read the legend: the presynaptic terminal is at the top, the postsynaptic cell at the bottom, and receptors come in two kinds, ion channels (fast) and G protein-coupled receptors (GPCRs, slow). A way to remember the three G proteins: Gs = speed up (cAMP rises), Gi = inhibit (cAMP falls, potassium channels open), Gq = release calcium (Ca²⁺). Then compare the five emotions. Pleasure uses opioid peptides and endocannabinoids (“liking”) plus dopamine (“wanting”). For wonder, the main model is dopamine helping memories get stored (mostly from rodent experiments; in people there is only indirect evidence from brain imaging). Fear uses glutamate and norepinephrine to rewrite amygdala synapses. Amazement uses norepinephrine to raise cortical gain. Amusement involves the reward system (dopamine is inferred, not measured directly) and opioid peptides (measured with PET). Last, look at awe: the literature search for this module found no study that directly measures neurotransmitters in the brain during awe, so the page uses goosebumps, a visible molecular event, and puts the table of candidate molecules at the top of the fold “What drug and PET studies in people show”, with the level of evidence for each. This is a good chance for students to practice critical reading.</div>
 </section>
 
 <section class="wrap block" id="space" hidden>
@@ -1465,7 +1463,7 @@ details.s-more > summary + *{margin-top:8px}
       </aside>
     </div>
     <div class="folds"><details class="fold"><summary><span class="fold-t">From photon to feeling: the whole path of one sunrise</span><span class="fold-d">A diagram of every station from the atmosphere to the feeling, with what is measured and what is inferred.</span></summary><div class="fold-b"><div class="s-flow"><div class="s-flow-svg" id="sunFlow"></div></div></div></details></div>
-    <div class="tn"><b>讲解提示</b>这一页演示“环境感知” (environmental perception) 的全过程。建议顺序：先把太阳拖到 -7°（民用晨昏蒙影 civil twilight，蓝调时刻），让学生描述看到的颜色；再点 Play。右侧面板只显示三个数字（地面照度 lux、用哪种视觉、地平线距离），其余四个在 “More numbers” 里。然后按右侧 8 步讲：光穿过大气（瑞利散射 Rayleigh scattering，低角度时路径是正午的约 38 倍）→ 视网膜三类感光细胞（视杆 rods、视锥 cones、含黑视蛋白的神经节细胞 ipRGCs）→ 三条通路（成像：LGN→V1；生物钟：SCN→松果体；定向：上丘）→ 场景与空间（PPA、RSC、海马）→ “装不下” (need for accommodation)：蓝斑 (locus coeruleus) 释放去甲肾上腺素（由“惊讶”的研究推测）；另外，默认模式网络变安静（只有一项看视频的脑成像研究，两者之间的联系还没有人检验）。切换站立高度（海滩 2 m、山丘 300 m、山顶 2000 m）时，让学生注意“地平线距离” (horizon distance) 的变化：这是可以计算的“宽广” (vastness)。</div>
+    <div class="tn"><b>Teaching note</b>This page walks through environmental perception from start to finish. Suggested order: first drag the sun to -7° (civil twilight, the blue hour) and ask students to describe the colors they see; then press Play. The side panel shows only three numbers (light on the ground in lux, which kind of vision is in use, distance to the horizon); the other four are under “More numbers”. Then go through the eight steps on the right: light passes through the atmosphere (Rayleigh scattering; at a low sun the path is about 38 times longer than at noon) → the three kinds of light-sensitive cells in the retina (rods, cones and melanopsin-containing ganglion cells, ipRGCs) → three pathways (seeing: LGN → V1; the body clock: SCN → pineal gland; orienting: superior colliculus) → scenes and space (PPA, RSC, hippocampus) → the need for accommodation: the locus coeruleus releases norepinephrine (inferred from studies of surprise); in addition, the default mode network quiets (only one brain-imaging study, with video, and the link between the two has not been tested). When switching viewing height (beach 2 m, hill 300 m, summit 2000 m), have students watch the horizon distance change: this is vastness you can compute.</div>
   </div>
 
   <!-- ===== cathedral ===== -->
@@ -1505,7 +1503,7 @@ details.s-more > summary + *{margin-top:8px}
       </aside>
     </div>
     <div class="folds"><details class="fold"><summary><span class="fold-t">What studies of buildings have found</span><span class="fold-d">Ceiling height, immensity, monumental buildings and the people in front of them.</span></summary><div class="fold-b"><div class="s-cards" id="chCards"></div></div></details></div>
-    <div class="tn"><b>讲解提示</b>先选 Bedroom，再依次选 Parish church、Notre-Dame、Amiens、Beauvais，每次都点 Clap，让学生听混响时间 (reverberation time) 的变化，并看右边的数字：体积、层高与身高之比、抬头角度。想自己调高度、宽度、长度、窗户和地面材料时，展开 “Build your own room”。再问：建筑师用了哪些手段制造“宽广” (vastness)？高度 (verticality)、来自上方的光 (light from above)、重复的拱 (rhythm)、长混响。下面的卡片是相关研究：层高与美感 (Vartanian 2015)、能预测 awe 的建筑特征 (Negami &amp; Ellard)、纪念性建筑让人“定住” (Joye &amp; Dewitte 2016)。提醒学生这些研究多数用的是照片，不是真实建筑。</div>
+    <div class="tn"><b>Teaching note</b>Choose Bedroom first, then Parish church, Notre-Dame, Amiens and Beauvais in turn, pressing Clap each time, so students hear the reverberation time change, and look at the numbers on the right: volume, ceiling height relative to body height, and the angle you raise your eyes. To set height, width, length, windows and floor material yourself, open “Build your own room”. Then ask: what means did the architects use to create vastness? Verticality, light from above, rhythm (repeated arches) and a long reverberation. The cards below are related studies: ceiling height and beauty (Vartanian 2015), architectural features that predict awe (Negami &amp; Ellard), monumental buildings that make people freeze (Joye &amp; Dewitte 2016). Remind students that most of these studies used photographs, not real buildings.</div>
   </div>
 
   <!-- ===== scales of space ===== -->
@@ -1527,7 +1525,7 @@ details.s-more > summary + *{margin-top:8px}
         <dl class="s-read" id="scIsoRead"></dl>
         <p class="fine">An isovist is everything you can see from one spot. Drag the dot. Its area and its longest line of sight are two measures a geographer or architect would use for “how open is this place”; in the landscape the same idea is called a viewshed.</p>
       </div></div></details></div>
-    <div class="tn"><b>讲解提示</b>这一页把 awe 的“宽广” (vastness) 和地理学的空间尺度联系起来。先用最上面的地平线工具，再展开下面的折叠 “Four scales of space”，里面是 Montello (1993) 的四类空间：figural（小于身体的物体）、vista（一眼能看到的场景）、environmental（要走动才能了解的环境）、geographical（只能靠地图了解的地理空间）。让学生拖动“眼睛高度”：从站立 (1.7 m) 到山顶、飞机、空间站，地平线距离按 √h 增长，这就是“总观效应” (overview effect) 的几何基础。最下面的折叠里是 isovist（等视域），可以拖动小圆点：从窄门廊走进中殿时，可见面积突然变大，建筑上叫“先抑后扬” (compression and release)。可以问 GIS 背景的同学：viewshed 分析和这里是什么关系？</div>
+    <div class="tn"><b>Teaching note</b>This page links the vastness of awe to geographic scales of space. Use the horizon tool at the top first, then open the fold “Four scales of space” below, which holds Montello's (1993) four kinds of space: figural (objects smaller than the body), vista (a scene seen at a glance), environmental (surroundings learned by moving through them) and geographical (space known only from maps). Have students drag the eye height from standing (1.7 m) to a summit, an airplane and the space station: the horizon distance grows with √h, which is the geometric basis of the overview effect. The bottom fold holds the isovist; drag the small dot. When you walk from a narrow porch into the nave, the visible area suddenly grows, which architects call compression and release. A question for students with a GIS background: how does viewshed analysis relate to this?</div>
   </div>
   <!-- ===== geography ===== -->
   <div class="s-pane" id="sGeo" hidden>
@@ -1554,12 +1552,12 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold"><summary><span class="fold-t">Numbers worth knowing</span><span class="fold-d">Scenic ratings for every square kilometer of Britain, 2.9 million eclipse tweets, and a sky that brightens 7 to 10 percent a year.</span></summary><div class="fold-b"><ul class="y-ask" id="gNums"></ul></div></details>
       <details class="fold"><summary><span class="fold-t">Supported, overstated, or not supported?</span><span class="fold-d">Eleven statements about places and awe.</span></summary><div class="fold-b"><div id="gCheck"></div></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>这一页把 awe 的“宽广” (vastness) 变成可以计算的地理量，适合有 GIS 背景的学生。可拖动的标记点实时计算可视域 (viewshed)：可见面积、最远视线、相对高差。让学生把点从谷底拖上山脊，注意可见面积不是平滑增加，而是在越过山脊线时突然跳升，这就是“豁然开朗”的几何基础。折叠部分：① 12 个候选预测变量（可视域、地平线距离、起伏度、天空可视因子、夜空亮度、太阳高度角、天气事件、自然度、水体、建筑高度、天际线分形维数、相对家乡的新奇度），每个都给出 GIS 定义、数据来源和现有证据；注意绝大多数证据是关于“美”，不是 awe；② 关键数字，如 Scenic-Or-Not 的 150 万条评分、2017 年日食研究的 290 万推特用户、夜空每年变亮 7% 到 10%；③ 判断题。</div>
+    <div class="tn"><b>Teaching note</b>This page turns the vastness of awe into geographic quantities you can compute, and suits students with a GIS background. The draggable marker computes the viewshed live: visible area, farthest line of sight and relative relief. Have students drag the point from the valley floor up to the ridge and notice that the visible area does not grow smoothly but jumps when the ridgeline is crossed: the geometric basis of a view that suddenly opens up. Folds: ① 12 candidate predictors (viewshed, horizon distance, relief, sky view factor, night-sky brightness, sun elevation, weather events, naturalness, water, building height, fractal dimension of the skyline, novelty relative to home), each with a GIS definition, data sources and current evidence; note that most of the evidence is about beauty, not awe; ② key numbers, such as the 1.5 million Scenic-Or-Not ratings, the 2.9 million Twitter users in the 2017 eclipse study, and night skies brightening by 7 to 10 percent a year; ③ true-or-false questions.</div>
   </div>
   <!-- ===== other awe scenes ===== -->
   <div class="s-pane" id="sScenes" hidden>
     <div class="s-scenes" id="scScenes"></div>
-    <div class="tn"><b>讲解提示</b>这一页把“日出”和“教堂”的分析方法推广到其他场景：夜空、大树、山顶、海、雷暴、音乐厅、从太空看地球。每张卡片都问同样四个问题：什么是“宽广”的？通过哪些感官进入？大脑怎样处理？怎样测量？课堂活动：让学生自己选一个让他们感到 awe 的场景，按这四个问题填写，并说明可以用什么地理或物理量来测量它的“宽广” (vastness)。</div>
+    <div class="tn"><b>Teaching note</b>This page extends the method used for the sunrise and the cathedral to other places: the night sky, giant trees, a summit, the sea, a thunderstorm, a concert hall, and the Earth seen from space. Every card asks the same four questions: what is vast? Through which senses does it enter? How does the brain process it? How could it be measured? Class activity: each student picks a place that gives them awe, answers the four questions, and names a geographic or physical quantity that could measure its vastness.</div>
   </div>
 </section>
 
@@ -1609,7 +1607,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="e-list" id="eList"></div>
   </div>
   <p class="fine">The records were checked against their sources on the web in November 2026; those marked ◐ only from an abstract or from papers that cite them. Summaries are short paraphrases, and the method words they use are explained in the folds above; they are no substitute for reading the paper.</p>
-  <div class="tn"><b>讲解提示</b>这一页是整个模块的“证据库”。课堂活动建议：让每组学生选一条研究，用上面折叠栏里的六个问题（样本是谁？和什么比较？怎样诱发 awe？怎样测量？因果还是相关？有没有被重复？）做 2 分钟汇报。标有 ◐ 的条目表示核对时只看到了摘要或二手资料，提醒学生引用数字前要读原文。上面折叠栏里的“开放问题”可以作为学生设计研究项目的起点；其中一条适合有 GIS 背景的同学：一个地点的可视域 (viewshed) 面积、天空比例或地平线距离，能不能预测人们在那里报告的 awe？</div>
+  <div class="tn"><b>Teaching note</b>This page is the evidence base of the whole module. Suggested class activity: each group picks one study and gives a two-minute report using the six questions in the fold above (Who was in the sample? Compared with what? How was awe induced? How was it measured? Cause or correlation? Has it been repeated?). Records marked ◐ were checked from the abstract or a secondary source only; remind students to read the original before quoting a number. The “open questions” in the fold above can be starting points for student projects. One suits students with a GIS background: can the viewshed area, share of sky or horizon distance of a place predict how much awe people report there?</div>
 </section>
 
 <section class="wrap block" id="ideas" hidden>
@@ -1626,7 +1624,7 @@ details.s-more > summary + *{margin-top:8px}
     <ol class="o-hist i-hist" id="oHist"></ol></div></details>
       <details class="fold"><summary><span class="fold-t">Words for awe</span><span class="fold-d">Nine languages. Most build the word from fear and respect.</span></summary><div class="fold-b"><div class="t-wrap" id="iWords"></div><p class="note">The table shows what the words are made of and how dictionaries define them, not what any speaker feels.</p></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>这一页现在是带图的时间线：左边选条目，右边显示人物画像或作品图片、一句通俗解释 (In plain words)、一个生活中的例子、一句原文引语，可以点“🔊 Read this aloud”让浏览器朗读，很多条目还有“Experience it”按钮直接跳到对应的沉浸场景（例如 Burke 对应 The storm）。图片均来自 Wikimedia Commons 的公有领域或开放许可作品，逐张注明出处。历史线索按三类标注：思想 (idea)、理论 (theory)、数据 (data)。可以让学生注意两点：① 2003 年以前全是思想，没有数据；② 英文 awe 一词最早的意思是“恐惧”，Hobbes (1651) 仍这样用；“awesome”作“很棒”讲是 1979 年前后才有的。“Words for awe” 表格里，德语 Ehrfurcht、中文“敬畏”、日文“畏敬”都由“敬”和“畏”两部分构成。</div>
+    <div class="tn"><b>Teaching note</b>This page is now an illustrated timeline: pick an entry on the left, and the right shows a portrait or a picture of the work, a plain-language explanation (In plain words), an everyday example and a quotation from the original. “🔊 Read this aloud” lets the browser read it, and many entries have an “Experience it” button that jumps to the matching immersive scene (for example, Burke goes to The storm). Pictures are public-domain or openly licensed works from Wikimedia Commons, each credited. Entries are marked as one of three kinds: idea, theory or data. Point out two things: ① before 2003 there are only ideas, no data; ② the English word awe first meant fear, and Hobbes (1651) still used it that way; “awesome” in the sense of “great” dates only from about 1979. In the “Words for awe” table, the German Ehrfurcht, the Chinese 敬畏 and the Japanese 畏敬 are all built from the same two parts: respect and fear.</div>
   </div>
   <!-- lenses -->
   <div id="iLenses" hidden>
@@ -1643,7 +1641,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="folds">
       <details class="fold"><summary><span class="fold-t">All twelve disciplines at a glance</span><span class="fold-d">The question each one asks, what counts as evidence in it, and what it cannot settle.</span></summary><div class="fold-b"><div class="t-wrap" id="iAll"></div></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>这一页对应课程的“多学科” (multidisciplinary) 要求。五个场景（教堂、山顶日出、雷暴、人群合唱、从轨道看地球）各有 6 到 8 个学科的解读：哲学、宗教学、人类学、社会学、政治学、艺术史、建筑与考古、音乐学、文学与科学史、语言学、医学与教育、伦理学。课堂活动：每组抽一个学科，用它解读本周的场景，并回答右侧卡片上的两个问题：这个学科能看到脑成像看不到的什么？它不能解决什么？</div>
+    <div class="tn"><b>Teaching note</b>This page answers the course's multidisciplinary aim. Five scenes (a cathedral, sunrise from a summit, a thunderstorm, a crowd singing, the Earth from orbit) each have readings from six to eight disciplines: philosophy, religious studies, anthropology, sociology, political science, art history, architecture and archaeology, musicology, literature and the history of science, linguistics, medicine and education, and ethics. Class activity: each group draws a discipline, uses it to read this week's scene, and answers the two questions on the card at the right: what does this discipline see that a brain scan misses? What can it not settle?</div>
   </div>
   <!-- religion and power -->
   <div id="iPower" hidden>
@@ -1668,7 +1666,7 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold"><summary><span class="fold-t">What distinguishes these uses</span><span class="fold-d">Five differences that matter more than the word “awe”.</span></summary><div class="fold-b"><dl class="i-dl" id="iDiffer"></dl></div></details>
       <details class="fold"><summary><span class="fold-t">Where scholars disagree</span><span class="fold-d">Four open arguments, and how far the experiments reach.</span></summary><div class="fold-b"><dl class="i-dl" id="iDebates"></dl></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>这一页专门回答“awe 是否与宗教和主权 (sovereignty) 有关”：有关，而且这是这个词最早的含义。Otto (1917) 把神圣体验的一个要素叫 majestas（压倒性的威严）；Hobbes (1651) 说和平需要“a common power to keep them all in awe”；Keltner 与 Haidt (2003) 也认为 awe 起源于下位者面对强大首领时的反应。互动图“The approach to the throne”只用几何：把距离调到约 190 米时，一个 1.7 米高的统治者看起来只有满月那么大（0.5°），而大殿占满视野；也就是说，制造敬畏的是建筑和距离，而不是人本身。可联系中国的“天命”观和天坛、故宫的中轴线来讨论。注意提醒学生：这一页的历史论述远多于实验证据。</div>
+    <div class="tn"><b>Teaching note</b>This page answers whether awe is tied to religion and sovereignty: it is, and that is the oldest meaning of the word. Otto (1917) called one element of the experience of the holy majestas (overwhelming majesty); Hobbes (1651) wrote that peace needs “a common power to keep them all in awe”; Keltner and Haidt (2003) also propose that awe began as the response of subordinates to a powerful leader. The interactive diagram “The approach to the throne” uses geometry only: at a distance of about 190 m, a ruler 1.7 m tall looks no bigger than the full moon (0.5°) while the hall fills the view. In other words, it is the building and the distance that create the awe, not the person. This can lead to a discussion of the Chinese idea of the Mandate of Heaven and the central axis of the Temple of Heaven and the Forbidden City. Remind students that this page offers far more historical argument than experimental evidence.</div>
   </div>
   <!-- theories -->
   <div id="iTheory" hidden>
@@ -1680,7 +1678,7 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold"><summary><span class="fold-t">The brain evidence, study by study</span><span class="fold-d">Few studies, small samples, no replication, no causal test.</span></summary><div class="fold-b"><div class="t-wrap" id="iBrainT"></div></div></details>
       <details class="fold"><summary><span class="fold-t">What each measure captures and misses</span><span class="fold-d">Scales, drawings of the self, chills, faces, diaries, heart, skin, EEG, scans.</span></summary><div class="fold-b"><div class="t-wrap" id="iMeasT"></div><p class="note">Three problems cut across every row. Vast scenes differ from control scenes in brightness, motion, depth and novelty, not only in awe. Almost every sample is made of students in the United States, Europe, China or Japan. And most outcomes are collected minutes after the scene.</p></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>研究生层面的核心内容是“分歧”。七种解释：双评估 (vastness + accommodation)、小我 (small self)、知识情绪 (knowledge emotion，文献中也称 epistemic emotion)、预测误差 (prediction error)、混合情绪 (mixed emotion)、注意吸收 (absorption)、进化功能。每张卡片都写了“什么结果能否定它”。下面的判断题共 12 条常见说法，让学生先判断再看证据，例如“awe 会起鸡皮疙瘩”“awe 让时间变长”“awe 关闭默认模式网络”，多数是被夸大的。</div>
+    <div class="tn"><b>Teaching note</b>At graduate level the core content is the disagreement. Seven accounts: two appraisals (vastness + accommodation), small self, knowledge emotion (also called epistemic emotion in the literature), prediction error, mixed emotion, absorption, and evolutionary function. Each card states what result would count against it. Below, 12 common claims are set as true-or-false questions; students judge first and then look at the evidence. Examples: “awe gives you goosebumps”, “awe makes time feel longer”, “awe switches off the default mode network”. Most of them are overstated.</div>
   </div>
 </section>
 
@@ -1692,7 +1690,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="folds">
       <details class="fold"><summary><span class="fold-t">How the simulations work, and what they cannot show</span><span class="fold-d">Where the numbers come from, what is assumed, and why a simulation is not a replication.</span></summary><div class="fold-b"><div class="prose"><p>Each simulated person is a number drawn at random from a bell-shaped distribution with the mean and spread that the study reported for that group. Where a study did not report a number that the simulation needs, the page says so and marks the value as an assumption.</p><p>A simulation can show how much a result would bounce around if the study were repeated with the same true effect, and how many people are needed to find an effect of a given size. It cannot tell you whether the effect is real. For that, see “What was found” in each experiment, which reports the replications.</p><p>The tasks you do on yourself are demonstrations. One person who knows the hypothesis is not evidence; a whole class, assigned to conditions at random and tallied on the board, begins to be.</p></div></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>这是课程“先感受、再分析、再检验、最后总结”中的“检验”环节：学生不是读论文，而是亲手“做”研究。每个实验四步：① Take part：学生自己当被试，做论文里的真实任务（例如看完壮阔画面后选“哪个圆代表你”、凭感觉按住按钮 10 秒、判断一串随机数字是不是人写的）；② Run the study：学生当实验者，按论文报告的均值和标准差抽取模拟被试，点 “Run it 100 times” 看 100 次重复里有多少次能得到同样的结论，由此直观理解样本量、统计功效和“为什么经典实验会重复失败”；③ What was found：论文的发现和后续重复研究；④ Argue：讨论题。课堂用法：需要随机分组的任务（如数字串判断）由网页给每个学生随机分到 A 组或 B 组，做完后老师用 “With the whole class” 里的计数板按举手人数现场统计两组的结果，全班就完成了一次真实的小实验。</div>
+    <div class="tn"><b>Teaching note</b>This is the Test step of the course's sequence “feel, then analyze, then test, then sum up”: instead of reading papers, students do the research themselves. Each experiment has four steps. ① Take part: students are the participants and do the real task from the paper (for example, after a vast scene choosing “which circle stands for you”, holding a button for what feels like 10 seconds, or judging whether a string of random digits was written by a person). ② Run the study: students are the experimenters, drawing simulated participants from the means and standard deviations the paper reports; “Run it 100 times” shows in how many of 100 repeats the same conclusion comes out, which makes sample size, statistical power and “why classic experiments fail to replicate” concrete. ③ What was found: the paper's findings and later replications. ④ Argue: discussion questions. In class: for tasks that need random groups (such as judging digit strings), the page assigns each student to group A or B at random; afterwards the instructor uses the tally under “With the whole class” to count raised hands for both groups, and the class has run a real small experiment.</div>
   </div>
   <div id="lOne" hidden></div>
 </section>
@@ -1705,7 +1703,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="folds">
       <details class="fold"><summary><span class="fold-t">How big is “an effect”? An explorer</span><span class="fold-d">Move the size of the effect and see the overlap of two groups, and how many people a study needs.</span></summary><div class="fold-b"><div class="y-es" id="yEs"></div></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>对应课程简介里的“亲社会行为”和“繁荣”。先让学生不看答案，把九条说法按“最可信”到“最不可信”排序，再逐条打开。重点：2025 年的荟萃分析显示助人效应中等 (g = 0.59)，但用实地行为测量时只有 0.34；2026 年对三项经典实验的直接重复大多失败。下面的 effect-size explorer 让学生看到 d = 0.34 时两组分布几乎重叠，每组需要约 136 人才有 80% 的把握检出，这对他们设计自己的项目很有用。</div>
+    <div class="tn"><b>Teaching note</b>This covers “prosocial behavior” and “flourishing” from the course blurb. First have students rank the nine claims from most to least credible without seeing the answers, then open them one by one. Key points: a 2025 meta-analysis found a moderate effect on helping (g = 0.59), but only 0.34 when helping was observed as real behavior in the field; direct 2026 repeats of three classic experiments mostly did not reproduce them. The effect-size explorer below shows that at d = 0.34 the two groups' distributions almost completely overlap and about 136 people per group are needed for an 80 percent chance of detecting the effect, which is very useful when students design their own projects.</div>
   </div>
   <div id="yHealth" hidden>
     <div class="sec-h"><p class="kicker">Society</p><h2>Awe as medicine</h2>
@@ -1715,7 +1713,7 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold"><summary><span class="fold-t">Try it: a fifteen-minute awe walk</span><span class="fold-d">The instructions used in the trial, in short.</span></summary><div class="fold-b"><div class="prose"><p>Once a week, walk for fifteen minutes somewhere you have not been, or along a familiar route as if for the first time. Put the phone away. Turn your attention outward: look for what is vast (a big sky, an old tree, a long view) and for what is small and intricate (a leaf, a pattern of light). When something makes you stop, stay with it. That is the whole practice. The Greater Good Science Center at Berkeley publishes the full version; see Library, Watch and listen.</p><p>For the course: do it this week, and note where you stopped, for how long, and which of the five words fits. Then ask what a fair comparison walk would be.</p></div></div></details>
       <details class="fold"><summary><span class="fold-t">Five questions for any trial of awe</span><span class="fold-d">What a convincing study would need.</span></summary><div class="fold-b"><dl class="i-dl" id="yTrial"></dl></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>对应课程简介里的“治疗作用” (therapeutic effects)。六张卡片从最日常的 awe walk 到氯胺酮和裸盖菇素。提醒学生注意每张卡片的 “Be careful”：目前只有两项小型试验（健康老年人、long COVID），对照组分别是普通散步和等候名单 (waitlist)。氯胺酮试验的结果很有意思：AWE-S 得分 104.6 对 46.2（量表范围 30 到 210），awe 得分较高的病人在 30 天内改善更多，解离得分没有这种关系。但这只是统计上的规律，不能证明是 awe 引起了改善：这是药物引起的体验，病人也能分辨自己用的是药还是生理盐水。</div>
+    <div class="tn"><b>Teaching note</b>This covers “therapeutic effects” from the course blurb. Six cards run from the everyday awe walk to ketamine and psilocybin. Point students to the “Be careful” on each card: so far there are only two small trials (healthy older adults and long COVID), with an ordinary walk and a waitlist as the respective controls. The ketamine trial result is interesting: AWE-S scores of 104.6 against 46.2 (scale range 30 to 210), and patients with higher awe scores improved more within 30 days, while dissociation scores showed no such relation. But this is only a statistical pattern and cannot show that awe caused the improvement: the experience was caused by a drug, and patients can tell whether they received the drug or saline.</div>
   </div>
   <div id="yEthics" hidden>
     <div class="sec-h"><p class="kicker">Society</p><h2>The ethics of engineered awe</h2>
@@ -1727,7 +1725,7 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold"><summary><span class="fold-t">Supported, overstated, or not supported?</span><span class="fold-d">Nine statements about awe in culture and society.</span></summary><div class="fold-b"><div id="yCheck"></div></div></details>
       <details class="fold"><summary><span class="fold-t">For the seminar</span><span class="fold-d">Five questions to argue about.</span></summary><div class="fold-b"><ol class="y-ask" id="yAsk"></ol></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>伦理讨论用“三个问题”代替“是不是操纵”这种笼统的问法：① 设计是否公开？② 人能否离开，并在作决定之前恢复平常的判断？③ 这种感受是为体验者服务，还是只为安排者服务？让各组选一个案例（教堂、宫殿、群众集会、巨型教会、火箭发射、国家公园、本课程的场景）作答，再找一个“三个问题判断错了”的反例。延伸阅读：Cronon 对“荒野”观念的批评、夏威夷 Maunakea 望远镜之争、光污染暴露的族裔差异。</div>
+    <div class="tn"><b>Teaching note</b>For ethics, use three questions instead of the vague “is it manipulation?”: ① Is the design disclosed? ② Can people leave, and get back their ordinary judgment before they decide anything? ③ Does the feeling serve the person having it, or only the person arranging it? Each group picks a case (a cathedral, a palace, a mass rally, a megachurch, a rocket launch, a national park, this course's scenes) and answers, then looks for a counterexample where the three questions give the wrong verdict. Further reading: Cronon's critique of the idea of wilderness, the dispute over the telescopes on Maunakea in Hawaii, and racial and ethnic differences in exposure to light pollution.</div>
   </div>
 </section>
 
@@ -1744,7 +1742,7 @@ details.s-more > summary + *{margin-top:8px}
       <details class="fold"><summary><span class="fold-t">How the weeks answer the course description</span><span class="fold-d">History, primary literature, projects, and implications for society.</span></summary><div class="fold-b"><div class="t-wrap" id="cCover"></div></div></details>
       <details class="fold"><summary><span class="fold-t">Check yourself</span><span class="fold-d">Twelve questions across the brain, the molecules and the spaces. Best after week 10.</span></summary><div class="fold-b"><div class="o-quiz" id="oQuiz"></div></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>这是按 14 周设计的一个学期方案（草案，可以合并、调整或删减）。每周第一行 “Before class” 是写给学生的课前准备。每周的固定结构：① 用一个沉浸式场景开场；② 用 2 到 3 个页面讲解；③ 读 2 到 4 篇原始文献，每篇配一个引导问题；④ 讨论题；⑤ 课堂活动；⑥ 学生项目的阶段任务。四个板块：Encounter（第 1 至 3 周：体验、历史、测量）、In you（第 4 至 7 周和第 10 周：大脑、分子、五种相近情绪、自我）、Around you（第 8、9 周：光与地景、建筑与声音）、Ideas 和 Society（第 11 至 13 周：宗教与主权、awe 的作用与证据、设计与伦理），最后一周汇报。点左边的周次看详情，每周下面都有中文提示。下方的折叠区 “Check yourself” 是 12 道自测题，建议第 10 周之后做。</div>
+    <div class="tn"><b>Teaching note</b>This is a draft plan for a 14-week semester (weeks can be merged, changed or dropped). The first line of each week, “Before class”, is the preparation written for students. Each week has four moves: Feel (an immersive scene), Analyze (two or three pages of the site), Test (an experiment in the Lab or a class activity) and Sum up (a closing question), plus readings with guiding questions and a stage of the student project. Four blocks: Encounter (weeks 1 to 3: experience, history, measurement), In you (weeks 4 to 7 and week 10: brain, molecules, the five neighboring emotions, the self), Around you (weeks 8 and 9: light and landscape, architecture and sound), Ideas and Society (weeks 11 to 13: religion and sovereignty, what awe does and how strong the evidence is, design and ethics), and presentations in the last week. Click a week on the left for details; each week ends with a teaching note. The fold below, “Check yourself”, has 12 self-test questions, best used after week 10.</div>
   </div>
   <div id="cClass" hidden>
     <div class="sec-h"><p class="kicker">Course</p><h2>In the classroom</h2>
@@ -1756,7 +1754,7 @@ details.s-more > summary + *{margin-top:8px}
     </div>
     <div class="chips" id="clFilter" role="group" aria-label="Move"></div>
     <div class="cards cl-cards" id="clCards"></div>
-    <div class="tn"><b>讲解提示</b>这一页是给授课老师的“课堂工具箱”。每节课固定四步：Feel（先感受，10 到 15 分钟）→ Analyze（分析，15 到 20 分钟）→ Test（检验，15 到 20 分钟）→ Sum up（总结，5 到 10 分钟）。下面按四步列出 16 个课堂活动，每个都有时间、步骤和对应的页面；每步选一个活动就是一节课的教案。投影工具：① Class tally（举手计数板，可选 1 到 7 评分、五个词、A 组对 B 组、判断题三选一），老师每看到一只手就点一下，全班的分布立刻显示在屏幕上；② 计时器（一分钟静默等）。活动设计的原则是先让学生有体验和分歧，再讨论，尽量不让学生课前读太多文献。</div>
+    <div class="tn"><b>Teaching note</b>This page is a classroom toolkit for the instructor. Every class follows four steps: Feel (10 to 15 minutes) → Analyze (15 to 20 minutes) → Test (15 to 20 minutes) → Sum up (5 to 10 minutes). Below, 16 classroom activities are listed by step, each with its time, steps and matching page; pick one activity per step and you have a lesson plan. Tools for the projector: ① Class tally (a raised-hand counter with a choice of 1 to 7 ratings, the five words, group A against group B, or a three-way true-or-false); click once for each hand you see, and the class distribution appears on screen at once; ② a timer (for a minute of silence and the like). The activities are designed so that students first have an experience and a disagreement, then discuss, with as little reading before class as possible.</div>
   </div>
   <div id="cOut" hidden>
     <div class="sec-h"><p class="kicker">Course</p><h2>Outdoors, around Atlanta</h2>
@@ -1764,7 +1762,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="chips" id="coKinds" role="group" aria-label="Kind of place"></div>
     <div class="co-list" id="coList"></div>
     <p class="note" id="coNote">Hours, fees and access change. Check the official page linked in each card before you take a group, and never plan a summit or bare-rock outing when thunderstorms are forecast.</p>
-    <div class="tn"><b>讲解提示</b>亚特兰大周边的实地活动，每个都按“小型实地实验”来设计：先静默观察几分钟，再测量（1 到 7 的 awe 评分、代表自己的圆圈大小、时间估计、手表心率、声级、数星星估计夜空亮度等），并且有一个“普通地点”作对照，这样它就不只是一次郊游。每张卡片列出：离 Emory 的距离和车程、用到的“手段”（尺度、门槛、光、声音、众人同步、考验）、经过核对的数字、60 到 120 分钟的步骤、最佳季节和时间、开放时间和费用、风险。出发前请再点开官方链接确认开放时间；花岗岩山顶在雷雨天气不要去。</div>
+    <div class="tn"><b>Teaching note</b>Field activities around Atlanta, each set up as a small field experiment: a few minutes of silent observation first, then measurement (an awe rating from 1 to 7, the size of the circle that stands for oneself, a time estimate, heart rate from a watch, sound level, counting stars to estimate night-sky brightness, and so on), with an ordinary place as a comparison, so that it is more than an outing. Each card lists the distance and driving time from Emory, the levers it uses (scale, threshold, light, sound, many acting together, ordeal), checked numbers, a 60 to 120 minute plan, the best season and time, opening hours and fees, and risks. Before going, open the official link again to confirm the opening hours; do not go onto granite summits in thunderstorms.</div>
   </div>
   <div id="cTopicsPane" hidden>
     <div class="sec-h"><p class="kicker">Course</p><h2>Topic bank: surroundings and awe</h2>
@@ -1772,7 +1770,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="chips" id="cTopicGroups" role="group" aria-label="Group of topics"></div>
     <p class="c-out" id="cTopicOut" hidden><button type="button" class="btn sm" id="cTopicCopy">Copy my shortlist as text</button></p>
     <div class="c-topics" id="cTopics"></div>
-    <div class="tn"><b>讲解提示</b>这是为“环境与 awe”准备的备选专题库，共 30 个，分三组：天空、光与时间；陆地、水与生命；建筑、设计与虚拟环境。每个专题包含：驱动问题、已知证据及强度（0 到 3 格）、地理学者可以测量的变量和数据来源、1 到 2 篇带引导问题的原始文献、一个 20 分钟的课堂或实地活动、在亚特兰大附近怎么做、证据的主要局限。点 “☆ Add to my shortlist” 挑选，最后可一键复制清单，用来和教学团队讨论哪些专题放进学期安排。证据强度为 0 的专题恰好适合做学生的研究项目。</div>
+    <div class="tn"><b>Teaching note</b>This is a bank of 30 optional topics on the environment and awe, in three groups: sky, light and time; land, water and life; built, designed and virtual environments. Each topic has a driving question, what is known and how strong the evidence is (0 to 3 squares), variables a geographer could measure and their data sources, one or two original readings with guiding questions, a 20-minute class or field activity, how to do it near Atlanta, and the main limits of the evidence. Use “☆ Add to my shortlist” to pick topics; the list can then be copied in one click for the teaching team to discuss which topics go into the semester. Topics with evidence strength 0 are exactly the ones that make good student research projects.</div>
   </div>
   <div id="cProjects" hidden>
     <div class="sec-h"><p class="kicker">Course</p><h2>Project studio</h2>
@@ -1789,7 +1787,7 @@ details.s-more > summary + *{margin-top:8px}
     <div class="folds">
       <details class="fold"><summary><span class="fold-t">How a proposal will be read</span><span class="fold-d">Six things a reviewer looks for.</span></summary><div class="fold-b"><div class="prose"><ol><li><b>A question that could come out either way.</b> If no result would surprise you, it is not a study.</li><li><b>A fair comparison.</b> Awe against nothing shows little. Awe against something equally pleasant and absorbing shows much more.</li><li><b>A measure the participant cannot steer.</b> Behavior, a body signal or a record, next to the rating scale.</li><li><b>Enough people.</b> Use the effect-size explorer in Society to choose the number, and say which effect size you assumed and why.</li><li><b>The threat named.</b> Demand effects, a weak induction, a confound in the stimulus, people who chose to be there.</li><li><b>The ethics of producing awe.</b> For whom could it be unpleasant or frightening, and can they stop?</li></ol></div></div></details>
     </div>
-    <div class="tn"><b>讲解提示</b>对应课程简介里的“Students will review and propose projects”。左边是研究计划的九个部分（题目、问题、意义、假设及“什么结果能否定它”、被试、设计、测量、最大威胁、伦理），内容只保存在学生自己的浏览器里，可以一键复制成文字交作业。右边是 18 个开放问题，分为 Mind and brain、Body and molecules、Places、Design、Society 五类，点 “Start from this” 会把题目、设计和主要威胁填进表格。Places 一类特别适合有 GIS 背景的同学（viewshed、夜空亮度、日食带边界等）。</div>
+    <div class="tn"><b>Teaching note</b>This covers “Students will review and propose projects” from the course blurb. On the left are the nine parts of a research proposal (title, question, why it matters, hypothesis and what result would count against it, participants, design, measures, biggest threat, ethics); the text is stored only in the student's own browser and can be copied as text in one click to hand in. On the right are 18 open questions in five groups (Mind and brain, Body and molecules, Places, Design, Society); “Start from this” fills the title, design and main threat into the form. The Places group especially suits students with a GIS background (viewshed, night-sky brightness, the edge of the eclipse path, and so on).</div>
   </div>
 </section>
 
@@ -1801,7 +1799,7 @@ details.s-more > summary + *{margin-top:8px}
   <div class="folds">
     <details class="fold"><summary><span class="fold-t">Open sources of real images and sound</span><span class="fold-d">Where to find material you may legally reuse, and on what terms.</span></summary><div class="fold-b"><div class="t-wrap" id="wOpen"></div><p class="note">Terms as stated on each policy page in November 2026. Check the license of each file before you use it. The copyright in a recording is separate from the copyright in the music: a work by a composer long dead can be played by a synthesizer from a public-domain score, but a recording of it may still be protected.</p></div></details>
   </div>
-  <div class="tn"><b>讲解提示</b>这里是可以在课堂上放映或布置给学生的外部资源：NASA 的 Earthrise 和 Pale Blue Dot、Eames 的《Powers of Ten》(1977)、Overview（宇航员谈“总观效应”）、Koyaanisqatsi、Hubble 和 Webb 的深空图像、Berkeley Greater Good Science Center 的 awe 练习等。每一条都只给官方链接，没有把别人的视频或音乐复制进本站。下面的表格列出可以合法再利用的开放素材来源及其许可条件，供以后给场景加入真实图像或录音时使用。</div>
+  <div class="tn"><b>Teaching note</b>These are external resources you can show in class or assign: NASA's Earthrise and Pale Blue Dot, the Eameses' Powers of Ten (1977), Overview (astronauts on the overview effect), Koyaanisqatsi, deep-space images from Hubble and Webb, the awe practices of the Greater Good Science Center at Berkeley, and more. Each entry is an official link only; no one else's video or music has been copied into this site. The table below lists sources of open material that may legally be reused, with their license conditions, for adding real images or recordings to scenes later.</div>
 </section>
 
 <section class="wrap block" id="glossary" hidden>
@@ -1810,13 +1808,13 @@ details.s-more > summary + *{margin-top:8px}
     <p class="small">The key terms of the module, with American pronunciation and a short definition. Most names are descriptions in Latin or Greek: the name key takes each name apart word by word, puts it back together (=) and gives one line to remember it by (💡).</p>
   </div>
   <div class="g-tools panel-c pad">
-    <label class="e-search"><span class="sr">Search the glossary</span><input type="search" id="gQ" placeholder="Search a term or a meaning: belt, kidney, 蓝斑…" aria-label="Search the glossary"></label>
+    <label class="e-search"><span class="sr">Search the glossary</span><input type="search" id="gQ" placeholder="Search a term or a meaning: belt, kidney, blue spot…" aria-label="Search the glossary"></label>
     <div class="chips" id="gGroups" role="group" aria-label="Group"></div>
     <button type="button" class="chip" id="gKeys" aria-pressed="true">Name keys</button>
     <span class="e-count" id="gCount" aria-live="polite"></span>
   </div>
   <div id="gList"></div>
-  <div class="tn"><b>讲解提示</b>术语表里每个词都有美式音标 (IPA)、一句话定义和“名字钥匙” (name key)：把名字逐词拆开（拉丁语或希腊语词根），再合起来，最后给一句记忆提示。例如 locus coeruleus = “蓝色的点”；periaqueductal gray = “导水管周围的灰质”；norepinephrine 和 adrenaline 其实是希腊语和拉丁语的同一个意思（“肾上”）。打开 Teacher mode 时每个词旁边会显示中文。</div>
+  <div class="tn"><b>Teaching note</b>Every term in the glossary has an American pronunciation (IPA), a one-sentence definition and a name key: the name is taken apart word by word (Latin or Greek roots), put back together, and ends with a line to help remember it. For example, locus coeruleus = “the blue spot”; periaqueductal gray = “the gray matter around the aqueduct”; norepinephrine and adrenaline are in fact the same meaning in Greek and in Latin (“on the kidney”).</div>
 </section>
 </main>
 <footer class="wrap foot">
@@ -2893,127 +2891,127 @@ window.AWE.rituals = [
    key: the name decoded word by word (p = [word, meaning, source]), the name put together (lit) and one memory line (tip). */
 window.AWE = window.AWE || {};
 window.AWE.regions = {
-  mpfc: { name: 'Medial prefrontal cortex', short: 'Medial prefrontal', zh: '内侧前额叶皮层', ipa: '/ˈmidiəl priˈfrʌntəl ˈkɔrtɛks/', geo: { m: ['sfgLa', 'sfgRa'] },
+  mpfc: { name: 'Medial prefrontal cortex', short: 'Medial prefrontal', ipa: '/ˈmidiəl priˈfrʌntəl ˈkɔrtɛks/', geo: { m: ['sfgLa', 'sfgRa'] },
     where: 'The inner wall of the front of each frontal lobe, behind the forehead. Shown here as the front of the superior frontal gyrus, whose inner face it covers.',
     key: { p: [['medial', 'toward the midline', 'Latin medius, middle'], ['pre-', 'in front of', 'Latin prae'], ['frontal', 'of the forehead', 'Latin frons'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the cortex on the inner wall at the very front of the brain', tip: 'Medial = the middle wall. It is busy when you think about yourself.' } },
-  pcc: { name: 'Posterior cingulate cortex', short: 'Posterior cingulate', zh: '后扣带皮层', ipa: '/pɑˈstɪriər ˈsɪŋɡjələt ˈkɔrtɛks/', geo: { shape: 'pcc' },
+  pcc: { name: 'Posterior cingulate cortex', short: 'Posterior cingulate', ipa: '/pɑˈstɪriər ˈsɪŋɡjələt ˈkɔrtɛks/', geo: { shape: 'pcc' },
     where: 'The back part of the belt of cortex that wraps around the corpus callosum, on the inner wall of each hemisphere.',
     key: { p: [['posterior', 'back', 'Latin post, behind'], ['cingulate', 'belt-like', 'Latin cingulum, belt'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the back of the belt of cortex', tip: 'A hub of the default mode network: busy when the mind wanders.' } },
-  acc: { name: 'Anterior cingulate cortex', short: 'Anterior cingulate', zh: '前扣带皮层', ipa: '/ænˈtɪriər ˈsɪŋɡjələt ˈkɔrtɛks/', geo: { m: ['acc'] },
+  acc: { name: 'Anterior cingulate cortex', short: 'Anterior cingulate', ipa: '/ænˈtɪriər ˈsɪŋɡjələt ˈkɔrtɛks/', geo: { m: ['acc'] },
     where: 'The front part of the cingulate belt, curving around the front of the corpus callosum.',
     key: { p: [['anterior', 'front', 'Latin ante, before'], ['cingulate', 'belt-like', 'Latin cingulum, belt'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the front of the belt of cortex', tip: 'It notices “that is not what I expected”: conflict, error and surprise.' } },
-  prec: { name: 'Precuneus', short: 'Precuneus', zh: '楔前叶', ipa: '/priˈkjuniəs/', geo: { shape: 'prec' },
+  prec: { name: 'Precuneus', short: 'Precuneus', ipa: '/priˈkjuniəs/', geo: { shape: 'prec' },
     where: 'The inner wall of the parietal lobe, at the top back of the brain.',
     key: { p: [['pre-', 'in front of', 'Latin prae'], ['cuneus', 'wedge', 'Latin cuneus']], lit: 'the patch in front of the cuneus, a wedge of the occipital lobe',
       tip: 'Pre-wedge. It builds the view from your own eyes: where am I in this space?' } },
-  ang: { name: 'Angular gyrus', short: 'Angular gyrus', zh: '角回', ipa: '/ˈæŋɡjələr ˈdʒaɪrəs/', geo: { m: ['angL', 'angR'] },
+  ang: { name: 'Angular gyrus', short: 'Angular gyrus', ipa: '/ˈæŋɡjələr ˈdʒaɪrəs/', geo: { m: ['angL', 'angR'] },
     where: 'The lower back corner of the parietal lobe.',
     key: { p: [['angular', 'bent at an angle', 'Latin angulus, corner'], ['gyrus', 'a ridge of cortex', 'Greek gyros, ring']], lit: 'the ridge that bends around the end of a groove',
       tip: 'The default mode hub you can see from the side of the brain.' } },
-  tpj: { name: 'Temporoparietal junction', short: 'Temporoparietal junction', zh: '颞顶联合区', ipa: '/ˌtɛmpəroʊpəˈraɪətəl ˈdʒʌŋkʃən/', geo: { m: ['smgL', 'smgR'] },
+  tpj: { name: 'Temporoparietal junction', short: 'Temporoparietal junction', ipa: '/ˌtɛmpəroʊpəˈraɪətəl ˈdʒʌŋkʃən/', geo: { m: ['smgL', 'smgR'] },
     where: 'Where the temporal and parietal lobes meet, above and behind the ear. Shown here as the supramarginal gyrus.',
     key: { p: [['temporo-', 'of the temples', 'Latin tempora'], ['parietal', 'of the wall', 'Latin paries, wall'], ['junction', 'a joining', 'Latin jungere, to join']],
       lit: 'where the temporal and parietal lobes join', tip: 'The “wait, what?” area: it swings attention to the unexpected.' } },
-  ins: { name: 'Insula', short: 'Insula', zh: '脑岛', ipa: '/ˈɪnsələ/', geo: { m: ['insL', 'insR'] },
+  ins: { name: 'Insula', short: 'Insula', ipa: '/ˈɪnsələ/', geo: { m: ['insL', 'insR'] },
     where: 'Hidden inside the side fold of each hemisphere.',
     key: { p: [['insula', 'island', 'Latin insula']], lit: 'an island of cortex hidden inside the side fold', tip: 'The island that feels the body from inside: heartbeat, chills, a lump in the throat.' } },
-  ofc: { name: 'Orbitofrontal cortex', short: 'Orbitofrontal', zh: '眶额皮层', ipa: '/ˌɔrbɪtoʊˈfrʌntəl ˈkɔrtɛks/', geo: { m: ['orb'] },
+  ofc: { name: 'Orbitofrontal cortex', short: 'Orbitofrontal', ipa: '/ˌɔrbɪtoʊˈfrʌntəl ˈkɔrtɛks/', geo: { m: ['orb'] },
     where: 'The underside of the frontal lobes, resting on the roofs of the eye sockets.',
     key: { p: [['orbito-', 'of the orbits, the eye sockets', 'Latin orbita, wheel track'], ['frontal', 'of the forehead', 'Latin frons'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the frontal cortex above the eye sockets', tip: 'Above the orbits. It answers: how pleasant is this, right now?' } },
-  vis: { name: 'Visual cortex', short: 'Visual cortex', zh: '视觉皮层', ipa: '/ˈvɪʒuəl ˈkɔrtɛks/', geo: { m: ['occL', 'occR'] },
+  vis: { name: 'Visual cortex', short: 'Visual cortex', ipa: '/ˈvɪʒuəl ˈkɔrtɛks/', geo: { m: ['occL', 'occR'] },
     where: 'The occipital lobe, at the back of the head.',
     key: { p: [['visual', 'of sight', 'Latin visus, sight'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']], lit: 'the cortex for seeing', tip: 'Vision lives at the back of the head, as far from the eyes as it can get.' } },
-  ppa: { name: 'Parahippocampal place area', short: 'Place area (PPA)', zh: '海马旁回位置区', ipa: '/ˌpɛrəˌhɪpəˈkæmpəl pleɪs ˈɛriə/', geo: { m: ['phgLp', 'phgRp'] },
+  ppa: { name: 'Parahippocampal place area', short: 'Place area (PPA)', ipa: '/ˌpɛrəˌhɪpəˈkæmpəl pleɪs ˈɛriə/', geo: { m: ['phgLp', 'phgRp'] },
     where: 'The underside of the temporal lobe, on the back of the parahippocampal gyrus.',
     key: { p: [['para-', 'beside', 'Greek para'], ['hippocampal', 'of the hippocampus, the “seahorse”', ''], ['place area', 'a patch that responds to places and scenes', '']],
       lit: 'the place-responsive patch beside the hippocampus', tip: 'It answers “what kind of space is this?”: open or closed, near or far.' } },
-  rsc: { name: 'Retrosplenial cortex', short: 'Retrosplenial', zh: '压后皮层', ipa: '/ˌrɛtroʊˈspliniəl ˈkɔrtɛks/', geo: { shape: 'rsc' },
+  rsc: { name: 'Retrosplenial cortex', short: 'Retrosplenial', ipa: '/ˌrɛtroʊˈspliniəl ˈkɔrtɛks/', geo: { shape: 'rsc' },
     where: 'Behind the splenium, the thick back end of the corpus callosum.',
     key: { p: [['retro-', 'behind', 'Latin retro'], ['splenial', 'of the splenium, the back end of the corpus callosum', 'Greek splenion, bandage'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the cortex behind the splenium', tip: 'Retro = behind. It ties the scene in front of you to your mental map: which way am I facing?' } },
-  ent: { name: 'Entorhinal cortex', short: 'Entorhinal', zh: '内嗅皮层', ipa: '/ˌɛntoʊˈraɪnəl ˈkɔrtɛks/', geo: { m: ['phgLa', 'phgRa'] },
+  ent: { name: 'Entorhinal cortex', short: 'Entorhinal', ipa: '/ˌɛntoʊˈraɪnəl ˈkɔrtɛks/', geo: { m: ['phgLa', 'phgRa'] },
     where: 'The front of the parahippocampal gyrus, the doorway to the hippocampus.',
     key: { p: [['ento-', 'inside', 'Greek entos'], ['rhinal', 'of the nose', 'Greek rhis, rhinos'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the cortex inside the rhinal groove', tip: 'Home of the grid cells, the brain’s graph paper.' } },
-  hip: { name: 'Hippocampus', short: 'Hippocampus', zh: '海马', ipa: '/ˌhɪpəˈkæmpəs/', geo: { m: ['hip'] },
+  hip: { name: 'Hippocampus', short: 'Hippocampus', ipa: '/ˌhɪpəˈkæmpəs/', geo: { m: ['hip'] },
     where: 'Curled along the inner side of each temporal lobe.',
     key: { p: [['hippo-', 'horse', 'Greek hippos'], ['-campus', 'sea monster', 'Greek kampos']], lit: 'the seahorse, named for its curled shape', tip: 'Place cells and new memories: where you were when it happened.' } },
-  amy: { name: 'Amygdala', short: 'Amygdala', zh: '杏仁核', ipa: '/əˈmɪɡdələ/', geo: { m: ['amy'] },
+  amy: { name: 'Amygdala', short: 'Amygdala', ipa: '/əˈmɪɡdələ/', geo: { m: ['amy'] },
     where: 'Deep in each temporal lobe, just in front of the hippocampus.',
     key: { p: [['amygdala', 'almond', 'Greek amygdale']], lit: 'the almond, named for its shape', tip: 'The almond alarm: it tags what matters, threats first.' } },
-  hyp: { name: 'Hypothalamus', short: 'Hypothalamus', zh: '下丘脑', ipa: '/ˌhaɪpoʊˈθæləməs/', geo: { m: ['hyp'] },
+  hyp: { name: 'Hypothalamus', short: 'Hypothalamus', ipa: '/ˌhaɪpoʊˈθæləməs/', geo: { m: ['hyp'] },
     where: 'Below the thalamus, just above the pituitary gland.',
     key: { p: [['hypo-', 'under', 'Greek hypo'], ['thalamus', 'inner chamber', 'Greek thalamos']], lit: 'the part under the thalamus', tip: 'Under the thalamus, over the body: hormones, heart rate, temperature.' } },
-  thal: { name: 'Thalamus', short: 'Thalamus', zh: '丘脑', ipa: '/ˈθæləməs/', geo: { m: ['thal'] },
+  thal: { name: 'Thalamus', short: 'Thalamus', ipa: '/ˈθæləməs/', geo: { m: ['thal'] },
     where: 'The center of the brain, one on each side of the midline.',
     key: { p: [['thalamus', 'inner chamber', 'Greek thalamos']], lit: 'the inner room at the center of the brain', tip: 'The relay station: every sense except smell changes trains here.' } },
-  lgn: { name: 'Lateral geniculate nucleus', short: 'LGN', zh: '外侧膝状体', ipa: '/ˈlætərəl dʒəˈnɪkjələt ˈnukliəs/', geo: { shape: 'lgn' },
+  lgn: { name: 'Lateral geniculate nucleus', short: 'LGN', ipa: '/ˈlætərəl dʒəˈnɪkjələt ˈnukliəs/', geo: { shape: 'lgn' },
     where: 'A small bend at the back and underside of the thalamus, where the optic tract ends.',
     key: { p: [['lateral', 'toward the side', 'Latin latus, side'], ['geniculate', 'bent like a knee', 'Latin genu, knee'], ['nucleus', 'a cluster of neuron cell bodies', 'Latin nucleus, kernel']],
       lit: 'the knee-shaped cluster on the outer side of the thalamus', tip: 'Genu = knee, as in genuflect. It is the eye’s relay to the visual cortex.' } },
-  sc: { name: 'Superior colliculus', short: 'Superior colliculus', zh: '上丘', ipa: '/suˈpɪriər kəˈlɪkjələs/', geo: { m: ['sc'] },
+  sc: { name: 'Superior colliculus', short: 'Superior colliculus', ipa: '/suˈpɪriər kəˈlɪkjələs/', geo: { m: ['sc'] },
     where: 'A pair of small bumps on the back of the midbrain.',
     key: { p: [['superior', 'upper', 'Latin superior'], ['colliculus', 'little hill', 'Latin collis, hill']], lit: 'the upper little hill on the back of the midbrain', tip: 'It turns your eyes and head toward whatever just appeared.' } },
-  scn: { name: 'Suprachiasmatic nucleus', short: 'SCN (body clock)', zh: '视交叉上核', ipa: '/ˌsuprəˌkaɪæzˈmætɪk ˈnukliəs/', geo: { shape: 'scn' },
+  scn: { name: 'Suprachiasmatic nucleus', short: 'SCN (body clock)', ipa: '/ˌsuprəˌkaɪæzˈmætɪk ˈnukliəs/', geo: { shape: 'scn' },
     where: 'The front of the hypothalamus, sitting on top of the optic chiasm. About the size of a grain of rice; drawn larger here.',
     key: { p: [['supra-', 'above', 'Latin supra'], ['chiasmatic', 'of the chiasm, the X-shaped crossing of the optic nerves', 'Greek letter chi, Χ'], ['nucleus', 'a cluster of neuron cell bodies', 'Latin nucleus, kernel']],
       lit: 'the cluster above the optic crossing', tip: 'The master clock, placed exactly where the light signal arrives.' } },
-  pineal: { name: 'Pineal gland', short: 'Pineal gland', zh: '松果体', ipa: '/ˈpɪniəl ɡlænd/', geo: { m: ['pineal'] },
+  pineal: { name: 'Pineal gland', short: 'Pineal gland', ipa: '/ˈpɪniəl ɡlænd/', geo: { m: ['pineal'] },
     where: 'On the midline behind the thalamus.',
     key: { p: [['pineal', 'like a pine cone', 'Latin pinea'], ['gland', 'an organ that releases hormones', 'Latin glans, acorn']], lit: 'the pine-cone gland', tip: 'It makes melatonin during the body clock’s night; light at night suppresses it.' } },
-  vta: { name: 'Ventral tegmental area', short: 'VTA', zh: '腹侧被盖区', ipa: '/ˈvɛntrəl tɛɡˈmɛntəl ˈɛriə/', geo: { shape: 'vta' },
+  vta: { name: 'Ventral tegmental area', short: 'VTA', ipa: '/ˈvɛntrəl tɛɡˈmɛntəl ˈɛriə/', geo: { shape: 'vta' },
     where: 'The midbrain, near the midline, toward its front and bottom. Drawn as a simple shape at its measured size.',
     key: { p: [['ventral', 'on the belly side; in the brain, the underside', 'Latin venter, belly'], ['tegmental', 'of the tegmentum, the core of the midbrain', 'Latin tegmen, covering'], ['area', 'a region', '']],
       lit: 'the area in the underside part of the core of the midbrain', tip: 'Ventral as in ventriloquist, the “belly speaker”. Dopamine for wanting and learning starts here.' } },
-  nac: { name: 'Nucleus accumbens', short: 'Nucleus accumbens', zh: '伏隔核', ipa: '/ˈnukliəs əˈkʌmbənz/', geo: { shape: 'nac' },
+  nac: { name: 'Nucleus accumbens', short: 'Nucleus accumbens', ipa: '/ˈnukliəs əˈkʌmbənz/', geo: { shape: 'nac' },
     where: 'Deep under the front of the brain, where the caudate and putamen meet. Drawn as a simple shape at its measured size.',
     key: { p: [['nucleus', 'a cluster of neuron cell bodies', 'Latin nucleus, kernel'], ['accumbens', 'lying against', 'Latin accumbere, to recline beside']],
       lit: 'the cluster lying against the septum, the thin wall in the middle of the brain', tip: 'Nucleus here is a cluster of neurons, not the nucleus of one cell.' } },
-  vp: { name: 'Ventral pallidum', short: 'Ventral pallidum', zh: '腹侧苍白球', ipa: '/ˈvɛntrəl ˈpælɪdəm/', geo: { shape: 'vp' },
+  vp: { name: 'Ventral pallidum', short: 'Ventral pallidum', ipa: '/ˈvɛntrəl ˈpælɪdəm/', geo: { shape: 'vp' },
     where: 'Just below and behind the nucleus accumbens. Drawn as a simple shape.',
     key: { p: [['ventral', 'on the underside', 'Latin venter, belly'], ['pallidum', 'the pale part', 'Latin pallidus, pale']], lit: 'the underside part of the pale region', tip: 'The accumbens sends its output here; a “liking” hotspot sits at its back.' } },
-  caud: { name: 'Caudate nucleus', short: 'Caudate', zh: '尾状核', ipa: '/ˈkɔdeɪt ˈnukliəs/', geo: { m: ['caud'] },
+  caud: { name: 'Caudate nucleus', short: 'Caudate', ipa: '/ˈkɔdeɪt ˈnukliəs/', geo: { m: ['caud'] },
     where: 'A C-shaped structure that curves around the thalamus.',
     key: { p: [['caudate', 'having a tail', 'Latin cauda, tail'], ['nucleus', 'a cluster of neuron cell bodies', 'Latin nucleus, kernel']], lit: 'the cluster with a tail', tip: 'Active while you wait: for the answer, the punchline or the musical climax.' } },
-  lc: { name: 'Locus coeruleus', short: 'Locus coeruleus', zh: '蓝斑', ipa: '/ˈloʊkəs səˈruliəs/', geo: { shape: 'lc' },
+  lc: { name: 'Locus coeruleus', short: 'Locus coeruleus', ipa: '/ˈloʊkəs səˈruliəs/', geo: { shape: 'lc' },
     where: 'Two thin columns in the back of the pons, under the floor of the fourth ventricle. Each is about 15 mm long and 2 mm wide; drawn thicker here.',
     key: { p: [['locus', 'place, spot', 'Latin locus'], ['coeruleus', 'dark blue', 'Latin caeruleus']], lit: 'the blue spot: its neurons hold a dark pigment that looks blue through the tissue',
       tip: 'The brain’s exclamation mark. Nearly all of the cortex’s norepinephrine comes from this blue spot.' } },
-  pag: { name: 'Periaqueductal gray', short: 'Periaqueductal gray', zh: '导水管周围灰质', ipa: '/ˌpɛriˌækwəˈdʌktəl ɡreɪ/', geo: { shape: 'pag' },
+  pag: { name: 'Periaqueductal gray', short: 'Periaqueductal gray', ipa: '/ˌpɛriˌækwəˈdʌktəl ɡreɪ/', geo: { shape: 'pag' },
     where: 'The core of the midbrain, wrapped around the narrow channel that carries brain fluid. Drawn as a simple shape.',
     key: { p: [['peri-', 'around', 'Greek peri'], ['aqueductal', 'of the aqueduct, the fluid channel through the midbrain', 'Latin aquaeductus, water pipe'], ['gray', 'gray matter: mostly cell bodies', '']],
       lit: 'the gray matter around the aqueduct', tip: 'Freeze, flee, laugh, cry: it launches ready-made body programs.' } },
-  ifg: { name: 'Inferior frontal gyrus', short: 'Inferior frontal gyrus', zh: '额下回', ipa: '/ɪnˈfɪriər ˈfrʌntəl ˈdʒaɪrəs/', geo: { m: ['ifgLp', 'ifgLa', 'ifgR'] },
+  ifg: { name: 'Inferior frontal gyrus', short: 'Inferior frontal gyrus', ipa: '/ɪnˈfɪriər ˈfrʌntəl ˈdʒaɪrəs/', geo: { m: ['ifgLp', 'ifgLa', 'ifgR'] },
     where: 'The lowest ridge on the side of the frontal lobe.',
     key: { p: [['inferior', 'lower', 'Latin inferior'], ['frontal', 'of the forehead', 'Latin frons'], ['gyrus', 'a ridge of cortex', 'Greek gyros, ring']], lit: 'the lowest ridge of the frontal lobe', tip: 'It helps settle what a sentence, or a joke, means.' } },
-  lpfc: { name: 'Lateral prefrontal cortex', short: 'Lateral prefrontal', zh: '外侧前额叶皮层', ipa: '/ˈlætərəl priˈfrʌntəl ˈkɔrtɛks/', geo: { m: ['mfgLa', 'mfgRa'] },
+  lpfc: { name: 'Lateral prefrontal cortex', short: 'Lateral prefrontal', ipa: '/ˈlætərəl priˈfrʌntəl ˈkɔrtɛks/', geo: { m: ['mfgLa', 'mfgRa'] },
     where: 'The outer side of the front of the frontal lobe. Shown here as the front of the middle frontal gyrus.',
     key: { p: [['lateral', 'toward the side', 'Latin latus, side'], ['pre-', 'in front of', 'Latin prae'], ['frontal', 'of the forehead', 'Latin frons'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']],
       lit: 'the cortex on the outer side of the very front of the brain', tip: 'It holds the question in mind while you look for the answer.' } },
-  mtg: { name: 'Middle temporal gyrus', short: 'Middle temporal gyrus', zh: '颞中回', ipa: '/ˈmɪdəl ˈtɛmpərəl ˈdʒaɪrəs/', geo: { m: ['mtgL', 'mtgR'] },
+  mtg: { name: 'Middle temporal gyrus', short: 'Middle temporal gyrus', ipa: '/ˈmɪdəl ˈtɛmpərəl ˈdʒaɪrəs/', geo: { m: ['mtgL', 'mtgR'] },
     where: 'The middle ridge on the side of the temporal lobe.',
     key: { p: [['middle', 'between the upper and the lower one', ''], ['temporal', 'of the temples', 'Latin tempora'], ['gyrus', 'a ridge of cortex', 'Greek gyros, ring']], lit: 'the middle ridge of the temporal lobe', tip: 'It stores meanings: what things are and what you expect them to be.' } },
-  sma: { name: 'Supplementary motor area', short: 'Supplementary motor', zh: '辅助运动区', ipa: '/ˌsʌpləˈmɛntəri ˈmoʊtər ˈɛriə/', geo: { m: ['sfgLp', 'sfgRp'] },
+  sma: { name: 'Supplementary motor area', short: 'Supplementary motor', ipa: '/ˌsʌpləˈmɛntəri ˈmoʊtər ˈɛriə/', geo: { m: ['sfgLp', 'sfgRp'] },
     where: 'The top inner edge of the frontal lobe, in front of the motor cortex. Shown here as the back of the superior frontal gyrus.',
     key: { p: [['supplementary', 'additional', 'Latin supplere, to fill up'], ['motor', 'mover', 'Latin movere, to move'], ['area', 'a region', '']], lit: 'the additional movement area', tip: 'It prepares a movement before it happens: a smile, a laugh, a gasp.' } },
-  spl: { name: 'Superior parietal lobule', short: 'Superior parietal', zh: '顶上小叶', ipa: '/suˈpɪriər pəˈraɪətəl ˈlɑbjul/', geo: { m: ['splL', 'splR'] },
+  spl: { name: 'Superior parietal lobule', short: 'Superior parietal', ipa: '/suˈpɪriər pəˈraɪətəl ˈlɑbjul/', geo: { m: ['splL', 'splR'] },
     where: 'The top of the parietal lobe.',
     key: { p: [['superior', 'upper', 'Latin superior'], ['parietal', 'of the wall', 'Latin paries, wall'], ['lobule', 'a small lobe', 'Latin -ulus, little']], lit: 'the upper small lobe of the parietal lobe', tip: 'The “where” stream: where things are, and where your body is among them.' } },
-  aud: { name: 'Auditory cortex', short: 'Auditory cortex', zh: '听觉皮层', ipa: '/ˈɔdɪˌtɔri ˈkɔrtɛks/', geo: { m: ['stgaL', 'stgaR'] },
+  aud: { name: 'Auditory cortex', short: 'Auditory cortex', ipa: '/ˈɔdɪˌtɔri ˈkɔrtɛks/', geo: { m: ['stgaL', 'stgaR'] },
     where: 'The upper ridge of the temporal lobe, beside the ears.',
     key: { p: [['auditory', 'of hearing', 'Latin audire, to hear'], ['cortex', 'the thin outer layer of the brain', 'Latin cortex, bark']], lit: 'the cortex for hearing', tip: 'Audio, by the ears.' } },
-  eye: { name: 'Eye and retina', short: 'Eye (retina)', zh: '眼睛（视网膜）', ipa: '/ˈrɛtənə/', geo: { m: ['sclera', 'cornea', 'lens'] },
+  eye: { name: 'Eye and retina', short: 'Eye (retina)', ipa: '/ˈrɛtənə/', geo: { m: ['sclera', 'cornea', 'lens'] },
     where: 'The retina lines the back of each eye.',
     key: { p: [['retina', 'net', 'Latin rete, net']], lit: 'the net of light-sensing cells at the back of the eye', tip: 'The retina is brain tissue that grew out to meet the light.' } },
-  optic: { name: 'Optic nerve, chiasm and tract', short: 'Optic nerve', zh: '视神经、视交叉和视束', ipa: '/ˈɑptɪk nɝv/', geo: { m: ['on', 'chiasm', 'ot'] },
+  optic: { name: 'Optic nerve, chiasm and tract', short: 'Optic nerve', ipa: '/ˈɑptɪk nɝv/', geo: { m: ['on', 'chiasm', 'ot'] },
     where: 'From the back of each eye to the thalamus; the two nerves cross in an X under the brain.',
     key: { p: [['optic', 'of seeing', 'Greek optikos'], ['chiasm', 'a crossing shaped like the letter X', 'Greek letter chi, Χ'], ['tract', 'a bundle of nerve fibers inside the brain', 'Latin tractus, drawn out']],
       lit: 'the seeing cable, its X-shaped crossing, and its path inside the brain', tip: 'About a million fibers leave each eye; half of them cross at the X.' } },
-  pons: { name: 'Pons and medulla', short: 'Pons and medulla', zh: '脑桥和延髓', ipa: '/pɑnz/', geo: { m: ['pons', 'med'] },
+  pons: { name: 'Pons and medulla', short: 'Pons and medulla', ipa: '/pɑnz/', geo: { m: ['pons', 'med'] },
     where: 'The lower brainstem, between the midbrain and the spinal cord.',
     key: { p: [['pons', 'bridge', 'Latin pons'], ['medulla', 'marrow, inner core', 'Latin medulla']], lit: 'the bridge and the marrow of the brainstem', tip: 'Breathing, heartbeat and the rhythm of laughter are set here.' } }
 };
@@ -3062,7 +3060,7 @@ window.AWE.ritualNotes = {
    Text may hold citations as {id}: ids of AWE.evidence. */
 window.AWE = window.AWE || {};
 window.AWE.emotions = [
-  { id: 'awe', name: 'Awe', zh: '敬畏', color: '#9b8cff', tag: 'vast, and it does not fit',
+  { id: 'awe', name: 'Awe', color: '#9b8cff', tag: 'vast, and it does not fit',
     what: 'The feeling of meeting something so vast that your current picture of the world cannot hold it.',
     share: 'Awe borrows from all five of its neighbors: the pleasure of beauty, the pull of wonder, a trace of fear, the jolt of amazement and, at times, a laugh of disbelief.',
     differ: 'What sets awe apart is the pair of appraisals behind it: perceived vastness and a need for accommodation, the work of stretching your mental picture to fit {keltner2003}.',
@@ -3112,7 +3110,7 @@ window.AWE.emotions = [
       ]
     } },
 
-  { id: 'pleasure', name: 'Pleasure', zh: '愉悦', color: '#ff6fa8', tag: 'this is good',
+  { id: 'pleasure', name: 'Pleasure', color: '#ff6fa8', tag: 'this is good',
     what: 'The “liking” of something good: a taste, warmth on the skin, a beautiful chord, a view.',
     share: 'Most awe feels good. The beauty of the scene is enjoyed through the same “liking” system as a sweet taste.',
     differ: 'Pleasure says “more of this, for me”. Awe turns attention away from the self, and it can be uncomfortable.',
@@ -3148,7 +3146,7 @@ window.AWE.emotions = [
       cast: ['enkephalin', 'anandamide', 'dopamine', 'camp']
     } },
 
-  { id: 'wonder', name: 'Wonder', zh: '惊奇与好奇', color: '#35c6d6', tag: 'I want to understand',
+  { id: 'wonder', name: 'Wonder', color: '#35c6d6', tag: 'I want to understand',
     what: 'The pull to explore and understand something new: curiosity with feeling.',
     share: 'Wonder is the lasting part of awe. After the first jolt, you keep looking and asking how this can be.',
     differ: 'Wonder can be small: a puzzle, a trivia question. Awe needs vastness.',
@@ -3185,7 +3183,7 @@ window.AWE.emotions = [
       cast: ['glutamate', 'dopamine', 'camp']
     } },
 
-  { id: 'fear', name: 'Fear', zh: '恐惧', color: '#ff6b4a', tag: 'this could hurt me',
+  { id: 'fear', name: 'Fear', color: '#ff6b4a', tag: 'this could hurt me',
     what: 'The response to a threat: the body prepares to freeze, flee or fight, and you feel afraid.',
     share: 'Vast things are often dangerous: storms, cliffs, the sea. Early writers on the sublime put terror at its core.',
     differ: 'In awe you usually feel safe enough to keep looking. When the threat is real and near, fear takes over and the wonder goes.',
@@ -3225,7 +3223,7 @@ window.AWE.emotions = [
       cast: ['glutamate', 'norepinephrine', 'adrenaline', 'cortisol', 'camp']
     } },
 
-  { id: 'amaze', name: 'Amazement', zh: '惊叹', color: '#ffc247', tag: 'I did not expect that',
+  { id: 'amaze', name: 'Amazement', color: '#ffc247', tag: 'I did not expect that',
     what: 'Strong surprise: the world just did something your brain had not predicted.',
     share: 'Awe begins with a jolt of this kind. “Need for accommodation” is surprise that will not go away quickly.',
     differ: 'Amazement is brief, and it is over once you have an explanation. In awe the explanation does not come easily, so the feeling lasts.',
@@ -3263,7 +3261,7 @@ window.AWE.emotions = [
       cast: ['norepinephrine', 'glutamate', 'acetylcholine', 'camp']
     } },
 
-  { id: 'amuse', name: 'Amusement', zh: '愉快与好笑', color: '#5fd38a', tag: 'that is absurd, and safe',
+  { id: 'amuse', name: 'Amusement', color: '#5fd38a', tag: 'that is absurd, and safe',
     what: 'Finding something funny: an expectation is broken in a harmless way, and you laugh.',
     share: 'Humor and awe both start when an expectation breaks. People often laugh in disbelief at a view or a magic trick.',
     differ: 'In humor you “get it” within a second and the tension is gone. In awe you do not get it, and you stay with the feeling.',
@@ -3417,7 +3415,6 @@ window.AWE.neighbors = {
   {
    "id": "wonder",
    "name": "Wonder",
-   "zh": "惊奇",
    "family": "knowledge",
    "oneLine": "Wonder is the feeling of being held by something you cannot yet explain and wanting to understand it.",
    "shares": "Both begin when something does not fit what you know, and both turn attention outward to the thing itself.",
@@ -3439,7 +3436,6 @@ window.AWE.neighbors = {
   {
    "id": "curiosity",
    "name": "Curiosity and interest",
-   "zh": "好奇与兴趣",
    "family": "knowledge",
    "oneLine": "Curiosity is the wish to close a gap in what you know, and interest is the pull toward something new and complex that you feel able to understand.",
    "shares": "Like awe they respond to novelty and lead people to explore, and people who often feel awe are also rated as more curious.",
@@ -3462,7 +3458,6 @@ window.AWE.neighbors = {
   {
    "id": "amazement",
    "name": "Surprise, astonishment and amazement",
-   "zh": "惊讶与惊叹",
    "family": "knowledge",
    "oneLine": "Surprise is the brief jolt when something unexpected happens, and astonishment and amazement are everyday words for strong surprise.",
    "shares": "Awe usually opens with this jolt, and the surprised face (raised brows, wide eyes, open mouth) shades into the awe face.",
@@ -3484,7 +3479,6 @@ window.AWE.neighbors = {
   {
    "id": "admiration",
    "name": "Admiration",
-   "zh": "钦佩",
    "family": "social",
    "oneLine": "Admiration is the looking-up feeling toward a person who shows outstanding skill, talent or achievement.",
    "shares": "Both answer to something exceptional, both can bring chills, and in large rating studies the two shade into each other.",
@@ -3504,7 +3498,6 @@ window.AWE.neighbors = {
   {
    "id": "elevation",
    "name": "Elevation",
-   "zh": "道德提升感",
    "family": "social",
    "oneLine": "Elevation is the warm, uplifted feeling of seeing someone act with unusual kindness, courage or virtue.",
    "shares": "Both lift people out of everyday self-interest and make them more willing to help, and Keltner's collection of awe stories from 26 countries names other people's moral beauty as the most common source of awe.",
@@ -3524,7 +3517,6 @@ window.AWE.neighbors = {
   {
    "id": "being-moved",
    "name": "Being moved (kama muta)",
-   "zh": "感动",
    "family": "social",
    "oneLine": "Being moved is the tender, often tearful feeling when people suddenly come closer, as at a reunion, a wedding or an act of loyalty.",
    "shares": "Both can bring chills or goosebumps, both can mix pleasant and unpleasant feeling, and both leave people feeling more connected to others.",
@@ -3544,7 +3536,6 @@ window.AWE.neighbors = {
   {
    "id": "gratitude",
    "name": "Gratitude and compassion",
-   "zh": "感恩与同情",
    "family": "social",
    "oneLine": "Gratitude is the feeling of having received a kindness you were not owed, and compassion is the concern you feel at another's suffering.",
    "shares": "Stellar and colleagues group both with awe as self-transcendent emotions, because all three bind people to others and make them more generous.",
@@ -3563,7 +3554,6 @@ window.AWE.neighbors = {
   {
    "id": "reverence",
    "name": "Reverence and adoration",
-   "zh": "崇敬",
    "family": "social",
    "oneLine": "Reverence is deep respect for something held sacred or far above you, such as a deity, an ancestor, a teacher or a tradition.",
    "shares": "It is the looking-up side of awe, which the Chinese word 敬畏 shows directly: 敬 is respect and 畏 is fear.",
@@ -3583,7 +3573,6 @@ window.AWE.neighbors = {
   {
    "id": "sublime",
    "name": "The sublime",
-   "zh": "崇高",
    "family": "aesthetic",
    "oneLine": "The sublime is the philosophers' name for the mixed thrill of facing something overwhelmingly large or powerful from a safe place.",
    "shares": "Its classic triggers (mountains, storms, the night sky, huge buildings) are the same things psychologists use to produce awe, and questionnaire scores for the two overlap strongly.",
@@ -3606,7 +3595,6 @@ window.AWE.neighbors = {
   {
    "id": "beauty",
    "name": "Beauty and aesthetic appreciation",
-   "zh": "美感与审美欣赏",
    "family": "aesthetic",
    "oneLine": "The feeling of beauty is the calm pleasure of finding something lovely to look at or listen to.",
    "shares": "Much positive awe is awe at beautiful things, and in rating studies calmness, aesthetic appreciation and awe lie along one smooth gradient.",
@@ -3627,7 +3615,6 @@ window.AWE.neighbors = {
   {
    "id": "chills",
    "name": "Chills, goosebumps and frisson",
-   "zh": "战栗感（起鸡皮疙瘩）",
    "family": "aesthetic",
    "oneLine": "Chills are a bodily sensation of shivers, tingling or goosebumps, often felt during music, films or speeches, and frisson is the French word used for the pleasant kind.",
    "shares": "People list chills among the typical signs of awe, and in a four-week diary awe was the second most common cause of goosebumps after cold.",
@@ -3648,7 +3635,6 @@ window.AWE.neighbors = {
   {
    "id": "fear",
    "name": "Fear",
-   "zh": "恐惧",
    "family": "threat",
    "oneLine": "Fear is the alarm set off by a threat to you, which readies the body to freeze, flee or fight.",
    "shares": "Both answer to something more powerful than you, and some awe (at storms, at heights, before a god) has real fear in it.",
@@ -3670,7 +3656,6 @@ window.AWE.neighbors = {
   {
    "id": "horror",
    "name": "Horror and dread",
-   "zh": "惊骇与畏惧",
    "family": "threat",
    "oneLine": "Horror is the shocked reaction to extreme or abnormal harm that has already happened, and dread is the heavy expectation of harm to come.",
    "shares": "Like awe, horror arises when an event breaks your basic picture of the world and leaves you struggling to take it in.",
@@ -3691,7 +3676,6 @@ window.AWE.neighbors = {
   {
    "id": "mystical",
    "name": "Mystical, peak and flow experiences",
-   "zh": "神秘体验、高峰体验与心流",
    "family": "selfloss",
    "oneLine": "These are states in which the sense of a separate self fades: a feeling of unity with everything (mystical experience), a rare moment of highest happiness and meaning (peak experience), or full absorption in a task (flow).",
    "shares": "Yaden and colleagues place awe in the same family of self-transcendent experiences, because in all of them the self becomes less prominent and the sense of connection grows.",
@@ -3711,7 +3695,6 @@ window.AWE.neighbors = {
   {
    "id": "amusement",
    "name": "Amusement",
-   "zh": "好笑（逗乐）",
    "family": "hedonic",
    "oneLine": "Amusement is the light, playful feeling of finding something funny, usually shown by laughing.",
    "shares": "Both are positive feelings, and both can begin when something breaks an expectation.",
@@ -3735,7 +3718,6 @@ window.AWE.neighbors = {
   {
    "id": "pleasure",
    "name": "Pleasure",
-   "zh": "愉悦",
    "family": "hedonic",
    "oneLine": "Pleasure is the plain sense that something feels good, the 'liking' that food, warmth, music and beauty have in common.",
    "shares": "Most awe is pleasant, so pleasure is usually one ingredient of it.",
@@ -3760,7 +3742,7 @@ window.AWE.neighbors = {
   "amazement": "Amazement and astonishment are everyday words for strong surprise and are rarely studied as separate emotions. Surprise is the brief opening jolt; awe follows when expectations are exceeded and the thing is vast.",
   "amusement": "Amusement is not close to awe. It appears in the literature mainly as the control condition: a positive feeling without vastness, against which the effects of awe are measured."
  },
- "notes": "What the map shows. The five words in the course blurb are not five neighbors of the same kind. Wonder is a close neighbor. Pleasure is an ingredient and a dimension. Fear is the partner of one variety of awe. Amazement names the opening moment. Amusement is the usual contrast. In the compiler's reading, the literature places several feelings closer to awe than three of those five, and the blurb leaves them out: admiration, the sublime, reverence, elevation, beauty and being moved. It also adds curiosity and interest on the knowledge side, horror on the threat side, and mystical, peak and flow experiences as states of self-loss. Where the map comes from. Two sources were used as maps. Cowen and Keltner (2017) had 853 Americans judge 2,185 short videos and found 27 kinds of reported feeling joined by gradients; awe sat on gradients with aesthetic appreciation, calmness and admiration. Their word list had no wonder, amazement, astonishment or elevation, so the map is silent on those. Schindler and colleagues (2017) built the Aesthetic Emotions Scale on 494 German-speaking event visitors; awe grouped with beauty, fascination, being moved and enchantment, and correlated .46 with fascination and enchantment, .39 with being moved, .33 with beauty and liking, .32 with interest, .30 with surprise and -.04 with humor. Three cautions. First, the borders are gradients and not walls: questionnaires for awe, elevation and kama muta all gave their highest scores for the same video, the one chosen for kama muta (Pizarro and colleagues 2021). Second, the 'need for accommodation' is not unique to awe: Taylor and Uchida (2019) found more of it in horror, which matters for the formula 'vastness plus need for accommodation equals awe'. Third, awe itself is not a settled category: in Ekman's (2016) survey only 31% of the emotion scientists who were asked counted awe as empirically established, against 90% for fear (the question went to the roughly three quarters of respondents who accepted discrete emotions at all). Two uses of one word. 'Self-transcendent' has two meanings in this literature. Stellar and colleagues (2017) use it for emotions that bind people to others (compassion, gratitude, awe). Yaden and colleagues (2017) use it for states in which the self fades (flow, peak and mystical experience, awe). The families 'social' and 'selfloss' keep the two apart. Left out of the 16. Humility is treated as an effect of awe more than a neighbor: Stellar and colleagues (2018) found that awe-prone people were rated as more humble by friends and that induced awe led to a more balanced view of one's strengths and weaknesses, through a smaller sense of self. Nostalgia is a separate category in both maps (it correlated .34 with awe on the Aesthetic Emotions Scale), and no study that compared it with awe directly was found. How to read the fields. 'closeness' (3 = closest) is a reading of the literature by the compiler and not a measured quantity. The Chinese terms are common translations; usage varies, and the site already uses 惊奇与好奇 for wonder, 惊叹 for amazement and 愉快与好笑 for amusement. The site's own ids for the five blurb feelings are pleasure, wonder, fear, amaze and amuse; here amazement and amusement are spelled out, and the field 'siteId' gives the site id. Not confirmed. The full texts of Stellar (2017, 2018), Taylor and Uchida (2019, 2022), Noordewier and Gocłowska (2024), Anderson (2020), Maruskin (2012), Chaudhury (2022), Clewis (2022), Hur (2020), Fingerhut and Prinz (2018) and Schindler (2013) were not opened; statements about them rest on their abstracts. Keltner and Haidt's (2003) treatment of admiration and elevation as states related to awe is taken from their abstract. Independent check. A second reader re-checked the numbers from Cowen and Keltner (2017), Schindler and colleagues (2017), Algoe and Haidt (2009), Pizarro and colleagues (2021) and Ekman (2016) against the full texts, and the other new records against their abstracts. Two points are weaker than the neighbor entries may suggest. Warm feelings in the chest were reported by about half of the people in every condition of Algoe and Haidt's first study, so that sensation does not mark elevation off from its neighbors. Menninghaus and colleagues (2015) say that their German-language data do not speak to awe, so the border between being moved and awe rests on argument and on the .39 correlation, not on a direct test.",
+ "notes": "What the map shows. The five words in the course blurb are not five neighbors of the same kind. Wonder is a close neighbor. Pleasure is an ingredient and a dimension. Fear is the partner of one variety of awe. Amazement names the opening moment. Amusement is the usual contrast. In the compiler's reading, the literature places several feelings closer to awe than three of those five, and the blurb leaves them out: admiration, the sublime, reverence, elevation, beauty and being moved. It also adds curiosity and interest on the knowledge side, horror on the threat side, and mystical, peak and flow experiences as states of self-loss. Where the map comes from. Two sources were used as maps. Cowen and Keltner (2017) had 853 Americans judge 2,185 short videos and found 27 kinds of reported feeling joined by gradients; awe sat on gradients with aesthetic appreciation, calmness and admiration. Their word list had no wonder, amazement, astonishment or elevation, so the map is silent on those. Schindler and colleagues (2017) built the Aesthetic Emotions Scale on 494 German-speaking event visitors; awe grouped with beauty, fascination, being moved and enchantment, and correlated .46 with fascination and enchantment, .39 with being moved, .33 with beauty and liking, .32 with interest, .30 with surprise and -.04 with humor. Three cautions. First, the borders are gradients and not walls: questionnaires for awe, elevation and kama muta all gave their highest scores for the same video, the one chosen for kama muta (Pizarro and colleagues 2021). Second, the 'need for accommodation' is not unique to awe: Taylor and Uchida (2019) found more of it in horror, which matters for the formula 'vastness plus need for accommodation equals awe'. Third, awe itself is not a settled category: in Ekman's (2016) survey only 31% of the emotion scientists who were asked counted awe as empirically established, against 90% for fear (the question went to the roughly three quarters of respondents who accepted discrete emotions at all). Two uses of one word. 'Self-transcendent' has two meanings in this literature. Stellar and colleagues (2017) use it for emotions that bind people to others (compassion, gratitude, awe). Yaden and colleagues (2017) use it for states in which the self fades (flow, peak and mystical experience, awe). The families 'social' and 'selfloss' keep the two apart. Left out of the 16. Humility is treated as an effect of awe more than a neighbor: Stellar and colleagues (2018) found that awe-prone people were rated as more humble by friends and that induced awe led to a more balanced view of one's strengths and weaknesses, through a smaller sense of self. Nostalgia is a separate category in both maps (it correlated .34 with awe on the Aesthetic Emotions Scale), and no study that compared it with awe directly was found. How to read the fields. 'closeness' (3 = closest) is a reading of the literature by the compiler and not a measured quantity. The site's own ids for the five blurb feelings are pleasure, wonder, fear, amaze and amuse; here amazement and amusement are spelled out, and the field 'siteId' gives the site id. Not confirmed. The full texts of Stellar (2017, 2018), Taylor and Uchida (2019, 2022), Noordewier and Gocłowska (2024), Anderson (2020), Maruskin (2012), Chaudhury (2022), Clewis (2022), Hur (2020), Fingerhut and Prinz (2018) and Schindler (2013) were not opened; statements about them rest on their abstracts. Keltner and Haidt's (2003) treatment of admiration and elevation as states related to awe is taken from their abstract. Independent check. A second reader re-checked the numbers from Cowen and Keltner (2017), Schindler and colleagues (2017), Algoe and Haidt (2009), Pizarro and colleagues (2021) and Ekman (2016) against the full texts, and the other new records against their abstracts. Two points are weaker than the neighbor entries may suggest. Warm feelings in the chest were reported by about half of the people in every condition of Algoe and Haidt's first study, so that sensation does not mark elevation off from its neighbors. Menninghaus and colleagues (2015) say that their German-language data do not speak to awe, so the border between being moved and awe rests on argument and on the .39 correlation, not on a direct test.",
  "noteIds": [
   "cowen2017",
   "schindler2017",
@@ -11886,29 +11868,29 @@ window.AWE = window.AWE || {};
   const aea = (() => { const c = chain(20, 0, 0), atoms = c.concat([[19 * S, -1.5, 'O'], [20 * S, 0, 'NH'], [21 * S, -0.5], [22 * S, 0], [23 * S, -0.5, 'OH']]), bonds = [];
     for (let i = 0; i < 19; i++) bonds.push([i, i + 1, [5, 8, 11, 14].includes(i) ? 2 : 1]); bonds.push([19, 20, 2], [19, 21], [21, 22], [22, 23], [23, 24]); return { atoms, bonds }; })();
   window.AWE.molecules = {
-    dopamine: { name: 'Dopamine', zh: '多巴胺', kind: 'monoamine', formula: 'C₈H₁₁NO₂', made: 'From the amino acid tyrosine, in two steps, in neurons of the VTA and substantia nigra.', acts: 'D1-type receptors (Gs) and D2-type receptors (Gi).',
+    dopamine: { name: 'Dopamine', kind: 'monoamine', formula: 'C₈H₁₁NO₂', made: 'From the amino acid tyrosine, in two steps, in neurons of the VTA and substantia nigra.', acts: 'D1-type receptors (Gs) and D2-type receptors (Gi).',
       line: 'Marks what is worth going after and worth remembering. In rats it drives “wanting” and leaves “liking” unchanged; in people the split is less clean, since a drug that raised dopamine also raised the pleasure of music.', skel: catechol({}) },
-    norepinephrine: { name: 'Norepinephrine', zh: '去甲肾上腺素', kind: 'monoamine', formula: 'C₈H₁₁NO₃', made: 'From dopamine, by adding one –OH group. The locus coeruleus supplies nearly all the norepinephrine of the cortex; in the body, sympathetic nerves release it.', acts: 'α1 (Gq), α2 (Gi) and β (Gs) adrenergic receptors.',
+    norepinephrine: { name: 'Norepinephrine', kind: 'monoamine', formula: 'C₈H₁₁NO₃', made: 'From dopamine, by adding one –OH group. The locus coeruleus supplies nearly all the norepinephrine of the cortex; in the body, sympathetic nerves release it.', acts: 'α1 (Gq), α2 (Gi) and β (Gs) adrenergic receptors.',
       line: 'The alerting signal: something important and unexpected just happened.', skel: catechol({ atoms: [[2 * S, -2, 'OH']], bonds: [[6, 11]] }) },
-    adrenaline: { name: 'Adrenaline (epinephrine)', zh: '肾上腺素', kind: 'hormone', formula: 'C₉H₁₃NO₃', made: 'From norepinephrine, by adding one methyl group, in the core of the adrenal gland.', acts: 'The same α and β receptors, all over the body.',
+    adrenaline: { name: 'Adrenaline (epinephrine)', kind: 'hormone', formula: 'C₉H₁₃NO₃', made: 'From norepinephrine, by adding one methyl group, in the core of the adrenal gland.', acts: 'The same α and β receptors, all over the body.',
       line: 'Reaches the heart, lungs and muscles through the blood within seconds.', skel: (() => { const m = catechol({ atoms: [[2 * S, -2, 'OH'], [5 * S, -0.5, 'CH₃']], bonds: [[6, 11], [8, 12]] }); m.atoms[8] = [4 * S, -1, 'NH']; return m; })() },
-    glutamate: { name: 'Glutamate', zh: '谷氨酸', kind: 'amino acid', formula: 'C₅H₈NO₄⁻', made: 'An amino acid found in every cell; neurons also recycle it through glutamine.', acts: 'AMPA and NMDA receptors (ion channels), and slower G-protein receptors.',
+    glutamate: { name: 'Glutamate', kind: 'amino acid', formula: 'C₅H₈NO₄⁻', made: 'An amino acid found in every cell; neurons also recycle it through glutamine.', acts: 'AMPA and NMDA receptors (ion channels), and slower G-protein receptors.',
       line: 'The brain’s main “go” signal, and the one that rewires synapses.', skel: { atoms: [[0, 0], [S, -0.5], [2 * S, 0], [3 * S, -0.5], [4 * S, 0], [-S, -0.5, 'O⁻'], [0, 1, 'O'], [S, -1.5, 'NH₃⁺'], [4 * S, 1, 'O'], [5 * S, -0.5, 'O⁻']], bonds: [[0, 1], [1, 2], [2, 3], [3, 4], [0, 5], [0, 6, 2], [1, 7], [4, 8, 2], [4, 9]] } },
-    acetylcholine: { name: 'Acetylcholine', zh: '乙酰胆碱', kind: 'small transmitter', formula: 'C₇H₁₆NO₂⁺', made: 'From choline and an acetyl group, in neurons of the basal forebrain and brainstem.', acts: 'Nicotinic receptors (ion channels) and muscarinic receptors (G-protein receptors).',
+    acetylcholine: { name: 'Acetylcholine', kind: 'small transmitter', formula: 'C₇H₁₆NO₂⁺', made: 'From choline and an acetyl group, in neurons of the basal forebrain and brainstem.', acts: 'Nicotinic receptors (ion channels) and muscarinic receptors (G-protein receptors).',
       line: 'Sharpens attention when you know the situation is uncertain; norepinephrine answers the surprise you did not see coming (a proposal by Yu and Dayan).', skel: { atoms: [[0, 0], [S, -0.5], [S, -1.5, 'O'], [2 * S, 0, 'O'], [3 * S, -0.5], [4 * S, 0], [5 * S, -0.5, 'N⁺'], [6 * S, 0], [5 * S, -1.5], [6 * S, -1]], bonds: [[0, 1], [1, 2, 2], [1, 3], [3, 4], [4, 5], [5, 6], [6, 7], [6, 8], [6, 9]] } },
-    enkephalin: { name: 'Met-enkephalin', zh: '甲硫氨酸脑啡肽', kind: 'opioid peptide', formula: '5 amino acids', made: 'Cut from a larger protein, proenkephalin, and stored in vesicles.', acts: 'δ- and μ-opioid receptors (Gi).',
+    enkephalin: { name: 'Met-enkephalin', kind: 'opioid peptide', formula: '5 amino acids', made: 'Cut from a larger protein, proenkephalin, and stored in vesicles.', acts: 'δ- and μ-opioid receptors (Gi).',
       line: 'One of the brain’s own opioids. The first four amino acids are the “key” that opioid drugs imitate.', pep: 'YGGFM' },
-    endorphin: { name: 'β-Endorphin', zh: 'β-内啡肽', kind: 'opioid peptide', formula: '31 amino acids', made: 'Cut from the protein POMC in the hypothalamus and pituitary gland.', acts: 'μ-opioid receptors (Gi).',
+    endorphin: { name: 'β-Endorphin', kind: 'opioid peptide', formula: '31 amino acids', made: 'Cut from the protein POMC in the hypothalamus and pituitary gland.', acts: 'μ-opioid receptors (Gi).',
       line: 'Starts with the same four amino acids as enkephalin. Its name means “the morphine from inside”.', pep: 'YGGFMTSEKSQTPLVTLFKNAIIKNAYKKGE' },
-    anandamide: { name: 'Anandamide', zh: '花生四烯酸乙醇胺（大麻素）', kind: 'endocannabinoid (a lipid)', formula: 'C₂₂H₃₇NO₂', made: 'On demand, from a lipid of the cell membrane; it is not stored in vesicles.', acts: 'CB1 receptors (Gi), the receptors that THC from cannabis also uses.',
+    anandamide: { name: 'Anandamide', kind: 'endocannabinoid (a lipid)', formula: 'C₂₂H₃₇NO₂', made: 'On demand, from a lipid of the cell membrane; it is not stored in vesicles.', acts: 'CB1 receptors (Gi), the receptors that THC from cannabis also uses.',
       line: 'Named after the Sanskrit ananda, “bliss”. Placed in the accumbens hotspot it raises “liking”. Its cousin 2-AG is the better-established backward messenger at synapses.', skel: aea },
-    cortisol: { name: 'Cortisol', zh: '皮质醇', kind: 'steroid hormone', formula: 'C₂₁H₃₀O₅', made: 'From cholesterol, in the outer layer (cortex) of the adrenal gland, on a signal from the pituitary gland.', acts: 'Receptors inside cells, where it changes which genes are read.',
+    cortisol: { name: 'Cortisol', kind: 'steroid hormone', formula: 'C₂₁H₃₀O₅', made: 'From cholesterol, in the outer layer (cortex) of the adrenal gland, on a signal from the pituitary gland.', acts: 'Receptors inside cells, where it changes which genes are read.',
       line: 'The slow stress hormone: it rises over minutes and peaks after tens of minutes.', skel: { atoms: [[-S, 0.5], [0, 1], [S, 0.5], [S, -0.5], [0, -1], [-S, -0.5], [2 * S, 1], [3 * S, 0.5], [3 * S, -0.5], [2 * S, -1], [2 * S, -2], [3 * S, -2.5], [4 * S, -2], [4 * S, -1], [4.415, -0.691], [5.003, -1.5], [4.415, -2.309],
         [-2 * S, 1, 'O'], [S, -1.5], [S, -2.5, 'HO'], [4 * S, -3], [4.415, -3.309], [3.549, -3.809, 'O'], [5.281, -3.809], [5.281, -4.809, 'OH'], [5.45, -2.45, 'OH']],
         bonds: [[0, 1], [1, 2, 2], [2, 3], [3, 4], [4, 5], [5, 0], [2, 6], [6, 7], [7, 8], [8, 9], [9, 3], [9, 10], [10, 11], [11, 12], [12, 13], [13, 8], [13, 14], [14, 15], [15, 16], [16, 12], [0, 17, 2], [3, 18], [10, 19], [12, 20], [16, 21], [21, 22, 2], [21, 23], [23, 24], [16, 25]] } },
-    camp: { name: 'cAMP', zh: '环磷酸腺苷', kind: 'second messenger', formula: 'C₁₀H₁₂N₅O₆P', made: 'From ATP, by the enzyme adenylyl cyclase, when a Gs-coupled receptor is switched on.', acts: 'Protein kinase A (PKA), which then changes channels, enzymes and genes.',
+    camp: { name: 'cAMP', kind: 'second messenger', formula: 'C₁₀H₁₂N₅O₆P', made: 'From ATP, by the enzyme adenylyl cyclase, when a Gs-coupled receptor is switched on.', acts: 'Protein kinase A (PKA), which then changes channels, enzymes and genes.',
       line: 'The messenger inside the cell: the transmitter itself never enters.' },
-    ip3: { name: 'IP₃', zh: '三磷酸肌醇', kind: 'second messenger', formula: 'C₆H₁₅O₁₅P₃', made: 'Cut from a membrane lipid by phospholipase C, when a Gq-coupled receptor is switched on.', acts: 'Channels on the cell’s internal calcium store.',
+    ip3: { name: 'IP₃', kind: 'second messenger', formula: 'C₆H₁₅O₁₅P₃', made: 'Cut from a membrane lipid by phospholipase C, when a Gq-coupled receptor is switched on.', acts: 'Channels on the cell’s internal calcium store.',
       line: 'It tells the cell to let its stored calcium out.' }
   };
   /* amino acids by one-letter code, for the peptide drawings */
@@ -11922,108 +11904,108 @@ window.AWE = window.AWE || {};
 window.AWE = window.AWE || {};
 window.AWE.terms = [
   /* ---- awe and its neighbors ---- */
-  { t: 'awe', zh: '敬畏', ipa: '/ɔ/', g: 'feel', d: 'The feeling of meeting something so vast that your current picture of the world cannot hold it.',
+  { t: 'awe', ipa: '/ɔ/', g: 'feel', d: 'The feeling of meeting something so vast that your current picture of the world cannot hold it.',
     k: { p: [['awe', 'fear, dread', 'Old Norse agi']], lit: 'at first, fear before something greater; the sense of wonder came later', tip: 'Awful and awesome grew from the same root: awe has always had a bright side and a dark side.' } },
-  { t: 'vastness', zh: '宽广感', ipa: '/ˈvæstnəs/', g: 'feel', d: 'The first ingredient of awe: something far larger than your usual frame of reference, in size, number, time, skill or goodness.',
+  { t: 'vastness', ipa: '/ˈvæstnəs/', g: 'feel', d: 'The first ingredient of awe: something far larger than your usual frame of reference, in size, number, time, skill or goodness.',
     k: { p: [['vast', 'immense, empty, waste', 'Latin vastus']], lit: 'immensity', tip: 'Vast things are not only big in meters: a great idea or a great act can be vast.' } },
-  { t: 'need for accommodation', zh: '顺应的需要', ipa: '/əˌkɑməˈdeɪʃən/', g: 'feel', d: 'The second ingredient of awe: the experience does not fit your existing mental picture, so the picture has to change.',
+  { t: 'need for accommodation', ipa: '/əˌkɑməˈdeɪʃən/', g: 'feel', d: 'The second ingredient of awe: the experience does not fit your existing mental picture, so the picture has to change.',
     k: { p: [['ac-', 'to', 'Latin ad'], ['commod-', 'fitting', 'Latin commodus']], lit: 'making to fit', tip: 'From the psychologist Jean Piaget: assimilation fits the new thing into your picture; accommodation changes the picture to fit the thing.' } },
-  { t: 'schema', zh: '图式', ipa: '/ˈskimə/', g: 'feel', d: 'A mental framework built from experience that tells you what to expect: what a room is, how a morning goes.',
+  { t: 'schema', ipa: '/ˈskimə/', g: 'feel', d: 'A mental framework built from experience that tells you what to expect: what a room is, how a morning goes.',
     k: { p: [['schema', 'shape, plan', 'Greek skhema']], lit: 'a plan in the mind', tip: 'Awe is what you feel when a schema is too small.' } },
-  { t: 'small self', zh: '小我', ipa: '/smɔl sɛlf/', g: 'feel', d: 'The sense, during awe, that you and your concerns are small and that you are part of something larger.' },
-  { t: 'sublime', zh: '崇高', ipa: '/səˈblaɪm/', g: 'feel', d: 'An older word for the awe-inspiring: greatness that mixes delight with a trace of terror.',
+  { t: 'small self', ipa: '/smɔl sɛlf/', g: 'feel', d: 'The sense, during awe, that you and your concerns are small and that you are part of something larger.' },
+  { t: 'sublime', ipa: '/səˈblaɪm/', g: 'feel', d: 'An older word for the awe-inspiring: greatness that mixes delight with a trace of terror.',
     k: { p: [['sub-', 'up to', 'Latin sub'], ['-lime', 'the lintel, the top of a doorway', 'Latin limen']], lit: 'raised up to the lintel: lofty', tip: 'Edmund Burke and Immanuel Kant wrote about the sublime in the 1700s; today’s awe research picks up their question.' } },
-  { t: 'pleasure', zh: '愉悦', ipa: '/ˈplɛʒər/', g: 'feel', d: 'The “liking” of something good.' },
-  { t: 'wonder', zh: '惊奇', ipa: '/ˈwʌndər/', g: 'feel', d: 'The pull to explore and understand something new.' },
-  { t: 'amazement', zh: '惊叹', ipa: '/əˈmeɪzmənt/', g: 'feel', d: 'Strong surprise at something you had not predicted.',
+  { t: 'pleasure', ipa: '/ˈplɛʒər/', g: 'feel', d: 'The “liking” of something good.' },
+  { t: 'wonder', ipa: '/ˈwʌndər/', g: 'feel', d: 'The pull to explore and understand something new.' },
+  { t: 'amazement', ipa: '/əˈmeɪzmənt/', g: 'feel', d: 'Strong surprise at something you had not predicted.',
     k: { p: [['a-', 'thoroughly', 'Old English'], ['maze', 'to bewilder, to confuse', 'Old English masian']], lit: 'thoroughly bewildered', tip: 'To be amazed is to be lost in a maze for a moment.' } },
-  { t: 'amusement', zh: '愉快，好笑', ipa: '/əˈmjuzmənt/', g: 'feel', d: 'Finding something funny: a harmless break of expectation.',
+  { t: 'amusement', ipa: '/əˈmjuzmənt/', g: 'feel', d: 'Finding something funny: a harmless break of expectation.',
     k: { p: [['a-', 'at', 'French à'], ['muse', 'to stare, to gape', 'Old French muser']], lit: 'made to stare', tip: 'Its first meaning was “to distract”; the laughing sense came later.' } },
-  { t: 'prosocial behavior', zh: '亲社会行为', ipa: '/proʊˈsoʊʃəl bɪˈheɪvjər/', g: 'feel', d: 'Acting for the good of others: helping, sharing, cooperating.',
+  { t: 'prosocial behavior', ipa: '/proʊˈsoʊʃəl bɪˈheɪvjər/', g: 'feel', d: 'Acting for the good of others: helping, sharing, cooperating.',
     k: { p: [['pro-', 'for', 'Latin pro'], ['social', 'of companions', 'Latin socius, companion']], lit: 'for one’s companions', tip: 'The opposite of antisocial.' } },
-  { t: 'overview effect', zh: '总观效应', ipa: '/ˈoʊvərˌvju ɪˈfɛkt/', g: 'feel', d: 'The awe and lasting change of outlook that astronauts report after seeing the Earth from space.' },
-  { t: 'default mode network', zh: '默认模式网络', ipa: '/dɪˈfɔlt moʊd ˈnɛtˌwɝk/', g: 'feel', d: 'A set of regions (medial prefrontal cortex, posterior cingulate cortex, angular gyrus) that is most active when the mind turns inward: daydreaming, remembering, thinking about yourself.',
+  { t: 'overview effect', ipa: '/ˈoʊvərˌvju ɪˈfɛkt/', g: 'feel', d: 'The awe and lasting change of outlook that astronauts report after seeing the Earth from space.' },
+  { t: 'default mode network', ipa: '/dɪˈfɔlt moʊd ˈnɛtˌwɝk/', g: 'feel', d: 'A set of regions (medial prefrontal cortex, posterior cingulate cortex, angular gyrus) that is most active when the mind turns inward: daydreaming, remembering, thinking about yourself.',
     k: { p: [['default', 'what runs when nothing else is asked for', ''], ['mode', 'a way of working', ''], ['network', 'regions that are active together', '']], lit: 'the network the brain falls back to at rest', tip: 'It quiets when a task, or awe, pulls attention outward.' } },
-  { t: 'prediction error', zh: '预测误差', ipa: '/prɪˈdɪkʃən ˈɛrər/', g: 'feel', d: 'The difference between what the brain expected and what happened. A large one feels like surprise.' },
+  { t: 'prediction error', ipa: '/prɪˈdɪkʃən ˈɛrər/', g: 'feel', d: 'The difference between what the brain expected and what happened. A large one feels like surprise.' },
 
   /* ---- signals and molecules ---- */
-  { t: 'neurotransmitter', zh: '神经递质', ipa: '/ˌnʊroʊˈtrænzmɪtər/', g: 'mol', d: 'A molecule that one neuron releases to signal to another cell.',
+  { t: 'neurotransmitter', ipa: '/ˌnʊroʊˈtrænzmɪtər/', g: 'mol', d: 'A molecule that one neuron releases to signal to another cell.',
     k: { p: [['neuro-', 'nerve', 'Greek neuron'], ['transmitter', 'sender across', 'Latin trans, across + mittere, to send']], lit: 'what a nerve sends across the gap', tip: 'Neuro- always means nerve.' } },
-  { t: 'receptor', zh: '受体', ipa: '/rɪˈsɛptər/', g: 'mol', d: 'A protein that a signaling molecule fits, like a key in a lock.',
+  { t: 'receptor', ipa: '/rɪˈsɛptər/', g: 'mol', d: 'A protein that a signaling molecule fits, like a key in a lock.',
     k: { p: [['receptor', 'receiver', 'Latin recipere, to receive']], lit: 'a receiver', tip: 'The same transmitter can do opposite things on different receptors.' } },
-  { t: 'ion channel', zh: '离子通道', ipa: '/ˈaɪɑn ˈtʃænəl/', g: 'mol', d: 'A protein pore in the membrane that lets charged atoms (ions) through when it opens. Some are receptors that open when a transmitter binds.',
+  { t: 'ion channel', ipa: '/ˈaɪɑn ˈtʃænəl/', g: 'mol', d: 'A protein pore in the membrane that lets charged atoms (ions) through when it opens. Some are receptors that open when a transmitter binds.',
     k: { p: [['ion', 'going', 'Greek ion'], ['channel', 'a pipe, a passage', 'Latin canalis']], lit: 'a passage for the “goers”, the charged atoms that move in an electric field', tip: 'Fast: open within a thousandth of a second.' } },
-  { t: 'G protein', zh: 'G 蛋白', ipa: '/ˈdʒi ˌproʊtin/', g: 'mol', d: 'A switch protein just inside the membrane that carries a receptor’s message into the cell. The three main kinds here are Gs, Gi and Gq.',
+  { t: 'G protein', ipa: '/ˈdʒi ˌproʊtin/', g: 'mol', d: 'A switch protein just inside the membrane that carries a receptor’s message into the cell. The three main kinds here are Gs, Gi and Gq.',
     k: { p: [['G', 'guanine nucleotide: it is on while it holds GTP', '']], lit: 'the protein that binds GTP', tip: 'Gs speeds up cAMP, Gi inhibits it, Gq releases calcium.' } },
-  { t: 'second messenger', zh: '第二信使', ipa: '/ˈsɛkənd ˈmɛsəndʒər/', g: 'mol', d: 'A small molecule made inside the cell after a receptor is switched on, such as cAMP, IP₃ or calcium. It carries the message onward.',
+  { t: 'second messenger', ipa: '/ˈsɛkənd ˈmɛsəndʒər/', g: 'mol', d: 'A small molecule made inside the cell after a receptor is switched on, such as cAMP, IP₃ or calcium. It carries the message onward.',
     k: { p: [], lit: 'the first messenger is the transmitter outside the cell; the second works inside', tip: 'The transmitter never enters the cell: it rings the doorbell, and the second messenger answers.' } },
-  { t: 'long-term potentiation', zh: '长时程增强', ipa: '/ˌlɔŋ tɝm pəˌtɛnʃiˈeɪʃən/', g: 'mol', d: 'A lasting increase in the strength of a synapse after strong use: a cellular basis of memory.',
+  { t: 'long-term potentiation', ipa: '/ˌlɔŋ tɝm pəˌtɛnʃiˈeɪʃən/', g: 'mol', d: 'A lasting increase in the strength of a synapse after strong use: a cellular basis of memory.',
     k: { p: [['potentiation', 'making more powerful', 'Latin potentia, power']], lit: 'a long-lasting gain in power', tip: 'Usually shortened to LTP.' } },
-  { t: 'hedonic hotspot', zh: '快感热点', ipa: '/hɪˈdɑnɪk ˈhɑtˌspɑt/', g: 'mol', d: 'A small site in the brain where opioid or cannabinoid signals increase the “liking” of a pleasant sensation.',
+  { t: 'hedonic hotspot', ipa: '/hɪˈdɑnɪk ˈhɑtˌspɑt/', g: 'mol', d: 'A small site in the brain where opioid or cannabinoid signals increase the “liking” of a pleasant sensation.',
     k: { p: [['hedonic', 'of pleasure', 'Greek hedone, pleasure']], lit: 'a spot that turns pleasure up', tip: 'Hedonism comes from the same word.' } },
-  { t: 'dopamine', zh: '多巴胺', ipa: '/ˈdoʊpəmin/', g: 'mol', d: 'A transmitter that marks what is worth pursuing and remembering.',
+  { t: 'dopamine', ipa: '/ˈdoʊpəmin/', g: 'mol', d: 'A transmitter that marks what is worth pursuing and remembering.',
     k: { p: [['DOPA', 'the amino acid it is made from', ''], ['amine', 'a molecule with a nitrogen group', 'from ammonia']], lit: 'the amine made from DOPA', tip: 'In rats it drives “wanting”, not “liking”; in people the split is less clean.' } },
-  { t: 'norepinephrine', zh: '去甲肾上腺素', ipa: '/ˌnɔrɛpəˈnɛfrən/', g: 'mol', d: 'The alerting transmitter of the locus coeruleus and of sympathetic nerves. Also called noradrenaline.',
+  { t: 'norepinephrine', ipa: '/ˌnɔrɛpəˈnɛfrən/', g: 'mol', d: 'The alerting transmitter of the locus coeruleus and of sympathetic nerves. Also called noradrenaline.',
     k: { p: [['nor-', 'the form without one methyl group', ''], ['epi-', 'upon', 'Greek epi'], ['nephr-', 'kidney', 'Greek nephros'], ['-ine', 'ending for amines', '']], lit: 'the amine of the gland that sits upon the kidney, minus a methyl group', tip: 'Epi-nephr (Greek) and ad-renal (Latin) both mean “on the kidney”: epinephrine and adrenaline are one molecule.' } },
-  { t: 'adrenaline', zh: '肾上腺素', ipa: '/əˈdrɛnələn/', g: 'mol', d: 'The fast stress hormone released by the adrenal glands. Also called epinephrine.',
+  { t: 'adrenaline', ipa: '/əˈdrɛnələn/', g: 'mol', d: 'The fast stress hormone released by the adrenal glands. Also called epinephrine.',
     k: { p: [['ad-', 'at, near', 'Latin ad'], ['renal', 'of the kidney', 'Latin renes'], ['-ine', 'ending for amines', '']], lit: 'the amine from the gland near the kidney', tip: 'Seconds, not minutes: the fast arm of the stress response.' } },
-  { t: 'cortisol', zh: '皮质醇', ipa: '/ˈkɔrtəˌsɔl/', g: 'mol', d: 'The slow stress hormone of the adrenal cortex; it rises over minutes and peaks after tens of minutes.',
+  { t: 'cortisol', ipa: '/ˈkɔrtəˌsɔl/', g: 'mol', d: 'The slow stress hormone of the adrenal cortex; it rises over minutes and peaks after tens of minutes.',
     k: { p: [['cortis-', 'of the cortex, the outer layer of the adrenal gland', 'Latin cortex, bark'], ['-ol', 'ending for an alcohol group', '']], lit: 'the alcohol from the adrenal cortex', tip: 'The brain has a cortex and so does the adrenal gland: both are “bark”.' } },
-  { t: 'opioid peptide', zh: '阿片肽', ipa: '/ˈoʊpiˌɔɪd ˈpɛpˌtaɪd/', g: 'mol', d: 'The body’s own morphine-like signals, such as enkephalins and β-endorphin. They are short chains of amino acids.',
+  { t: 'opioid peptide', ipa: '/ˈoʊpiˌɔɪd ˈpɛpˌtaɪd/', g: 'mol', d: 'The body’s own morphine-like signals, such as enkephalins and β-endorphin. They are short chains of amino acids.',
     k: { p: [['opi-', 'opium, the sap of the poppy', 'Greek opion'], ['-oid', 'like', 'Greek -oeides'], ['peptide', 'a short chain of amino acids', 'Greek peptos, digested']], lit: 'an opium-like chain of amino acids', tip: 'Enkephalin = “in the head”; endorphin = “the morphine from within”.' } },
-  { t: 'endocannabinoid', zh: '内源性大麻素', ipa: '/ˌɛndoʊkəˈnæbəˌnɔɪd/', g: 'mol', d: 'A lipid signal made by the body that acts on the same receptors as cannabis, for example anandamide.',
+  { t: 'endocannabinoid', ipa: '/ˌɛndoʊkəˈnæbəˌnɔɪd/', g: 'mol', d: 'A lipid signal made by the body that acts on the same receptors as cannabis, for example anandamide.',
     k: { p: [['endo-', 'within', 'Greek endon'], ['cannabin-', 'cannabis', ''], ['-oid', 'like', 'Greek -oeides']], lit: 'the cannabis-like signal from within', tip: 'Made on demand from the cell membrane, not stored in vesicles.' } },
-  { t: 'glutamate', zh: '谷氨酸', ipa: '/ˈɡlutəˌmeɪt/', g: 'mol', d: 'The brain’s main excitatory transmitter.',
+  { t: 'glutamate', ipa: '/ˈɡlutəˌmeɪt/', g: 'mol', d: 'The brain’s main excitatory transmitter.',
     k: { p: [['glut-', 'gluten, the wheat protein it was first found in', 'Latin gluten, glue'], ['-amate', 'an amino acid in its charged form', '']], lit: 'the amino acid from gluten', tip: 'Glutamate = go.' } },
-  { t: 'sympathetic nervous system', zh: '交感神经系统', ipa: '/ˌsɪmpəˈθɛtɪk ˈnɝvəs ˈsɪstəm/', g: 'mol', d: 'The part of the body’s automatic nervous system that prepares for action: faster heart, wide pupils, goosebumps.',
+  { t: 'sympathetic nervous system', ipa: '/ˌsɪmpəˈθɛtɪk ˈnɝvəs ˈsɪstəm/', g: 'mol', d: 'The part of the body’s automatic nervous system that prepares for action: faster heart, wide pupils, goosebumps.',
     k: { p: [['sym-', 'with, together', 'Greek syn'], ['pathetic', 'of feeling', 'Greek pathos']], lit: 'the nerves that make the organs “feel together”', tip: 'Its partner, the parasympathetic system, rests and digests.' } },
-  { t: 'piloerection', zh: '立毛（起鸡皮疙瘩）', ipa: '/ˌpaɪloʊɪˈrɛkʃən/', g: 'mol', d: 'Goosebumps: tiny muscles pull the body hairs upright.',
+  { t: 'piloerection', ipa: '/ˌpaɪloʊɪˈrɛkʃən/', g: 'mol', d: 'Goosebumps: tiny muscles pull the body hairs upright.',
     k: { p: [['pilo-', 'hair', 'Latin pilus'], ['erection', 'raising', 'Latin erigere, to raise']], lit: 'hair raising', tip: 'In a furry animal it traps warm air and makes the body look bigger.' } },
-  { t: 'interleukin-6', zh: '白细胞介素-6', ipa: '/ˌɪntərˈlukən sɪks/', g: 'mol', d: 'A signaling protein of the immune system; high levels are a sign of inflammation.',
+  { t: 'interleukin-6', ipa: '/ˌɪntərˈlukən sɪks/', g: 'mol', d: 'A signaling protein of the immune system; high levels are a sign of inflammation.',
     k: { p: [['inter-', 'between', 'Latin inter'], ['leuk-', 'white (blood cells)', 'Greek leukos'], ['-in', 'ending for proteins', '']], lit: 'a signal between white blood cells', tip: 'Usually written IL-6.' } },
-  { t: 'psilocybin', zh: '裸盖菇素', ipa: '/ˌsaɪləˈsaɪbən/', g: 'mol', d: 'The psychedelic compound of “magic” mushrooms; in the body it becomes psilocin, which acts on serotonin 5-HT2A receptors.',
+  { t: 'psilocybin', ipa: '/ˌsaɪləˈsaɪbən/', g: 'mol', d: 'The psychedelic compound of “magic” mushrooms; in the body it becomes psilocin, which acts on serotonin 5-HT2A receptors.',
     k: { p: [['psilo-', 'bare', 'Greek psilos'], ['-cyb-', 'head', 'Greek kybe'], ['-in', 'ending for a compound', '']], lit: 'the compound of Psilocybe, the “bare-headed” mushroom', tip: 'People who take it in studies often describe awe.' } },
 
   /* ---- light and the eye ---- */
-  { t: 'retina', zh: '视网膜', ipa: '/ˈrɛtənə/', g: 'light', d: 'The layer of light-sensing cells and neurons at the back of the eye.',
+  { t: 'retina', ipa: '/ˈrɛtənə/', g: 'light', d: 'The layer of light-sensing cells and neurons at the back of the eye.',
     k: { p: [['retina', 'net', 'Latin rete']], lit: 'the net at the back of the eye', tip: 'It is part of the brain, grown outward.' } },
-  { t: 'rods and cones', zh: '视杆细胞和视锥细胞', ipa: '/rɑdz ænd koʊnz/', g: 'light', d: 'The two kinds of photoreceptor for seeing. Rods work in dim light without color; cones work in bright light and give color and detail.',
+  { t: 'rods and cones', ipa: '/rɑdz ænd koʊnz/', g: 'light', d: 'The two kinds of photoreceptor for seeing. Rods work in dim light without color; cones work in bright light and give color and detail.',
     k: { p: [], lit: 'named for their shapes under the microscope', tip: 'Cones for color.' } },
-  { t: 'melanopsin', zh: '黑视蛋白', ipa: '/ˌmɛləˈnɑpsən/', g: 'light', d: 'The light-sensing pigment in a small group of retinal ganglion cells that tell the brain how bright the world is. It is most sensitive to blue light.',
+  { t: 'melanopsin', ipa: '/ˌmɛləˈnɑpsən/', g: 'light', d: 'The light-sensing pigment in a small group of retinal ganglion cells that tell the brain how bright the world is. It is most sensitive to blue light.',
     k: { p: [['melan-', 'dark, black', 'Greek melas'], ['opsin', 'a light-sensing protein', 'Greek opsis, sight']], lit: 'the opsin first found in dark pigment cells of frog skin', tip: 'It does not help you see shapes; it sets your clock.' } },
-  { t: 'phototransduction', zh: '光转导', ipa: '/ˌfoʊtoʊtrænzˈdʌkʃən/', g: 'light', d: 'The chain of chemical steps that turns light into an electrical signal in a photoreceptor.',
+  { t: 'phototransduction', ipa: '/ˌfoʊtoʊtrænzˈdʌkʃən/', g: 'light', d: 'The chain of chemical steps that turns light into an electrical signal in a photoreceptor.',
     k: { p: [['photo-', 'light', 'Greek phos'], ['trans-', 'across', 'Latin trans'], ['duction', 'leading', 'Latin ducere, to lead']], lit: 'leading light across into a nerve signal', tip: 'Light makes rods and cones release less transmitter, not more.' } },
-  { t: 'Rayleigh scattering', zh: '瑞利散射', ipa: '/ˈreɪli ˈskætərɪŋ/', g: 'light', d: 'The scattering of light by air molecules, far stronger for blue than for red. It makes the sky blue and the low sun red.',
+  { t: 'Rayleigh scattering', ipa: '/ˈreɪli ˈskætərɪŋ/', g: 'light', d: 'The scattering of light by air molecules, far stronger for blue than for red. It makes the sky blue and the low sun red.',
     k: { p: [['Rayleigh', 'Lord Rayleigh (John William Strutt), who explained it in 1871', '']], lit: 'scattering as described by Rayleigh', tip: 'Short waves scatter most: blue is scattered about five times more than red.' } },
-  { t: 'illuminance', zh: '照度', ipa: '/ɪˈlumənəns/', g: 'light', d: 'How much light falls on a surface, measured in lux.',
+  { t: 'illuminance', ipa: '/ɪˈlumənəns/', g: 'light', d: 'How much light falls on a surface, measured in lux.',
     k: { p: [['illumin-', 'to light up', 'Latin lumen, light'], ['lux', 'light', 'Latin lux']], lit: 'the amount of lighting-up', tip: 'Full moon: about 0.1 lux. Sunrise: about 400. Noon sun: about 100,000.' } },
-  { t: 'twilight', zh: '晨昏蒙影', ipa: '/ˈtwaɪˌlaɪt/', g: 'light', d: 'The time when the sun is below the horizon but the sky is still lit. Civil twilight runs until the sun is 6 degrees below.',
+  { t: 'twilight', ipa: '/ˈtwaɪˌlaɪt/', g: 'light', d: 'The time when the sun is below the horizon but the sky is still lit. Civil twilight runs until the sun is 6 degrees below.',
     k: { p: [['twi-', 'two, half', 'Old English'], ['light', '', '']], lit: 'half light', tip: 'The “blue hour” falls in civil twilight.' } },
-  { t: 'circadian rhythm', zh: '昼夜节律', ipa: '/sɝˈkeɪdiən ˈrɪðəm/', g: 'light', d: 'The roughly 24-hour cycle of sleep, body temperature and hormones, kept by an internal clock and set each day by light.',
+  { t: 'circadian rhythm', ipa: '/sɝˈkeɪdiən ˈrɪðəm/', g: 'light', d: 'The roughly 24-hour cycle of sleep, body temperature and hormones, kept by an internal clock and set each day by light.',
     k: { p: [['circa', 'about', 'Latin circa'], ['-dian', 'day', 'Latin dies']], lit: 'about a day', tip: 'The clock runs slightly off 24 hours, so morning light resets it every day.' } },
-  { t: 'melatonin', zh: '褪黑素', ipa: '/ˌmɛləˈtoʊnən/', g: 'light', d: 'A hormone released by the pineal gland during the body clock’s night. Light at night suppresses it.',
+  { t: 'melatonin', ipa: '/ˌmɛləˈtoʊnən/', g: 'light', d: 'A hormone released by the pineal gland during the body clock’s night. Light at night suppresses it.',
     k: { p: [['mela-', 'from melanin, the dark pigment', 'Greek melas, black'], ['-tonin', 'from serotonin, which it is made from', '']], lit: 'the serotonin relative that pales dark pigment cells', tip: 'Named in 1958 after it lightened frog skin.' } },
-  { t: 'horizon', zh: '地平线', ipa: '/həˈraɪzən/', g: 'light', d: 'The line where the ground or sea appears to meet the sky.',
+  { t: 'horizon', ipa: '/həˈraɪzən/', g: 'light', d: 'The line where the ground or sea appears to meet the sky.',
     k: { p: [['horizon', 'bounding, limiting', 'Greek horizein, to bound']], lit: 'the bounding circle of what you can see', tip: 'Its distance grows with the square root of your eye height.' } },
 
   /* ---- space and architecture ---- */
-  { t: 'vista space', zh: '远景空间', ipa: '/ˈvɪstə speɪs/', g: 'space', d: 'A space that looks larger than your body yet can be seen from one spot: a room, a valley, the sky.',
+  { t: 'vista space', ipa: '/ˈvɪstə speɪs/', g: 'space', d: 'A space that looks larger than your body yet can be seen from one spot: a room, a valley, the sky.',
     k: { p: [['vista', 'a view, a sight', 'Italian vista, from vedere, to see']], lit: 'the space of one view', tip: 'One of four classes of space by size, with figural, environmental and geographical space.' } },
-  { t: 'place cell', zh: '位置细胞', ipa: '/pleɪs sɛl/', g: 'space', d: 'A hippocampal neuron that fires when the animal is in one particular spot.' },
-  { t: 'grid cell', zh: '网格细胞', ipa: '/ɡrɪd sɛl/', g: 'space', d: 'An entorhinal neuron that fires at many spots forming a regular triangular grid across the floor: a built-in coordinate system.' },
-  { t: 'isovist', zh: '等视域', ipa: '/ˈaɪsoʊˌvɪst/', g: 'space', d: 'Everything that can be seen from one point in a building or a city.',
+  { t: 'place cell', ipa: '/pleɪs sɛl/', g: 'space', d: 'A hippocampal neuron that fires when the animal is in one particular spot.' },
+  { t: 'grid cell', ipa: '/ɡrɪd sɛl/', g: 'space', d: 'An entorhinal neuron that fires at many spots forming a regular triangular grid across the floor: a built-in coordinate system.' },
+  { t: 'isovist', ipa: '/ˈaɪsoʊˌvɪst/', g: 'space', d: 'Everything that can be seen from one point in a building or a city.',
     k: { p: [['iso-', 'equal, same', 'Greek isos'], ['vist', 'view', 'Italian vista']], lit: 'the field of one view', tip: 'Its area and longest sight line are measures of openness.' } },
-  { t: 'viewshed', zh: '可视域', ipa: '/ˈvjuˌʃɛd/', g: 'space', d: 'The part of a landscape visible from one point; the outdoor relative of the isovist, computed in GIS from a terrain model.',
+  { t: 'viewshed', ipa: '/ˈvjuˌʃɛd/', g: 'space', d: 'The part of a landscape visible from one point; the outdoor relative of the isovist, computed in GIS from a terrain model.',
     k: { p: [['view', '', ''], ['shed', 'a dividing ridge, as in watershed', 'Old English sceadan, to divide']], lit: 'the land that “drains” to your eye', tip: 'Built on the model of watershed.' } },
-  { t: 'prospect and refuge', zh: '瞭望与庇护', ipa: '/ˈprɑspɛkt ænd ˈrɛfjudʒ/', g: 'space', d: 'The idea that people like places with a wide view (prospect) seen from a protected spot (refuge).',
+  { t: 'prospect and refuge', ipa: '/ˈprɑspɛkt ænd ˈrɛfjudʒ/', g: 'space', d: 'The idea that people like places with a wide view (prospect) seen from a protected spot (refuge).',
     k: { p: [['prospect', 'a looking forward', 'Latin prospicere'], ['refuge', 'a fleeing back', 'Latin refugere']], lit: 'to see without being seen', tip: 'A cave mouth, a balcony, a window seat.' } },
-  { t: 'nave', zh: '中殿', ipa: '/neɪv/', g: 'space', d: 'The long central hall of a church, where the people stand or sit.',
+  { t: 'nave', ipa: '/neɪv/', g: 'space', d: 'The long central hall of a church, where the people stand or sit.',
     k: { p: [['nave', 'ship', 'Latin navis']], lit: 'the ship of the church', tip: 'Look up: the vault is an upturned hull.' } },
-  { t: 'vault', zh: '拱顶', ipa: '/vɔlt/', g: 'space', d: 'An arched ceiling of stone or brick.',
+  { t: 'vault', ipa: '/vɔlt/', g: 'space', d: 'An arched ceiling of stone or brick.',
     k: { p: [['vault', 'rolled, turned', 'Latin volvere, to roll']], lit: 'a ceiling that turns over in an arch', tip: 'Gothic vaults are pointed, which lets them rise higher on thinner walls.' } },
-  { t: 'clerestory', zh: '高侧窗', ipa: '/ˈklɪrˌstɔri/', g: 'space', d: 'The top level of a church wall, with windows that light the nave from above.',
+  { t: 'clerestory', ipa: '/ˈklɪrˌstɔri/', g: 'space', d: 'The top level of a church wall, with windows that light the nave from above.',
     k: { p: [['clere', 'clear, bright', 'Middle English'], ['story', 'a level of a building', '']], lit: 'the bright story', tip: 'Light from above leads the eyes upward.' } },
-  { t: 'reverberation time', zh: '混响时间', ipa: '/rɪˌvɝbəˈreɪʃən taɪm/', g: 'space', d: 'The time a sound takes, after it stops, to fade to a millionth of its strength (60 decibels): roughly to silence. Larger and harder rooms have longer times.',
+  { t: 'reverberation time', ipa: '/rɪˌvɝbəˈreɪʃən taɪm/', g: 'space', d: 'The time a sound takes, after it stops, to fade to a millionth of its strength (60 decibels): roughly to silence. Larger and harder rooms have longer times.',
     k: { p: [['re-', 'back', 'Latin re-'], ['verberation', 'striking, beating', 'Latin verberare']], lit: 'sound beaten back by the walls', tip: 'A bedroom: half a second. A cathedral: seven seconds or more.' } }
 ];
 </script>
@@ -13077,59 +13059,59 @@ window.AWE.weeks = [
   { n: 1, part: 'Encounter', title: 'Have you experienced awe?', q: 'What is it like, and what would we need to agree on before we can study it?', open: 'dawn', before: 'Before class: Play Dawn with headphones in a dim room and rate it before you read anything. Then read Keltner and Haidt (2003) first.',
     see: [['feel', 'Experience: any two scenes'], ['awe', 'What awe is: two ingredients']], read: [['keltner2003', 'What are the two appraisals, and which sources of awe do the authors list that are not nature?'], ['shiota2007', 'How did the first experiments produce awe, and what did they measure?']],
     discuss: ['Describe one experience of awe from your own life. Was it pleasure, wonder, fear, amazement or amusement? Was its effect fleeting or lasting?', 'The class rated the same scene differently. Is that noise, or is it the phenomenon?'], do: 'Rate two scenes in class before any discussion. Start a two-week awe diary: when, where, with whom, and which of the five words fits.', due: 'Nothing yet. Notice what you are curious about.',
-    zh: '第一周先体验，再定义。关灯播放 Dawn，全程不讲解；学生先独立打分，再讨论课程简介里的问题：awe 是 pleasure、wonder、fear、amazement 还是 amusement？布置两周的“awe 日记”。' },
+    tn: 'In the first week, experience first and define afterwards. Play Dawn with the lights off and no commentary; students rate it alone first, then discuss the question from the course blurb: is awe pleasure, wonder, fear, amazement or amusement? Assign a two-week awe diary.' },
   { n: 2, part: 'Encounter', title: 'A history of the idea', q: 'How did a word for terror become a word for wonder, and what did philosophers know before psychologists arrived?', open: 'storm', before: 'Before class: Play The storm and rate it. If you press Too close, note the distance. Then read the Burke sections first.',
     see: [['ideas-history', 'History: from wonder to the scanner'], ['ideas-lenses', 'Many lenses: the storm']], read: [['burke1757', 'Read Part II, the sections on terror, obscurity, power and vastness. Why does Burke root the sublime in terror, and what is the role of distance?'], ['kant1790', 'Read sections 23 to 29, the Analytic of the Sublime. Where is the sublime for Kant: in the storm or in the mind?'], ['arcangeli2020', 'Which of the seven possible relations between awe and the sublime do you find most convincing?']],
     discuss: ['Burke says terror delights only at a certain distance. At what distance did you press “Too close” in the storm scene?', 'Adam Smith separates wonder, surprise and admiration. Do those three map onto wonder, amazement and awe?'], do: 'Words for awe: each student brings the word for awe in a language they know and what it is built from.', due: 'Browse the 18 open questions in Course, Projects.',
-    zh: '用 The storm 场景讨论 Burke 和 Kant 的“安全距离”。让学生比较各自按下“Too close”的距离。语言活动：每人带来一种语言里表示 awe 的词（如中文“敬畏”= 敬 + 畏）。' },
+    tn: 'Use The storm to discuss the “safe distance” of Burke and Kant. Have students compare the distances at which each of them pressed “Too close”. Language activity: everyone brings a word for awe from one language (for example the Chinese 敬畏 = 敬 respect + 畏 fear).' },
   { n: 3, part: 'Encounter', title: 'How do you measure a feeling?', q: 'What do scales, faces, goosebumps and scanners each capture, and what does each miss?', open: null, before: 'Before class: No scene this week. Read Yaden and colleagues (2019) first. Their scale has 30 items rated 1 to 7, so a total runs from 30 to 210.',
     see: [['faces', 'Face and body: the recognition game'], ['evidence', 'Library: six questions for any study'], ['society-effects', 'What awe does: the effect-size explorer'], ['ideas-theory', 'Theories: what each measure captures and misses']], read: [['yaden2019', 'The scale asks about vastness and feeling small. If you used it to test whether awe involves vastness, could the answer ever be no?'], ['mcphetres2021', 'What did the camera see, and what did people say?'], ['barrett2019', 'What are the four tests a facial expression would have to pass?']],
     discuss: ['Your own confusion table from the face game: which feelings did the class mix up?', 'Only about a third of reported goosebumps could be seen on the skin. Which should we trust: the report or the camera?'], do: 'Play the recognition game and pool the class’s confusion tables. Use the effect-size explorer to find how many people a study needs.', due: 'One paragraph: a question about awe you would like answered. Form groups of two or three.',
-    zh: '测量周。先做面孔识别游戏，汇总全班的混淆矩阵；再讲自我报告、鸡皮疙瘩（只有约 32% 可被证实）、脑成像各自的局限。用 effect-size explorer 让学生体会样本量。' },
+    tn: 'Measurement week. Play the face recognition game first and pool the class confusion matrix; then cover the limits of self-report, of goosebumps (only about 32 percent can be confirmed) and of brain imaging. Use the effect-size explorer so students get a feel for sample size.' },
   { n: 4, part: 'In you', title: 'The brain in awe', q: 'Is there an awe network, and how would we know?', open: 'scale', before: 'Before class: Play Scale and rate it. Then read van Elk and colleagues (2019) first.',
     see: [['brain', 'Brain: six feelings, one brain'], ['ideas-theory', 'Theories: what each predicts'], ['space-scale', 'Scale: how far can you see?']], read: [['vanelk2019', 'What was compared with what, and what would a skeptic say about the default mode result?'], ['vessel2012', 'What did the default mode network do for the most moving paintings? Compare with van Elk.'], ['guan2019', 'What can a correlation between gray matter and a questionnaire tell us, with 62 people?']],
     discuss: ['Four EEG studies of awe report four different patterns. What should a reader conclude?', 'Can you feel vastness while lying in a scanner tube?'], do: 'Begin with a 20-minute primer on what a nerve cell, a synapse and a brain scan are, using the folds How to read this view (Brain) and How to read the picture (Molecules). In the 3D brain, list the regions that awe shares with each of the five neighbors. Which region appears most often?', due: 'Annotated list of five primary papers for your question.',
-    zh: '大脑周。重点不是“awe 中枢”，而是证据的薄弱：一项 fMRI 研究（32 人）、四项结论各不相同的 EEG 研究。让学生在 3D 大脑里统计各情绪共用的脑区。' },
+    tn: 'Brain week. The point is not an “awe center” but how thin the evidence is: one fMRI study (32 people) and four EEG studies with differing conclusions. Have students count, in the 3D brain, the regions shared across emotions.' },
   { n: 5, part: 'In you', title: 'Pleasure and amusement', q: 'What do opioids and dopamine do in pleasure and laughter, and do chills belong to awe?', open: 'voices', before: 'Before class: Play Many voices and rate it. Then read Salimpoor and colleagues (2011) first.',
     see: [['mol-pleasure', 'Molecules: pleasure, then amusement'], ['brain-pleasure', 'Brain: pleasure, then amusement']], read: [['salimpoor2011', 'What can PET show about timing, and what can it not?'], ['ferreri2019', 'Why is pushing dopamine both up and down stronger evidence than a correlation?'], ['manninen2017', 'What was measured, and what did laughing together change?']],
     discuss: ['Two later studies blocked opioid receptors and found music pleasure unchanged (Laeng 2021; Mas-Herrero 2023). What does that do to the claim that chills are endorphins?', 'Is being moved by a crowd awe, or a different feeling?'], do: 'In Molecules, follow the pleasure synapse and the amusement synapse step by step.', due: 'Draft research question and hypothesis.',
-    zh: '分子机制第一部分：“喜欢”与“想要”、阿片与多巴胺、笑。用 Many voices 场景引出集体同步。强调方法：PET 置换、药物双向操纵各能证明什么。' },
+    tn: 'Molecular mechanisms, part one: “liking” and “wanting”, opioids and dopamine, laughter. Use the Many voices scene to introduce collective synchrony. Stress method: what PET displacement and two-way drug manipulation can each show.' },
   { n: 6, part: 'In you', title: 'Wonder and amazement', q: 'How do novelty and surprise change what the brain learns?', open: 'scale', before: 'Before class: Play Scale again and rate it again. Your week 4 rating is kept. Then read Gruber and colleagues (2014) first.',
     see: [['mol-wonder', 'Molecules: wonder, then amazement'], ['ideas-theory', 'Theories: knowledge emotion, prediction error']], read: [['gruber2014', 'How does curiosity change memory for unrelated things?'], ['preuschoff2011', 'What does the pupil track: uncertainty or surprise?'], ['goclowska2023', 'What is the difference between an expectation that is contradicted and one that is exceeded?']],
     discuss: ['If awe were only prediction error, it should fade with repetition. Does a sunrise?', 'Descartes warned against too much wonder. Was he right?'], do: 'Replay one scene you saw in week 1 and rate it again. Compare the two ratings across the class. Your first rating is kept: Your ratings so far shows both.', due: 'One-page design sketch: who, what is compared, what is measured.',
-    zh: '惊奇与惊讶：多巴胺与新奇记忆、蓝斑与去甲肾上腺素。让学生重看第一周的场景并再次打分，讨论“习惯化”对预测误差理论意味着什么。' },
+    tn: 'Wonder and surprise: dopamine and memory for novelty, the locus coeruleus and norepinephrine. Have students replay the week-one scene and rate it again, then discuss what habituation means for prediction-error theory.' },
   { n: 7, part: 'In you', title: 'Fear and the threat side of awe', q: 'When does a threat become sublime, and is fearful awe the same emotion?', open: 'storm', before: 'Before class: Play The storm again and rate it again. Your week 2 rating is kept. Then read Gordon and colleagues (2017) first.',
     see: [['mol-fear', 'Molecules: fear'], ['brain-fear', 'Brain: fear'], ['faces', 'Face: awe, fear and amazement side by side']], read: [['gordon2017', 'How was threat-based awe separated from the pleasant kind?'], ['stellar2024', 'What differed between Chinese and American students, in feeling and in the heart?'], ['takano2022', 'What did the two kinds of awe share in the scanner?']],
     discuss: ['Is awe a positive emotion?', 'A meta-analysis found similar effects for pleasant and threatening awe. Does that make them one emotion?'], do: 'Faces lab: build fear from awe with two sliders in Face and body, then compare the class’s confusion tables.', due: 'Peer feedback on design sketches.',
-    zh: '恐惧与“威胁型 awe”。跨文化证据：中国学生的 awe 里恐惧更多 (Stellar 2024)。让学生比较 awe、fear、amazement 的面部动作。' },
+    tn: 'Fear and “threat-based awe”. Cross-cultural evidence: awe in Chinese students carries more fear (Stellar 2024). Have students compare the facial movements of awe, fear and amazement.' },
   { n: 8, part: 'Around you', title: 'Light, sky and landscape', q: 'What is it about a sunrise, and can vastness be mapped?', open: 'dawn', before: 'Before class: Play Dawn again and rate it again. Your week 1 rating is kept. Then read Smalley and White (2023) first.',
     see: [['space-sun', 'Sunrise: from photon to feeling'], ['space-geo', 'Geography: a viewshed you can move']], read: [['smalley2023b', 'What was held constant and what was varied?'], ['seresinhe2017', 'What does the image-rating model learn, and whose taste is it?'], ['falchi2016', 'How is night-sky brightness mapped, and who lives under which sky?']],
     discuss: ['Most evidence about places concerns beauty, not awe. How would you collect an awe label for a place?', 'Does a familiar landscape stop being awe-inspiring?'], do: 'Viewshed lab: find the spot with the largest visible area on the terrain, then predict which spots people would rate highest.', due: 'Measures and materials chosen.',
-    zh: '环境感知第一部分：日出的全过程（光、视网膜、生物钟、场景与空间）和“awe 的地理学”。Viewshed 实验让有 GIS 背景的学生发挥。' },
+    tn: 'Environmental perception, part one: the full process of a sunrise (light, retina, body clock, scenes and space) and “the geography of awe”. The viewshed experiment lets students with a GIS background shine.' },
   { n: 9, part: 'Around you', title: 'Buildings, sound and music', q: 'How do architects and composers produce awe on purpose?', open: 'nave', before: 'Before class: Play The nave and rate it. Then read Negami and Ellard first.',
     see: [['space-church', 'Cathedral: height, volume, reverberation'], ['ideas-lenses', 'Many lenses: the cathedral'], ['watch', 'Watch and listen']], read: [['negami2021', 'Which measurable features of buildings predicted awe?'], ['bannister2020', 'What happened when a crescendo was made louder, and when it was made brighter?'], ['wilkie2025', 'Which feelings rose with longer reverberation, and which did not?']],
     discuss: ['Height or reverberation: which does more? How would you separate them?', 'Natural sound raised awe in a film; music raised only excitement. Why might that be?'], do: 'Cathedral lab: keep the size and switch the surfaces from bare stone to carpet and cushions. The height stays and the echo goes. Then keep the surfaces and change only the height. Listen each time.', due: 'Analysis plan and sample size.',
-    zh: '建筑与声音：层高、体积、混响时间。先播放 The nave（“先抑后扬”），再用教堂模拟器分别改变高度和混响。讨论 BBC 实验：自然声提升 awe，音乐只提升兴奋。' },
+    tn: 'Architecture and sound: ceiling height, volume, reverberation time. Play The nave first (compression and release), then use the cathedral simulator to change height and reverberation separately. Discuss the BBC experiment: natural sounds raised awe, music raised only excitement.' },
   { n: 10, part: 'In you', title: 'Awe and the self', q: 'What becomes small in the small self, and what do psychedelics have to do with it?', open: 'orbit', before: 'Before class: Play Orbit and rate it. Then read Yaden and colleagues (2017) first.',
     see: [['ideas-theory', 'Theories: small self, absorbed attention'], ['mol', 'Molecules: what human drug studies show'], ['society-health', 'Health: ketamine and psilocybin']], read: [['yaden2017', 'What do the self-transcendent experiences share?'], ['aepfelbacher2024', 'What does “mediated” mean here, and what can it not show?'], ['carhartharris2019', 'What does the model claim psychedelics relax?']],
     discuss: ['A drug raised scores on an awe scale. Is that awe?', 'Is a smaller self a healthier self?'], do: 'Design the first molecular study of awe: choose a drug or tracer, a way to produce awe, a comparison and an outcome. Then take the Molecules claim check and the twelve-question quiz (Course, Semester, Check yourself).', due: 'Full draft proposal.',
-    zh: '自我与超越：small self、默认模式网络、迷幻药与 5-HT2A 受体、氯胺酮试验（AWE-S 104.6 对 46.2）。课堂活动：设计第一个关于 awe 的分子层面研究。本周做 12 题自测和分子部分的判断题。' },
+    tn: 'Self and transcendence: the small self, the default mode network, psychedelics and the 5-HT2A receptor, the ketamine trial (AWE-S 104.6 against 46.2). Class activity: design the first molecular-level study of awe. This week, do the 12-question self-test and the true-or-false questions on the molecular part.' },
   { n: 11, part: 'Ideas', title: 'Religion and sovereignty', q: 'Who has used awe to bind people to gods, rulers and nations, and how?', open: 'voices', before: 'Before class: Play Many voices again and rate it again. Your week 5 rating is kept. Then read the Otto chapters first.',
     see: [['ideas-power', 'Religion and sovereignty'], ['ideas-lenses', 'Many lenses: the crowd'], ['society-ethics', 'Ethics: the three questions']], read: [['otto1917', 'Read the chapters on the mysterium tremendum and on fascination. What are tremendum, majestas and fascinans?'], ['durkheim1912', 'Read Book II, chapter 7. Where does the force felt in ritual come from?'], ['hobbes1651', 'What does “awe” mean in chapter 13?'], ['prade2023', 'How was conformity measured?']],
     discuss: ['Is political awe religion in disguise, or is religious awe social power in disguise?', 'The same design levers serve a cathedral and a rally. What makes the difference?'], do: 'The approach: set the distance and height of a throne and see how small the ruler looks. Then rate six “awe machines” with the three questions.', due: 'Peer review of one other group’s proposal.',
-    zh: '回答“awe 与宗教、主权是否相关”：是的，而且比心理学更早。Otto 的 majestas、Hobbes 的 “keep them all in awe”、Durkheim 的集体欢腾、天命。活动：用“三个问题”评价六种“awe 机器”。' },
+    tn: 'Answer whether awe is tied to religion and sovereignty: yes, and long before psychology. Otto\'s majestas, Hobbes\'s “keep them all in awe”, Durkheim\'s collective effervescence, the Mandate of Heaven. Activity: use the three questions to evaluate six “awe machines”.' },
   { n: 12, part: 'Society', title: 'What awe does, and how sure we are', q: 'Which claims about awe would you stake a health budget on?', open: null, before: 'Before class: No scene this week. Read Piff and colleagues (2015) first, then Graziosi and colleagues (2026).',
     see: [['society-effects', 'What awe does: the evidence board'], ['society-health', 'Health and therapy']], read: [['piff2015', 'Which study in this paper would you most want repeated?'], ['graziosi2026', 'What failed, and what are the authors’ cautions?'], ['lin2025', 'Why does the effect shrink when behavior is observed in the field?']],
     discuss: ['Three classic awe experiments mostly failed to replicate in 2026. Does the field need new theories or better experiments?', 'Should a doctor prescribe an awe walk?'], do: 'Evidence board: rank the nine claims from strongest to weakest before you open them.', due: 'Revised proposal.',
-    zh: '对应课程简介里的“治疗作用、亲社会行为、繁荣”。关键是证据强度：2025 年荟萃分析 (g = 0.59，实地行为 0.34)、2026 年三项经典实验的重复大多失败。让学生先排序再看答案。' },
+    tn: 'This covers “therapeutic effects, prosocial behavior, flourishing” from the course blurb. The key is the strength of the evidence: the 2025 meta-analysis (g = 0.59; 0.34 for behavior observed in the field), and the 2026 repeats of three classic experiments, which mostly did not reproduce them. Have students rank the claims before seeing the answers.' },
   { n: 13, part: 'Society', title: 'Designing awe, and its ethics', q: 'If awe can be built, who should build it, and for whom?', open: 'nave', before: 'Before class: Play The nave again and rate it again. Your week 9 rating is kept. Then read Stepanova and colleagues (2019) first.',
     see: [['society-ethics', 'Ethics of engineered awe'], ['feel', 'Experience: how these scenes were made'], ['watch', 'Watch and listen']], read: [['stepanova2019', 'Which design guidelines are evidence and which are craft?'], ['cronon1996', 'What is wrong with wilderness?'], ['kahanamoku2020', 'What do the authors ask of astronomers?'], ['monroy2025', 'What can a waiting-list control not rule out?']],
     discuss: ['Apply the three questions to this course’s own scenes.', 'Who has access to a dark sky, a summit, a cathedral?'], do: 'Design studio: storyboard a two-minute awe scene for a specific audience, and name each choice as evidence or craft.', due: 'Slides for the presentation.',
-    zh: '设计与伦理：谁在制造 awe（宗教、国家、市场、技术、教育）？用三个问题检验，包括本课程自己的场景。Cronon 对“荒野”的批评、Maunakea 望远镜之争、光污染的不平等。' },
+    tn: 'Design and ethics: who makes awe (religion, the state, the market, technology, education)? Test each with the three questions, including this course\'s own scenes. Cronon\'s critique of wilderness, the dispute over the Maunakea telescopes, the unequal burden of light pollution.' },
   { n: 14, part: 'Synthesis', title: 'Proposals, and what we still do not know', q: 'What would you study, and what would change your mind?', open: null, before: 'Before class: No scene this week. Finish your proposal and your slides, then reread Graziosi and colleagues (2026).',
     see: [['course-projects', 'Project studio'], ['ideas-theory', 'Theories: what would count against each']], read: [['graziosi2026', 'Reread the authors’ cautions. Which of this semester’s claims would you now want repeated first?']],
     discuss: ['After a semester: is awe one emotion?', 'Which finding surprised you most, and which do you no longer believe?'], do: 'Group presentations: eight minutes each, with one slide on what result would count against your hypothesis.', due: 'Final proposal.',
-    zh: '最后一周：项目汇报。每组必须有一页说明“什么结果会推翻我们的假设”。回到第一周的问题：awe 是一种情绪吗？' }
+    tn: 'Last week: project presentations. Every group must include one page on “what result would overturn our hypothesis”. Return to the question of week one: is awe an emotion?' }
 ];
 window.AWE.proposal = [
   ['title', 'Working title', 'Short and specific.', 1],
@@ -15439,7 +15421,7 @@ window.AWE.atlanta = [
   window.addEventListener('resize', setTop);
   if (window.ResizeObserver) new ResizeObserver(setTop).observe($('.top'));   // the header also changes height when the web fonts arrive or a row of it wraps
 
-  /* teacher mode: Chinese teaching notes and Chinese names next to key terms */
+  /* teacher mode: a teaching note for the instructor on every page */
   const tt = $('#teachTog');
   const setTeach = on => { document.body.classList.toggle('teacher', on); tt.checked = on; try { localStorage.setItem('awe.teacher', on ? '1' : ''); } catch (e){ /* private window */ } };
   tt.addEventListener('change', () => setTeach(tt.checked));
@@ -16778,7 +16760,7 @@ window.AWE.atlanta = [
   }
   function renderCard(){
     const e = A.EM(pick);
-    $('#oCard').innerHTML = `<h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><p class="o-tagline">“${esc(e.tag)}”</p><dl>`
+    $('#oCard').innerHTML = `<h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}</h3><p class="o-tagline">“${esc(e.tag)}”</p><dl>`
       + `<div><dt>What it is</dt><dd>${A.rich(e.what)}</dd></div>`
       + (pick === 'awe' ? `<div><dt>How it relates to the other five</dt><dd>${A.rich(e.share)}</dd></div><div><dt>What makes it awe</dt><dd>${A.rich(e.differ)}</dd></div>` : `<div><dt>Shared with awe</dt><dd>${A.rich(e.share)}</dd></div><div><dt>Different from awe</dt><dd>${A.rich(e.differ)}</dd></div>`)
       + `<div><dt>In the body</dt><dd>${A.rich(e.body)}</dd></div></dl>`
@@ -16823,7 +16805,7 @@ window.AWE.atlanta = [
     $('#xFaces').classList.toggle('cmp', cmp);
     $('#xCard').innerHTML = cmp
       ? `<h3>Awe, fear and amazement side by side</h3><p>Cover the mouths and the three rows look alike: raised eyebrows and wide eyes. The classic photograph of fear adds eyebrows pulled together and lips stretched sideways. Awe, in some studies, adds a slight smile and a lifted head. Amazement is the plain version.</p><p>In a study of 1,500 photographs rated by 1,794 people, “surprise” pictures spread between the fear end and the awe end ${A.cite('cowen2020')}. This is why a photograph of a face cannot tell you which of the three a person feels ${A.cite('barrett2019')}.</p><p><button type="button" class="btn sm" id="xCmp">Back to one feeling</button></p>`
-      : `<h3><i class="sw" style="--c:${e.color}"></i> ${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><dl class="x-dl"><dt>What moves</dt><dd>${esc(d.moves)}</dd><dt>In the coding system <span class="x-dt-n">(AU = action unit, a numbered muscle movement)</span></dt><dd class="num">${esc(d.au)}</dd><dt>Shared with</dt><dd>${esc(d.shares)}</dd><dt>How sure</dt><dd>${esc(d.sure)} ${A.rich(d.src)}</dd></dl><p><button type="button" class="btn sm" id="xCmp">Compare awe, fear and amazement</button></p>`;
+      : `<h3><i class="sw" style="--c:${e.color}"></i> ${esc(e.name)}</h3><dl class="x-dl"><dt>What moves</dt><dd>${esc(d.moves)}</dd><dt>In the coding system <span class="x-dt-n">(AU = action unit, a numbered muscle movement)</span></dt><dd class="num">${esc(d.au)}</dd><dt>Shared with</dt><dd>${esc(d.shares)}</dd><dt>How sure</dt><dd>${esc(d.sure)} ${A.rich(d.src)}</dd></dl><p><button type="button" class="btn sm" id="xCmp">Compare awe, fear and amazement</button></p>`;
   }
   /* ---- the recognition game ---- */
   const FEELS = ['awe', 'pleasure', 'wonder', 'fear', 'amaze', 'amuse']; let deck = [], card = null, tally = A.store.get('faces', null) || {}, last = null;
@@ -16862,7 +16844,7 @@ window.AWE.atlanta = [
     sim();
   }
   function init(){
-    $('#xEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" style="--c:${e.color}"><i></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button>`).join('');
+    $('#xEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" style="--c:${e.color}"><i></i>${esc(e.name)}</button>`).join('');
     $('#xEmo').addEventListener('click', e => { const b = e.target.closest('[data-e]'); if (b){ cur = b.dataset.e; cmp = false; draw(); } });
     $('#xCard').addEventListener('click', e => { if (e.target.closest('#xCmp')){ cmp = !cmp; draw(); } });
     draw(); next(); initSim();
@@ -16915,7 +16897,7 @@ window.AWE.atlanta = [
   /* ---- the six feelings side by side (In you, Molecules) ---- */
   function renderCompare(){
     const host = $('#mCmp'); if (!host) return;
-    host.innerHTML = `<div class="m-scroll"><table class="m-cmp"><thead><tr><th scope="col"></th>${A.emotions.map(e => `<th scope="col" style="--c:${e.color}"><button type="button" class="m-cmp-h" data-go="mol-${e.id}" title="Open this synapse"><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button></th>`).join('')}</tr></thead><tbody>`
+    host.innerHTML = `<div class="m-scroll"><table class="m-cmp"><thead><tr><th scope="col"></th>${A.emotions.map(e => `<th scope="col" style="--c:${e.color}"><button type="button" class="m-cmp-h" data-go="mol-${e.id}" title="Open this synapse"><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}</button></th>`).join('')}</tr></thead><tbody>`
       + A.compareRows.map(([k, label]) => `<tr><th scope="row">${esc(label)}</th>${A.emotions.map(e => `<td>${k === 'ev' ? A.compare[e.id][k].slice(1, -1).split(',').map(id => A.cite(id)).join('<br>') : A.rich(A.compare[e.id][k])}</td>`).join('')}</tr>`).join('') + '</tbody></table></div>';
   }
   window.addEventListener('awe:tab', e => { if (e.detail === 'mol' && !renderCompare.done){ renderCompare.done = true; try { renderCompare(); } catch (x){ A.fail('compare', x); } } });
@@ -16947,12 +16929,12 @@ window.AWE.atlanta = [
 
   /* ---------- panels ---------- */
   function renderEmo(){
-    $('#bEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button>`).join('');
+    $('#bEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}</button>`).join('');
   }
   function renderIntro(){
     const e = E();
     $('#bIntro').className = 'panel-c pad b-intro';
-    $('#bIntro').innerHTML = `<p class="eyebrow">Feeling</p><h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><p class="b-tag">“${esc(e.tag)}”</p>`
+    $('#bIntro').innerHTML = `<p class="eyebrow">Feeling</p><h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}</h3><p class="b-tag">“${esc(e.tag)}”</p>`
       + `<p>${A.rich(e.what)}</p><p><b>Body:</b> ${A.rich(e.body)}</p>`
       + (e.id === 'awe' ? `<p><b>What makes it awe:</b> ${A.rich(e.differ)}</p>` : `<p><b>Shared with awe:</b> ${A.rich(e.share)}</p><p><b>Different from awe:</b> ${A.rich(e.differ)}</p>`)
       + `<p class="b-links"><button type="button" class="btn sm primary" data-go="mol-${e.id}">See its molecules ▸</button></p>`;
@@ -16969,7 +16951,7 @@ window.AWE.atlanta = [
     const x = rowOf(sel), r = RR(sel), d = DIRS[x.dir], M = A.messengers;
     const sig = e.paths.filter(p => p.a === sel || p.b === sel).map(p => p.b === sel ? `← ${esc(M[p.m].name)} from the ${esc(RR(p.a).short.toLowerCase())}` : `→ ${esc(M[p.m].name)} to the ${esc(RR(p.b).short.toLowerCase())}`);
     const also = A.emotions.filter(o => o.id !== cur && o.regions.some(y => y.r === sel));
-    host.innerHTML = `<p class="eyebrow" style="color:${e.color}">${esc(e.name)} · ${d[0]} ${d[1]}</p><h3>${esc(r.name)}<span class="zh"> ${esc(r.zh)}</span></h3><p class="ipa">${esc(r.ipa)}</p>`
+    host.innerHTML = `<p class="eyebrow" style="color:${e.color}">${esc(e.name)} · ${d[0]} ${d[1]}</p><h3>${esc(r.name)}</h3><p class="ipa">${esc(r.ipa)}</p>`
       + `<p><b>Where:</b> ${esc(r.where)}</p><p><b>In ${esc(e.name.toLowerCase())}:</b> ${A.rich(x.role)} <span class="tag ${x.ev === 'h' ? 't-exp' : x.ev === 'a' ? 't-ani' : 't-hyp'}">${EVN[x.ev]}</span></p>`
       + (sig.length ? `<p><b>Signals here:</b> ${sig.join('; ')}.</p>` : '')
       + `<p><b>The name:</b></p>` + A.nk(r.key)
@@ -17228,7 +17210,7 @@ window.AWE.atlanta = [
   A.molFig = { skel, peptide };
 
   /* ---------- panels ---------- */
-  function renderEmo(){ $('#mEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button>`).join(''); }
+  function renderEmo(){ $('#mEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}</button>`).join(''); }
   function renderStory(){
     const m = M(), e = E(), s = m.steps[step];
     $('#mSite').innerHTML = `<b>${esc(e.name)}.</b> ${esc(m.site)}`;
@@ -17241,7 +17223,7 @@ window.AWE.atlanta = [
   function renderCast(){
     const m = M();
     $('#mCast').innerHTML = m.cast.map(id => { const x = A.molecules[id]; if (!x) return '';
-      return `<div class="panel-c m-mol"><h4>${esc(x.name)}<span class="zh">${esc(x.zh)}</span><small>${esc(x.kind)} · ${esc(x.formula)}</small></h4>${x.skel || x.pep ? `<div class="m-fig">${x.skel ? skel(x.skel) : peptide(x.pep)}</div>` : ''}<p>${esc(x.line)}</p><dl><dt>Made</dt><dd>${esc(x.made)}</dd><dt>Acts on</dt><dd>${esc(x.acts)}</dd></dl></div>`; }).join('');
+      return `<div class="panel-c m-mol"><h4>${esc(x.name)}<small>${esc(x.kind)} · ${esc(x.formula)}</small></h4>${x.skel || x.pep ? `<div class="m-fig">${x.skel ? skel(x.skel) : peptide(x.pep)}</div>` : ''}<p>${esc(x.line)}</p><dl><dt>Made</dt><dd>${esc(x.made)}</dd><dt>Acts on</dt><dd>${esc(x.acts)}</dd></dl></div>`; }).join('');
   }
   /* the candidates for awe itself: drawn once, at the top of the fold on studies in people, whatever feeling is chosen.
      The third field of a row is the kind of evidence: i (inferred), hyp (hypothesis), cor (correlation), rct (randomized trial, in patients). */
@@ -17992,16 +17974,16 @@ window.AWE.atlanta = [
   let gq = '', gg = '', all = null;
   function terms(){
     if (all) return all;
-    const reg = Object.values(A.regions).map(r => ({ t: r.name, zh: r.zh, ipa: r.ipa, d: r.where, k: r.key, g: 'brain' }));
+    const reg = Object.values(A.regions).map(r => ({ t: r.name, ipa: r.ipa, d: r.where, k: r.key, g: 'brain' }));
     all = A.terms.concat(reg).sort((a, b) => a.t.localeCompare(b.t, 'en', { sensitivity: 'base' })); return all;
   }
   function renderGl(){
     const nq = norm(gq.trim()), T = terms();
-    const hit = x => !nq || norm([x.t, x.zh, x.d, x.k ? (x.k.p || []).map(p => p.join(' ')).join(' ') + ' ' + (x.k.lit || '') + ' ' + (x.k.tip || '') : ''].join(' ')).includes(nq);
+    const hit = x => !nq || norm([x.t, x.d, x.k ? (x.k.p || []).map(p => p.join(' ')).join(' ') + ' ' + (x.k.lit || '') + ' ' + (x.k.tip || '') : ''].join(' ')).includes(nq);
     $('#gGroups').innerHTML = [['', 'All']].concat(GROUPS).map(([k, n]) => `<button type="button" class="chip" data-g="${k}" aria-pressed="${k === gg}">${esc(n)}</button>`).join('');
     let n = 0;
     $('#gList').innerHTML = GROUPS.filter(([k]) => !gg || k === gg).map(([k, name]) => { const rows = T.filter(x => x.g === k && hit(x)); n += rows.length; if (!rows.length) return '';
-      return `<section class="g-group"><h3>${esc(name)}</h3><div class="g-grid">${rows.map(x => `<div class="panel-c g-term"><h4>${esc(x.t)}<span class="zh">${esc(x.zh)}</span><span class="ipa">${esc(x.ipa)}</span></h4><p>${esc(x.d)}</p>${A.nk(x.k)}</div>`).join('')}</div></section>`; }).join('')
+      return `<section class="g-group"><h3>${esc(name)}</h3><div class="g-grid">${rows.map(x => `<div class="panel-c g-term"><h4>${esc(x.t)}<span class="ipa">${esc(x.ipa)}</span></h4><p>${esc(x.d)}</p>${A.nk(x.k)}</div>`).join('')}</div></section>`; }).join('')
       || '<p class="e-none">No term matches. Try a shorter word.</p>';
     $('#gCount').textContent = n + ' of ' + T.length + ' terms';
   }
@@ -18195,7 +18177,7 @@ window.AWE.atlanta = [
     if (!nsel) nsel = (N.neighbors.find(n => n.id === 'wonder') || N.neighbors[0]).id;
     const n = N.neighbors.find(x => x.id === nsel);
     host.innerHTML = `<div class="nb-map">${fams.map(f => `<div class="nb-fam" style="--c:${col(f.id)}"><p class="nb-fam-h"><b>${esc(f.name)}</b><span>${esc(f.oneLine || '')}</span></p><div class="chips">${N.neighbors.filter(x => x.family === f.id).sort((a, b) => b.closeness - a.closeness).map(x => `<button type="button" class="chip nb-chip nb-c${x.closeness}" data-nb="${esc(x.id)}" aria-pressed="${x.id === nsel}" style="--c:${col(f.id)}"><i></i>${esc(x.name)}${x.inBlurb ? '<sup title="One of the five words in the course description">●</sup>' : ''}</button>`).join('')}</div></div>`).join('')}<p class="note"><sup>●</sup> one of the five words in the course description. A bolder chip sits closer to awe in the literature.</p></div>
-      <div class="panel-c pad nb-card" style="--c:${col(n.family)}" aria-live="polite"><p class="eyebrow">${esc((fams.find(f => f.id === n.family) || {}).name || '')}</p><h3>${esc(n.name)}<span class="zh"> ${esc(n.zh || '')}</span></h3><p class="nb-one">${esc(n.oneLine)}</p>
+      <div class="panel-c pad nb-card" style="--c:${col(n.family)}" aria-live="polite"><p class="eyebrow">${esc((fams.find(f => f.id === n.family) || {}).name || '')}</p><h3>${esc(n.name)}</h3><p class="nb-one">${esc(n.oneLine)}</p>
       <dl class="x-dl"><dt>What it shares with awe</dt><dd>${esc(n.shares)}</dd><dt>What sets it apart</dt><dd>${esc(n.differs)}</dd><dt>How to tell them apart in the moment</dt><dd>${esc(n.tell)}</dd><dt>What studies found</dt><dd>${esc(n.evidence)} ${A.paren(...(n.ids || []))}</dd></dl>
       ${n.inBlurb && A.EM && A.emotions.some(e => norm(e.name) === norm(n.name) || (n.id === 'amazement' && e.id === 'amaze') || (n.id === 'amusement' && e.id === 'amuse')) ? (() => { const e = A.emotions.find(e => norm(e.name) === norm(n.name) || (n.id === 'amazement' && e.id === 'amaze') || (n.id === 'amusement' && e.id === 'amuse')); return `<p class="hv-row"><button type="button" class="btn sm" data-go="brain-${e.id}">Its regions in the 3D brain ▸</button><button type="button" class="btn sm" data-go="mol-${e.id}">Its molecules ▸</button></p>`; })() : ''}</div>`;
   }
@@ -18533,7 +18515,7 @@ window.AWE.atlanta = [
       </div>
       ${W.read.length ? `<details class="fold c-deep"><summary><span class="fold-t">Go deeper: the primary sources</span><span class="fold-d">${W.read.length} ${W.read.length === 1 ? 'reading' : 'readings'}, each with one guiding question. Read after class, not before.</span></summary><div class="fold-b"><ul class="c-read">${W.read.map(([id, q]) => `<li>${A.cite(id) || esc(id)}<span>${esc(q)}</span></li>`).join('')}</ul></div></details>` : ''}
       <p class="c-proj"><b>Project.</b> ${esc(W.due)}</p>
-      <div class="tn"><b>讲解提示</b>${esc(W.zh)}</div>
+      ${W.tn ? `<div class="tn"><b>Teaching note</b>${esc(W.tn)}</div>` : ''}
       <p class="c-foot"><label class="toggle"><input type="checkbox" id="cDone" ${done[W.n] ? 'checked' : ''}> Done</label><span><button type="button" class="btn sm" data-wk="${Math.max(1, wk - 1)}" ${wk === 1 ? 'disabled' : ''}>◀ Week ${Math.max(1, wk - 1)}</button> <button type="button" class="btn sm" data-wk="${Math.min(A.weeks.length, wk + 1)}" ${wk === A.weeks.length ? 'disabled' : ''}>Week ${Math.min(A.weeks.length, wk + 1)} ▶</button></span></p>`;
   }
   function initMap(){

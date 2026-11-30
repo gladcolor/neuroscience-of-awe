@@ -113,8 +113,6 @@ input[type=range]{width:100%; accent-color:var(--brand); margin:0}
 .tn{display:none}
 body.teacher .tn{display:grid; gap:4px; background:var(--teach-soft); border:1px dashed var(--teach-rule); border-radius:8px; padding:9px 12px; font-size:0.875rem; line-height:1.6; color:var(--ink); margin-top:12px}
 body.teacher .tn > b:first-child{font-size:0.75rem; letter-spacing:0.04em; color:var(--teach)}
-.zh{display:none}
-body.teacher .zh{display:inline; color:var(--teach); font-size:0.9em; font-weight:500}
 
 /* name key: a name decoded word by word */
 .nk{font-size:0.8125rem; line-height:1.42; text-align:start; padding:7px 10px; border-radius:10px; background:var(--sunk)}

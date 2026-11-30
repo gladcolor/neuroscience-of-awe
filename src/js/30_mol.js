@@ -103,7 +103,7 @@
   A.molFig = { skel, peptide };
 
   /* ---------- panels ---------- */
-  function renderEmo(){ $('#mEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button>`).join(''); }
+  function renderEmo(){ $('#mEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}</button>`).join(''); }
   function renderStory(){
     const m = M(), e = E(), s = m.steps[step];
     $('#mSite').innerHTML = `<b>${esc(e.name)}.</b> ${esc(m.site)}`;
@@ -116,7 +116,7 @@
   function renderCast(){
     const m = M();
     $('#mCast').innerHTML = m.cast.map(id => { const x = A.molecules[id]; if (!x) return '';
-      return `<div class="panel-c m-mol"><h4>${esc(x.name)}<span class="zh">${esc(x.zh)}</span><small>${esc(x.kind)} · ${esc(x.formula)}</small></h4>${x.skel || x.pep ? `<div class="m-fig">${x.skel ? skel(x.skel) : peptide(x.pep)}</div>` : ''}<p>${esc(x.line)}</p><dl><dt>Made</dt><dd>${esc(x.made)}</dd><dt>Acts on</dt><dd>${esc(x.acts)}</dd></dl></div>`; }).join('');
+      return `<div class="panel-c m-mol"><h4>${esc(x.name)}<small>${esc(x.kind)} · ${esc(x.formula)}</small></h4>${x.skel || x.pep ? `<div class="m-fig">${x.skel ? skel(x.skel) : peptide(x.pep)}</div>` : ''}<p>${esc(x.line)}</p><dl><dt>Made</dt><dd>${esc(x.made)}</dd><dt>Acts on</dt><dd>${esc(x.acts)}</dd></dl></div>`; }).join('');
   }
   /* the candidates for awe itself: drawn once, at the top of the fold on studies in people, whatever feeling is chosen.
      The third field of a row is the kind of evidence: i (inferred), hyp (hypothesis), cor (correlation), rct (randomized trial, in patients). */

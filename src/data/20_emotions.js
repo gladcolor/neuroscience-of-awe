@@ -6,7 +6,7 @@
    Text may hold citations as {id}: ids of AWE.evidence. */
 window.AWE = window.AWE || {};
 window.AWE.emotions = [
-  { id: 'awe', name: 'Awe', zh: '敬畏', color: '#9b8cff', tag: 'vast, and it does not fit',
+  { id: 'awe', name: 'Awe', color: '#9b8cff', tag: 'vast, and it does not fit',
     what: 'The feeling of meeting something so vast that your current picture of the world cannot hold it.',
     share: 'Awe borrows from all five of its neighbors: the pleasure of beauty, the pull of wonder, a trace of fear, the jolt of amazement and, at times, a laugh of disbelief.',
     differ: 'What sets awe apart is the pair of appraisals behind it: perceived vastness and a need for accommodation, the work of stretching your mental picture to fit {keltner2003}.',
@@ -56,7 +56,7 @@ window.AWE.emotions = [
       ]
     } },
 
-  { id: 'pleasure', name: 'Pleasure', zh: '愉悦', color: '#ff6fa8', tag: 'this is good',
+  { id: 'pleasure', name: 'Pleasure', color: '#ff6fa8', tag: 'this is good',
     what: 'The “liking” of something good: a taste, warmth on the skin, a beautiful chord, a view.',
     share: 'Most awe feels good. The beauty of the scene is enjoyed through the same “liking” system as a sweet taste.',
     differ: 'Pleasure says “more of this, for me”. Awe turns attention away from the self, and it can be uncomfortable.',
@@ -92,7 +92,7 @@ window.AWE.emotions = [
       cast: ['enkephalin', 'anandamide', 'dopamine', 'camp']
     } },
 
-  { id: 'wonder', name: 'Wonder', zh: '惊奇与好奇', color: '#35c6d6', tag: 'I want to understand',
+  { id: 'wonder', name: 'Wonder', color: '#35c6d6', tag: 'I want to understand',
     what: 'The pull to explore and understand something new: curiosity with feeling.',
     share: 'Wonder is the lasting part of awe. After the first jolt, you keep looking and asking how this can be.',
     differ: 'Wonder can be small: a puzzle, a trivia question. Awe needs vastness.',
@@ -129,7 +129,7 @@ window.AWE.emotions = [
       cast: ['glutamate', 'dopamine', 'camp']
     } },
 
-  { id: 'fear', name: 'Fear', zh: '恐惧', color: '#ff6b4a', tag: 'this could hurt me',
+  { id: 'fear', name: 'Fear', color: '#ff6b4a', tag: 'this could hurt me',
     what: 'The response to a threat: the body prepares to freeze, flee or fight, and you feel afraid.',
     share: 'Vast things are often dangerous: storms, cliffs, the sea. Early writers on the sublime put terror at its core.',
     differ: 'In awe you usually feel safe enough to keep looking. When the threat is real and near, fear takes over and the wonder goes.',
@@ -169,7 +169,7 @@ window.AWE.emotions = [
       cast: ['glutamate', 'norepinephrine', 'adrenaline', 'cortisol', 'camp']
     } },
 
-  { id: 'amaze', name: 'Amazement', zh: '惊叹', color: '#ffc247', tag: 'I did not expect that',
+  { id: 'amaze', name: 'Amazement', color: '#ffc247', tag: 'I did not expect that',
     what: 'Strong surprise: the world just did something your brain had not predicted.',
     share: 'Awe begins with a jolt of this kind. “Need for accommodation” is surprise that will not go away quickly.',
     differ: 'Amazement is brief, and it is over once you have an explanation. In awe the explanation does not come easily, so the feeling lasts.',
@@ -207,7 +207,7 @@ window.AWE.emotions = [
       cast: ['norepinephrine', 'glutamate', 'acetylcholine', 'camp']
     } },
 
-  { id: 'amuse', name: 'Amusement', zh: '愉快与好笑', color: '#5fd38a', tag: 'that is absurd, and safe',
+  { id: 'amuse', name: 'Amusement', color: '#5fd38a', tag: 'that is absurd, and safe',
     what: 'Finding something funny: an expectation is broken in a harmless way, and you laugh.',
     share: 'Humor and awe both start when an expectation breaks. People often laugh in disbelief at a view or a magic trick.',
     differ: 'In humor you “get it” within a second and the tension is gone. In awe you do not get it, and you stay with the feeling.',

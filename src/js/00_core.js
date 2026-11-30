@@ -101,7 +101,7 @@
   window.addEventListener('resize', setTop);
   if (window.ResizeObserver) new ResizeObserver(setTop).observe($('.top'));   // the header also changes height when the web fonts arrive or a row of it wraps
 
-  /* teacher mode: Chinese teaching notes and Chinese names next to key terms */
+  /* teacher mode: a teaching note for the instructor on every page */
   const tt = $('#teachTog');
   const setTeach = on => { document.body.classList.toggle('teacher', on); tt.checked = on; try { localStorage.setItem('awe.teacher', on ? '1' : ''); } catch (e){ /* private window */ } };
   tt.addEventListener('change', () => setTeach(tt.checked));

@@ -41,7 +41,7 @@ def js(name, var, value, note):
 nb = load('neighbors.json')
 if nb:
     for n in nb.get('neighbors', []):
-        for k in ('name', 'zh', 'oneLine', 'shares', 'differs', 'tell', 'evidence'): n[k] = clean(n.get(k))
+        for k in ('name', 'oneLine', 'shares', 'differs', 'tell', 'evidence'): n[k] = clean(n.get(k))
         n['closeness'] = int(max(1, min(3, round(float(n.get('closeness') or 2)))))
     js('26_neighbors.js', 'neighbors', nb, 'the feelings next to awe (research2/neighbors.json)'); print(len(nb.get('neighbors', [])), 'neighbors in', len(nb.get('families', [])), 'families')
 

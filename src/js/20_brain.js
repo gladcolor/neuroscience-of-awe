@@ -17,12 +17,12 @@
 
   /* ---------- panels ---------- */
   function renderEmo(){
-    $('#bEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button>`).join('');
+    $('#bEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" aria-selected="${e.id === cur}" style="--c:${e.color}"><i></i>${esc(e.name)}</button>`).join('');
   }
   function renderIntro(){
     const e = E();
     $('#bIntro').className = 'panel-c pad b-intro';
-    $('#bIntro').innerHTML = `<p class="eyebrow">Feeling</p><h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><p class="b-tag">“${esc(e.tag)}”</p>`
+    $('#bIntro').innerHTML = `<p class="eyebrow">Feeling</p><h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}</h3><p class="b-tag">“${esc(e.tag)}”</p>`
       + `<p>${A.rich(e.what)}</p><p><b>Body:</b> ${A.rich(e.body)}</p>`
       + (e.id === 'awe' ? `<p><b>What makes it awe:</b> ${A.rich(e.differ)}</p>` : `<p><b>Shared with awe:</b> ${A.rich(e.share)}</p><p><b>Different from awe:</b> ${A.rich(e.differ)}</p>`)
       + `<p class="b-links"><button type="button" class="btn sm primary" data-go="mol-${e.id}">See its molecules ▸</button></p>`;
@@ -39,7 +39,7 @@
     const x = rowOf(sel), r = RR(sel), d = DIRS[x.dir], M = A.messengers;
     const sig = e.paths.filter(p => p.a === sel || p.b === sel).map(p => p.b === sel ? `← ${esc(M[p.m].name)} from the ${esc(RR(p.a).short.toLowerCase())}` : `→ ${esc(M[p.m].name)} to the ${esc(RR(p.b).short.toLowerCase())}`);
     const also = A.emotions.filter(o => o.id !== cur && o.regions.some(y => y.r === sel));
-    host.innerHTML = `<p class="eyebrow" style="color:${e.color}">${esc(e.name)} · ${d[0]} ${d[1]}</p><h3>${esc(r.name)}<span class="zh"> ${esc(r.zh)}</span></h3><p class="ipa">${esc(r.ipa)}</p>`
+    host.innerHTML = `<p class="eyebrow" style="color:${e.color}">${esc(e.name)} · ${d[0]} ${d[1]}</p><h3>${esc(r.name)}</h3><p class="ipa">${esc(r.ipa)}</p>`
       + `<p><b>Where:</b> ${esc(r.where)}</p><p><b>In ${esc(e.name.toLowerCase())}:</b> ${A.rich(x.role)} <span class="tag ${x.ev === 'h' ? 't-exp' : x.ev === 'a' ? 't-ani' : 't-hyp'}">${EVN[x.ev]}</span></p>`
       + (sig.length ? `<p><b>Signals here:</b> ${sig.join('; ')}.</p>` : '')
       + `<p><b>The name:</b></p>` + A.nk(r.key)

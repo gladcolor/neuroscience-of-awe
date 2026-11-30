@@ -21,7 +21,7 @@
     $('#xFaces').classList.toggle('cmp', cmp);
     $('#xCard').innerHTML = cmp
       ? `<h3>Awe, fear and amazement side by side</h3><p>Cover the mouths and the three rows look alike: raised eyebrows and wide eyes. The classic photograph of fear adds eyebrows pulled together and lips stretched sideways. Awe, in some studies, adds a slight smile and a lifted head. Amazement is the plain version.</p><p>In a study of 1,500 photographs rated by 1,794 people, “surprise” pictures spread between the fear end and the awe end ${A.cite('cowen2020')}. This is why a photograph of a face cannot tell you which of the three a person feels ${A.cite('barrett2019')}.</p><p><button type="button" class="btn sm" id="xCmp">Back to one feeling</button></p>`
-      : `<h3><i class="sw" style="--c:${e.color}"></i> ${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><dl class="x-dl"><dt>What moves</dt><dd>${esc(d.moves)}</dd><dt>In the coding system <span class="x-dt-n">(AU = action unit, a numbered muscle movement)</span></dt><dd class="num">${esc(d.au)}</dd><dt>Shared with</dt><dd>${esc(d.shares)}</dd><dt>How sure</dt><dd>${esc(d.sure)} ${A.rich(d.src)}</dd></dl><p><button type="button" class="btn sm" id="xCmp">Compare awe, fear and amazement</button></p>`;
+      : `<h3><i class="sw" style="--c:${e.color}"></i> ${esc(e.name)}</h3><dl class="x-dl"><dt>What moves</dt><dd>${esc(d.moves)}</dd><dt>In the coding system <span class="x-dt-n">(AU = action unit, a numbered muscle movement)</span></dt><dd class="num">${esc(d.au)}</dd><dt>Shared with</dt><dd>${esc(d.shares)}</dd><dt>How sure</dt><dd>${esc(d.sure)} ${A.rich(d.src)}</dd></dl><p><button type="button" class="btn sm" id="xCmp">Compare awe, fear and amazement</button></p>`;
   }
   /* ---- the recognition game ---- */
   const FEELS = ['awe', 'pleasure', 'wonder', 'fear', 'amaze', 'amuse']; let deck = [], card = null, tally = A.store.get('faces', null) || {}, last = null;
@@ -60,7 +60,7 @@
     sim();
   }
   function init(){
-    $('#xEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" style="--c:${e.color}"><i></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></button>`).join('');
+    $('#xEmo').innerHTML = A.emotions.map(e => `<button type="button" class="chip" role="tab" data-e="${e.id}" style="--c:${e.color}"><i></i>${esc(e.name)}</button>`).join('');
     $('#xEmo').addEventListener('click', e => { const b = e.target.closest('[data-e]'); if (b){ cur = b.dataset.e; cmp = false; draw(); } });
     $('#xCard').addEventListener('click', e => { if (e.target.closest('#xCmp')){ cmp = !cmp; draw(); } });
     draw(); next(); initSim();
