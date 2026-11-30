@@ -5,7 +5,7 @@
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd, TAU = Math.PI * 2;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
   const sup = n => String(n).replace(/[-0-9]/g, c => ({ '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' }[c]));
   const seeded = seed => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
 

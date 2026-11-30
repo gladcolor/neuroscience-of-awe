@@ -27,7 +27,7 @@
   /* ratings are kept per scene: { awe, vast, ..., body, at } is the latest; a scene rated again also carries the original under "first" (never nested deeper) */
   const mine = () => A.store.get('feel', {});
 
-  let inst = null, raf = 0, last = 0, idleT = 0, words = true, capEl = null, capKey = null, savedSig = null;   // savedSig: the values last saved from the open debrief, so pressing Save twice by accident does not count as a second rating
+  let inst = null, raf = 0, last = 0, fails = 0, idleT = 0, words = true, capEl = null, capKey = null, savedSig = null;   // savedSig: the values last saved from the open debrief, so pressing Save twice by accident does not count as a second rating
   const P = () => $('#fPlayer');
   function caption(text, key){ if (key === capKey) return; capKey = key; const host = $('#fCap'); if (capEl){ const old = capEl; old.classList.remove('on'); setTimeout(() => old.remove(), 1700); capEl = null; } if (!text || !words) return; const p = document.createElement('p'); p.textContent = text; host.appendChild(p); capEl = p; requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('on'))); }
   const api = {
@@ -38,7 +38,7 @@
   };
   function loop(now){
     raf = requestAnimationFrame(loop); const dt = Math.max(0, Math.min(0.06, (now - last) / 1000)); last = now;
-    if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); } catch (e){ A.fail('scene ' + F.cur.id, e); cancelAnimationFrame(raf); }
+    if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); fails = 0; } catch (e){ if (!fails) A.fail('scene ' + F.cur.id, e); if (++fails > 90) cancelAnimationFrame(raf); }   // a single bad frame (often a sound value) must not freeze the scene
     if (now - idleT > 6000) P().classList.add('idle');
   }
   const barSize = () => { const p = P(); if (p && !p.hidden) p.style.setProperty('--barH', $('#fBar').offsetHeight + 'px'); };
@@ -56,7 +56,7 @@
     const ask = $('#fAsk');
     if (!S.on && S.ok){ ask.hidden = false; ask.innerHTML = `<div><h3>${esc(sc.name)}</h3><p>This scene is made to be heard. The sound is synthesized in your browser; headphones give the best result.</p><p class="f-turn">On a phone, turn it sideways.</p><button type="button" class="f-btn f-done" id="fAskOn">Turn sound on</button><button type="button" class="f-btn" id="fAskOff">Continue in silence</button></div>`; }
     else ask.hidden = true;
-    soundState(); barSize(); last = performance.now(); wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+    soundState(); barSize(); last = performance.now(); fails = 0; wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
     try { history.replaceState(null, '', '#feel-' + id); } catch (e){ /* file pages may refuse */ }
   };
   F.close = keep => {

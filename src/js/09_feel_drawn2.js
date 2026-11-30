@@ -6,13 +6,13 @@
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd, TAU = Math.PI * 2;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
 
   /* ================= Murmuration ================= */
   function murmSound(){
     let wind, rush, pad, st = { turn: 0, n: 1200 };
     return { start(t){ wind = S.noise({ t, f: 380, q: 0.5, gain: 0.025, a: 2, room: 'open', wet: 0.3 }); rush = S.noise({ t, f: 2400, q: 0.5, gain: 0.00005, a: 0.02, room: 'open', wet: 0.4 }); pad = S.pad([M(38), M(45), M(52)], { t, gain: 0.05, a: 4, cutoff: 800, room: 'hall', wet: 0.8 }); },
-      update(s, t){ st = s; const k = Math.sqrt(s.n / 1200); at(rush, clamp(0.012 + 0.11 * s.turn, 0, 0.14) * k, t, 0.25); rush.filter.frequency.setTargetAtTime(1900 + 1500 * s.turn, t, 0.3); if (s.falcon) sweep(t); },
+      update(s, t){ st = s; if (!Number.isFinite(s.turn)) s.turn = 0; const k = Math.sqrt(s.n / 1200); at(rush, clamp(0.012 + 0.11 * s.turn, 0, 0.14) * k, t, 0.25); rush.filter.frequency.setTargetAtTime(1900 + 1500 * s.turn, t, 0.3); if (s.falcon) sweep(t); },
       tick(){}, stop(){ [wind, rush, pad].forEach(h => h && h.stop(undefined, 1)); } };
     function sweep(t){ const ctx = S.ctx(), o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.setValueAtTime(2600, t); o.frequency.exponentialRampToValueAtTime(1700, t + 0.35); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.04, t + 0.03); g.gain.exponentialRampToValueAtTime(0.0004, t + 0.4); o.connect(g); o.start(t); o.stop(t + 0.45); S.out(g, { room: 'open', wet: 0.8, dry: 0.5 }); }
   }
@@ -38,7 +38,8 @@
       const ox = vx[i], oy = vy[i]; vx[i] += fx * dt; vy[i] += fy * dt; const sp = Math.hypot(vx[i], vy[i]) || 1e-4, want = clamp(sp, 0.2, 0.36); vx[i] *= want / sp; vy[i] *= want / sp; x[i] += vx[i] * dt; y[i] += vy[i] * dt;
       turn += Math.abs(vx[i] - ox) + Math.abs(vy[i] - oy);
     }
-    f.turn = lerp(f.turn, clamp(turn / n / dt / 0.9, 0, 1), 0.12);
+    if (dt > 0) f.turn = lerp(f.turn, clamp(turn / n / dt / 0.9, 0, 1), 0.12);   // the first frame can have dt = 0
+    if (!Number.isFinite(f.turn)) f.turn = 0;
   }
   function paintFlock(g, w, h, f, t){
     const sky = g.createLinearGradient(0, 0, 0, h); sky.addColorStop(0, '#2b3458'); sky.addColorStop(0.5, '#a0647a'); sky.addColorStop(0.78, '#f2a977'); sky.addColorStop(1, '#f6d6a0'); g.fillStyle = sky; g.fillRect(0, 0, w, h);

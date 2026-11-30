@@ -4,7 +4,7 @@
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
   const many = (rate, dt) => { let n = Math.floor(rate * dt); if (Math.random() < rate * dt - n) n++; return n; };
   const live = make => { let snd = null, tk = null; return { on(){ snd = make(); snd.start(S.now()); tk = S.ticker((a, b) => snd.tick(a, b)); }, off(){ if (tk) tk.stop(); if (snd) snd.stop(); snd = tk = null; }, set(s){ if (snd) snd.update(s, S.now()); }, get: () => snd }; };
   /* a tone that slides in pitch: ice pings, a whale's call, a cheer */

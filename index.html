@@ -15918,7 +15918,7 @@ window.AWE.atlanta = [
   /* ratings are kept per scene: { awe, vast, ..., body, at } is the latest; a scene rated again also carries the original under "first" (never nested deeper) */
   const mine = () => A.store.get('feel', {});
 
-  let inst = null, raf = 0, last = 0, idleT = 0, words = true, capEl = null, capKey = null, savedSig = null;   // savedSig: the values last saved from the open debrief, so pressing Save twice by accident does not count as a second rating
+  let inst = null, raf = 0, last = 0, fails = 0, idleT = 0, words = true, capEl = null, capKey = null, savedSig = null;   // savedSig: the values last saved from the open debrief, so pressing Save twice by accident does not count as a second rating
   const P = () => $('#fPlayer');
   function caption(text, key){ if (key === capKey) return; capKey = key; const host = $('#fCap'); if (capEl){ const old = capEl; old.classList.remove('on'); setTimeout(() => old.remove(), 1700); capEl = null; } if (!text || !words) return; const p = document.createElement('p'); p.textContent = text; host.appendChild(p); capEl = p; requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('on'))); }
   const api = {
@@ -15929,7 +15929,7 @@ window.AWE.atlanta = [
   };
   function loop(now){
     raf = requestAnimationFrame(loop); const dt = Math.max(0, Math.min(0.06, (now - last) / 1000)); last = now;
-    if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); } catch (e){ A.fail('scene ' + F.cur.id, e); cancelAnimationFrame(raf); }
+    if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); fails = 0; } catch (e){ if (!fails) A.fail('scene ' + F.cur.id, e); if (++fails > 90) cancelAnimationFrame(raf); }   // a single bad frame (often a sound value) must not freeze the scene
     if (now - idleT > 6000) P().classList.add('idle');
   }
   const barSize = () => { const p = P(); if (p && !p.hidden) p.style.setProperty('--barH', $('#fBar').offsetHeight + 'px'); };
@@ -15947,7 +15947,7 @@ window.AWE.atlanta = [
     const ask = $('#fAsk');
     if (!S.on && S.ok){ ask.hidden = false; ask.innerHTML = `<div><h3>${esc(sc.name)}</h3><p>This scene is made to be heard. The sound is synthesized in your browser; headphones give the best result.</p><p class="f-turn">On a phone, turn it sideways.</p><button type="button" class="f-btn f-done" id="fAskOn">Turn sound on</button><button type="button" class="f-btn" id="fAskOff">Continue in silence</button></div>`; }
     else ask.hidden = true;
-    soundState(); barSize(); last = performance.now(); wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+    soundState(); barSize(); last = performance.now(); fails = 0; wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
     try { history.replaceState(null, '', '#feel-' + id); } catch (e){ /* file pages may refuse */ }
   };
   F.close = keep => {
@@ -16042,7 +16042,7 @@ window.AWE.atlanta = [
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd, TAU = Math.PI * 2;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
   const sup = n => String(n).replace(/[-0-9]/g, c => ({ '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' }[c]));
   const seeded = seed => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
 
@@ -16190,13 +16190,13 @@ window.AWE.atlanta = [
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd, TAU = Math.PI * 2;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
 
   /* ================= Murmuration ================= */
   function murmSound(){
     let wind, rush, pad, st = { turn: 0, n: 1200 };
     return { start(t){ wind = S.noise({ t, f: 380, q: 0.5, gain: 0.025, a: 2, room: 'open', wet: 0.3 }); rush = S.noise({ t, f: 2400, q: 0.5, gain: 0.00005, a: 0.02, room: 'open', wet: 0.4 }); pad = S.pad([M(38), M(45), M(52)], { t, gain: 0.05, a: 4, cutoff: 800, room: 'hall', wet: 0.8 }); },
-      update(s, t){ st = s; const k = Math.sqrt(s.n / 1200); at(rush, clamp(0.012 + 0.11 * s.turn, 0, 0.14) * k, t, 0.25); rush.filter.frequency.setTargetAtTime(1900 + 1500 * s.turn, t, 0.3); if (s.falcon) sweep(t); },
+      update(s, t){ st = s; if (!Number.isFinite(s.turn)) s.turn = 0; const k = Math.sqrt(s.n / 1200); at(rush, clamp(0.012 + 0.11 * s.turn, 0, 0.14) * k, t, 0.25); rush.filter.frequency.setTargetAtTime(1900 + 1500 * s.turn, t, 0.3); if (s.falcon) sweep(t); },
       tick(){}, stop(){ [wind, rush, pad].forEach(h => h && h.stop(undefined, 1)); } };
     function sweep(t){ const ctx = S.ctx(), o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.setValueAtTime(2600, t); o.frequency.exponentialRampToValueAtTime(1700, t + 0.35); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.04, t + 0.03); g.gain.exponentialRampToValueAtTime(0.0004, t + 0.4); o.connect(g); o.start(t); o.stop(t + 0.45); S.out(g, { room: 'open', wet: 0.8, dry: 0.5 }); }
   }
@@ -16222,7 +16222,8 @@ window.AWE.atlanta = [
       const ox = vx[i], oy = vy[i]; vx[i] += fx * dt; vy[i] += fy * dt; const sp = Math.hypot(vx[i], vy[i]) || 1e-4, want = clamp(sp, 0.2, 0.36); vx[i] *= want / sp; vy[i] *= want / sp; x[i] += vx[i] * dt; y[i] += vy[i] * dt;
       turn += Math.abs(vx[i] - ox) + Math.abs(vy[i] - oy);
     }
-    f.turn = lerp(f.turn, clamp(turn / n / dt / 0.9, 0, 1), 0.12);
+    if (dt > 0) f.turn = lerp(f.turn, clamp(turn / n / dt / 0.9, 0, 1), 0.12);   // the first frame can have dt = 0
+    if (!Number.isFinite(f.turn)) f.turn = 0;
   }
   function paintFlock(g, w, h, f, t){
     const sky = g.createLinearGradient(0, 0, 0, h); sky.addColorStop(0, '#2b3458'); sky.addColorStop(0.5, '#a0647a'); sky.addColorStop(0.78, '#f2a977'); sky.addColorStop(1, '#f6d6a0'); g.fillStyle = sky; g.fillRect(0, 0, w, h);
@@ -16321,7 +16322,7 @@ window.AWE.atlanta = [
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
   const many = (rate, dt) => { let n = Math.floor(rate * dt); if (Math.random() < rate * dt - n) n++; return n; };
   const live = make => { let snd = null, tk = null; return { on(){ snd = make(); snd.start(S.now()); tk = S.ticker((a, b) => snd.tick(a, b)); }, off(){ if (tk) tk.stop(); if (snd) snd.stop(); snd = tk = null; }, set(s){ if (snd) snd.update(s, S.now()); }, get: () => snd }; };
   /* a tone that slides in pitch: ice pings, a whale's call, a cheer */
@@ -16523,7 +16524,7 @@ window.AWE.atlanta = [
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd;
-  const at = (h, v, t, tc) => { if (h) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };
+  const at = (h, v, t, tc) => { if (h && Number.isFinite(v) && Number.isFinite(t)) h.gain.gain.setTargetAtTime(v, t, tc || 0.6); };   // a non-finite value would throw and stop the scene
   const many = (rate, dt) => { let n = Math.floor(rate * dt); if (Math.random() < rate * dt - n) n++; return n; };
   const live = make => { let snd = null, tk = null; return { on(){ snd = make(); snd.start(S.now()); tk = S.ticker((a, b) => snd.tick(a, b)); }, off(){ if (tk) tk.stop(); if (snd) snd.stop(); snd = tk = null; }, set(s){ if (snd) snd.update(s, S.now()); } }; };
   const fmt = (v, d) => v.toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d, minimumFractionDigits: d == null ? 0 : d });

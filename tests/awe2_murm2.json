@@ -1,0 +1,5 @@
+[
+ { "js": "Object.defineProperty(document, 'hidden', { get: () => false }); window.__raf = 0; (function tick(){ __raf++; requestAnimationFrame(tick); })(); AWE.go('feel'); AWE.feel.open('murmuration');", "wait": 1.5, "eval": "JSON.stringify({ raf: __raf, vis: document.visibilityState })" },
+ { "js": "const on = document.querySelector('#fAskOn'); if (on) on.click(); window.__r0 = __raf;", "wait": 4, "shot": "murm_a", "sel": "VIEWPORT", "eval": "JSON.stringify({ framesIn4s: __raf - __r0, err: window.__e })" },
+ { "js": "window.__r1 = __raf;", "wait": 4, "shot": "murm_b", "sel": "VIEWPORT", "eval": "JSON.stringify({ framesIn4s: __raf - __r1, err: window.__e })" }
+]
