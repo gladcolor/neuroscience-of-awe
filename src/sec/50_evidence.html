@@ -1,18 +1,12 @@
 <section class="wrap block" id="evidence" hidden>
+  <p class="e-back" id="eBack" hidden><button type="button" class="btn">◀ Back to where you were</button></p>
   <div class="sec-h">
     <p class="kicker">Library</p><h2>The evidence, and how strong it is</h2>
     <p class="small">Every source this course leans on, with what was done, what was found and what to be careful about. Search for an author or a word, filter by topic, and follow the link to the source.</p>
   </div>
-  <div class="e-tools panel-c pad">
-    <label class="e-search"><span class="sr">Search the studies</span><input type="search" id="eQ" placeholder="Search: an author, a method, a brain region, a word…" aria-label="Search the studies"></label>
-    <div class="chips" id="eTopics" role="group" aria-label="Topic"></div>
-    <label class="e-kind">Kind of evidence <select id="eKind" aria-label="Kind of evidence"><option value="">All kinds</option><option>human experiment</option><option>human correlational</option><option>animal experiment</option><option>review or theory</option><option>book</option><option>fact</option></select></label>
-    <span class="e-count" id="eCount" aria-live="polite"></span>
-  </div>
-  <div class="e-layout">
-    <div class="e-list" id="eList"></div>
-  </div>
-  <div class="folds"><details class="fold"><summary><span class="fold-t">Six questions for any study</span><span class="fold-d">Who, compared with what, produced how, measured how, cause or correlation, repeated?</span></summary><div class="fold-b"><div class="e-legend"><ol class="e-q">
+  <div class="folds e-folds"><details class="fold"><summary><span class="fold-t">How these sources were found and checked</span><span class="fold-d">Web searches by AI research assistants in November 2026, each record checked against its source.</span></summary><div class="fold-b"><div class="e-legend"><p>The sources were gathered in eight literature searches in November 2026, run on the web by AI research assistants. Each record was then checked against the publisher page, PubMed or the paper itself.</p>
+        <p>A half circle <span class="e-warn">◐</span> marks the records where only an abstract or a secondary description could be read. That is about one record in five. Do not cite a number from a marked record without reading the paper.</p>
+        <p>The summaries are short paraphrases. Wherever this site says that no study was found, it means these searches found none.</p></div></div></details><details class="fold"><summary><span class="fold-t">Six questions for any study</span><span class="fold-d">Who, compared with what, produced how, measured how, cause or correlation, repeated?</span></summary><div class="fold-b"><div class="e-legend"><ol class="e-q">
           <li><b>Who?</b> How many people or animals, and who were they? Results from 20 students may not hold for everyone.</li>
           <li><b>What was compared?</b> Awe against what: a neutral video, another pleasant feeling, nothing?</li>
           <li><b>How was awe produced?</b> A 30-second video, virtual reality, a real place?</li>
@@ -20,7 +14,7 @@
           <li><b>Cause or correlation?</b> Was anyone randomly assigned to anything?</li>
           <li><b>Has anyone repeated it?</b> One study is a lead, not a fact.</li>
         </ol></div></div></details><details class="fold"><summary><span class="fold-t">Open questions you could turn into a project</span><span class="fold-d">Six gaps in the evidence. More in Course, Projects.</span></summary><div class="fold-b"><div class="e-legend"><ul class="e-q">
-          <li>A search for this module found no study that measured a transmitter in the brain during awe. How would you do it: PET with a dopamine or opioid tracer during virtual-reality awe?</li>
+          <li>The search for this course found no study that measured a transmitter in the brain during awe. How would you do it: PET with a dopamine or opioid tracer during virtual-reality awe?</li>
           <li>Nearly all brain data come from videos. What changes in a real cathedral or on a real summit, with portable EEG or eye tracking?</li>
           <li>Can vastness and need for accommodation be separated? Show the same scene to people who do and do not already know it.</li>
           <li>Is a sunrise special because of its light? Compare awe at sunrise and at sunset, where the clock signal differs.</li>
@@ -40,6 +34,15 @@
         <p><span class="tag t-rev">review or theory</span> A synthesis or a proposal, not new data.</p>
         <p><span class="tag">fact</span> A measurement or textbook fact with a reference source.</p>
         <p><span class="e-warn">◐</span> Details were confirmed from the abstract or from other papers that cite this one, not from the full text. Read the paper itself before you rely on its numbers.</p></div></div></details></div>
-  <p class="fine">The records were checked against their sources on the web in November 2026; those marked ◐ only from an abstract, from papers that cite them, or from memory. Summaries are short paraphrases, and the method words they use are explained on the right; they are no substitute for reading the paper.</p>
-  <div class="tn"><b>讲解提示</b>这一页是整个模块的“证据库”。课堂活动建议：让每组学生选一条研究，用左边的六个问题（样本是谁？和什么比较？怎样诱发 awe？怎样测量？因果还是相关？有没有被重复？）做 2 分钟汇报。标有 ◐ 的条目表示核对时只看到了摘要或二手资料，提醒学生引用数字前要读原文。右边的“开放问题”可以作为学生设计研究项目的起点；其中一条适合有 GIS 背景的同学：一个地点的可视域 (viewshed) 面积、天空比例或地平线距离，能不能预测人们在那里报告的 awe？</div>
+  <div class="e-tools panel-c pad">
+    <label class="e-search"><span class="sr">Search the studies</span><input type="search" id="eQ" placeholder="Search: an author, a method, a brain region, a word…" aria-label="Search the studies"></label>
+    <div class="chips" id="eTopics" role="group" aria-label="Topic"></div>
+    <label class="e-kind">Kind of evidence <select id="eKind" aria-label="Kind of evidence"><option value="">All kinds</option><option>human experiment</option><option>human correlational</option><option>animal experiment</option><option>review or theory</option><option>book</option><option>fact</option></select></label>
+    <span class="e-count" id="eCount" aria-live="polite"></span>
+  </div>
+  <div class="e-layout">
+    <div class="e-list" id="eList"></div>
+  </div>
+  <p class="fine">The records were checked against their sources on the web in November 2026; those marked ◐ only from an abstract or from papers that cite them. Summaries are short paraphrases, and the method words they use are explained in the folds above; they are no substitute for reading the paper.</p>
+  <div class="tn"><b>讲解提示</b>这一页是整个模块的“证据库”。课堂活动建议：让每组学生选一条研究，用上面折叠栏里的六个问题（样本是谁？和什么比较？怎样诱发 awe？怎样测量？因果还是相关？有没有被重复？）做 2 分钟汇报。标有 ◐ 的条目表示核对时只看到了摘要或二手资料，提醒学生引用数字前要读原文。上面折叠栏里的“开放问题”可以作为学生设计研究项目的起点；其中一条适合有 GIS 背景的同学：一个地点的可视域 (viewshed) 面积、天空比例或地平线距离，能不能预测人们在那里报告的 awe？</div>
 </section>

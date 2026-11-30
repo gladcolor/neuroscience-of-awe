@@ -1,7 +1,7 @@
 /* Experience, the two drawn scenes.
    Many voices: a crowd of clapping, singing people modeled as coupled oscillators (the Kuramoto model). One control: how much
    each person listens to the others. Past a critical value the crowd falls into step by itself.
-   Scale: one continuous zoom over 42 powers of ten, from an atomic nucleus to the observable universe, with you in the middle. */
+   Scale: one continuous zoom over 41 powers of ten, from an atomic nucleus to the observable universe, with you in the middle. */
 (function(){
   'use strict';
   const A = window.AWE, F = A.feel, S = A.audio, { clamp, lerp, smooth } = A, M = S.midi, rnd = S.rnd, TAU = Math.PI * 2;
@@ -94,7 +94,7 @@
     { s: 60.1 * AU, cx: AU, name: 'The planets', note: 'Neptune’s orbit is 9 billion kilometers across', draw(g, R){ for (const a of [5.203, 9.537, 19.19, 30.07]) ring(g, R * a / 30.07, 'rgba(200,205,220,0.34)', 1); g.fillStyle = 'rgba(180,200,230,0.35)'; for (let i = 0; i < 260; i++){ const a = STARS[i % 150][2] * TAU + i, rr = R * (1.02 + 0.6 * STARS[(i * 7) % 150][2]); g.fillRect(rr * Math.cos(a), rr * Math.sin(a), 1, 1); } dot(g, 0, 0, 2, '#ffe9a8'); } },
     { s: 346 * AU, cx: AU, name: 'Voyager 1', note: 'launched in 1977; in November 2026 it reached one light-day from Earth, the farthest thing people have made', draw(g, R){ ring(g, R * 120 / 173, 'rgba(160,140,255,0.3)', 1, [3, 6]); const a = -2.1; g.strokeStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.moveTo(0, 0); g.lineTo(R * Math.cos(a), R * Math.sin(a)); g.stroke(); dot(g, R * Math.cos(a), R * Math.sin(a), 2.2, '#fff'); } },
     { s: 3.2 * LY, name: 'The Oort cloud', note: 'a shell of comets held by the Sun, about three light-years across', draw(g, R){ g.fillStyle = 'rgba(190,205,235,0.35)'; for (let i = 0; i < 520; i++){ const s = STARS[i % 150], a = s[2] * TAU + i * 0.7, rr = R * (0.35 + 0.65 * Math.sqrt(STARS[(i * 13) % 150][2])); g.fillRect(rr * Math.cos(a), rr * Math.sin(a), 1, 1); } dot(g, 0, 0, 1.6, '#ffe9a8'); } },
-    { s: 26 * LY, name: 'The nearest stars', note: 'the closest is 4.4 light-years away', draw(g, R){ g.font = '500 11px Inter, sans-serif'; g.textAlign = 'left'; for (const [n, d, a] of NEAR){ const x = R * d / 13 * Math.cos(a), y = R * d / 13 * Math.sin(a); dot(g, x, y, 2, '#fff7e0'); if (R > 90){ g.fillStyle = 'rgba(230,235,250,0.75)'; g.fillText(n + ' · ' + d + ' ly', x + 6, y + 4); } } dot(g, 0, 0, 2.2, '#ffe9a8'); } },
+    { s: 26 * LY, name: 'The nearest stars', note: 'the closest is 4.2 light-years away', draw(g, R){ g.font = '500 11px Inter, sans-serif'; g.textAlign = 'left'; for (const [n, d, a] of NEAR){ const x = R * d / 13 * Math.cos(a), y = R * d / 13 * Math.sin(a); dot(g, x, y, 2, '#fff7e0'); if (R > 90){ g.fillStyle = 'rgba(230,235,250,0.75)'; g.fillText(n + ' · ' + d + ' ly', x + 6, y + 4); } } dot(g, 0, 0, 2.2, '#ffe9a8'); } },
     { s: 1.05e5 * LY, cx: 2.6e4 * LY, name: 'The Milky Way', note: '100,000 light-years across, a few hundred billion stars; the Sun is one of them', draw(g, R){ g.globalCompositeOperation = 'lighter'; for (const p of GAL){ g.fillStyle = `rgba(${p[2] === 1 ? '255,225,180' : '190,205,255'},${(0.5 * p[2]).toFixed(2)})`; g.fillRect(p[0] * R, p[1] * R, R > 300 ? 1.6 : 1, R > 300 ? 1.6 : 1); } g.globalCompositeOperation = 'source-over'; } },
     { s: 6e6 * LY, name: 'The Local Group', note: 'the Andromeda galaxy is 2.5 million light-years away', draw(g, R){ const gal = (x, y, r, n) => { g.fillStyle = 'rgba(205,215,255,0.8)'; g.beginPath(); g.ellipse(x, y, Math.max(1.6, r), Math.max(1, r * 0.45), 0.6, 0, TAU); g.fill(); if (R > 120){ g.fillStyle = 'rgba(230,235,250,0.7)'; g.font = '500 11px Inter, sans-serif'; g.fillText(n, x + r + 5, y + 4); } }; gal(0, 0, R * 0.0175, 'Milky Way'); gal(R * 0.72, -R * 0.4, R * 0.037, 'Andromeda'); gal(R * 0.8, -R * 0.12, R * 0.01, 'Triangulum'); for (let i = 0; i < 26; i++){ const s = STARS[i]; dot(g, s[0] * R * 0.9, s[1] * R * 0.9, 0.9, 'rgba(200,210,255,0.5)'); } } },
     { s: 5.2e8 * LY, name: 'Laniakea', note: 'our supercluster: about 100,000 galaxies in 520 million light-years', draw(g, R){ g.fillStyle = 'rgba(205,215,255,0.5)'; for (const p of WEB){ const x = p[0] * R * 1.1, y = p[1] * R * 1.1; if (x * x + y * y < R * R) g.fillRect(x, y, 1.2, 1.2); } } },
@@ -123,7 +123,7 @@
     g.globalAlpha = 1; const you = smooth(0.2, 2.5, z); if (you > 0){ g.strokeStyle = `rgba(255,233,196,${(0.9 * you).toFixed(2)})`; g.lineWidth = 1.2; g.beginPath(); g.arc(cx, cy, 7 + 2 * Math.sin(t * 2), 0, TAU); g.stroke(); dot(g, cx, cy, 1.6, `rgba(255,233,196,${you.toFixed(2)})`); }
     return cur;
   }
-  F.add({ id: 'scale', name: 'Scale', line: 'From the nucleus of one atom to the edge of what can be seen, 42 powers of ten, with you in the middle.', mins: 4, sound: scaleSound,
+  F.add({ id: 'scale', name: 'Scale', line: 'From the nucleus of one atom to the edge of what can be seen, 41 powers of ten, with you in the middle.', mins: 4, sound: scaleSound,
     paintThumb(c){ paintScale(c.getContext('2d'), c.width, c.height, 21.3, 0); },
     build(stage, api){
       const fx = F.canvas(stage); let z = 0.7, dir = 0, paused = false, acc = 0, time = 0; const snd = { o: null };

@@ -9,7 +9,8 @@
     let last = '';
     $('#cWeeks').innerHTML = A.weeks.map(w => { const head = w.part !== last ? `<p class="c-part">${esc(w.part)}</p>` : ''; last = w.part; return head + `<button type="button" class="c-wk" data-wk="${w.n}" aria-current="${w.n === wk}"><span class="c-n">${done[w.n] ? '✓' : w.n}</span><span>${esc(w.title)}</span></button>`; }).join('');
     $('#cWeek').innerHTML = `<p class="eyebrow">Week ${W.n} · ${esc(W.part)}</p><h3 class="c-title">${esc(W.title)}</h3><p class="c-q">${esc(W.q)}</p>
-      <div class="c-row"><h4>Open with</h4><div>${sc ? `<button type="button" class="btn primary" data-go="feel-${sc.id}">▶ ${esc(sc.name)}</button> <span class="note">about ${sc.mins} minutes, lights down, no commentary</span>` : '<span class="note">No scene this week: start from last week’s question.</span>'}</div></div>
+      ${W.before ? `<div class="c-row c-before"><h4>Before class</h4><p>${esc(W.before.replace(/^Before class:\s*/, ''))}</p></div>` : ''}
+      <div class="c-row"><h4>Open with</h4><div>${sc ? `<button type="button" class="btn primary" data-go="feel-${sc.id}">▶ ${esc(sc.name)}</button> <span class="note">about ${sc.mins} minutes, in class: lights down, no commentary</span>` : '<span class="note">No scene this week: start from last week’s question.</span>'}</div></div>
       <div class="c-row"><h4>Use</h4><div class="c-btns">${W.see.map(([go, t]) => `<button type="button" class="btn sm" data-go="${go}">${esc(t)} ▸</button>`).join('')}</div></div>
       ${W.read.length ? `<div class="c-row"><h4>Read</h4><ul class="c-read">${W.read.map(([id, q]) => `<li>${A.cite(id) || esc(id)}<span>${esc(q)}</span></li>`).join('')}</ul></div>` : ''}
       <div class="c-row"><h4>Discuss</h4><ul>${W.discuss.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>
@@ -25,10 +26,10 @@
     $('#cGoals').innerHTML = A.courseGoals.map(g => `<li>${esc(g)}</li>`).join('');
     $('#cCover').innerHTML = A.table(['The course description asks for', 'Where it is taught', 'With'], [
       ['“Have you experienced awe? Is it pleasure, wonder, fear, amazement, amusement?”', 'Weeks 1, 3, 5, 6, 7', 'Experience, Face and body, Molecules'],
-      ['“Historical context for the academic study of awe”', 'Weeks 2 and 11', 'History, Many lenses, Religion and power'],
+      ['“Historical context for the academic study of awe”', 'Weeks 2 and 11', 'History, Many lenses, Religion and sovereignty'],
       ['“A multidisciplinary approach”', 'Every week; weeks 2, 8, 9, 11 most', 'Many lenses: twelve disciplines on five scenes'],
       ['“A primarily neuroscientific examination”', 'Weeks 4 to 7 and 10', 'Brain, Molecules, Theories'],
-      ['“Explore primary literature and critically appraise”', 'Every week: two to four papers with guiding questions', 'Library: 250 sources with design, finding and limits'],
+      ['“Explore primary literature and critically appraise”', 'Every week: two to four papers with guiding questions', 'Library: about 260 sources with design, finding and limits'],
       ['“Review and propose projects”', 'A milestone every week from week 2', 'Project studio'],
       ['“Therapeutic effects, prosocial behavior, flourishing and thriving”', 'Weeks 10, 12, 13', 'What awe does, Health and therapy, Ethics']
     ]);

@@ -11,5 +11,5 @@ for f in sorted(glob.glob(os.path.join(D, 'data', '*.js')) + glob.glob(os.path.j
     for m in re.finditer(r"A\.cite\(([^)]*)\)", t): found.update(re.findall(r"'([a-z][a-z0-9_]*)'", m.group(1)))
     for m in re.finditer(r'data-cite="([a-z][a-z0-9_]*)"', t): found.add(m.group(1))
     miss = sorted(x for x in found if x not in ids and len(x) > 3 and not re.fullmatch(r'[a-z]{1,3}\d?', x))
-    if miss: bad[os.path.basename(f)] = miss
+    if miss: bad[os.path.relpath(f, D).replace(os.sep, '/')] = miss
 print('unknown citation ids:', json.dumps(bad, indent=1) if bad else 'none', '|', len(ids), 'records')

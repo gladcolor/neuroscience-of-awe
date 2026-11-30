@@ -16,58 +16,84 @@
   A.store = { get(k, d){ try { const v = localStorage.getItem('awe.' + k); return v == null ? d : JSON.parse(v); } catch (e){ return d; } }, set(k, v){ try { localStorage.setItem('awe.' + k, JSON.stringify(v)); } catch (e){ /* private window */ } } };
   const { $, $$, esc } = A;
 
-  /* The menu: seven parts, each with a few views. A view is a section (#brain) or a view inside a section (#space-sun). */
+  /* The menu: seven parts, each with a few views. A view is a section (#brain) or a view inside a section (#space-sun).
+     tip: what the part holds, shown when the pointer rests on its button. */
   A.nav = [
-    { id: 'feel', label: 'Experience', items: [['feel', 'Scenes']] },
-    { id: 'you', label: 'In you', items: [['awe', 'What awe is'], ['faces', 'Face and body'], ['brain', 'Brain'], ['mol', 'Molecules']] },
-    { id: 'world', label: 'Around you', items: [['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'More scenes']] },
-    { id: 'ideas', label: 'Ideas', items: [['ideas-history', 'History'], ['ideas-lenses', 'Many lenses'], ['ideas-power', 'Religion and power'], ['ideas-theory', 'Theories']] },
-    { id: 'society', label: 'Society', items: [['society-effects', 'What awe does'], ['society-health', 'Health and therapy'], ['society-ethics', 'Ethics']] },
-    { id: 'course', label: 'Course', items: [['course-map', 'Semester'], ['course-projects', 'Projects']] },
-    { id: 'library', label: 'Library', items: [['evidence', 'Evidence'], ['glossary', 'Glossary'], ['watch', 'Watch and listen']] }
+    { id: 'feel', label: 'Experience', tip: 'Six scenes with sound', items: [['feel', 'Scenes']] },
+    { id: 'you', label: 'In you', tip: 'Body, brain and molecules', items: [['awe', 'What awe is'], ['faces', 'Face and body'], ['brain', 'Brain'], ['mol', 'Molecules']] },
+    { id: 'world', label: 'Around you', tip: 'Light, buildings, landscapes', items: [['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'Seven other places']] },
+    { id: 'ideas', label: 'Ideas', tip: 'History, other disciplines, theories', items: [['ideas-history', 'History'], ['ideas-lenses', 'Many lenses'], ['ideas-power', 'Religion and sovereignty'], ['ideas-theory', 'Theories']] },
+    { id: 'society', label: 'Society', tip: 'Effects, health, ethics', items: [['society-effects', 'What awe does'], ['society-health', 'Health and therapy'], ['society-ethics', 'Ethics']] },
+    { id: 'course', label: 'Course', tip: 'Semester plan and projects', items: [['course-map', 'Semester'], ['course-projects', 'Projects']] },
+    { id: 'library', label: 'Library', tip: 'Sources, glossary, things to watch', items: [['evidence', 'Evidence'], ['glossary', 'Glossary'], ['watch', 'Watch and listen']] }
   ];
   const SECTIONS = ['home'], groupOf = {}, firstView = {}, viewsOf = {};
   A.nav.forEach(g => g.items.forEach(([go]) => { const [t, s] = go.split('-'); if (!SECTIONS.includes(t)) SECTIONS.push(t); groupOf[t] = g; if (s){ (viewsOf[t] = viewsOf[t] || []).push(s); if (!firstView[t]) firstView[t] = s; } }));
-  const inits = {}, subs = {}, ready = {}, lastSub = {}, lastIn = {};
-  let cur = null, curSub = null;
+  const inits = {}, subs = {}, ready = {}, lastSub = {}, lastIn = {}, leftAt = {};   // leftAt: the address a section had when a click took the reader away from it, until the section is shown again
+  let cur = null, curSub = null, byClick = false, quiet = false, seenHash = null, seenAt = 0;   // byClick: the reader clicked a menu button, a link to a view or a citation; quiet: the browser's Back or Forward button is at work; seenHash: the address A.go last left behind
+  const HASH = /^#([a-z]+)(?:-([a-z0-9_]+))?$/;
+  A.cameFrom = null;   // where the reader was when they clicked a citation: { tab, sub, y }. The Evidence view offers the way back.
+  A.jumpTo = y => { try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e){ window.scrollTo(0, y); } };
   A.onTab = (t, init, onSub) => { inits[t] = init; subs[t] = onSub; };
   A.tab = () => cur; A.sub = () => curSub;
 
   function drawNav(){
     const g = groupOf[cur];
-    $('#nav').innerHTML = A.nav.map(x => `<button type="button" role="tab" data-group="${x.id}" aria-selected="${x === g}" tabindex="${x === g ? 0 : -1}">${esc(x.label)}</button>`).join('');
+    $('#nav').innerHTML = A.nav.map(x => `<button type="button" role="tab" data-group="${x.id}" aria-selected="${x === g}" tabindex="${x === g ? 0 : -1}"${x.tip ? ` title="${esc(x.tip)}"` : ''}>${esc(x.label)}</button>`).join('');
     const wrap = $('#subnavWrap'), show = !!g && g.items.length > 1; wrap.hidden = !show;
     if (show) $('#subnav').innerHTML = g.items.map(([go, label]) => { const [t, s] = go.split('-'), on = t === cur && (!s || s === curSub); return `<button type="button" role="tab" data-go="${go}" aria-selected="${on}">${esc(label)}</button>`; }).join('');
     document.documentElement.style.setProperty('--top', $('.top').offsetHeight + 'px');
   }
+  /* at the end of the heading of the page on screen: the weeks of the semester plan that use it, as a link to the plan */
+  const NOWEEK = ['home', 'feel', 'course', 'evidence', 'glossary', 'watch'];
+  function usedIn(){
+    const sec = document.getElementById(cur), head = sec && $$('.sec-h', sec).find(el => !el.closest('[hidden]')); if (!head) return;
+    const key = cur + (curSub ? '-' + curSub : ''), ns = NOWEEK.includes(cur) ? [] : (A.weeks || []).filter(w => (w.see || []).some(s => s[0] === cur || s[0] === key || (!viewsOf[cur] && s[0].split('-')[0] === cur))).map(w => w.n);
+    let el = $('.wk-used', head); if (!ns.length){ if (el) el.remove(); return; }
+    if (!el){ el = document.createElement('span'); el.className = 'wk-used'; head.appendChild(el); }
+    el.innerHTML = `<button type="button" class="cite" data-go="course-map" title="Open the semester plan">Used in ${ns.length > 1 ? 'weeks' : 'week'} ${esc(ns.length > 1 ? ns.slice(0, -1).join(', ') + ' and ' + ns[ns.length - 1] : ns[0])}</button>`;
+  }
   A.go = (t, sub, keepScroll) => {
     if (!SECTIONS.includes(t)) t = 'home';
     if (viewsOf[t] && !(sub && viewsOf[t].includes(sub))) sub = lastSub[t] || firstView[t];
-    const changed = cur !== t || (viewsOf[t] && curSub !== sub); cur = t; curSub = sub || null;
+    /* leaving Experience with a scene still filling the window (the browser's Back button): close the scene first, or its sound goes on and the page stays locked against scrolling */
+    if (cur === 'feel' && t !== 'feel' && A.feel && A.feel.cur) try { A.feel.close(); } catch (e){ A.fail('close scene', e); }
+    const changed = cur !== t || (viewsOf[t] && curSub !== sub), h = '#' + t + (sub ? '-' + sub : ''), push = byClick; byClick = false;
+    /* a click by the reader adds a step to the browser history, so the browser's Back button returns to the page they left, at the place they left it.
+       This comes before the view is built, because views write their own state into the current step with replaceState. */
+    if (push && (changed || sub) && location.hash !== h) try { if (cur) leftAt[cur] = location.hash; history.replaceState({ y: window.scrollY }, ''); history.pushState(null, '', h); } catch (e){ /* file pages may refuse: the page still works */ }
+    /* Back to a section that has not been shown since the reader left it at this address: it still holds that state (the step of a story, a search), so it is shown as it was left and not set up again */
+    const asLeft = quiet && leftAt[t] === h && ready[t] && !viewsOf[t]; delete leftAt[t];
+    cur = t; curSub = sub || null; if (t !== 'evidence') A.cameFrom = null;
     if (viewsOf[t]) lastSub[t] = sub; if (groupOf[t]) lastIn[groupOf[t].id] = t + (viewsOf[t] ? '-' + sub : '');
     $$('main > section').forEach(s => { s.hidden = s.id !== t; });
     document.body.dataset.tab = t; document.body.dataset.view = sub || '';
     drawNav();
     if (!ready[t]){ ready[t] = true; if (inits[t]) try { inits[t](); } catch (e){ A.fail('init ' + t, e); } }
-    if (sub && subs[t]) try { subs[t](sub); } catch (e){ A.fail('view ' + t + '-' + sub, e); }
-    const h = '#' + t + (sub ? '-' + sub : '');
+    if (sub && subs[t] && !asLeft) try { subs[t](sub); } catch (e){ A.fail('view ' + t + '-' + sub, e); }
     if (location.hash !== h) try { history.replaceState(null, '', h); } catch (e){ /* file pages may refuse: the page still works */ }
+    try { usedIn(); } catch (e){ A.fail('weeks line', e); }
     if (changed && !keepScroll) window.scrollTo(0, 0);
+    seenHash = location.hash; seenAt = Date.now();
     window.dispatchEvent(new CustomEvent('awe:tab', { detail: t }));
   };
   /* switches the panes of a section that has several views; each pane is built when first shown */
   A.viewer = (tab, panes) => { const done = {}; return s => { if (!panes[s]) return; Object.entries(panes).forEach(([k, p]) => { const el = $(p.el); if (el) el.hidden = k !== s; }); if (!done[s]){ done[s] = true; if (panes[s].init) try { panes[s].init(); } catch (e){ A.fail(tab + ' ' + s, e); } } if (panes[s].show) panes[s].show(); }; };
-  const fromHash = () => { const m = /^#([a-z]+)(?:-([a-z0-9_]+))?$/.exec(location.hash || ''); A.go(m ? m[1] : 'home', m && m[2]); };
+  /* Back and Forward fire popstate and then hashchange for the same address: the second call finds the address already handled and stops */
+  const fromHash = () => { if (cur && location.hash === seenHash && Date.now() - seenAt < 400) return; const m = HASH.exec(location.hash || ''); A.go(m ? m[1] : 'home', m && m[2]); };
+  /* set on the way down, so that A.go also knows about the click when an element's own listener calls it before the handler below */
+  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#nav [data-group], [data-go], [data-cite]')){ byClick = true; setTimeout(() => { byClick = false; }, 0); } }, true);
   document.addEventListener('click', e => {
     const gb = e.target.closest && e.target.closest('#nav [data-group]'); if (gb){ const g = A.nav.find(x => x.id === gb.dataset.group), [t, s] = (lastIn[g.id] || g.items[0][0]).split('-'); A.go(t, s); return; }
     const g = e.target.closest && e.target.closest('[data-go]'); if (g){ e.preventDefault(); const [t, s] = g.dataset.go.split('-'); A.go(t, s); return; }
-    const c = e.target.closest && e.target.closest('[data-cite]'); if (c){ e.preventDefault(); A.go('evidence', c.dataset.cite); }
+    const c = e.target.closest && e.target.closest('[data-cite]'); if (c){ e.preventDefault(); if (cur !== 'evidence'){ A.cameFrom = { tab: cur, sub: viewsOf[cur] ? curSub : null, y: window.scrollY }; } A.go('evidence', c.dataset.cite); }
   });
   $('#nav').addEventListener('keydown', e => {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
     const i = A.nav.indexOf(groupOf[cur]), n = A.nav[(i + (e.key === 'ArrowRight' ? 1 : A.nav.length - 1)) % A.nav.length], [t, s] = (lastIn[n.id] || n.items[0][0]).split('-'); A.go(t, s); const b = $('#nav [data-group="' + n.id + '"]'); if (b) b.focus();
   });
   window.addEventListener('hashchange', fromHash);
+  window.addEventListener('popstate', e => { quiet = true; try { fromHash(); } finally { quiet = false; } const y = e.state && e.state.y; if (y > 0) A.jumpTo(y); });
   window.addEventListener('resize', () => document.documentElement.style.setProperty('--top', $('.top').offsetHeight + 'px'));
 
   /* teacher mode: Chinese teaching notes and Chinese names next to key terms */

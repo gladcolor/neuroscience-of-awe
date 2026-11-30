@@ -1,4 +1,4 @@
-/* Space tab, Scales of space: four kinds of space by size (after Montello, 1993), a horizon calculator (how far you
+/* Around you, Scale: four kinds of space by size (after Montello, 1993), a horizon calculator (how far you
    can see from a given eye height) and an isovist explorer (how much you can see from a spot in a floor plan). */
 (function(){
   'use strict';

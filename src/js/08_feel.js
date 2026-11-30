@@ -22,9 +22,10 @@
     ['small', 'I felt small', 'no', 'very'], ['conn', 'I felt connected to what was around me', 'no', 'deeply'], ['time', 'Time seemed to slow down', 'no', 'very much'], ['fear', 'I felt uneasy or afraid', 'not at all', 'very'], ['pleasure', 'It was pleasant', 'not at all', 'very']];
   const BODY = [['chills', 'chills or goosebumps'], ['breath', 'held my breath'], ['jaw', 'mouth fell open'], ['tears', 'tears'], ['still', 'went very still'], ['none', 'nothing in the body']];
   F.RATE = RATE;
+  /* ratings are kept per scene: { awe, vast, ..., body, at } is the latest; a scene rated again also carries the original under "first" (never nested deeper) */
   const mine = () => A.store.get('feel', {});
 
-  let inst = null, raf = 0, last = 0, idleT = 0, words = true, capEl = null, capKey = null;
+  let inst = null, raf = 0, last = 0, idleT = 0, words = true, capEl = null, capKey = null, savedSig = null;   // savedSig: the values last saved from the open debrief, so pressing Save twice by accident does not count as a second rating
   const P = () => $('#fPlayer');
   function caption(text, key){ if (key === capKey) return; capKey = key; const host = $('#fCap'); if (capEl){ const old = capEl; old.classList.remove('on'); setTimeout(() => old.remove(), 1700); capEl = null; } if (!text || !words) return; const p = document.createElement('p'); p.textContent = text; host.appendChild(p); capEl = p; requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('on'))); }
   const api = {
@@ -64,11 +65,11 @@
 
   /* ---- debrief ---- */
   function debrief(){
-    const sc = F.cur, saved = mine()[sc.id], D = (A.feelText || {})[sc.id] || {}, host = $('#fDebrief'); host.hidden = false;
+    const sc = F.cur, saved = mine()[sc.id], D = (A.feelText || {})[sc.id] || {}, host = $('#fDebrief'); host.hidden = false; savedSig = null;
     if (inst && inst.pause) inst.pause();
     const form = `<div class="f-q">${RATE.map(([k, q, lo, hi]) => `<label>${esc(q)}<input type="range" min="1" max="7" step="1" value="${saved ? saved[k] : 4}" data-k="${k}"><output>${saved ? saved[k] : 4}</output><span class="f-ends"><span>${esc(lo)}</span><span>${esc(hi)}</span></span></label>`).join('')}</div>
       <h4>In the body</h4><div class="f-checks">${BODY.map(([k, t]) => `<label><input type="checkbox" data-b="${k}" ${saved && saved.body && saved.body.includes(k) ? 'checked' : ''}> ${esc(t)}</label>`).join('')}</div>`;
-    host.innerHTML = `<div class="f-deb-in"><h3>What did you feel?</h3><p>Answer before you read any explanation: once you know what you were supposed to feel, your report is no longer clean. Psychologists call that a demand effect.</p>${form}
+    host.innerHTML = `<div class="f-deb-in"><h3>What did you feel?</h3><p>Answer before you read any explanation: once you know what you were supposed to feel, your report is no longer clean. Psychologists call that a demand effect.</p>${saved ? '<p>You rated this scene before. If you save again, your first rating is kept and this one is stored as the latest.</p>' : ''}${form}
       <div class="f-row"><button type="button" class="f-btn f-done" id="fSave">Save and see what happened ▸</button><button type="button" class="f-btn" id="fBack">Back to the scene</button><button type="button" class="f-btn" id="fLeave">Leave</button></div>
       <div id="fAfter" ${saved ? '' : 'hidden'}>${after(sc, D)}</div></div>`;
     host.scrollTop = 0;
@@ -92,11 +93,16 @@
     const m = mine(), ids = F.scenes.filter(s => m[s.id]).map(s => s.id), host = $('#fMine');
     if (!ids.length){ host.innerHTML = '<p class="note">Nothing yet. Open a scene, and rate it when you leave.</p>'; return; }
     const dots = v => `<span class="f-dots" title="${v} of 7">${[1, 2, 3, 4, 5, 6, 7].map(i => `<i class="${i <= v ? 'on' : ''}"></i>`).join('')}</span>`;
-    host.innerHTML = `<div class="t-wrap f-mine"><table class="t"><thead><tr><th></th>${ids.map(id => `<th>${esc(F.get(id).name)}</th>`).join('')}</tr></thead><tbody>${RATE.map(([k, q]) => `<tr><th>${esc(q)}</th>${ids.map(id => `<td>${dots(m[id][k])}</td>`).join('')}</tr>`).join('')}<tr><th>In the body</th>${ids.map(id => `<td>${esc((m[id].body || []).map(b => (BODY.find(x => x[0] === b) || [0, b])[1]).join(', ') || 'not recorded')}</td>`).join('')}</tr></tbody></table></div>
+    const bodyT = r => (r.body || []).map(b => (BODY.find(x => x[0] === b) || [0, b])[1]).join(', ') || 'not recorded', twice = ids.some(id => m[id].first);
+    const cell = (r, k) => r.first && r.first[k] != null ? `<span class="f-chg" title="first ${r.first[k]} of 7, latest ${r[k]} of 7">${r.first[k]} → ${r[k]}</span> ${dots(r[k])}` : dots(r[k]);
+    host.innerHTML = `<div class="t-wrap f-mine"><table class="t"><thead><tr><th></th>${ids.map(id => `<th>${esc(F.get(id).name)}${m[id].first ? '<span class="f-twice">first → latest</span>' : ''}</th>`).join('')}</tr></thead><tbody>${RATE.map(([k, q]) => `<tr><th>${esc(q)}</th>${ids.map(id => `<td>${cell(m[id], k)}</td>`).join('')}</tr>`).join('')}<tr><th>In the body</th>${ids.map(id => { const now = bodyT(m[id]), was = m[id].first && bodyT(m[id].first); return `<td>${was && was !== now ? `<span class="f-twice">first</span>${esc(was)}<span class="f-twice">latest</span>${esc(now)}` : esc(now)}</td>`; }).join('')}</tr></tbody></table></div>
+      ${twice ? '<p class="note">You rated at least one scene twice. Those columns show the first rating, then the latest; the bars show the latest. Did the feeling fade the second time?</p>' : ''}
       <p class="note">Compare the columns. Did the scene with the most fear also have the most awe? Did “small” and “connected” rise together? Those are live research questions: see <button type="button" class="cite" data-go="ideas-theory">Theories</button>.</p>
       <div class="f-row" style="display:flex; gap:10px"><button type="button" class="btn sm" id="fCopy">Copy my ratings as text</button><button type="button" class="btn sm" id="fWipe">Clear my ratings</button></div>`;
   }
-  F.ratingsText = () => { const m = mine(); return 'scene\t' + RATE.map(r => r[0]).join('\t') + '\tbody\n' + Object.keys(m).map(id => id + '\t' + RATE.map(r => m[id][r[0]]).join('\t') + '\t' + (m[id].body || []).join(',')).join('\n'); };
+  /* one line per rating; a scene rated twice gives two lines, marked first and latest in the second column */
+  F.ratingsText = () => { const m = mine(), row = (id, which, r) => id + '\t' + which + '\t' + RATE.map(x => r[x[0]]).join('\t') + '\t' + (r.body || []).join(',');
+    return 'scene\trating\t' + RATE.map(r => r[0]).join('\t') + '\tbody\n' + Object.keys(m).map(id => m[id].first ? row(id, 'first', m[id].first) + '\n' + row(id, 'latest', m[id]) : row(id, 'only', m[id])).join('\n'); };
 
   function init(){
     drawGrid(); drawMine();
@@ -114,7 +120,7 @@
       if (t.closest('#fFull')){ try { if (document.fullscreenElement) document.exitFullscreen(); else pl.requestFullscreen(); } catch (x){ /* not available */ } return; }
       if (t.closest('#fDone')){ debrief(); return; }
       if (t.closest('#fBack')){ $('#fDebrief').hidden = true; if (inst && inst.resume) inst.resume(); return; }
-      if (t.closest('#fSave')){ const r = {}; $$('#fDebrief [data-k]').forEach(i => { r[i.dataset.k] = +i.value; }); r.body = $$('#fDebrief [data-b]').filter(i => i.checked).map(i => i.dataset.b); r.at = Date.now(); if (inst && inst.report) Object.assign(r, inst.report()); const m = mine(); m[F.cur.id] = r; A.store.set('feel', m); $('#fAfter').hidden = false; $('#fAfter').scrollIntoView({ behavior: A.reduced ? 'auto' : 'smooth', block: 'start' }); return; }
+      if (t.closest('#fSave')){ const r = {}; $$('#fDebrief [data-k]').forEach(i => { r[i.dataset.k] = +i.value; }); r.body = $$('#fDebrief [data-b]').filter(i => i.checked).map(i => i.dataset.b); r.at = Date.now(); if (inst && inst.report) Object.assign(r, inst.report()); const m = mine(), old = m[F.cur.id], sig = JSON.stringify([RATE.map(x => r[x[0]]), r.body]); if (old){ const { first, ...rest } = old; if (sig === savedSig){ if (first) r.first = first; } else r.first = first || rest; } savedSig = sig; m[F.cur.id] = r; A.store.set('feel', m); $('#fAfter').hidden = false; $('#fAfter').scrollIntoView({ behavior: A.reduced ? 'auto' : 'smooth', block: 'start' }); return; }
       if (t.closest('.f-debrief [data-go]') || t.closest('.f-debrief [data-cite]')){ F.close(); }   // the global handler then opens the view
     }, true);
     pl.addEventListener('input', e => { const i = e.target; if (i.dataset && i.dataset.k && i.nextElementSibling) i.nextElementSibling.textContent = i.value; });

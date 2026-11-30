@@ -1,0 +1,17 @@
+/* Molecules, after the review: the key to the picture now sits inside the fold "How to read the picture",
+   and the fold on studies in people holds three tables, each under a small heading */
+.m-how .m-key{display:block; width:auto; max-width:52rem; margin:0 0 12px; padding:8px 12px; border-radius:8px; background:var(--well); font-size:0.8125rem; line-height:1.9}   /* a strip of the picture's own dark ground, so the key colors read the same in light and dark themes */
+.m-how .m-key > b:not([class]){color:var(--well-ink)}
+.m-how .m-key > b:first-child{margin-left:0}
+.m-sub{font-size:0.9375rem; color:var(--ink); margin:10px 0 -6px}
+.m-sub:first-child{margin-top:2px}
+#mCand .tag{white-space:normal; line-height:1.35}
+#mCand table.t td:last-child{min-width:8.5rem}
+.m-ev table.t{table-layout:fixed; min-width:820px}   /* fixed columns: the two tables on studies in people line up */
+.m-ev table.t thead th:nth-child(1){width:20%}
+.m-ev table.t thead th:nth-child(2){width:30%}
+.m-ev table.t thead th:nth-child(3){width:17%}
+.m-ev table.t thead th:nth-child(4){width:11%}
+.m-ev table.t thead th:nth-child(5){width:22%}
+.m-ev table.t tbody th{min-width:0; overflow-wrap:anywhere}
+.m-lv{margin-left:6px; font-size:0.75rem; color:var(--muted); font-variant-numeric:tabular-nums}

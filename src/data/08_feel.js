@@ -4,17 +4,17 @@
 window.AWE = window.AWE || {};
 window.AWE.feelMade = [
   'The pictures are AI-generated. No such summit, cathedral, storm or stadium exists, and the views from orbit are not photographs. Each series was made as one picture and then edited, so that the same rock, the same farmhouse and the same road stay in place while the light changes. The two drawn scenes are computed live by this page. The sound is synthesized in your browser: filtered noise for wind and rain, short sliding whistles for birds, and voices built from the resonances of the mouth.',
-  'The design follows what studies of awe induction have found, and says so where a choice is only film craft. A constant bed of natural sound raises the sense of being there {kern2020}, and in a large online experiment natural sound added to a nature film raised awe while music raised only excitement {smalley2023}. So wind and birds carry these scenes, and music enters only at the peak. Each scene starts at human scale and widens, has one climax, and holds still afterwards, as recommended by designers of awe in virtual reality {stepanova2019}. A flat screen is the weakest display that has been tested {yeo2020}, so headphones, a full screen and a dark room matter more than picture quality {cummings2016}.',
-  'Three cautions. First, a small human figure for scale, a slow camera and darkness before light are standard film practice, but a search for this course found no experiment that isolates any of them. Second, familiar scenes give less awe than new ones {ochadleus2023}, so these scenes will wear thin if you replay them. Third, awe produced on a screen is real but mild {perez2023}: if you felt little, that is a data point, not a failure. Rate each scene before you read its explanation, because knowing what you were meant to feel changes what you report {french2009}.'
+  'The design follows what studies of awe induction have found, and says so where a choice is only film craft. A constant bed of natural sound raises the sense of being there {kern2020}, and in a large online experiment natural sound added to a nature film raised awe while music raised only excitement {smalley2023}. So wind and birds carry these scenes, and music enters only at the peak. Each scene starts at human scale and widens, has one climax, and holds still afterwards, as recommended by designers of awe in virtual reality {stepanova2019}. A small flat screen gave the least sense of being there in one comparison {yeo2020}, and field of view counts for more than picture quality {cummings2016}. Headphones, a full screen and a dark room are sensible practice, not tested rules.',
+  'Three cautions. First, a small human figure for scale, a slow camera and darkness before light are standard film practice, but the search for this course found no experiment that isolates any of them. Second, a familiar scene was rated lower in awe than an unfamiliar one in one small study {ochadleus2023}, so these scenes may wear thin if you replay them. Third, awe produced on a screen is real but mild {perez2023}: if you felt little, that is a data point, not a failure. Rate each scene before you read its explanation, because knowing what you were meant to feel changes what you report {french2009}.'
 ];
 window.AWE.feelText = {
   dawn: {
     you: [
       'Light changed by a factor of ten million between the first frame and the last: from about 0.001 lux under the stars to more than 10,000 lux {fact_illuminance}. Your eye handed over from rods to cones on the way.',
       'Long before sunrise, a third kind of light-sensing cell in the retina, which does not form images, was already measuring brightness for the body clock {berson2002,hattar2002}.',
-      'The view is open and rugged, the two properties that make people judge a space as vast {klatzky2017}. In one experiment the same scene shown at sunrise or sunset was rated as more awe-inspiring than under a plain blue sky {smalley2023}.',
+      'The view is open and rugged, the two properties that make people judge a space as vast {klatzky2017}. In one experiment with pictures on a screen, the same scene shown under a sunrise or sunset sky was rated as more awe-inspiring than under a plain blue sky {smalley2023b}.',
       'What happens next in the brain is much less certain. One imaging study found quieter activity in the default mode network while people watched awe videos {vanelk2019}; it has not been repeated.',
-      'The sense that “this is more than I expected” matters: in a study of 823 people, awe followed scenes that went beyond expectations, not scenes that merely contradicted them {goclowska2023}.'
+      'The sense that “this is more than I expected” matters: in a study of 823 people, awe followed outcomes that went beyond expectations, not outcomes that merely contradicted them {goclowska2023}.'
     ],
     youGo: [['space-sun', 'The sunrise, measured'], ['brain-awe', 'Awe in the 3D brain']],
     vast: [
@@ -37,21 +37,21 @@ window.AWE.feelText = {
     ],
     ask: [
       'Which of the five words in the course title fits what you felt: pleasure, wonder, fear, amazement or amusement? Did the answer change between the night and the sunrise?',
-      'You knew the sun would rise. Why is a fully predicted event still moving? What does that say about accounts of awe as prediction error?',
+      'You knew the sun would rise. Why is a fully predicted event still moving? What does that say about the idea that awe is what you feel when your brain’s guess is wrong?',
       'Would the scene work without the small figure on the rock? Design the experiment that would tell.'
     ]
   },
   nave: {
     you: [
-      'In the doorway your world was a few meters wide; one step later it was forty meters high. The visible volume grew by a factor of several thousand. Places with greater visible extent and height are the ones people rate as awe-inspiring {negami2021,joye2016}.',
+      'In the doorway your world was a few meters wide; one step later it was forty meters high. In photographs of interiors, rated immensity, adornment and sanctity each predicted awe (41 students) {negami2021}.',
       'You probably looked up. Rooms with high ceilings were more often judged beautiful than rooms with low ones in a brain-imaging experiment with photographs {vartanian2015}.',
-      'The clap you heard in the nave lasted more than seven seconds. Hearing tells you the size of a room even with your eyes shut, and longer reverberation raised reported wonder in a listening experiment, up to a point {wilkie2025,vastfjall2002}.',
-      'The claim that such a space quiets self-related thought rests on indirect evidence. People shown monumental buildings did report feeling smaller and stopping still {joye2016}.'
+      'The clap you heard in the nave lasted more than seven seconds. Hearing tells you the size of a room even with your eyes shut. Longer reverberation raised reported wonder in a headphone experiment {wilkie2025}; in an older study the longest reverberation was rated the most unpleasant {vastfjall2002}.',
+      'The claim that such a space quiets self-related thought rests on indirect evidence. Pictures of monumental buildings are reported to slow people’s responses and make them feel immobile {joye2016}; that paper was not read directly for this course.'
     ],
     youGo: [['space-church', 'Build the cathedral yourself'], ['brain-awe', 'Awe in the 3D brain']],
     vast: [
       'The vault in the picture is about 40 m high: 24 times your height. The tallest Gothic vault ever built, at Beauvais, is 46.7 m, and part of it collapsed in 1284 {fact_heights}.',
-      'A large stone cathedral has a reverberation time of 6 to 9 seconds at middle frequencies; a living room has about half a second {fact_reverb}.',
+      'Large stone cathedrals measure about 6.5 to 11 seconds at middle frequencies {fact_reverb}. A furnished living room has about half a second.',
       'Sound takes about a quarter of a second to travel to the vault and back.'
     ],
     vastGo: [['space-church', 'Height, volume and reverberation']],
@@ -70,13 +70,13 @@ window.AWE.feelText = {
     ask: [
       'Is awe that was built on purpose a kind of manipulation? Does it matter that the builders said openly what they were doing?',
       'Is a tourist’s awe in this building the same feeling as a worshipper’s?',
-      'How would you separate the effect of height from the effect of reverberation? Sketch the design, then try the two controls in Around you, Cathedral.'
+      'How would you separate the effect of height from the effect of reverberation? In Around you, Cathedral, keep the size and switch the surfaces from bare stone to carpet and cushions: the height stays and the echo goes.'
     ]
   },
   storm: {
     you: [
-      'A looming dark shape and sudden loud sound reach the amygdala by fast routes; it readies the body through the hypothalamus and brainstem before you have judged the danger {ledoux2000}.',
-      'Whether the result is fear or awe seems to depend on appraised threat. Roughly one in eight to one in four awe experiences in daily life carry fear, and that kind goes with more bodily arousal and less well-being {gordon2017}.',
+      'A looming dark shape and a sudden loud sound reach the brain’s alarm center, the amygdala, by a fast route. Your body is readied before you have decided whether there is danger {ledoux2000}.',
+      'Whether the result is fear or awe seems to depend on how dangerous you judge it to be. A fear-tinged kind of awe occurs regularly. Secondary reports put it at 12 to 24 percent of awe episodes, a figure not confirmed from the paper. It went with more bodily arousal and did not bring the lift in well-being that pleasant awe did {gordon2017}.',
       'The mix is not the same everywhere: Chinese students reported more fear in awe than American students did {stellar2024}.',
       'Your face would not settle the matter. The typical awe display shares raised brows, wide eyes and an open mouth with fear {campos2013,cordaro2018}.'
     ],
@@ -99,7 +99,7 @@ window.AWE.feelText = {
       'There is no very deep “infrasound” in this scene. The popular claim that tones below hearing cause awe or dread did not hold up in a controlled test {french2009}.'
     ],
     ask: [
-      'If you pressed “Too close”, at what distance? Compare with your neighbors. What does the spread tell you about awe as an appraisal?',
+      'If you pressed “Too close”, at what distance? Compare with your neighbors. What does the spread tell you about the idea that awe depends on how you judge the situation?',
       'Burke wrote that terror delights only at a certain distance. Can you turn that sentence into a testable prediction?',
       'Is threat-based awe a different emotion, or the same emotion with fear added? What evidence would decide it?'
     ]
@@ -109,18 +109,18 @@ window.AWE.feelText = {
       'Nobody conducted. Each simulated person only adjusted their own timing a little toward the average of what they heard. Below a critical strength of listening nothing happens; above it, order appears on its own. Real audiences do this when applause turns into rhythmic clapping {neda2000}.',
       'In a Spanish fire-walking ritual, the heart rates of the walkers and of their relatives watching rose and fell together {konvalinka2011}.',
       'The feeling of being moved by a crowd may not be awe. Tears and goosebumps in such moments also fit “being moved by sudden closeness”, a neighbor of awe that is about connection and not about vastness {zickfeld2019}.',
-      'Laughing together raised the release of the brain’s own opioids in a PET study {manninen2017}; nobody has yet done the same measurement for singing or clapping together.'
+      'Laughing together raised the release of the brain’s own opioids in a PET study {manninen2017}. The search for this course found no such measurement for singing or clapping together.'
     ],
-    youGo: [['mol-amuse', 'Opioids and laughing together'], ['ideas-power', 'Religion and power']],
+    youGo: [['mol-amuse', 'Opioids and laughing together'], ['ideas-power', 'Religion and sovereignty']],
     vast: [
-      'The model is the Kuramoto model of coupled oscillators, used for fireflies, heart cells and power grids. With the spread of tempos used here, synchrony begins when the coupling passes about 1.4.',
+      'The model is the Kuramoto model of coupled oscillators, used for fireflies, heart cells and power grids. With the spread of tempos used here, the crowd falls into step once the listening slider is a little over a third of the way up.',
       'What is vast here is not a thing but a number of people. In the picture each of 760 lights acts alone; the pulse you see at the end exists only in the crowd.'
     ],
     lens: [
       'Sociology: Durkheim called it collective effervescence: the shared excitement of a gathered group, which people experience as a force from outside and attach to a sacred symbol {durkheim1912}.',
       'Religious studies: for people who are already religious, awe strengthens feelings of oneness {vancappellen2012}. Members of American megachurches describe their services in terms close to those used for a drug {wellman2014}.',
       'Politics: the same means serve mass rallies. In experiments, awe raised conformity to the majority view {prade2023}.',
-      'Sociology of gatherings: people who went to large secular gatherings reported lasting changes and a wider circle of moral concern months later; they had also chosen to go {yudkin2022}.'
+      'Sociology of gatherings: at large secular gatherings, people’s circle of moral concern widened day by day on site, and six months later they still reported being changed. They had chosen to go, and awe was not measured {yudkin2022}.'
     ],
     made: [
       'Each of the first 56 lights makes a clap when it flashes; the sung chord grows with the share of the crowd that is in step, so the harmony is the crowd’s order made audible.',
@@ -135,12 +135,12 @@ window.AWE.feelText = {
   scale: {
     you: [
       'You cannot see most of these scales; you can only think them. Geographers distinguish spaces you can take in at a glance, spaces you must walk through, and spaces known only from maps and models {montello1993}.',
-      'The brain seems to handle scale with a gradient: in an imaging study of 19 people, judgments about rooms, cities and continents engaged regions along the medial surface from back to front {peer2019}. Nobody has tested scales like the ones in this scene.',
+      'The brain seems to handle scale with a gradient: in an imaging study of 19 people, judgments about rooms, cities and continents engaged regions along the inner midline of the brain, from back to front {peer2019}. The search for this course found no test of scales like the ones in this scene.',
       'Awe from an idea, with nothing dangerous or even visible in front of you, is the hardest case for theories built on perceived vastness. It fits better with accounts of awe as an emotion about knowledge {gottlieb2018,mcphetres2019}.'
     ],
     youGo: [['space-scale', 'Scales of space'], ['ideas-theory', 'Theories of awe']],
     vast: [
-      'The scene spans 42 powers of ten, from 5 femtometers to 93 billion light-years.',
+      'The scene spans about 41 powers of ten, from 5 femtometers to 93 billion light-years.',
       'Counting in powers of ten, you are 10 steps larger than an atom and 7 steps smaller than the Earth.',
       'Light crosses a synapse in less than a ten-millionth of a billionth of a second, reaches the Moon in 1.3 seconds and the Sun in 8 minutes, and has not had time to cross the observable universe.',
       'On 18 November 2026 Voyager 1, launched in 1977, reached one light-day from Earth {fact_voyager}. At that speed the nearest star is more than 70,000 years away.'
@@ -166,7 +166,7 @@ window.AWE.feelText = {
     you: [
       'Astronauts describe a lasting shift of perspective after seeing the Earth whole, known as the overview effect; the evidence is their own accounts {white1987,yaden2016}.',
       'On the ground the effect is weaker than its reputation. Viewing the Earth from space in virtual reality for 7 or 15 minutes produced no significant change in donations, shopping or diet in two experiments with students {vanhoren2024}.',
-      'In virtual reality, the Earth seen from space is one of the scenes that reliably raises awe ratings {chirico2018}, and the effect of the headset works through the sense of being there {kahn2021}.'
+      'In one study of 36 students, a virtual view of the Earth from space raised awe ratings, although it gave less sense of being there than a neutral scene {chirico2018}. In another experiment the effect of a headset on awe ran through that sense of being there {kahn2021}.'
     ],
     youGo: [['space-scale', 'How far can you see?'], ['society-effects', 'What awe does']],
     vast: [
@@ -175,7 +175,7 @@ window.AWE.feelText = {
       'Three quarters of the air lies below 11 km. On a globe the size of a basketball that layer would be about as thick as two sheets of paper.'
     ],
     lens: [
-      'Politics: the view was paid for by states competing for prestige. Apollo is counted as a late, ambivalent form of the American technological sublime {nye1994}. Whose flag is on the spacecraft?',
+      'Politics: the view was paid for by states competing for prestige. Apollo was one of the great machines American crowds came to marvel at, though by then opinion was divided {nye1994}. Whose flag is on the spacecraft?',
       'Philosophy: a reversal of the usual sublime. The vast thing is our own home, made small.',
       'Art history: Guo Xi painted tiny travelers inside a vast mountain {guo1072}. In the photograph from orbit, everyone is inside one thin blue line.',
       'Ethics: who gets the direct view? A few hundred professionals, and now paying tourists.'

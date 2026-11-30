@@ -1,4 +1,4 @@
-/* Molecules tab: for each feeling, one synapse drawn as flat vector art and told step by step (AWE.emotions[].mol),
+/* Molecules: for each feeling, one synapse drawn as flat vector art and told step by step (AWE.emotions[].mol),
    plus the cast of molecules with their skeletal formulas (AWE.molecules).
    The scene is built from data: sending terminals at the top, receptors in the membrane of the receiving cell, and a
    chain of events inside it. Transmitter molecules are drawn as marbles that wander across the gap. */
@@ -7,7 +7,7 @@
   const A = window.AWE, { $, $$, esc } = A, NS = 'http://www.w3.org/2000/svg';
   const W = 960, H = 610, MEM = 262, PRE_BOT = 200;
   const RC = { ion: '#ffe08a', gs: '#5fd38a', gi: '#ff8a6a', gq: '#ffc247' }, GN = { gs: 'Gs', gi: 'Gi', gq: 'Gq' };
-  let cur = 'awe', step = 0, auto = null, geo = null, marbles = [], ions = [], last = 0, emitAcc = 0, rafOn = false;
+  let cur = 'pleasure', step = 0, auto = null, geo = null, marbles = [], ions = [], last = 0, emitAcc = 0, rafOn = false;
   const E = () => A.EM(cur), M = () => E().mol;
   const wrap = (s, n) => { const out = []; let line = ''; s.split(' ').forEach(w => { if ((line + ' ' + w).trim().length > n && line){ out.push(line); line = w; } else line = (line + ' ' + w).trim(); }); if (line) out.push(line); return out; };
 
@@ -109,7 +109,7 @@
     $('#mSite').innerHTML = `<b>${esc(e.name)}.</b> ${esc(m.site)}`;
     $('#mDots').innerHTML = m.steps.map((x, i) => `<button type="button" data-i="${i}" aria-current="${i === step}" aria-label="Step ${i + 1}: ${esc(x.t)}" style="--c:${e.color}">${i + 1}</button>`).join('');
     $('#mPrev').disabled = step === 0; $('#mNext').disabled = step === m.steps.length - 1;
-    $('#mStory').innerHTML = `<p class="m-lead">${A.rich(m.lead)}</p><p class="eyebrow" style="color:${e.color}">Step ${step + 1} of ${m.steps.length}</p><h3>${esc(s.t)}</h3><p>${A.rich(s.x)}</p>`
+    $('#mStory').innerHTML = (step === 0 ? `<p class="m-lead">${A.rich(m.lead)}</p>` : '') + `<p class="eyebrow" style="color:${e.color}">Step ${step + 1} of ${m.steps.length}</p><h3>${esc(s.t)}</h3><p>${A.rich(s.x)}</p>`
       + (s.body && m.body ? `<ul class="m-body">${m.body.map(([a, b]) => `<li>${esc(a)}<span>${esc(b)}</span></li>`).join('')}</ul>` : '')
       + `<p class="b-links"><button type="button" class="btn sm" data-go="brain-${e.id}">See the regions on the 3D brain ▸</button></p>`;
   }
@@ -117,15 +117,20 @@
     const m = M();
     $('#mCast').innerHTML = m.cast.map(id => { const x = A.molecules[id]; if (!x) return '';
       return `<div class="panel-c m-mol"><h4>${esc(x.name)}<span class="zh">${esc(x.zh)}</span><small>${esc(x.kind)} · ${esc(x.formula)}</small></h4>${x.skel || x.pep ? `<div class="m-fig">${x.skel ? skel(x.skel) : peptide(x.pep)}</div>` : ''}<p>${esc(x.line)}</p><dl><dt>Made</dt><dd>${esc(x.made)}</dd><dt>Acts on</dt><dd>${esc(x.acts)}</dd></dl></div>`; }).join('');
-    const c = m.candidates, host = $('#mCand'); host.hidden = !c;
-    if (c) host.innerHTML = `<p class="eyebrow">Which molecules carry awe? Candidates and how strong the evidence is</p><div class="m-scroll"><table><thead><tr><th>Molecule</th><th>What it would explain</th><th>Evidence so far</th><th>Status</th></tr></thead><tbody>`
-      + c.map(([a, b, k, d]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td>${A.rich(d)}</td><td><span class="tag ${k === 'hyp' ? 't-hyp' : k === 'cor' ? 't-cor' : 't-rev'}">${k === 'hyp' ? 'hypothesis' : k === 'cor' ? 'correlation' : 'inferred'}</span></td></tr>`).join('') + '</tbody></table></div>';
+  }
+  /* the candidates for awe itself: drawn once, at the top of the fold on studies in people, whatever feeling is chosen.
+     The third field of a row is the kind of evidence: i (inferred), hyp (hypothesis), cor (correlation), rct (randomized trial, in patients). */
+  const KIND = { i: ['t-rev', 'inferred'], hyp: ['t-hyp', 'hypothesis'], cor: ['t-cor', 'correlation'], rct: ['t-exp', 'randomized trial, in patients'] };
+  function renderCand(){
+    const c = (A.EM('awe') || {}).mol && A.EM('awe').mol.candidates, host = $('#mCand'); if (!c || !host) return;
+    host.innerHTML = `<table class="t"><thead><tr><th>Molecule</th><th>What it would explain</th><th>Evidence so far</th><th>Kind of evidence</th></tr></thead><tbody>`
+      + c.map(([a, b, k, d]) => { const [cls, label] = KIND[k] || KIND.i; return `<tr><th>${esc(a)}</th><td>${esc(b)}</td><td>${A.rich(d)}</td><td><span class="tag ${cls}">${label}</span></td></tr>`; }).join('') + '</tbody></table>';
   }
   function setStep(i){ step = A.clamp(i, 0, M().steps.length - 1); renderStory(); paint(); }
   function setEmo(id){ if (!A.EM(id)) return; cur = id; step = 0; renderEmo(); $('#mScene').innerHTML = sceneSvg(); renderStory(); renderCast(); paint(); try { history.replaceState(null, '', '#mol-' + id); } catch (e){ /* file pages may refuse */ } }
   function stopAuto(){ if (auto){ clearInterval(auto); auto = null; $('#mAuto').setAttribute('aria-pressed', 'false'); $('#mAuto').textContent = '▶ Play all'; } }
   function init(){
-    setEmo(cur);
+    setEmo(cur); renderCand();
     $('#mEmo').addEventListener('click', e => { const b = e.target.closest('[data-e]'); if (b){ stopAuto(); setEmo(b.dataset.e); } });
     $('#mDots').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b){ stopAuto(); setStep(+b.dataset.i); } });
     $('#mPrev').addEventListener('click', () => { stopAuto(); setStep(step - 1); }); $('#mNext').addEventListener('click', () => { stopAuto(); setStep(step + 1); });

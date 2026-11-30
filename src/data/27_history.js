@@ -29,7 +29,7 @@ window.AWE.history = [
 window.AWE.matters = [
   { name: 'Therapeutic effects', c: 'var(--c-wonder)',
     known: 'In one small trial with healthy older adults, a weekly 15-minute walk on which they were asked to look for awe (an “awe walk”) raised day-to-day positive emotions over eight weeks, but anxiety, depression and life satisfaction did not change {sturm2022}. Awe felt on a rafting trip predicted better well-being a week later in veterans and in young people, in a study without a comparison group {anderson2018}. Immersive video and virtual reality can produce awe on demand {chirico2017,chirico2018}, and one proposal is that therapy with psilocybin, the psychedelic compound of “magic” mushrooms, helps by producing awe {hendricks2018}.',
-    strength: 'One small trial in healthy people and one uncontrolled follow-up of a week. No trial in patients yet.', open: 'For whom does it work, at what dose, and for how long?' },
+    strength: 'One small trial in healthy older adults, one small waiting-list trial in long COVID, and one uncontrolled follow-up of a week.', open: 'For whom does it work, at what dose, and for how long?' },
   { name: 'Prosocial behavior', c: 'var(--c-amuse)',
     known: 'After awe, people were more generous and more helpful {piff2015}, and they described themselves as part of something larger than themselves {bai2017,shiota2007}.',
     strength: 'Several experiments, mostly with students, awe brought on by a short video or a memory, and measures taken minutes later.', open: 'Does it change what people do a month later? Does threat-based awe have the same effect?' },

@@ -73,7 +73,7 @@
   }
   function initPower(){
     const P = A.power;
-    $('#iIntro').innerHTML = P.intro.map(p => `<p>${A.rich(p)}</p>`).join('');
+    $('#iIntro').innerHTML = P.intro.map(p => `<p>${A.rich(p)}</p>`).join(''); $('#iShape').innerHTML = P.shape.map(p => `<p>${A.rich(p)}</p>`).join('');
     $('#iCases').innerHTML = P.cases.map(c => `<div class="card"><h3>${esc(c.name)}</h3><p>${A.rich(c.text)}</p></div>`).join('');
     $('#iLevers').innerHTML = `<table class="t i-lev"><thead><tr><th></th>${P.machines.map(m => `<th>${esc(m.name)}</th>`).join('')}</tr></thead><tbody>${P.levers.map((l, i) => `<tr><th>${esc(l)}</th>${P.machines.map(m => `<td>${A.meter(m.v[i])}</td>`).join('')}</tr>`).join('')}<tr><th>Note</th>${P.machines.map(m => `<td>${A.rich(m.note)}</td>`).join('')}</tr></tbody></table>`;
     $('#iDiffer').innerHTML = P.differ.map(([t, x]) => `<dt>${esc(t)}</dt><dd>${A.rich(x)}</dd>`).join('');
@@ -90,7 +90,7 @@
     ['{reinermanjones2013}', 'EEG and others', '', 'A simulated space station with a view of Earth', 'Differences in theta and beta rhythms in people who reported awe', 'Groups were defined afterwards'],
     ['{vanlimptbroers2024}', 'EEG in VR', '', 'A virtual space flight', 'Lower beta and gamma power at the key moments', 'No matched control scene'],
     ['{yi2024}', 'EEG in VR', '43', '360-degree awe clips with moment-by-moment ratings', 'Mixed-feeling moments could be separated in each person’s EEG, and predicted awe', 'A preprint; a flexible method'],
-    ['{vessel2012}', 'fMRI (neighbor)', '16', 'Paintings rated for how moving they are', 'The default mode network became more active only for the most moving works', 'The opposite of the awe result'],
+    ['{vessel2012}', 'fMRI (neighbor)', '16', 'Paintings rated for how moving they are', 'Default mode regions were suppressed for most paintings and returned to their resting level only for the most moving ones', 'A different pattern from the awe study'],
     ['{lebedev2015}', 'fMRI (neighbor)', '15', 'Psilocybin against placebo', 'Loss of the sense of self went with changes in the salience network and the temporal lobe', 'A drug state'],
     ['{urgesi2010}', 'Brain lesions (neighbor)', '88', 'A trait questionnaire before and after surgery', 'Damage to the lower back part of the parietal lobe raised self-transcendence', 'A trait in patients, not awe']
   ];

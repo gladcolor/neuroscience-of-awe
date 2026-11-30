@@ -1,0 +1,7 @@
+/* Review pass for Ideas, Society and Face and body: small pieces that the folded layout needs. */
+/* Society, Ethics: the three questions are folds, directly above the other folds, so the two lists read as one */
+.y-body + .folds{margin-top:8px}
+/* Society, What awe does: the plain explanation of effect size spans the explorer, above the curves and the slider */
+.y-es-what{grid-column:1 / -1; margin:0; max-width:46rem; font-size:0.9375rem; line-height:1.6; color:var(--ink-2)}
+/* Face and body: the note that explains "AU" inside an upper-case row label stays in normal case */
+.x-dl dt .x-dt-n{text-transform:none; letter-spacing:0; font-weight:500}

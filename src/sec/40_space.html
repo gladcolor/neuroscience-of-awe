@@ -20,13 +20,14 @@
         <div class="panel-c pad">
           <p class="eyebrow">What reaches the eye</p>
           <dl class="s-read" id="sunRead"></dl>
+          <details class="s-more"><summary>More numbers</summary><dl class="s-read" id="sunMore"></dl></details>
           <p class="fine">Typical clear-sky values; real mornings vary with haze, cloud and latitude.</p>
         </div>
         <div class="panel-c pad s-steps" id="sunSteps"></div>
       </aside>
     </div>
     <div class="folds"><details class="fold"><summary><span class="fold-t">From photon to feeling: the whole path of one sunrise</span><span class="fold-d">A diagram of every station from the atmosphere to the feeling, with what is measured and what is inferred.</span></summary><div class="fold-b"><div class="s-flow"><div class="s-flow-svg" id="sunFlow"></div></div></div></details></div>
-    <div class="tn"><b>讲解提示</b>这一页演示“环境感知” (environmental perception) 的全过程。建议顺序：先把太阳拖到 -7°（民用晨昏蒙影 civil twilight，蓝调时刻），让学生描述看到的颜色；再点 Play。然后按右侧 8 步讲：光穿过大气（瑞利散射 Rayleigh scattering，低角度时路径是正午的约 38 倍）→ 视网膜三类感光细胞（视杆 rods、视锥 cones、含黑视蛋白的神经节细胞 ipRGCs）→ 三条通路（成像：LGN→V1；生物钟：SCN→松果体；定向：上丘）→ 场景与空间（PPA、RSC、海马）→ “装不下” (need for accommodation)：蓝斑 (locus coeruleus) 释放去甲肾上腺素（由“惊讶”的研究推测）；另外，默认模式网络变安静（只有一项看视频的脑成像研究，两者之间的联系还没有人检验）。切换站立高度（海滩 2 m、山丘 300 m、山顶 2000 m）时，让学生注意“地平线距离” (horizon distance) 的变化：这是可以计算的“宽广” (vastness)。</div>
+    <div class="tn"><b>讲解提示</b>这一页演示“环境感知” (environmental perception) 的全过程。建议顺序：先把太阳拖到 -7°（民用晨昏蒙影 civil twilight，蓝调时刻），让学生描述看到的颜色；再点 Play。右侧面板只显示三个数字（地面照度 lux、用哪种视觉、地平线距离），其余四个在 “More numbers” 里。然后按右侧 8 步讲：光穿过大气（瑞利散射 Rayleigh scattering，低角度时路径是正午的约 38 倍）→ 视网膜三类感光细胞（视杆 rods、视锥 cones、含黑视蛋白的神经节细胞 ipRGCs）→ 三条通路（成像：LGN→V1；生物钟：SCN→松果体；定向：上丘）→ 场景与空间（PPA、RSC、海马）→ “装不下” (need for accommodation)：蓝斑 (locus coeruleus) 释放去甲肾上腺素（由“惊讶”的研究推测）；另外，默认模式网络变安静（只有一项看视频的脑成像研究，两者之间的联系还没有人检验）。切换站立高度（海滩 2 m、山丘 300 m、山顶 2000 m）时，让学生注意“地平线距离” (horizon distance) 的变化：这是可以计算的“宽广” (vastness)。</div>
   </div>
 
   <!-- ===== cathedral ===== -->
@@ -46,15 +47,17 @@
       </div>
       <aside class="s-side">
         <div class="panel-c pad">
-          <p class="eyebrow">Build the room</p>
+          <p class="eyebrow">Choose a room</p>
           <div class="chips s-presets" id="chPre"></div>
-          <div class="s-sliders">
-            <label class="rng"><span>Height to the vault <output id="chHo"></output></span><input type="range" id="chH" min="2.4" max="48" step="0.1" value="33"></label>
-            <label class="rng"><span>Width of the nave <output id="chWo"></output></span><input type="range" id="chW" min="3" max="18" step="0.1" value="12"></label>
-            <label class="rng"><span>Length <output id="chLo"></output></span><input type="range" id="chL" min="5" max="130" step="1" value="60"></label>
-            <label class="rng"><span>Windows <output id="chGo"></output></span><input type="range" id="chG" min="0" max="100" step="1" value="60"></label>
-          </div>
-          <span class="seg s-mat" id="chMat" role="group" aria-label="Surfaces"><button type="button" data-m="stone" aria-pressed="true">Bare stone</button><button type="button" data-m="pews" aria-pressed="false">Stone and wooden pews</button><button type="button" data-m="soft" aria-pressed="false">Carpet and cushions</button></span>
+          <details class="s-more" id="chOwn"><summary>Build your own room</summary>
+            <div class="s-sliders">
+              <label class="rng"><span>Height to the vault <output id="chHo"></output></span><input type="range" id="chH" min="2.4" max="48" step="0.1" value="33"></label>
+              <label class="rng"><span>Width of the nave <output id="chWo"></output></span><input type="range" id="chW" min="3" max="18" step="0.1" value="12"></label>
+              <label class="rng"><span>Length <output id="chLo"></output></span><input type="range" id="chL" min="5" max="130" step="1" value="60"></label>
+              <label class="rng"><span>Windows <output id="chGo"></output></span><input type="range" id="chG" min="0" max="100" step="1" value="55"></label>
+            </div>
+            <span class="seg s-mat" id="chMat" role="group" aria-label="Surfaces"><button type="button" data-m="stone" aria-pressed="true">Bare stone</button><button type="button" data-m="pews" aria-pressed="false">Stone and wooden pews</button><button type="button" data-m="soft" aria-pressed="false">Carpet and cushions</button></span>
+          </details>
         </div>
         <div class="panel-c pad">
           <p class="eyebrow">What the space measures</p>
@@ -64,23 +67,29 @@
       </aside>
     </div>
     <div class="folds"><details class="fold"><summary><span class="fold-t">What studies of buildings have found</span><span class="fold-d">Ceiling height, immensity, monumental buildings and the people in front of them.</span></summary><div class="fold-b"><div class="s-cards" id="chCards"></div></div></details></div>
-    <div class="tn"><b>讲解提示</b>先选 Bedroom，再依次选 Parish church、Notre-Dame、Amiens、Beauvais，每次都点 Clap，让学生听混响时间 (reverberation time) 的变化，并看右边的数字：体积、层高与身高之比、抬头角度。再问：建筑师用了哪些手段制造“宽广” (vastness)？高度 (verticality)、来自上方的光 (light from above)、重复的拱 (rhythm)、长混响。下面的卡片是相关研究：层高与美感 (Vartanian 2015)、能预测 awe 的建筑特征 (Negami &amp; Ellard)、纪念性建筑让人“定住” (Joye &amp; Dewitte 2016)。提醒学生这些研究多数用的是照片，不是真实建筑。</div>
+    <div class="tn"><b>讲解提示</b>先选 Bedroom，再依次选 Parish church、Notre-Dame、Amiens、Beauvais，每次都点 Clap，让学生听混响时间 (reverberation time) 的变化，并看右边的数字：体积、层高与身高之比、抬头角度。想自己调高度、宽度、长度、窗户和地面材料时，展开 “Build your own room”。再问：建筑师用了哪些手段制造“宽广” (vastness)？高度 (verticality)、来自上方的光 (light from above)、重复的拱 (rhythm)、长混响。下面的卡片是相关研究：层高与美感 (Vartanian 2015)、能预测 awe 的建筑特征 (Negami &amp; Ellard)、纪念性建筑让人“定住” (Joye &amp; Dewitte 2016)。提醒学生这些研究多数用的是照片，不是真实建筑。</div>
   </div>
 
   <!-- ===== scales of space ===== -->
   <div class="s-pane" id="sScale" hidden>
-    <div class="s-ladder" id="scLadder"></div>
-    <div class="folds"><details class="fold" open><summary><span class="fold-t">How far can you see? The horizon from your eye height</span><span class="fold-d">From 1 meter to the space station: the geometry behind the overview effect.</span></summary><div class="fold-b"><div class="s-tool">        <div class="s-hz" id="scHz"></div>
-        <label class="rng"><span>Eye height <output id="scHo"></output></span><input type="range" id="scH" min="0" max="1000" step="1" value="0" aria-label="Eye height above the ground, from 1 meter to 400 kilometers"></label>
-        <div class="chips s-marks" id="scMarks"></div>
-        <dl class="s-read" id="scRead"></dl>
-        <p class="fine">Geometry of a smooth sphere of radius R = 6,371 km: distance to the horizon = √(2Rh + h²), with the eye height h in kilometers too. Air bends light a little, so the real horizon is about 8% farther. Hills, haze and buildings usually hide it sooner.</p>
-      </div></div></details><details class="fold"><summary><span class="fold-t">How much can you see? The isovist</span><span class="fold-d">Drag a viewer through a floor plan and watch the visible area change.</span></summary><div class="fold-b"><div class="s-tool">        <div class="s-iso-wrap"><canvas id="scIso" width="640" height="400" aria-label="Floor plan. The colored area is everything visible from the dot. Drag the dot to move the viewer."></canvas></div>
+    <div class="panel-c pad s-hzp">
+      <p class="eyebrow">How far can you see? The horizon from your eye height</p>
+      <div class="s-hzgrid">
+        <div class="s-hz" id="scHz"></div>
+        <div class="s-hzside">
+          <label class="rng"><span>Eye height <output id="scHo"></output></span><input type="range" id="scH" min="0" max="1000" step="1" value="0" aria-label="Eye height above the ground, from 1 meter to 400 kilometers"></label>
+          <div class="chips s-marks" id="scMarks"></div>
+          <dl class="s-read" id="scRead"></dl>
+          <p class="fine">Geometry of a smooth sphere of radius R = 6,371 km: distance to the horizon = √(2Rh + h²), with the eye height h in kilometers too. Air bends light a little, so the real horizon is about 8% farther. Hills, haze and buildings usually hide it sooner.</p>
+        </div>
+      </div>
+    </div>
+    <div class="folds"><details class="fold"><summary><span class="fold-t">Four scales of space</span><span class="fold-d">From an object in your hand to a continent: Montello’s classes, and where awe begins.</span></summary><div class="fold-b"><div class="s-ladder" id="scLadder"></div></div></details><details class="fold"><summary><span class="fold-t">How much can you see? The isovist</span><span class="fold-d">Drag a viewer through a floor plan and watch the visible area change.</span></summary><div class="fold-b"><div class="s-tool">        <div class="s-iso-wrap"><canvas id="scIso" width="640" height="400" aria-label="Floor plan. The colored area is everything visible from the dot. Drag the dot to move the viewer."></canvas></div>
         <div class="chips" id="scPlans"></div>
         <dl class="s-read" id="scIsoRead"></dl>
         <p class="fine">An isovist is everything you can see from one spot. Drag the dot. Its area and its longest line of sight are two measures a geographer or architect would use for “how open is this place”; in the landscape the same idea is called a viewshed.</p>
       </div></div></details></div>
-    <div class="tn"><b>讲解提示</b>这一页把 awe 的“宽广” (vastness) 和地理学的空间尺度联系起来。Montello (1993) 的四类空间：figural（小于身体的物体）、vista（一眼能看到的场景）、environmental（要走动才能了解的环境）、geographical（只能靠地图了解的地理空间）。让学生拖动“眼睛高度”：从站立 (1.7 m) 到山顶、飞机、空间站，地平线距离按 √h 增长，这就是“总观效应” (overview effect) 的几何基础。右边的 isovist（等视域）可以拖动小圆点：从窄门廊走进中殿时，可见面积突然变大，建筑上叫“先抑后扬” (compression and release)。可以问 GIS 背景的同学：viewshed 分析和这里是什么关系？</div>
+    <div class="tn"><b>讲解提示</b>这一页把 awe 的“宽广” (vastness) 和地理学的空间尺度联系起来。先用最上面的地平线工具，再展开下面的折叠 “Four scales of space”，里面是 Montello (1993) 的四类空间：figural（小于身体的物体）、vista（一眼能看到的场景）、environmental（要走动才能了解的环境）、geographical（只能靠地图了解的地理空间）。让学生拖动“眼睛高度”：从站立 (1.7 m) 到山顶、飞机、空间站，地平线距离按 √h 增长，这就是“总观效应” (overview effect) 的几何基础。最下面的折叠里是 isovist（等视域），可以拖动小圆点：从窄门廊走进中殿时，可见面积突然变大，建筑上叫“先抑后扬” (compression and release)。可以问 GIS 背景的同学：viewshed 分析和这里是什么关系？</div>
   </div>
   <!-- ===== geography ===== -->
   <div class="s-pane" id="sGeo" hidden>

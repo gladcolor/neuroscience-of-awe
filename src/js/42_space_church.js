@@ -1,4 +1,4 @@
-/* Space tab, Cathedral: a room you can stretch from a bedroom to the tallest Gothic vault. The picture is rebuilt from
+/* Around you, Cathedral: a room you can stretch from a bedroom to the tallest Gothic vault. The picture is rebuilt from
    four numbers (height, width, length, share of glass); the panel reports what a visitor's senses receive: volume,
    height against the body, how far the head must tilt, and the reverberation time, which you can also hear. */
 (function(){
@@ -191,7 +191,7 @@
     ['Buildings made for contemplation', 'Twelve architects viewed photos of contemplative buildings in a scanner. They reported calm, absorbed states with less inner talk, and the deeper the state, the less the default mode network was engaged {bermudez2017}: the same network that quiets in awe.'],
     ['Light from above', 'Gothic builders opened the walls into glass. Abbot Suger, whose new east end of the church at Saint-Denis (its choir) was consecrated in 1144, wrote that the work was “pervaded by the new light” {suger}. In a tall nave the brightest surfaces are high above you, so the eyes are led upward.'],
     ['Sound that does not stop', 'A large stone room returns each sound for many seconds: about 7 s in Notre-Dame before the fire, about 11 s in St Paul’s in London when empty {fact_reverb}. A single voice becomes a field of sound around you. Long reverberation is a second kind of vastness, taken in through the ears.'],
-    ['Reading these studies critically', 'Most of this work used photographs or virtual rooms seen for seconds, with small samples, and asked for ratings. Nobody has yet scanned people standing in a real cathedral. What would a good test look like?']
+    ['Reading these studies critically', 'Most of this work used photographs or virtual rooms seen for seconds, with small samples, and asked for ratings. The search for this course found no study that recorded brain activity in people standing in a real cathedral. What would a good test look like?']
   ];
   function init(){
     $('#chPre').innerHTML = PRE.map(p => `<button type="button" class="chip" data-p="${p.id}" aria-pressed="false">${esc(p.name)}${p.H > 20 ? ' · ' + Math.round(p.H) + ' m' : ''}</button>`).join('');

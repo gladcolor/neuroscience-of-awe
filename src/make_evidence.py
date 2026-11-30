@@ -59,6 +59,8 @@ disc = {}
 for c in 'DEFGHI':
     for r in json.load(open(os.path.join(D, 'research2', f'cluster_{c}.json'), encoding='utf-8')):
         i = r['id']; tp = [t for t in r.get('topics', []) if t in TOPICS2] or [MAIN[c]]
+        if i in E and E[i].get('title', '')[:30].lower() != r.get('title', '')[:30].lower():   # two different papers by the same first author and year
+            i = i + 'b'; r = dict(r, id=i); assert i not in E, i
         if i in E:
             topics[i] = topics[i] + [t for t in tp if t not in topics[i]]
         else:

@@ -4,6 +4,7 @@
     <p class="small">Choose a feeling to see which regions take part and how signals travel between them. The same region often appears in several feelings: that overlap is why awe can feel like all of them at once.</p>
   </div>
   <div class="chips b-emo" id="bEmo" role="tablist" aria-label="Feeling"></div>
+  <p class="small b-how">Each region card says how we know: measured in people, measured in animals, or inferred.</p>
   <div class="layout2 b-layout">
     <div class="well" id="bView">
       <div class="stage" id="bStage"><div class="hint">Drag to turn · scroll or pinch to zoom · click a label</div><div class="b-loading" id="bLoading">Building the brain…</div></div>
@@ -11,7 +12,8 @@
         <span class="seg b-seg" id="bSide" role="group" aria-label="View from"><button type="button" data-v="left">Left</button><button type="button" data-v="right">Right</button><button type="button" data-v="front">Front</button><button type="button" data-v="top">Top</button></span>
         <button type="button" class="btn sm" id="bPaths" aria-pressed="true">Pathways</button>
         <button type="button" class="btn sm" id="bSpin" aria-pressed="false">Turn slowly</button>
-        <span class="b-legend"><b>▲</b> more active <b>▼</b> quieter <b>●</b> carries the input <b>◆</b> works differently with other regions</span>
+        <button type="button" class="btn sm" id="bAll" aria-pressed="false" title="Put a label on every region of this feeling" hidden>Show all regions</button>
+        <span class="b-legend"><b>▲</b> more active <b>▼</b> quieter <b>●</b> carries the input <b>◆</b> changes how closely it works with other regions</span>
       </div>
     </div>
     <aside class="b-panel">
@@ -20,6 +22,6 @@
       <div class="panel-c pad" id="bCard" aria-live="polite"></div>
     </aside>
   </div>
-  <div class="folds"><details class="fold"><summary><span class="fold-t">How to read this view</span><span class="fold-d">What the colors, the marks and the evidence labels mean, and which small nuclei are drawn larger than life.</span></summary><div class="fold-b"><p class="small">Regions are colored only to show that they take part; a region is never “the center” of a feeling, and each one does many other jobs. “Measured in people” means evidence from humans: brain imaging, PET, or patients with brain lesions; the citation says which; “measured in animals” means recordings or drug microinjections, mostly in rats, mice or monkeys; “inferred” means reasoned from related states and not yet tested for this feeling. Small nuclei (nucleus accumbens, ventral pallidum, VTA, locus coeruleus, periaqueductal gray, suprachiasmatic nucleus, lateral geniculate nucleus) are drawn as simple shapes, some larger than life so that they can be seen.</p></div></details></div>
+  <div class="folds"><details class="fold"><summary><span class="fold-t">How to read this view</span><span class="fold-d">What the colors, the marks and the evidence labels mean, and which small nuclei are drawn larger than life.</span></summary><div class="fold-b"><p class="small">Regions are colored only to show that they take part; a region is never “the center” of a feeling, and each one does many other jobs. “Measured in people” means evidence from humans: brain imaging, PET, or patients with brain lesions; the citation says which; “measured in animals” means recordings or drug microinjections, mostly in rats, mice or monkeys; “inferred” means reasoned from related states and not yet tested for this feeling. Small nuclei (nucleus accumbens, ventral pallidum, VTA, locus coeruleus, periaqueductal gray, suprachiasmatic nucleus, lateral geniculate nucleus) are drawn as simple shapes, some larger than life so that they can be seen. For Awe the view starts with labels on the quieter regions and on three others measured in people; press “Show all regions” to label the rest. The list beside the view always names every region.</p><p class="small">For awe itself the brain evidence is thin: a handful of small studies, none repeated.</p><p><button type="button" class="btn sm" data-go="ideas-theory">The brain evidence, study by study ▸</button></p></div></details></div>
   <div class="tn"><b>讲解提示</b>先让学生猜：“敬畏 (awe) 在大脑里有没有一个专门的中心？”然后依次点 Pleasure、Wonder、Fear、Amazement、Amusement，再点 Awe。重点让学生看到两件事：一是同一个脑区（如杏仁核 amygdala、伏隔核 nucleus accumbens、蓝斑 locus coeruleus）在多种情绪里反复出现；二是 Awe 的特别之处是默认模式网络 (default mode network) 变安静（▼），也就是“自我变小” (small self)。每个脑区卡片下面标了证据等级：人体测量、动物实验，还是推测。提醒学生：关于 awe 的脑成像研究很少，样本也小。</div>
 </section>

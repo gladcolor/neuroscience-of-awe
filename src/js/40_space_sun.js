@@ -1,4 +1,4 @@
-/* Space tab, Sunrise: a drawn landscape whose light follows the sun's elevation, with the numbers that reach the eye
+/* Around you, Sunrise: a drawn landscape whose light follows the sun's elevation, with the numbers that reach the eye
    (illuminance, air path, color, horizon distance) and the path of the signal from photon to feeling, step by step.
    The landscape is a stylized picture; the numbers come from the formulas and typical clear-sky values below. */
 (function(){
@@ -44,12 +44,12 @@
       x: 'About a million fibers leave each eye in the optic nerve. Most go through the thalamus (LGN) to the visual cortex and carry the picture. Some go to the superior colliculus, which aims the eyes and head. The melanopsin cells go to the body clock.' },
     { t: 'The clock is set', n: ['mel', 'scn', 'pin'], sun: 1.5, cite: 'brainard2001,walmsley2015,legates2014',
       x: 'The suprachiasmatic nucleus is the master clock. Morning light resets it each day. The melanopsin cells respond best to blue, and the brightening sky supplies it even while the sun itself looks red. Light shuts off what is left of the night’s melatonin, and it also raises alertness directly. In mice the clock reads the shift from blue to yellow at twilight as well. A sunrise is a time signal as well as a view.' },
-    { t: 'The scene becomes a space', n: ['v1', 'scene', 'hip'], sun: 3, cite: 'epstein1998,kravitz2011,hafting2005',
-      x: 'The visual cortex extracts edges and color. Scene areas then work out the layout: the parahippocampal place area tells an open scene from a closed one, the retrosplenial cortex fixes your heading, and place cells and grid cells in the hippocampus and entorhinal cortex mark where you stand. From a 300 m hill the horizon is 62 km away.' },
+    { t: 'The scene becomes a space', n: ['v1', 'scene', 'hip'], sun: 3, cite: 'epstein1998,kravitz2011,okeefe1971,hafting2005',
+      x: 'The visual cortex extracts edges and color. One area of the brain tells an open scene from a closed one. Another tracks which way you face. Cells in the hippocampus and next to it mark where you stand. From a 300 m hill the horizon is 62 km away.' },
     { t: 'It does not fit', n: ['fit', 'lc'], sun: 4, cite: 'keltner2003,bouret2005',
-      x: 'The scene is larger and more beautiful than what your memory predicted for “a morning”. That mismatch is the need for accommodation. The locus coeruleus releases norepinephrine in the brain and attention locks onto the scene. At the same moment sympathetic nerves release norepinephrine in the iris and the skin: the pupils widen and the skin may prickle with goosebumps. This step is inferred from research on surprise: nobody has yet recorded it during a sunrise.' },
-    { t: 'The self gets small', n: ['dmn', 'awe'], sun: 6, cite: 'vanelk2019,bai2017,rudd2012',
-      x: 'In the one study that has tested this, awe videos watched passively gave lower activity than other videos in the default mode network, which carries self-focused thought. People describe a small self and a slower sense of time. Whether the same happens at a real sunrise, and whether norepinephrine plays a part, has not been tested.' }
+      x: 'The scene is larger and more beautiful than what your memory predicted for “a morning”. That mismatch is the need for accommodation. The locus coeruleus releases norepinephrine in the brain and attention locks onto the scene. At the same moment sympathetic nerves release norepinephrine in the iris and the skin: the pupils widen and the skin may prickle with goosebumps. This step is inferred from research on surprise. The search for this course found no recording of it during a sunrise.' },
+    { t: 'The self gets small', n: ['dmn', 'awe'], sun: 6, cite: 'vanelk2019,bai2017',
+      x: 'In the one study that has tested this, awe videos watched passively gave lower activity than other videos in the default mode network, which carries self-focused thought. People describe a small self. The search for this course found no test of whether the same happens at a real sunrise, or of whether norepinephrine plays a part.' }
   ];
   const NODES = { sun: [8, 100, 78, 'The sun', ''], air: [104, 100, 112, 'The air', 'scatters blue'], eye: [234, 100, 112, 'Cornea, pupil, lens', 'focus the image'], ret: [364, 100, 132, 'Retina', 'three kinds of light cells'],
     on: [526, 26, 96, 'Optic nerve', 'a million fibers'], lgn: [640, 26, 78, 'LGN', 'thalamus'], v1: [736, 26, 100, 'Visual cortex', 'edges, color'], scene: [854, 26, 124, 'Scene areas', 'place area, retrosplenial'], hip: [996, 26, 130, 'Hippocampus', 'place and grid cells'],
@@ -76,13 +76,15 @@
     const lux = luxAt(elev), ph = phase(elev), sc = sunCol(elev), sk = skyAt(elev), d = horizonKm(eyeH), area = Math.PI * d * d, vz = vision(lux), clock = A.clamp(Math.log10(lux) / 3.5, 0, 1);
     $('#sunOut').textContent = (Math.abs(elev) < 0.05 ? 'on the horizon' : Math.abs(elev).toFixed(1) + '° ' + (elev < 0 ? 'below the horizon' : 'above the horizon'));
     $('#sunHud').innerHTML = `<span class="s-pill"><b>${esc(ph[0])}</b> · ${esc(ph[1])}</span><span class="s-pill">${fmt(lux)} lux</span>`;
+    // two groups in two containers: the three numbers that stay in view, and the rest inside the "More numbers" disclosure (whose open state is then never touched)
     $('#sunRead').innerHTML = `<dt>Light on the ground</dt><dd>${fmt(lux)} lux<small>${likeLux(lux)}</small></dd>`
-      + `<dt>Air the sunlight crosses</dt><dd>${elev >= 0 ? airMass(elev).toFixed(elev < 3 ? 0 : 1) + ' × overhead' : 'sun below horizon'}<small>${elev >= 0 ? 'with the sun overhead: 1 ×' : 'only scattered light reaches you'}</small></dd>`
+      + `<dt>Your vision uses</dt><dd>${vz[0]}<small>${vz[1]}</small></dd>`
+      + `<dt>Horizon from here (${eyeH.toLocaleString('en-US')} m)</dt><dd>${fmt(d)} km<small>about ${(area >= 1000 ? Math.round(area / 100) * 100 : Math.round(area)).toLocaleString('en-US')} km² in a full turn</small></dd>`;
+    const more = $('#sunMore'); if (!more) return;
+    more.innerHTML = `<dt>Air the sunlight crosses</dt><dd>${elev >= 0 ? airMass(elev).toFixed(elev < 3 ? 0 : 1) + ' × overhead' : 'sun below horizon'}<small>${elev >= 0 ? 'with the sun overhead: 1 ×' : 'only scattered light reaches you'}</small></dd>`
       + `<dt>Color of the sun’s own light</dt><dd>${elev >= 0 ? `<i class="sw" style="--c:${css(sc)}"></i>${elev < 3 ? '3,000 K or less' : 'about ' + (Math.round(interp(KELVIN, elev, A.lerp) / 100) * 100).toLocaleString('en-US') + ' K'}` : 'not yet visible'}<small>${elev >= 0 ? 'color temperature: lower is redder. A candle: about 1,900 K; noon: about 5,700 K' : ''}</small></dd>`
       + `<dt>Sky overhead</dt><dd><i class="sw" style="--c:${css(sk.zen)}"></i>${elev < -6 ? 'deep blue' : elev < 0 ? 'blue' : 'bright blue'}</dd>`
-      + `<dt>Your vision uses</dt><dd>${vz[0]}<small>${vz[1]}</small></dd>`
-      + `<dt>Signal to the body clock</dt><dd><span class="s-bar"><i style="width:${Math.round(clock * 100)}%"></i></span><small>grows with brightness, most with blue light</small></dd>`
-      + `<dt>Horizon from here (${eyeH.toLocaleString('en-US')} m)</dt><dd>${fmt(d)} km<small>about ${(area >= 1000 ? Math.round(area / 100) * 100 : Math.round(area)).toLocaleString('en-US')} km² in a full turn</small></dd>`;
+      + `<dt>Signal to the body clock</dt><dd><span class="s-bar"><i style="width:${Math.round(clock * 100)}%"></i></span><small>grows with brightness, most with blue light</small></dd>`;
   }
   function renderSteps(){
     const s = STEPS[step];

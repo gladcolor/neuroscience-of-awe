@@ -1,5 +1,5 @@
 /* The Neuroscience of Awe: the six emotions of the module. For each: what it is, how it relates to awe, the brain
-   regions it involves (3D brain tab) and one synapse to follow step by step (Molecules tab).
+   regions it involves (shown in Brain) and one synapse to follow step by step (shown in Molecules).
    regions: r = id in AWE.regions; dir = up (more active), down (less active), in (carries the input), mod (changes how it talks to other regions);
             ev = h (measured in people during this emotion), a (measured in animals), i (inferred from related states).
    paths:   a -> b along which a messenger (m, a key of AWE.messengers) travels.
@@ -18,7 +18,7 @@ window.AWE.emotions = [
       { r: 'ang', dir: 'down', ev: 'h', role: 'The third default mode hub that quiets during awe videos {vanelk2019}.' },
       { r: 'mtg', dir: 'down', ev: 'h', role: 'Stores what you expect things to be. Its activity fell during positive awe (compared with amusement) and during threat-based awe (compared with fear) {takano2022}, as if the usual expectations were set aside.' },
       { r: 'vis', dir: 'in', ev: 'i', role: 'Carries the scene. In awe attention turns outward, to what is in front of you.' },
-      { r: 'ppa', dir: 'in', ev: 'i', role: 'Reads the layout of the scene: how open, how far, how big. This is where “vast” starts to be measured (see the Space tab).' },
+      { r: 'ppa', dir: 'in', ev: 'i', role: 'Reads the layout of the scene: how open, how far, how big. This is where “vast” starts to be measured (see Around you, Scale).' },
       { r: 'acc', dir: 'mod', ev: 'h', role: 'Flags that the scene does not fit your expectations. During positive awe its activity and that of the middle temporal gyrus rose and fell together more closely {takano2022}.' },
       { r: 'tpj', dir: 'mod', ev: 'h', role: 'Turns attention to what is unexpected. During awe its activity rose and fell more closely together with that of the middle temporal gyrus and, in threat-based awe, with that of the amygdala {takano2022}.' },
       { r: 'amy', dir: 'mod', ev: 'h', role: 'In threat-based awe (a storm, a volcano) the activity of the middle temporal gyrus and the amygdala rose and fell together more closely {takano2022}. A minority of awe experiences, reported as roughly one in eight to one in four depending on the sample, has this fearful color {gordon2017,monroy2023}.' },
@@ -29,7 +29,7 @@ window.AWE.emotions = [
     paths: [{ a: 'vis', b: 'ppa', m: 'sig' }, { a: 'ppa', b: 'pcc', m: 'sig' }, { a: 'acc', b: 'lc', m: 'sig' }, { a: 'lc', b: 'vis', m: 'ne' }, { a: 'amy', b: 'mtg', m: 'sig' }],
     mol: {
       site: 'A hair follicle in the skin: the goosebump synapse',
-      lead: 'A literature search for this module (November 2026) found no study that measured a transmitter in the human brain during awe. One drug trial comes close from another side: ketamine raised scores on an awe scale in patients {aepfelbacher2024}. The bodily sign people report most often is chills or goosebumps. Cameras show that real goosebumps are much rarer than the reports {mcphetres2021}, but when a hair does stand up, this is the synapse that does it.',
+      lead: 'The search for this course (November 2026) found no study that measured a transmitter in the human brain during awe. One drug trial comes close from another side: ketamine raised scores on an awe scale in patients {aepfelbacher2024}. The bodily sign people report most often is chills or goosebumps. Cameras show that real goosebumps are much rarer than the reports {mcphetres2021}, but when a hair does stand up, this is the synapse that does it.',
       pre: [{ id: 'sym', label: 'Sympathetic nerve ending', nt: 'ne', x: 0.3 }],
       post: 'Arrector pili: the tiny smooth muscle on each hair',
       rec: [{ id: 'a1', name: 'α1-adrenergic receptor', type: 'gq', for: 'ne', x: 0.3 }],
@@ -49,7 +49,7 @@ window.AWE.emotions = [
         ['Norepinephrine', 'Surprise and “need for accommodation”; goosebumps, wide pupils', 'i', 'Inferred from surprise research; not measured during awe'],
         ['Dopamine', 'The pull toward the thing; peak moments', 'i', 'Released while people hear music that gives them chills {salimpoor2011}; not measured during awe'],
         ['Opioid peptides', 'The pleasure of beauty', 'i', 'Blocking opioid receptors dulled music pleasure in one study {mallik2017} and left it unchanged in two later ones {laeng2021,masherrero2023}; not measured during awe'],
-        ['Glutamate (NMDA receptor)', 'Awe-like experience under ketamine', 'cor', 'Ketamine, which blocks this receptor, gave awe-scale scores of 104.6 against 46.2 after salt water, in patients with depression {aepfelbacher2024}. A drug state, not a canyon'],
+        ['Glutamate (NMDA receptor)', 'Awe-like experience under ketamine', 'rct', 'Ketamine, which blocks this receptor, gave awe-scale scores of 104.6 against 46.2 after salt water, on a scale from 30 to 210, in patients with depression {aepfelbacher2024}. A drug state, not a canyon'],
         ['Serotonin (5-HT2A receptor)', 'Awe under classic psychedelics', 'hyp', 'These receptors are needed for the effects of psilocybin {vollenweider1998}; that awe is how the drug helps is a hypothesis {hendricks2018}'],
         ['Oxytocin', 'Feeling connected to others', 'hyp', 'A hypothesis in reviews {monroy2023}. Blood oxytocin during “moral elevation”, a related state, gave mixed results {parkitny2022}. Most nasal-spray oxytocin findings are probably not true effects {walum2016}'],
         ['Interleukin-6 (lower)', 'Less inflammation in people who feel awe often', 'cor', 'A correlation in students, from an exploratory analysis {stellar2015}; cause unknown, and no repeat was found']

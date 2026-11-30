@@ -1,16 +1,19 @@
-/* 3D brain tab: a glass brain on which each of the six feelings lights up its regions and pathways.
+/* In you, Brain: a glass brain on which each of the six feelings lights up its regions and pathways.
    Regions and feelings come from AWE.regions and AWE.emotions; meshes from window.AWE_MESH (simplified BodyParts3D).
    Parts that BodyParts3D lacks are built here as simple shapes, placed from the meshes around them. */
 (function(){
   'use strict';
   const A = window.AWE, T = window.THREE, { $, $$, esc } = A;
-  const DIRS = { up: ['▲', 'more active'], down: ['▼', 'quieter'], in: ['●', 'carries the input'], mod: ['◆', 'works differently with other regions'] };
+  const DIRS = { up: ['▲', 'more active'], down: ['▼', 'quieter'], in: ['●', 'carries the input'], mod: ['◆', 'changes how closely it works with other regions'] };
   const EVN = { h: 'measured in people', a: 'measured in animals', i: 'inferred' };
   const VIEWS = { left: { theta: Math.PI / 2, phi: 1.45 }, right: { theta: -Math.PI / 2, phi: 1.45 }, front: { theta: 0, phi: 1.45 }, top: { theta: Math.PI / 2, phi: 0.22 } };
-  let cur = 'awe', sel = null, st = null, orbit = null, labels = null, showPaths = true, spin = false, three = null;
+  let cur = 'awe', sel = null, st = null, orbit = null, labels = null, showPaths = true, spin = false, three = null, allLbl = false;
   const R = {};   // region id -> { grp, mat, anchors }
   const E = () => A.EM(cur), RR = id => A.regions[id];
   const rowOf = id => E().regions.find(x => x.r === id);
+  /* Awe has twelve regions, so its view starts with fewer labels: the quieter regions, then three others, those measured in people first. null means label every region. */
+  const fewLbl = () => { if (cur !== 'awe' || allLbl) return null; const rs = E().regions, rest = rs.filter(x => x.dir !== 'down'); return new Set(rs.filter(x => x.dir === 'down').concat(rest.filter(x => x.ev === 'h').concat(rest.filter(x => x.ev !== 'h')).slice(0, 3)).map(x => x.r)); };
+  const syncAll = () => { const b = $('#bAll'); if (b){ b.hidden = cur !== 'awe' || !three; b.setAttribute('aria-pressed', String(allLbl)); } };
 
   /* ---------- panels ---------- */
   function renderEmo(){
@@ -46,7 +49,7 @@
   /* ---------- state ---------- */
   function setEmo(id, region){
     if (!A.EM(id)) return; cur = id; sel = region && rowOf(region) ? region : E().regions[0].r;
-    renderEmo(); renderIntro(); renderList(); renderCard(); if (three) three.apply(true);
+    renderEmo(); renderIntro(); renderList(); renderCard(); syncAll(); if (three) three.apply(true);
     try { history.replaceState(null, '', '#brain-' + id); } catch (e){ /* file pages may refuse */ }
   }
   function select(id){ sel = id; renderList(); renderCard(); if (three) three.apply(false); }
@@ -146,13 +149,14 @@
     const lin = hex => new T.Color(hex).convertSRGBToLinear();   // colors are written as screen (sRGB) values; the renderer works in linear light
     const tint = (hex, k) => new T.Color(hex).lerp(new T.Color(0xffffff), k).convertSRGBToLinear();
     function apply(newEmo){
-      const e = E(), col = lin(e.color); labels.clear();
-      Object.values(R).forEach(o => { o.grp.visible = false; o.row = null; });
+      const e = E(), col = lin(e.color), few = fewLbl(); labels.clear();
+      Object.values(R).forEach(o => { o.grp.visible = false; o.row = null; o.lbl = null; });
       e.regions.forEach((x, i) => {
         const o = R[x.r]; if (!o) return; o.grp.visible = true; o.row = x;
         const c = x.dir === 'down' ? lin(0x55617f) : x.dir === 'in' ? lin(0xb9c3d6) : x.dir === 'mod' ? tint(e.color, 0.42) : col.clone();
         c.offsetHSL(0, 0, ((i % 3) - 1) * 0.05);   // neighbors of the same kind differ a little in lightness, so their outlines stay readable
         o.mat.color.copy(c); o.mat.emissive.copy(c); o.base = x.dir === 'up' ? 0.03 : x.dir === 'down' ? 0.015 : 0.02; o.mat.emissiveIntensity = o.base;
+        if (few && !few.has(x.r) && x.r !== sel) return;   // still drawn and still clickable, only without a label
         o.lbl = labels.add({ id: x.r, html: `<span class="dir">${DIRS[x.dir][0]}</span>${esc(RR(x.r).short)}`, color: '#' + c.clone().convertLinearToSRGB().getHexString(), at: o.anchors[0], cls: x.r === sel ? 'sel' : '', onClick: () => select(x.r) });
       });
       if (newEmo){ drawPaths(); const v = e.view; orbit.flyTo({ theta: v.theta, phi: v.phi, r: v.r }); $$('#bSide button').forEach(b => b.setAttribute('aria-pressed', 'false')); }
@@ -180,8 +184,9 @@
     $('#bSide').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b || !orbit) return; $$('#bSide button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); orbit.flyTo(Object.assign({ r: 420 }, VIEWS[b.dataset.v])); });
     $('#bPaths').addEventListener('click', e => { showPaths = !showPaths; e.currentTarget.setAttribute('aria-pressed', String(showPaths)); if (three){ three.pathGrp.visible = showPaths; st.poke(); } });
     $('#bSpin').addEventListener('click', e => { spin = !spin; e.currentTarget.setAttribute('aria-pressed', String(spin)); });
+    if ($('#bAll')) $('#bAll').addEventListener('click', () => { allLbl = !allLbl; syncAll(); if (three) three.apply(false); });
     if (A.no3d || !window.AWE_MESH){ $('#bLoading').textContent = 'The 3D library did not load, so the brain cannot be drawn. The lists on the right still work.'; return; }
-    try { three = build(); if (three) three.apply(true); } catch (e){ A.fail('brain 3D', e); $('#bLoading').hidden = false; $('#bLoading').textContent = 'The 3D brain could not be drawn in this browser.'; }
+    try { three = build(); if (three){ three.apply(true); syncAll(); } } catch (e){ A.fail('brain 3D', e); $('#bLoading').hidden = false; $('#bLoading').textContent = 'The 3D brain could not be drawn in this browser.'; }
     A.brain = { setEmo, select, state: () => ({ cur, sel }), R };
   }
   A.onTab('brain', init, sub => setEmo(sub));

@@ -3980,6 +3980,28 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "smalley2023b",
+  "authors": "Smalley AJ, White MP",
+  "year": 2023,
+  "title": "Beyond blue-sky thinking: Diurnal patterns and ephemeral meteorological phenomena impact appraisals of beauty, awe, and value in urban and natural landscapes",
+  "journal": "Journal of Environmental Psychology",
+  "volume_pages": "86:101955",
+  "doi": "10.1016/j.jenvp.2023.101955",
+  "url": "https://doi.org/10.1016/j.jenvp.2023.101955",
+  "kind": "human experiment",
+  "design": "Online experiment with 2,509 adults. Each person saw either an urban or a natural computer-generated scene with the same layout, shown under six passing sky conditions (the university release names sunrise, sunset, rainbow, thunderstorm and a starry or moonlit night, set against a sunny blue sky). They rated beauty, awe and how much they would pay to visit.",
+  "finding": "Sunrise and sunset were the most valued conditions in both settings, and this was partly explained by higher ratings of beauty and awe. Natural scenes were rated above urban ones overall, but rainbows, storms and night narrowed the gap. The university release reports a premium of almost 10% to visit the natural scene at sunrise compared with blue sky.",
+  "limits": "Screen images, not real skies, and willingness to pay was stated, not real money. The abstract was confirmed but the full text was not reachable, so effect sizes for awe are not given here.",
+  "verified": "yes",
+  "topics": [
+   "awe",
+   "light",
+   "geo",
+   "pleasure",
+   "apply"
+  ]
+ },
+ {
   "id": "smalley2023",
   "authors": "Smalley AJ, White MP, Sandiford R, et al.",
   "year": 2023,
@@ -3998,9 +4020,7 @@ window.AWE.evidence = [
    "sound",
    "geo",
    "method",
-   "apply",
-   "light",
-   "pleasure"
+   "apply"
   ]
  },
  {

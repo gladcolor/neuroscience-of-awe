@@ -46,24 +46,24 @@
     $('#gRead').innerHTML = `<dt>Visible area</dt><dd>${Math.round(area)} km²<small>${Math.round(stat.share * 100)} percent of the map</small></dd><dt>Longest line of sight</dt><dd>${r.far.toFixed(1)} km</dd><dt>Your elevation</dt><dd>${Math.round(stat.elev)} m</dd><dt>Relief within 2 km</dt><dd>${Math.round(stat.relief)} m</dd>`;
   }
   const PRED = [
-    ['Visible area (viewshed)', 'Land and water visible from the point at eye height, from an elevation model.', 'Copernicus DEM, USGS 3DEP', 'Long, wide views were rated most beautiful on alpine trails {schirpke2016}. Untested for awe.', 'More area, more awe, levelling off'],
+    ['Visible area (viewshed)', 'Land and water visible from the point at eye height, from an elevation model.', 'Copernicus DEM, USGS 3DEP', 'Long, wide views were rated most beautiful on alpine trails {schirpke2016}. The search for this course found no test against awe.', 'More area, more awe, levelling off'],
     ['Horizon distance', 'The longest unobstructed line of sight.', 'The same elevation models', 'Photos with no horizon were rated lower {seresinhe2017}; open, rugged spaces are judged vast {klatzky2017}.', 'Farther, more'],
     ['Relief', 'Range of elevation within 1 to 5 km.', 'Copernicus DEM, SRTM', 'Predicts scenic beauty and where people take photos {havinga2021,vanzanten2016}.', 'More, more'],
     ['Height above the surroundings', 'Elevation of the point minus the mean around it.', 'The same elevation models', 'Related to rated beauty {schirpke2016}. At exposed edges, expect fear as well {gordon2017}.', 'Higher, more; with fear'],
-    ['Sky view factor', 'The share of the sky visible from the point, from 0 to 1.', 'Lidar surface models', 'Untested. Canyons and cathedrals have little sky and much awe.', 'Unclear'],
-    ['Night-sky brightness', 'Artificial brightness overhead, from an atlas or satellite.', 'World Atlas of Artificial Night Sky Brightness, NASA Black Marble', 'Darker US states report more wonder about the universe {barragan2024,falchi2016}. Untested in individuals.', 'Darker, more'],
-    ['Sun elevation', 'The angle of the sun at that place and minute.', 'NOAA Solar Calculator', 'The one predictor tested against awe itself: sunrise and sunset raised it {smalley2023}.', 'Peak near the horizon'],
-    ['Weather events', 'Storm, rainbow, fog, aurora or eclipse at that place and hour.', 'ERA5 reanalysis, NASA eclipse paths', 'Rainbows and storms changed rated awe {smalley2023}; the eclipse path changed language {goldy2022}.', 'Rare events, more'],
+    ['Sky view factor', 'The share of the sky visible from the point, from 0 to 1.', 'Lidar surface models', 'The search for this course found no test against awe. Canyons and cathedrals have little sky and much awe.', 'Unclear'],
+    ['Night-sky brightness', 'Artificial brightness overhead, from an atlas or satellite.', 'World Atlas of Artificial Night Sky Brightness, NASA Black Marble', 'Darker US states report more wonder about the universe {barragan2024,falchi2016}. The search for this course found no test in individual people.', 'Darker, more'],
+    ['Sun elevation', 'The angle of the sun at that place and minute.', 'NOAA Solar Calculator', 'One of the few predictors tested against rated awe: a sunrise or sunset sky raised it, in pictures on a screen {smalley2023b}.', 'Peak near the horizon'],
+    ['Weather events', 'Storm, rainbow, fog, aurora or eclipse at that place and hour.', 'ERA5 reanalysis, NASA eclipse paths', 'Rainbows and storms changed rated awe {smalley2023b}; the eclipse path changed language {goldy2022}.', 'Rare events, more'],
     ['Naturalness and water', 'Share of natural land cover and of water in the view.', 'ESA WorldCover, Global Surface Water', 'Weak on average: flat grass scores low {seresinhe2015,seresinhe2017}.', 'Weakly more'],
-    ['Built height and volume', 'Height of buildings; ceiling height and volume indoors.', 'GHSL building height, published dimensions', 'Immensity predicted awe in interiors {negami2021}; monumental buildings made people feel small {joye2016}.', 'Larger, more'],
-    ['Complexity of the skyline', 'Fractal dimension of the visible horizon.', 'From the viewshed', 'Preference peaks at middling complexity, about 1.3 {taylor2011}. Untested for awe.', 'Highest in the middle'],
+    ['Built height and volume', 'Height of buildings; ceiling height and volume indoors.', 'GHSL building height, published dimensions', 'In photographs of interiors, rated immensity, adornment and sanctity predicted awe {negami2021}. Pictures of monumental buildings are reported to slow people’s responses {joye2016}.', 'Larger, more'],
+    ['Complexity of the skyline', 'Fractal dimension of the visible horizon.', 'From the viewshed', 'Preference peaks at middling complexity, about 1.3 {taylor2011}. The search for this course found no test against awe.', 'Highest in the middle'],
     ['Novelty against home', 'How different the place is from where the viewer lives.', 'The layers above, plus a survey', 'Familiar places gave less awe in Google Earth VR {ochadleus2023}.', 'More different, more']
   ];
   const NUMS = [
     'About 1.5 million ratings of 217,000 photographs, one for nearly every square kilometer of Great Britain {seresinhe2015,seresinhe2017}.',
     'Scenic beauty and green space are only weakly related: a rank correlation of 0.2 {seresinhe2015}.',
     'Mapped land cover and relief explain 82 percent of the variation in scenic ratings between 5 km cells {havinga2021}.',
-    '2,509 people rated the same scene under six skies; sunrise and sunset raised awe {smalley2023}.',
+    '2,509 people rated the same scene under six skies; sunrise and sunset raised awe {smalley2023b}.',
     '2,891,611 Twitter users in the study of the 2017 solar eclipse {goldy2022}.',
     'Awe on a scale of 1 to 7: 6.21 for mountains, storms, rainbows and sunsets; 4.34 for grass and trees; 2.16 for everyday objects {joye2015}.',
     'More than a third of humanity, 60 percent of Europeans and nearly 80 percent of North Americans cannot see the Milky Way from home {falchi2016}.',

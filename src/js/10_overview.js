@@ -1,4 +1,4 @@
-/* Awe tab: the two ingredients of awe with examples, the wheel of its five neighbors, and what is known about how long its effects last. */
+/* In you, What awe is: the two ingredients of awe with examples, the wheel of its five neighbors, and what is known about how long its effects last. */
 (function(){
   'use strict';
   const A = window.AWE, { $, $$, esc } = A;
@@ -12,11 +12,11 @@
   ];
   const TIME = [
     ['Seconds', 'var(--c-amaze)', [['Goosebumps and chills', 'In a diary study awe was the second most common cause of goosebumps, after cold {schurtz2012}. In a small virtual-reality study, 7 of 16 people got them {quesnel2018}. But with a camera on the skin, awe videos did not raise real goosebumps in 210 people {mcphetres2021}.', 'self-report against a camera', 'cor'],
-      ['Attention turns outward', 'Half-minute awe videos were enough to lower activity in the default mode network, the set of regions that is busy when you think about yourself {vanelk2019}.', 'experiment', 'exp']]],
+      ['Attention turns outward', 'Half-minute awe videos were enough to lower activity in the default mode network, the set of regions that is busy when you think about yourself {vanelk2019}. One study of 32 people; not yet repeated.', 'experiment · one study', 'cor']]],
     ['Minutes', 'var(--c-awe)', [['Time feels longer?', 'After feeling awe, people said they had more time available and were less impatient {rudd2012}. When duration itself was measured, it did not change {vanelk2020}.', 'experiment · not confirmed', 'cor'],
       ['A smaller self', 'People rate and draw themselves as smaller, and their own worries as less pressing {bai2017}.', 'experiment', 'exp'],
-      ['More generous and helpful', 'After looking up at tall trees for one minute, people helped a stranger more than after looking up at a plain tall building, the comparison view {piff2015}.', 'experiment', 'exp'],
-      ['Looking for meaning', 'Awe made people less comfortable with uncertainty and readier to see purpose and pattern {valdesolo2014}.', 'experiment', 'exp'],
+      ['More generous and helpful', 'After looking up at tall trees for one minute, people helped a stranger more than after looking up at a plain tall building, the comparison view {piff2015}. A meta-analysis finds a moderate effect, smaller for behavior observed in the field {lin2025}.', 'experiment · smaller in the field', 'cor'],
+      ['Looking for meaning', 'Awe made people less comfortable with uncertainty and readier to see purpose and pattern {valdesolo2014}. A larger repeat in 2026 did not find it {graziosi2026}.', 'experiment · not confirmed', 'cor'],
       ['A mixed body signal', 'Goosebumps come from the arousing (sympathetic) system, yet in one study a heart-rate sign of the calming (parasympathetic) system was also highest during an immersive awe video {chirico2017}.', 'experiment · one study', 'cor']]],
     ['Days to weeks', 'var(--c-amuse)', [['Well-being a week later', 'Awe felt during white-water rafting predicted better well-being and less stress one week later, in veterans and in young people {anderson2018}.', 'correlational', 'cor'],
       ['Awe walks', 'For eight weeks, older adults took a weekly 15-minute walk on which they were asked to look for awe (an “awe walk”). They reported more positive, prosocial emotions than those who simply walked; anxiety and depression scores did not change {sturm2022}.', 'randomized · 52 people', 'exp']]],
@@ -44,13 +44,11 @@
       + `<g class="w-node w-core" role="button" tabindex="0" data-e="awe" aria-pressed="${pick === 'awe'}" aria-label="Awe" style="--c:var(--c-awe)"><circle cx="${cx}" cy="${cy}" r="58"/><text x="${cx}" y="${cy + 2}" text-anchor="middle" style="font-size:18px">Awe</text><text class="w-tag" x="${cx}" y="${cy + 19}" text-anchor="middle">vast, and it does not fit</text></g></svg>`;
   }
   function renderCard(){
-    const MARK = { up: '▲', down: '▼', mod: '◆' }, e = A.EM(pick), regs = e.regions.filter(x => x.dir !== 'in').slice(0, 5).map(x => MARK[x.dir] + ' ' + A.regions[x.r].short), mols = e.mol.cast.map(id => A.molecules[id] && A.molecules[id].name).filter(Boolean);
+    const e = A.EM(pick);
     $('#oCard').innerHTML = `<h3><i class="sw" style="--c:${e.color}"></i>${esc(e.name)}<span class="zh"> ${esc(e.zh)}</span></h3><p class="o-tagline">“${esc(e.tag)}”</p><dl>`
       + `<div><dt>What it is</dt><dd>${A.rich(e.what)}</dd></div>`
       + (pick === 'awe' ? `<div><dt>How it relates to the other five</dt><dd>${A.rich(e.share)}</dd></div><div><dt>What makes it awe</dt><dd>${A.rich(e.differ)}</dd></div>` : `<div><dt>Shared with awe</dt><dd>${A.rich(e.share)}</dd></div><div><dt>Different from awe</dt><dd>${A.rich(e.differ)}</dd></div>`)
-      + `<div><dt>In the body</dt><dd>${A.rich(e.body)}</dd></div>`
-      + `<div><dt>Main regions (▲ more active, ▼ quieter, ◆ works differently with others)</dt><dd class="chips">${regs.map(r => `<span class="chip" style="--c:${e.color}"><i></i>${esc(r)}</span>`).join('')}</dd></div>`
-      + `<div><dt>${pick === 'awe' ? 'Molecules of goosebumps (no study measuring a molecule in the brain during awe was found)' : 'Main molecules'}</dt><dd class="chips">${mols.map(m => `<span class="chip">${esc(m)}</span>`).join('')}</dd></div></dl>`
+      + `<div><dt>In the body</dt><dd>${A.rich(e.body)}</dd></div></dl>`
       + `<p class="o-links"><button type="button" class="btn sm primary" data-go="brain-${e.id}">See it on the 3D brain ▸</button><button type="button" class="btn sm" data-go="mol-${e.id}">Follow its molecules ▸</button></p>`;
   }
   function renderTime(){

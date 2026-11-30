@@ -1,0 +1,21 @@
+/* Review pass, shell: the week line under a page heading, the way back from a citation, the short Evidence list, the course line on the start page. */
+
+/* "Used in week 5, 6, 7 and 10": the last line of a page heading, a link to the semester plan */
+.wk-used{justify-self:start; font-size:0.8125rem; line-height:1.4; color:var(--muted)}
+.wk-used .cite{font-size:0.8125rem; font-weight:500}
+
+/* Library, Evidence: the folds come first, then the search tools and a short list */
+#evidence .e-folds{margin-top:0; margin-bottom:18px}
+#evidence .e-tools{top:calc(var(--top, var(--hdr)) + 8px)}
+.e-back{position:sticky; top:calc(var(--top, var(--hdr)) + 8px); z-index:6; width:max-content; max-width:100%; margin:0 0 14px}
+.e-back .btn{box-shadow:0 6px 18px -8px rgba(16,18,40,0.45)}
+#evidence.has-back .e-tools{top:calc(var(--top, var(--hdr)) + 54px)}
+.e-pin{font-size:0.6875rem; font-weight:650; letter-spacing:0.06em; text-transform:uppercase; color:var(--brand); margin:0 0 4px}
+.e-more{display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; margin:6px 0 0}
+.e-more .note{max-width:none}
+
+/* start page: one line under the three doors */
+.h-follow{grid-column:1 / -1; justify-self:center; text-align:center; margin:2px 0 0}
+/* Library, Evidence: the five help folds sit side by side so the search stays near the top; an open one takes the full width */
+#evidence .folds{grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); margin-top:0; margin-bottom:16px}
+#evidence .folds .fold[open]{grid-column:1 / -1}

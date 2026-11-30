@@ -1,0 +1,16 @@
+/* Review pass, Around you: a quiet inline disclosure for secondary numbers and controls, and the horizon panel of Scale */
+details.s-more{margin-top:10px}
+details.s-more > summary{display:inline-flex; align-items:center; gap:7px; list-style:none; cursor:pointer; padding:3px 0; font-size:0.8125rem; font-weight:600; color:var(--ink-2); border-radius:6px}
+details.s-more > summary::-webkit-details-marker{display:none}
+details.s-more > summary::before{content:""; flex:none; width:6px; height:6px; border-right:2px solid var(--muted); border-bottom:2px solid var(--muted); transform:rotate(-45deg); transition:transform .18s}
+details.s-more[open] > summary::before{transform:translateY(-2px) rotate(45deg)}
+details.s-more > summary:hover{color:var(--ink)}
+details.s-more > summary + *{margin-top:8px}
+
+/* Scale: the horizon tool sits in a plain panel, picture on the left, slider and numbers on the right */
+.s-hzp .eyebrow{margin-bottom:10px}
+.s-hzgrid{display:grid; grid-template-columns:minmax(0, 1.2fr) minmax(0, 1fr); gap:14px 20px; align-items:start; max-width:1180px}
+.s-hzside{display:grid; gap:10px; min-width:0}
+.s-hzside .s-marks, .s-hzside .s-read{margin:0}
+.s-hzside .fine{margin-top:0}
+@media (max-width:900px){ .s-hzgrid{grid-template-columns:1fr} }
