@@ -17,6 +17,11 @@
     g.comp = ctx.createDynamicsCompressor(); g.comp.threshold.value = -15; g.comp.knee.value = 12; g.comp.ratio.value = 6; g.comp.attack.value = 0.006; g.comp.release.value = 0.3;
     g.out = ctx.createGain(); g.out.gain.value = 0;
     g.mix.connect(g.comp); g.comp.connect(g.out); g.out.connect(ctx.destination);
+    g.bus = ctx.createGain(); g.bus.connect(g.mix);   // everything a scene plays goes through this bus, so that leaving the scene can silence all of it at once
+    g.live = new Set();   // every source that has been created and has not ended: S.cut() stops them
+    const reg = n => { g.live.add(n); n.addEventListener('ended', () => g.live.delete(n)); return n; }, mkOsc = ctx.createOscillator.bind(ctx), mkBuf = ctx.createBufferSource.bind(ctx);
+    ctx.createOscillator = () => reg(mkOsc()); ctx.createBufferSource = () => reg(mkBuf());
+    try { g.an = ctx.createAnalyser(); g.an.fftSize = 2048; g.comp.connect(g.an); } catch (e){ g.an = null; }
     const n = Math.floor(ctx.sampleRate * 3), b = ctx.createBuffer(2, n, ctx.sampleRate);
     for (let ch = 0; ch < 2; ch++){ const d = b.getChannelData(ch); for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1; }
     g.noise = b; return g;
@@ -49,7 +54,7 @@
     return buf;
   };
   S.room = k => {
-    if (!G.rooms[k]){ const r = ROOMS[k] || ROOMS.hall, cv = G.ctx.createConvolver(), inp = G.ctx.createGain(), ret = G.ctx.createGain(); cv.buffer = S.makeIR(G.ctx, r.rt, r); ret.gain.value = r.level || 1; inp.connect(cv); cv.connect(ret); ret.connect(G.mix); G.rooms[k] = inp; }
+    if (!G.rooms[k]){ const r = ROOMS[k] || ROOMS.hall, cv = G.ctx.createConvolver(), inp = G.ctx.createGain(), ret = G.ctx.createGain(); cv.buffer = S.makeIR(G.ctx, r.rt, r); ret.gain.value = r.level || 1; inp.connect(cv); cv.connect(ret); ret.connect(G.bus); G.rooms[k] = inp; inp.ret = ret; }
     return G.rooms[k];
   };
   S.roomRT = k => (ROOMS[k] || ROOMS.hall).rt;
@@ -57,7 +62,7 @@
   S.out = (node, o) => {
     o = o || {}; const ctx = G.ctx; let last = node;
     if (o.pan != null && ctx.createStereoPanner){ const p = ctx.createStereoPanner(); p.pan.value = A.clamp(o.pan, -1, 1); last.connect(p); last = p; }
-    const d = ctx.createGain(); d.gain.value = o.dry == null ? 1 : o.dry; last.connect(d); d.connect(G.mix);
+    const d = ctx.createGain(); d.gain.value = o.dry == null ? 1 : o.dry; last.connect(d); d.connect(G.bus);
     let w = null; if (o.room && o.wet !== 0){ w = ctx.createGain(); w.gain.value = o.wet == null ? 0.5 : o.wet; last.connect(w); w.connect(S.room(o.room)); }
     return { dry: d, wet: w };
   };
@@ -179,7 +184,7 @@
     for (let i = 0; i < bumps; i++){ const pk = lvl * (i === 0 ? 1 : rnd(0.35, 0.8)) * (1 - i / (bumps + 2)); g.gain.linearRampToValueAtTime(pk, tt + rnd(0.03, 0.12)); tt += rnd(0.25, len / bumps); g.gain.linearRampToValueAtTime(pk * rnd(0.2, 0.45), tt); }
     g.gain.linearRampToValueAtTime(0.0001, t + len + 1.5); src.start(t, rnd(0, 2)); src.stop(t + len + 1.7);
     S.out(g, { pan: o.pan == null ? rnd(-0.4, 0.4) : o.pan, dry: 1, room: 'open', wet: 0.5 });
-    const sub = ctx.createOscillator(), sg = ctx.createGain(); sub.frequency.setValueAtTime(58, t); sub.frequency.exponentialRampToValueAtTime(34, t + 2.2); sg.gain.setValueAtTime(0, t); sg.gain.linearRampToValueAtTime(lvl * 0.28, t + 0.05); sg.gain.setTargetAtTime(0, t + 0.1, 0.8); sub.connect(sg); sg.connect(G.mix); sub.start(t); sub.stop(t + 5);
+    const sub = ctx.createOscillator(), sg = ctx.createGain(); sub.frequency.setValueAtTime(58, t); sub.frequency.exponentialRampToValueAtTime(34, t + 2.2); sg.gain.setValueAtTime(0, t); sg.gain.linearRampToValueAtTime(lvl * 0.28, t + 0.05); sg.gain.setTargetAtTime(0, t + 0.1, 0.8); sub.connect(sg); sg.connect(G.bus); sub.start(t); sub.stop(t + 5);
     if (km < 2.2){ const k = 1 - km / 2.2; S.hit({ t, type: 'highpass', f: 1800, q: 0.5, len: 0.16, gain: 0.9 * k * (o.gain == null ? 1 : o.gain), room: 'open', wet: 0.4 }); S.hit({ t: t + 0.03, f: 700, q: 0.5, len: 0.4, gain: 0.8 * k * (o.gain == null ? 1 : o.gain), room: 'open', wet: 0.4 }); }
     return delay;
   };
@@ -192,6 +197,19 @@
     h.set = pos => { const tt = ctx.currentTime, fr = ((pos % 1) + 1) % 1; for (let i = 0; i < N; i++){ const oct = i + fr, f = 27.5 * Math.pow(2, oct), w = Math.exp(-Math.pow((oct - 4) / 1.5, 2)); oscs[i].frequency.setTargetAtTime(f, tt, 0.06); gs[i].gain.setTargetAtTime(w / 2.6, tt, 0.06); } };
     h.set(o.pos || 0); return h;
   };
+
+  /* Silence everything that is playing or scheduled: used when a scene is left. The old bus fades out in a fraction of a second,
+     every source is stopped, and later sounds get a new bus and new rooms, so no note, echo or tail of the old scene can return. */
+  S.cut = () => {
+    if (!G) return; const ctx = G.ctx, t = ctx.currentTime, old = G.bus, rooms = Object.values(G.rooms), srcs = Array.from(G.live);
+    try { old.gain.cancelScheduledValues(t); old.gain.setValueAtTime(old.gain.value, t); old.gain.linearRampToValueAtTime(0, t + 0.18); } catch (e){ /* closed context */ }
+    G.bus = ctx.createGain(); G.bus.connect(G.mix); G.rooms = {}; G.live.clear();
+    srcs.forEach(s => { try { s.stop(t + 0.22); } catch (e){ /* never started, or already stopped */ } });
+    setTimeout(() => { try { old.disconnect(); rooms.forEach(r => { r.disconnect(); if (r.ret) r.ret.disconnect(); }); } catch (e){ /* already gone */ } }, 400);
+  };
+  /* the level at the output right now, in dB (for tests: after S.cut it must fall to silence) */
+  S.level = () => { if (!G || !G.an) return null; const b = new Float32Array(G.an.fftSize); G.an.getFloatTimeDomainData(b); let q = 0; for (let i = 0; i < b.length; i++) q += b[i] * b[i]; const r = Math.sqrt(q / b.length); return r > 0 ? +(20 * Math.log10(r)).toFixed(1) : -160; };
+  S.liveCount = () => G ? G.live.size : 0;
 
   /* ---- a scheduler: fn(t0, t1) is asked every 100 ms to schedule the sounds that fall between t0 and t1 ---- */
   S.ticker = fn => { let last = S.now() + 0.05, id = setInterval(() => { if (!G || !S.on) { last = S.now() + 0.05; return; } const now = S.now(), to = now + 0.3; if (to > last){ try { fn(Math.max(last, now + 0.02), to); } catch (e){ A.fail('sound ticker', e); } last = to; } }, 100); return { stop(){ clearInterval(id); } }; };

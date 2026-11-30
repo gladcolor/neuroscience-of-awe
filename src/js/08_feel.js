@@ -59,6 +59,7 @@
   };
   F.close = keep => {
     cancelAnimationFrame(raf); if (inst){ try { if (inst.sounding && inst.soundOff) inst.soundOff(); if (inst.stop) inst.stop(); } catch (e){ A.fail('stop scene', e); } } inst = null; F.cur = null;
+    try { S.cut(); } catch (e){ A.fail('cut sound', e); }   // nothing of a scene may be heard after it is left: not a scheduled chord, not an echo
     if (document.fullscreenElement) try { document.exitFullscreen(); } catch (e){ /* not allowed */ }
     if (!keep){ P().hidden = true; document.body.classList.remove('immersed'); $('#fStage').innerHTML = ''; drawGrid(); drawMine(); try { history.replaceState(null, '', '#feel'); } catch (e){ /* file pages may refuse */ } }
   };

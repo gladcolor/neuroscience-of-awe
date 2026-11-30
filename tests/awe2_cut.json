@@ -1,0 +1,12 @@
+[
+ { "js": "Object.defineProperty(document, 'hidden', { get: () => false }); AWE.go('feel'); AWE.audio.setOn(true); window.__lv = [];", "wait": 1.5, "eval": "JSON.stringify({ err: window.__e, on: AWE.audio.on, state: AWE.audio.ctx() && AWE.audio.ctx().state })" },
+ { "js": "AWE.feel.open('dawn'); const i = document.querySelector('#fCtl input'); i.value = 700; i.dispatchEvent(new Event('input'));", "wait": 2, "eval": "'dawn before sunrise: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "const i = document.querySelector('#fCtl input'); i.value = 790; i.dispatchEvent(new Event('input'));", "wait": 4, "eval": "'dawn at sunrise (choir scheduled for 20 s): ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "AWE.feel.close();", "wait": 1.2, "eval": "'1.2 s after leaving dawn: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "AWE.feel.open('nave'); const i = document.querySelector('#fCtl input'); i.value = 1000; i.dispatchEvent(new Event('input'));", "wait": 5, "eval": "'nave with organ and choir: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "AWE.feel.close(); AWE.feel.open('orbit');", "wait": 4, "eval": "'orbit right after nave: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "AWE.feel.close(); AWE.feel.open('storm'); [...document.querySelectorAll('#fCtl button')].find(b => b.textContent.includes('Lightning')).click(); AWE.feel.close(); AWE.feel.open('voices'); const i = document.querySelector('#fCtl input'); i.value = 350; i.dispatchEvent(new Event('input'));", "wait": 5, "eval": "'voices after storm: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "AWE.feel.close(); AWE.feel.open('scale'); AWE.feel.close();", "wait": 1.5, "eval": "'1.5 s after leaving the sixth scene: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount()" },
+ { "js": "1", "wait": 4, "eval": "'5.5 s after: ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount() + ' err ' + JSON.stringify(window.__e)" },
+ { "js": "AWE.feel.open('dawn'); history.back();", "wait": 2.5, "eval": "'after the browser Back button out of a scene: open=' + !!AWE.feel.cur + ' level ' + AWE.audio.level() + ' dB, sources ' + AWE.audio.liveCount() + ' tab ' + document.body.dataset.tab" }
+]
