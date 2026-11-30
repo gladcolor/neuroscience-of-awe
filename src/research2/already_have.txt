@@ -1,0 +1,112 @@
+fact_mor | Al-Hasani R, Bruchas MR | 2011 | Molecular mechanisms of opioid receptor-dependent signaling and behavior
+anderson2018 | Anderson CL, Monroy M, Keltner D | 2018 | Awe in nature heals: Evidence from military veterans, at-risk youth, and college students
+appleton1975 | Appleton J | 1975 | The Experience of Landscape
+astonjones2005 | Aston-Jones G, Cohen JD | 2005 | An integrative theory of locus coeruleus-norepinephrine function: adaptive gain and optima
+bai2017 | Bai Y, Maruskin LA, Chen S, Gordon AM, Stellar JE, McNeil GD | 2017 | Awe, the diminished self, and collective engagement: Universals and cultural variations in
+ballew2018 | Ballew MT, Omoto AM | 2018 | Absorption: How nature experiences promote awe and other positive emotions
+baylor1979 | Baylor DA, Lamb TD, Yau KW | 1979 | Responses of retinal rods to single photons
+fact_dopamine_receptors | Beaulieu JM, Espinoza S, Gainetdinov RR | 2015 | Dopamine receptors - IUPHAR Review 13
+benedek2011 | Benedek M, Kaernbach C | 2011 | Physiological correlates and emotional specificity of human piloerection
+benedikt1979 | Benedikt ML | 1979 | To take hold of space: isovists and isovist fields
+bermudez2017 | Bermudez J, Krizaj D, Lipschitz DL, Bueler CE, Rogowska J, Y | 2017 | Externally-induced meditative states: an exploratory fMRI study of architects' responses t
+berridge2015 | Berridge KC, Kringelbach ML | 2015 | Pleasure systems in the brain
+berson2002 | Berson DM, Dunn FA, Takao M | 2002 | Phototransduction by retinal ganglion cells that set the circadian clock
+blood2001 | Blood AJ, Zatorre RJ | 2001 | Intensely pleasurable responses to music correlate with activity in brain regions implicat
+bouret2005 | Bouret S, Sara SJ | 2005 | Network reset: a simplified overarching theory of locus coeruleus noradrenaline function
+brainard2001 | Brainard GC, Hanifin JP, Greeson JM, Byrne B, Glickman G, Ge | 2001 | Action spectrum for melatonin regulation in humans: evidence for a novel circadian photore
+bratman2015 | Bratman GN, Hamilton JP, Hahn KS, Daily GC, Gross JJ | 2015 | Nature experience reduces rumination and subgenual prefrontal cortex activation
+bunzeck2006 | Bunzeck N, Düzel E | 2006 | Absolute coding of stimulus novelty in the human substantia nigra/VTA
+carhart2012 | Carhart-Harris RL, Erritzoe D, Williams T, Stone JM, Reed LJ | 2012 | Neural correlates of the psychedelic state as determined by fMRI studies with psilocybin
+fact_visualfield | Carroll JN, Johnson CA | 2013 | Visual Field Testing: From One Medical Student to Another
+fact_cb1 | Castillo PE, Younts TJ, Chávez AE, Hashimotodani Y | 2012 | Endocannabinoid signaling and synaptic function
+chirico2017 | Chirico A, Cipresso P, Yaden DB, Biassoni F, Riva G, Gaggiol | 2017 | Effectiveness of immersive videos in inducing awe: an experimental study
+chirico2018 | Chirico A, Ferrise F, Cordella L, Gaggioli A | 2018 | Designing awe in virtual reality: an experimental study
+coburn2020 | Coburn A, Vartanian O, Kenett YN, Nadal M, Hartung F, Hayn-L | 2020 | Psychological and neural responses to architectural interiors
+curcio1990 | Curcio CA, Sloan KR, Kalina RE, Hendrickson AE | 1990 | Human photoreceptor topography
+doeller2010 | Doeller CF, Barry C, Burgess N | 2010 | Evidence for grid cells in a human memory network
+dunbar2012 | Dunbar RI, Baron R, Frangou A, Pearce E, van Leeuwen EJ, Sto | 2012 | Social laughter is correlated with an elevated pain threshold
+epstein1998 | Epstein R, Kanwisher N | 1998 | A cortical representation of the local visual environment
+epstein2008 | Epstein RA | 2008 | Parahippocampal and retrosplenial contributions to human spatial navigation
+feinstein2011 | Feinstein JS, Adolphs R, Damasio A, Tranel D | 2011 | The human amygdala and the induction and experience of fear
+fernandez2018 | Fernandez DC, Fogerson PM, Lazzerini Ospri L, Thomsen MB, La | 2018 | Light affects mood and learning through distinct retina-brain pathways
+ferreri2019 | Ferreri L, Mas-Herrero E, Zatorre RJ, Ripollés P, Gomez-Andr | 2019 | Dopamine modulates the reward experiences elicited by music
+fact_reverb | Foteinou A, Stevens F, Murphy DT | 2025 | Revisiting the Acoustics of St Paul's Cathedral, London
+fact_phototransduction | Fu Y | 1995 | Phototransduction in Rods and Cones
+gordon2017 | Gordon AM, Stellar JE, Anderson CL, McNeil GD, Loew D, Keltn | 2017 | The dark side of the sublime: Distinguishing a threat-based variant of awe
+gruber2014 | Gruber MJ, Gelman BD, Ranganath C | 2014 | States of curiosity modulate hippocampus-dependent learning via the dopaminergic circuit
+guan2018 | Guan F, Xiang Y, Chen O, Wang W, Chen J | 2018 | Neural basis of dispositional awe
+hafting2005 | Hafting T, Fyhn M, Molden S, Moser MB, Moser EI | 2005 | Microstructure of a spatial map in the entorhinal cortex
+hagerhall2008 | Hagerhall CM, Laike T, Taylor RP, Küller M, Küller R, Martin | 2008 | Investigations of human EEG response to viewing fractal patterns
+hattar2002 | Hattar S, Liao HW, Takao M, Berson DM, Yau KW | 2002 | Melanopsin-containing retinal ganglion cells: architecture, projections, and intrinsic pho
+hendricks2018 | Hendricks PS | 2018 | Awe: a putative mechanism underlying the effects of classic psychedelic-assisted psychothe
+fact_colortemp | Hernández-Andrés J, Lee RL, Romero J | 1999 | Calculating correlated color temperatures across the entire gamut of daylight and skylight
+fact_heights | Hohe Domkirche Köln; Association Beauvais Cathédrale; C'Char | 2026 | Der Dom in Zahlen (Cologne); Description of the cathedral (Beauvais); Dimensions (Chartres
+fact_opioid_peptides | Hughes J, Smith TW, Kosterlitz HW, Fothergill LA, Morgan BA, | 1975 | Identification of two related pentapeptides from the brain with potent opiate agonist acti
+ishizu2014 | Ishizu T, Zeki S | 2014 | A neurobiological enquiry into the origins of our experience of the sublime and beautiful
+johansen2011 | Johansen JP, Cain CK, Ostroff LE, LeDoux JE | 2011 | Molecular mechanisms of fear learning and memory
+joshi2016 | Joshi S, Li Y, Kalwani RM, Gold JI | 2016 | Relationships between pupil diameter and neuronal activity in the locus coeruleus, collicu
+joye2016 | Joye Y, Dewitte S | 2016 | Up speeds you down. Awe-evoking monumental buildings trigger behavioral and perceived free
+kang2009 | Kang MJ, Hsu M, Krajbich IM, Loewenstein G, McClure SM, Wang | 2009 | The wick in the candle of learning: epistemic curiosity activates reward circuitry and enh
+kaplan1995 | Kaplan S | 1995 | The restorative benefits of nature: Toward an integrative framework
+keltner2023book | Keltner D | 2023 | Awe: The New Science of Everyday Wonder and How It Can Transform Your Life
+keltner2003 | Keltner D, Haidt J | 2003 | Approaching awe, a moral, spiritual, and aesthetic emotion
+kidd2015 | Kidd C, Hayden BY | 2015 | The psychology and neuroscience of curiosity
+klatzky2017 | Klatzky RL, Thompson WB, Stefanucci JK, Gill D, McGee DK | 2017 | The perceptual basis of vast space
+kravitz2011 | Kravitz DJ, Peng CS, Baker CI | 2011 | Real-world scene representations in high-level visual cortex: it's the spaces more than th
+kringelbach2005 | Kringelbach ML | 2005 | The human orbitofrontal cortex: linking reward to hedonic experience
+ledoux2000 | LeDoux JE | 2000 | Emotion circuits in the brain
+ledoux2016 | LeDoux JE, Pine DS | 2016 | Using neuroscience to help understand fear and anxiety: a two-system framework
+legates2014 | LeGates TA, Fernandez DC, Hattar S | 2014 | Light as a central modulator of circadian rhythms, sleep and affect
+lisman2011 | Lisman J, Grace AA, Duzel E | 2011 | A neoHebbian framework for episodic memory; role of dopamine-dependent late LTP
+lisman2005 | Lisman JE, Grace AA | 2005 | The hippocampal-VTA loop: controlling the entry of information into long-term memory
+fact_sabine | Maher RC; Nave R | 2019 | EELE 217 lecture 12: Reverb Topics; HyperPhysics: Modeling Reverberation Time
+mahler2007 | Mahler SV, Smith KS, Berridge KC | 2007 | Endocannabinoid hedonic hotspot for sensory pleasure: anandamide in nucleus accumbens shel
+mallik2017 | Mallik A, Chanda ML, Levitin DJ | 2017 | Anhedonia to music and mu-opioids: evidence from the administration of naltrexone
+manninen2017 | Manninen S, Tuominen L, Dunbar RI, Karjalainen T, Hirvonen J | 2017 | Social laughter triggers endogenous opioid release in humans
+meyer1997 | Meyer WU, Reisenzein R, Schützwohl A | 1997 | Toward a process analysis of emotions: the case of surprise
+meyerslevy2007 | Meyers-Levy J, Zhu R | 2007 | The influence of ceiling height: The effect of priming on the type of processing that peop
+mobbs2003 | Mobbs D, Greicius MD, Abdel-Azim E, Menon V, Reiss AL | 2003 | Humor modulates the mesolimbic reward centers
+monroy2023 | Monroy M, Keltner D | 2023 | Awe as a pathway to mental and physical health
+montello1993 | Montello DR | 1993 | Scale and multiple psychologies of space
+negami2021 | Negami HR, Ellard CG | 2023 | How architecture evokes awe: Predicting awe through architectural features of building int
+fact_5ht2a | Nichols DE | 2016 | Psychedelics
+nieuwenhuis2005 | Nieuwenhuis S, Aston-Jones G, Cohen JD | 2005 | Decision making, the P3, and the locus coeruleus-norepinephrine system
+noordewier2013 | Noordewier MK, Breugelmans SM | 2013 | On the valence of surprise
+okeefe1971 | O'Keefe J, Dostrovsky J | 1971 | The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-mo
+park2011 | Park S, Brady TF, Greene MR, Oliva A | 2011 | Disentangling scene content from spatial boundary: complementary roles for the parahippoca
+parkitny2022 | Parkitny L, Carter CS, Peckins MK, Hon DA, Saturn S, Nazarlo | 2022 | Longitudinal tracking of human plasma oxytocin suggests complex responses to moral elevati
+pecina2005 | Peciña S, Berridge KC | 2005 | Hedonic hot spot in nucleus accumbens shell: where do mu-opioids cause increased hedonic i
+fact_adrenergic | Perez DM | 2020 | Alpha-1 adrenergic receptors in neurotransmission, synaptic plasticity, and cognition
+piff2015 | Piff PK, Dietze P, Feinberg M, Stancato DM, Keltner D | 2015 | Awe, the small self, and prosocial behavior
+preuschoff2011 | Preuschoff K, 't Hart BM, Einhäuser W | 2011 | Pupil dilation signals surprise: evidence for noradrenaline's role in decision making
+quesnel2018 | Quesnel D, Riecke BE | 2018 | Are you awed yet? How virtual reality gives us awe and goose bumps
+rogan1997 | Rogan MT, Stäubli UV, LeDoux JE | 1997 | Fear conditioning induces associative long-term potentiation in the amygdala
+rudd2012 | Rudd M, Vohs KD, Aaker J | 2012 | Awe expands people's perception of time, alters decision making, and enhances well-being
+salimpoor2011 | Salimpoor VN, Benovoy M, Larcher K, Dagher A, Zatorre RJ | 2011 | Anatomically distinct dopamine release during anticipation and experience of peak emotion 
+scheer1999 | Scheer FA, Buijs RM | 1999 | Light affects morning salivary cortisol in humans
+fact_illuminance | Schlyter P; Kyba CCM, Mohar A, Posch T; American Meteorologi | 2017 | Radiometry and photometry in astronomy (Schlyter); How bright is moonlight? (Kyba et al.);
+schurtz2012 | Schurtz DR, Blincoe S, Smith RH, Powell CAJ, Combs DJY, Kim  | 2012 | Exploring the social aspects of goose bumps and their role in awe and envy
+shiota2007 | Shiota MN, Keltner D, Mossman A | 2007 | The nature of awe: Elicitors, appraisals, and effects on self-concept
+shiota2011 | Shiota MN, Neufeld SL, Yeung WH, Moser SE, Perea EF | 2011 | Feeling good: Autonomic nervous system responding in five positive emotions
+shwartz2020 | Shwartz Y, Gonzalez-Celeiro M, Chen CL, Pasolli HA, Sheu SH, | 2020 | Cell types promoting goosebumps form a niche to regulate hair follicle stem cells
+smith2005 | Smith KS, Berridge KC | 2005 | The ventral pallidum and hedonic reward: neurochemical maps of sucrose liking and food int
+solstad2008 | Solstad T, Boccara CN, Kropff E, Moser MB, Moser EI | 2008 | Representation of geometric borders in the entorhinal cortex
+stellar2015 | Stellar JE, John-Henderson N, Anderson CL, Gordon AM, McNeil | 2015 | Positive affect and markers of inflammation: Discrete positive emotions predict lower leve
+sturm2022 | Sturm VE, Datta S, Roy ARK, Sible IJ, Kosik EL, Veziris CR,  | 2022 | Big smile, small self: Awe walks promote prosocial positive emotions in older adults
+suger | Suger, Abbot of Saint-Denis; Panofsky E (ed. and trans.); Pa | 1979 | Abbot Suger on the Abbey Church of St.-Denis and Its Art Treasures, 2nd edition
+takano2022 | Takano R, Nomura M | 2022 | Neural representations of awe: Distinguishing common and distinct neural mechanisms
+takeuchi2016 | Takeuchi T, Duszkiewicz AJ, Sonneborn A, Spooner PA, Yamasak | 2016 | Locus coeruleus and dopaminergic consolidation of everyday memory
+tovote2015 | Tovote P, Fadok JP, Lüthi A | 2015 | Neuronal circuits for fear and anxiety
+ulrich1984 | Ulrich RS | 1984 | View through a window may influence recovery from surgery
+fact_hpa | Ulrich-Lai YM, Herman JP | 2009 | Neural regulation of endocrine and autonomic stress responses
+valdesolo2014 | Valdesolo P, Graham J | 2014 | Awe, uncertainty, and agency detection
+vanelk2019 | van Elk M, Arciniegas Gomez MA, van der Zwaag W, van Schie H | 2019 | The neural correlates of the awe experience: Reduced default mode network activity during 
+vartanian2015 | Vartanian O, Navarrete G, Chatterjee A, Fich LB, Gonzalez-Mo | 2015 | Architectural design and the brain: Effects of ceiling height and perceived enclosure on b
+vartanian2013 | Vartanian O, Navarrete G, Chatterjee A, Fich LB, Leder H, Mo | 2013 | Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture
+vrticka2013 | Vrticka P, Black JM, Reiss AL | 2013 | The neural basis of humour processing
+walmsley2015 | Walmsley L, Hanna L, Mouland J, Martial F, West A, Smedley A | 2015 | Colour as a signal for entraining the mammalian circadian clock
+wild2003 | Wild B, Rodden FA, Grodd W, Ruch W | 2003 | Neural correlates of laughter and humour
+yaden2016 | Yaden DB, Iwry J, Slack KJ, Eichstaedt JC, Zhao Y, Vaillant  | 2016 | The overview effect: Awe and self-transcendent experience in space flight
+yaden2019 | Yaden DB, Kaufman SB, Hyde E, Chirico A, Gaggioli A, Zhang J | 2019 | The development of the Awe Experience Scale (AWE-S): A multifactorial measure for a comple
+fact_horizon | Young AT | 2025 | Distance to the Horizon
+yu2005 | Yu AJ, Dayan P | 2005 | Uncertainty, neuromodulation, and attention

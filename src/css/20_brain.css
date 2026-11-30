@@ -1,0 +1,31 @@
+/* 3D brain tab */
+.b-emo{margin-bottom:12px}
+.b-emo .chip{font-size:0.875rem; padding:7px 14px}
+.b-loading{position:absolute; inset:0; display:grid; place-items:center; color:var(--well-muted); font-size:0.875rem; pointer-events:none}
+.b-legend{font-size:0.75rem; color:var(--well-muted); margin-left:auto}
+.b-legend b{color:var(--well-ink); margin-left:8px; font-weight:600}
+.well .seg{background:#10172a}
+.well .seg button{color:var(--well-muted); padding:5px 11px}
+.well .seg button[aria-pressed="true"], .well .seg button:hover{background:#232c49; color:var(--well-ink); box-shadow:none}
+.b-panel{display:flex; flex-direction:column; gap:10px}
+.b-intro h3{display:flex; align-items:center; gap:8px}
+.b-intro .b-tag{font-size:0.875rem; color:var(--ink-2); font-style:italic; margin:2px 0 6px}
+.b-intro p{font-size:0.875rem; color:var(--ink-2); margin-top:6px}
+.b-intro p b{color:var(--ink)}
+.b-intro .b-links{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+.b-list ul{list-style:none; margin:0; padding:6px}
+.b-list li button{width:100%; display:grid; grid-template-columns:auto 1fr auto; gap:8px; align-items:center; text-align:left; font:500 0.875rem/1.3 var(--f); color:var(--ink); background:none; border:0; border-radius:8px; padding:6px 8px; cursor:pointer}
+.b-list li button:hover{background:var(--sunk)}
+.b-list li.sel button{background:color-mix(in srgb, var(--c) 16%, var(--surface)); box-shadow:inset 0 0 0 1px var(--c)}
+.b-list .b-dir{width:18px; text-align:center; font-size:0.75rem; color:var(--ink-2)}
+.b-list .b-ev{font-size:0.6875rem; color:var(--muted); white-space:nowrap}
+.b-list h4{font-size:0.75rem; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted); padding:10px 14px 0}
+.b-card h3{display:flex; align-items:center; gap:8px; margin-bottom:2px}
+.b-card .ipa{font-size:0.8125rem; color:var(--muted)}
+.b-card p{font-size:0.875rem; margin-top:8px; color:var(--ink-2)}
+.b-card p b{color:var(--ink)}
+.b-card .nk{margin-top:10px}
+.b-card .b-also{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:10px; font-size:0.8125rem; color:var(--muted)}
+.b-card .chip{font-size:0.75rem; padding:4px 9px}
+.b-card .b-empty{color:var(--muted)}
+@media (max-width:1100px){ .b-legend{margin-left:0; width:100%} }

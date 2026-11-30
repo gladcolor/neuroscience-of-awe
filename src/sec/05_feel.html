@@ -1,0 +1,31 @@
+<section class="block" id="feel" hidden>
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="kicker">Experience</p>
+      <h2>Feel it first, explain it afterwards</h2>
+      <p class="small">Six scenes, two to four minutes each. Put on headphones, dim the room, and let each one run before you touch anything. When you leave a scene you will be asked what you felt; the explanations come after that.</p>
+    </div>
+    <div class="f-grid" id="fGrid"></div>
+    <div class="folds">
+      <details class="fold" id="fMineFold"><summary><span class="fold-t">Your ratings so far</span><span class="fold-d">The scenes you have rated, side by side. Kept only in this browser.</span></summary><div class="fold-b" id="fMine"></div></details>
+      <details class="fold"><summary><span class="fold-t">How these scenes were made, and why that matters</span><span class="fold-d">Generated pictures, synthesized sound, and the design rules behind them.</span></summary><div class="fold-b" id="fMade"></div></details>
+    </div>
+    <div class="tn"><b>讲解提示</b>建议第一周就用这一页：关灯、接音响或让学生戴耳机，先完整播放一个场景（推荐 Dawn 或 The nave），过程中不要讲解。结束后让每位学生先独立完成屏幕上的自评（awe 的六个维度：时间感、自我变小、连接感、宽广、身体反应、难以理解），再讨论：“你刚才的感受是 pleasure、wonder、fear、amazement 还是 amusement？”全班的评分差异本身就是很好的讨论材料：同一个刺激，不同的人感受不同。之后每一周都可以用一个场景开场（见 Course → Semester）。The storm 场景用来讨论“安全距离”：Burke 和 Kant 都认为，恐惧只有在安全时才会变成崇高感。</div>
+  </div>
+  <div class="f-player" id="fPlayer" hidden>
+    <div class="f-stage" id="fStage"></div>
+    <div class="f-cap" id="fCap" aria-live="polite"></div>
+    <div class="f-read" id="fRead"></div>
+    <div class="f-ask" id="fAsk" hidden></div>
+    <div class="f-bar" id="fBar">
+      <button type="button" class="f-btn" id="fClose" aria-label="Leave the scene">✕</button>
+      <span class="f-title" id="fTitle"></span>
+      <div class="f-ctl" id="fCtl"></div>
+      <button type="button" class="f-btn" id="fWords" aria-pressed="true">Words</button>
+      <button type="button" class="f-btn" id="fSnd" aria-pressed="false">Sound</button>
+      <button type="button" class="f-btn" id="fFull" aria-label="Full screen">⛶</button>
+      <button type="button" class="f-btn f-done" id="fDone">What did you feel? ▸</button>
+    </div>
+    <div class="f-debrief" id="fDebrief" hidden></div>
+  </div>
+</section>

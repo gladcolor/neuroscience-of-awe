@@ -1,0 +1,70 @@
+/* Molecules tab: one synapse per feeling, drawn as flat vector art on the dark well */
+.m-site{padding:10px 14px 0; font-size:0.8125rem; color:var(--well-muted)}
+.m-site b{color:var(--well-ink); font-weight:650}
+.m-scene{overflow-x:auto}
+.m-scene svg{display:block; width:100%; min-width:680px; height:auto}
+.m-dots{display:inline-flex; gap:5px; flex-wrap:wrap}
+.m-dots button{width:24px; height:24px; border-radius:50%; border:1px solid #2a3553; background:#141b2e; color:var(--well-muted); font:600 0.75rem/1 var(--f); cursor:pointer; padding:0}
+.m-dots button[aria-current="true"]{background:var(--c, var(--c-awe)); border-color:var(--c, var(--c-awe)); color:#0a0d18}
+.m-key .k-gs{color:#5fd38a} .m-key .k-gi{color:#ff8a6a} .m-key .k-gq{color:#ffc247}
+.m-story h3{font-size:1.0625rem; margin:4px 0 6px}
+.m-story p{font-size:0.875rem; color:var(--ink-2)}
+.m-story .m-lead{color:var(--ink); margin-bottom:10px; padding-bottom:10px; border-bottom:1px solid var(--rule)}
+.m-story .m-body{list-style:none; margin:10px 0 0; padding:0; display:grid; gap:5px; font-size:0.8125rem}
+.m-story .m-body li{display:grid; grid-template-columns:1fr auto; gap:10px; padding:6px 9px; border-radius:8px; background:var(--sunk); color:var(--ink)}
+.m-story .m-body li span{color:var(--muted); white-space:nowrap}
+.m-story .b-links{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+.m-how ul{margin:6px 0 0; padding-left:18px; font-size:0.8125rem; color:var(--ink-2); display:grid; gap:4px}
+.m-how b{color:var(--ink)}
+.m-h{margin:22px 0 10px}
+.m-cast{display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:12px}
+.m-mol{padding:13px 15px; display:grid; gap:6px; align-content:start; font-size:0.84375rem; color:var(--ink-2)}
+.m-mol h4{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px; color:var(--ink)}
+.m-mol h4 small{font-weight:500; font-size:0.75rem; color:var(--muted)}
+.m-mol .m-fig{background:var(--sunk); border-radius:10px; padding:8px; display:grid; place-items:center; min-height:96px}
+.m-mol .m-fig svg{display:block; max-width:100%; height:auto; max-height:150px}
+.m-mol .m-fig .sk-b{stroke:var(--ink); stroke-width:1.5; stroke-linecap:round}
+.m-mol .m-fig .sk-t{font:600 11px var(--f); fill:var(--ink)}
+.m-mol .m-fig .sk-bg{fill:var(--sunk)}
+.m-mol .m-fig .pp-b{fill:var(--surface); stroke:var(--brand); stroke-width:1.3}
+.m-mol .m-fig .pp-k{fill:color-mix(in srgb, var(--brand) 22%, var(--surface))}
+.m-mol .m-fig .pp-t{font:600 9px var(--f); fill:var(--ink); text-anchor:middle}
+.m-mol .m-fig .pp-l{stroke:var(--muted); stroke-width:1.2}
+.m-mol dl{margin:0; display:grid; gap:3px}
+.m-mol dt{font-size:0.6875rem; font-weight:650; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted)}
+.m-mol dd{margin:0}
+.m-cand{margin-top:14px}
+.m-cand table{width:100%; border-collapse:collapse; font-size:0.875rem; margin-top:8px}
+.m-cand th, .m-cand td{text-align:left; vertical-align:top; padding:8px 10px; border-top:1px solid var(--rule)}
+.m-cand thead th{border-top:0; font-size:0.6875rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted)}
+.m-cand td:first-child{font-weight:650; color:var(--ink); white-space:nowrap}
+.m-cand .m-scroll{overflow-x:auto}
+/* scene parts */
+.mx-pre{fill:#111b33; stroke:#3b4d7c; stroke-width:2}
+.mx-post{fill:#0f1830; stroke:#3b4d7c; stroke-width:2}
+.mx-mem{stroke:#5c73ad; stroke-width:5; fill:none; stroke-linecap:round}
+.mx-ves{fill:#0a1124; stroke:#56689c; stroke-width:1.4}
+.mx-lab{font:600 12.5px var(--f); fill:#dfe6f5}
+.mx-sub{font:500 11px var(--f); fill:#97a2b8}
+.mx-rec .mx-bar{fill:#6f80ad; stroke:#0a1124; stroke-width:1}
+.mx-rec .mx-g{fill:#27324f; stroke:#6f80ad; stroke-width:1.2}
+.mx-rec text{font:650 11.5px var(--f); fill:#c5cfe6}
+.mx-rec.on .mx-bar{fill:var(--rc)}
+.mx-rec.on .mx-g{fill:var(--rc); stroke:#fff}
+.mx-rec.on text{fill:#fff}
+.mx-rec.on .mx-gt{fill:#0a0d18}
+.mx-rec{opacity:0.62}
+.mx-rec.on{opacity:1}
+.mx-node rect{fill:#172240; stroke:#3b4d7c; stroke-width:1.4}
+.mx-node{opacity:0.62}
+.mx-node.on{opacity:1}
+.mx-node.on rect{fill:#24346a; stroke:var(--ec, #9b8cff); stroke-width:2}
+.mx-node .mx-lab{font-size:13px}
+.mx-out rect{fill:#141d38; stroke:#3b4d7c; stroke-width:1.6; stroke-dasharray:5 4}
+.mx-out.on rect{fill:var(--ec, #9b8cff); stroke:#fff; stroke-dasharray:none}
+.mx-out text{font:650 13px var(--f); fill:#97a2b8}
+.mx-out.on text{fill:#0a0d18}
+.mx-link{stroke:#3b4d7c; stroke-width:1.8; fill:none}
+.mx-link.on{stroke:var(--ec, #9b8cff); stroke-width:2.4}
+.mx-ion{font:650 11px var(--f); fill:#ffe08a}
+@media (max-width:1100px){ .m-key{margin-left:0; width:100%} }

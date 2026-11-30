@@ -1,0 +1,9 @@
+[
+ { "js": "Object.defineProperty(document, 'hidden', { get: () => false }); AWE.go('feel'); window.__snd = {}; const F = AWE.feel; window.__run = (id, secs, f) => F.soundTest(id, secs, f).then(r => { window.__snd[id] = r; }).catch(e => { window.__snd[id] = 'ERR ' + e; }); window.__show = () => Object.entries(window.__snd).map(([k, v]) => k + ': ' + (typeof v === 'string' ? v : 'peak ' + v.peakDb + ' rms ' + v.rmsDb + ' bands ' + Object.values(v.bandShare).join('/') + ' sec ' + v.perSecondDb.filter((x, i) => i % 3 === 0).join(','))).join(' || ');", "wait": 1 },
+ { "js": "__run('dawn', 40, t => ({ elev: -20 + t * 0.75 }));", "wait": 14, "eval": "__show()" },
+ { "js": "window.__snd = {}; const sim = [14, 22]; __run('storm', 30, t => ({ x: Math.min(2, t / 12), sim, simKm: 1.5 }));", "wait": 12, "eval": "__show()" },
+ { "js": "window.__snd = {}; __run('orbit', 30, t => ({ x: t / 15 }));", "wait": 12, "eval": "__show()" },
+ { "js": "window.__snd = {}; __run('voices', 16, t => ({ r: Math.min(1, t / 10), sim: true }));", "wait": 30, "eval": "__show()" },
+ { "js": "window.__snd = {}; __run('scale', 16, t => ({ z: 0.7 + t * 0.5 }));", "wait": 14, "eval": "__show()" },
+ { "js": "window.__snd = {}; __run('nave', 36, t => ({ x: Math.min(3, t / 10), moving: t < 22 }));", "wait": 16, "eval": "__show() + ' ' + JSON.stringify(window.__e)" }
+]

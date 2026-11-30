@@ -1,0 +1,66 @@
+<section class="wrap block" id="ideas" hidden>
+  <!-- history -->
+  <div id="iHistory">
+    <div class="sec-h"><p class="kicker">Ideas</p><h2>From wonder to the scanner</h2>
+      <p class="small">People wrote about awe for more than two thousand years before anyone measured it. Philosophers called it wonder and the sublime; for most of its history the English word meant fear.</p></div>
+    <div class="i-legend"><span class="i-k h-idea">Idea</span><span class="i-k h-theory">Theory</span><span class="i-k h-data">Data</span></div>
+    <ol class="o-hist i-hist" id="oHist"></ol>
+    <div class="folds">
+      <details class="fold"><summary><span class="fold-t">Words for awe</span><span class="fold-d">Nine languages. Most build the word from fear and respect.</span></summary><div class="fold-b"><div class="t-wrap" id="iWords"></div><p class="note">The table shows what the words are made of and how dictionaries define them, not what any speaker feels.</p></div></details>
+    </div>
+    <div class="tn"><b>讲解提示</b>历史线索按三类标注：思想 (idea)、理论 (theory)、数据 (data)。可以让学生注意两点：① 2003 年以前全是思想，没有数据；② 英文 awe 一词最早的意思是“恐惧”，Hobbes (1651) 仍这样用；“awesome”作“很棒”讲是 1979 年前后才有的。“Words for awe” 表格里，德语 Ehrfurcht、中文“敬畏”、日文“畏敬”都由“敬”和“畏”两部分构成。</div>
+  </div>
+  <!-- lenses -->
+  <div id="iLenses" hidden>
+    <div class="sec-h"><p class="kicker">Ideas</p><h2>One scene, many lenses</h2>
+      <p class="small">A brain scan answers one kind of question. Choose a scene, then a discipline, and read what that discipline would notice and ask.</p></div>
+    <div class="i-scenes" id="iScenes" role="tablist" aria-label="Scene"></div>
+    <div class="i-lens">
+      <div class="i-lens-main">
+        <div class="chips" id="iDisc" role="tablist" aria-label="Discipline"></div>
+        <div class="panel-c pad i-read" id="iRead" aria-live="polite"></div>
+      </div>
+      <aside class="panel-c pad i-card" id="iCard"></aside>
+    </div>
+    <div class="folds">
+      <details class="fold"><summary><span class="fold-t">All twelve disciplines at a glance</span><span class="fold-d">The question each one asks, what counts as evidence in it, and what it cannot settle.</span></summary><div class="fold-b"><div class="t-wrap" id="iAll"></div></div></details>
+    </div>
+    <div class="tn"><b>讲解提示</b>这一页对应课程的“多学科” (multidisciplinary) 要求。五个场景（教堂、山顶日出、雷暴、人群合唱、从轨道看地球）各有 6 到 8 个学科的解读：哲学、宗教学、人类学、社会学、政治学、艺术史、建筑与考古、音乐学、文学与科学史、语言学、医学与教育、伦理学。课堂活动：每组抽一个学科，用它解读本周的场景，并回答右侧卡片上的两个问题：这个学科能看到脑成像看不到的什么？它不能解决什么？</div>
+  </div>
+  <!-- religion and power -->
+  <div id="iPower" hidden>
+    <div class="sec-h"><p class="kicker">Ideas</p><h2>Awe, religion and sovereignty</h2>
+      <p class="small">The same feeling has been used to bind people to gods, to rulers and to nations. Start with the simplest tool of all: distance and height.</p></div>
+    <div class="i-app">
+      <div class="well i-app-view"><div id="iAppSvg"></div></div>
+      <aside class="panel-c pad i-app-side">
+        <p class="eyebrow">The approach to the throne</p>
+        <label class="rng"><span>How far away you must stop <output id="iDo"></output></span><input type="range" id="iD" min="5" max="300" step="1" value="120"></label>
+        <label class="rng"><span>Height of the terrace under the hall <output id="iHo"></output></span><input type="range" id="iH" min="0" max="12" step="0.5" value="8"></label>
+        <label class="rng"><span>Height of the hall <output id="iBo"></output></span><input type="range" id="iB" min="5" max="45" step="1" value="27"></label>
+        <dl class="s-read" id="iAppRead"></dl>
+        <p class="fine">Geometry only: angles from an eye 1.6 m above the courtyard. The numbers are not those of any one palace.</p>
+      </aside>
+    </div>
+    <div class="prose i-intro" id="iIntro"></div>
+    <div class="cards" id="iCases"></div>
+    <div class="folds">
+      <details class="fold"><summary><span class="fold-t">The same levers in six places</span><span class="fold-d">A cathedral, a palace, a rally, a megachurch, a rocket launch, a national park.</span></summary><div class="fold-b"><div class="t-wrap" id="iLevers"></div><p class="note">The squares are judgments made for discussion, not measurements. Change them in class.</p><figure class="i-fig"><img data-m="power_axis" alt="A vast ceremonial courtyard leading to a raised hall, with rows of tiny figures" loading="lazy"><span class="badge-ai">AI-generated image of a fictional palace</span></figure></div></details>
+      <details class="fold"><summary><span class="fold-t">What distinguishes these uses</span><span class="fold-d">Five differences that matter more than the word “awe”.</span></summary><div class="fold-b"><dl class="i-dl" id="iDiffer"></dl></div></details>
+      <details class="fold"><summary><span class="fold-t">Where scholars disagree</span><span class="fold-d">Four open arguments, and how far the experiments reach.</span></summary><div class="fold-b"><dl class="i-dl" id="iDebates"></dl></div></details>
+    </div>
+    <div class="tn"><b>讲解提示</b>这一页专门回答“awe 是否与宗教和主权 (sovereignty) 有关”：有关，而且这是这个词最早的含义。Otto (1917) 把神圣体验的一个要素叫 majestas（压倒性的威严）；Hobbes (1651) 说和平需要“a common power to keep them all in awe”；Keltner 与 Haidt (2003) 也认为 awe 起源于下位者面对强大首领时的反应。互动图“The approach to the throne”只用几何：把距离调到约 190 米时，一个 1.7 米高的统治者看起来只有满月那么大（0.5°），而大殿占满视野；也就是说，制造敬畏的是建筑和距离，而不是人本身。可联系中国的“天命”观和天坛、故宫的中轴线来讨论。注意提醒学生：这一页的历史论述远多于实验证据。</div>
+  </div>
+  <!-- theories -->
+  <div id="iTheory" hidden>
+    <div class="sec-h"><p class="kicker">Ideas</p><h2>Seven accounts of awe</h2>
+      <p class="small">There is no agreed theory. Each account below explains something and fails somewhere. Open one to see what it predicts and what result would count against it.</p></div>
+    <div class="i-acc" id="iAcc"></div>
+    <div class="folds">
+      <details class="fold" open><summary><span class="fold-t">Supported, overstated, or not supported?</span><span class="fold-d">Twelve things often said about awe. Decide, then see the evidence.</span></summary><div class="fold-b"><div id="iCheck"></div></div></details>
+      <details class="fold"><summary><span class="fold-t">The brain evidence, study by study</span><span class="fold-d">Few studies, small samples, no replication, no causal test.</span></summary><div class="fold-b"><div class="t-wrap" id="iBrainT"></div></div></details>
+      <details class="fold"><summary><span class="fold-t">What each measure captures and misses</span><span class="fold-d">Scales, drawings of the self, chills, faces, diaries, heart, skin, EEG, scans.</span></summary><div class="fold-b"><div class="t-wrap" id="iMeasT"></div><p class="note">Three problems cut across every row. Vast scenes differ from control scenes in brightness, motion, depth and novelty, not only in awe. Almost every sample is made of students in the United States, Europe, China or Japan. And most outcomes are collected minutes after the scene.</p></div></details>
+    </div>
+    <div class="tn"><b>讲解提示</b>研究生层面的核心内容是“分歧”。七种解释：双评估 (vastness + accommodation)、小我 (small self)、认知情绪 (epistemic emotion)、预测误差 (prediction error)、混合情绪 (mixed emotion)、注意吸收 (absorption)、进化功能。每张卡片都写了“什么结果能否定它”。下面的判断题共 12 条常见说法，让学生先判断再看证据，例如“awe 会起鸡皮疙瘩”“awe 让时间变长”“awe 关闭默认模式网络”，多数是被夸大的。</div>
+  </div>
+</section>

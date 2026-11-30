@@ -1,0 +1,46 @@
+/* Awe tab: hero, the two ingredients, the five neighbors, the timeline */
+#awe{padding-top:0}
+.o-hero{position:relative; min-height:420px; display:flex; align-items:flex-start; overflow:hidden; background:#1a2f78}
+.o-hero-art{position:absolute; inset:0; width:100%; height:100%}
+.o-hero-in{position:relative; padding-block:44px 150px; display:grid; gap:12px; width:100%}
+.o-hero .eyebrow{color:#dfe4ff}
+.o-hero h1{color:#fff; text-shadow:0 2px 18px rgba(10,14,40,0.45)}
+.o-hero .lede{color:#f2f3ff; max-width:44rem; text-shadow:0 1px 10px rgba(10,14,40,0.5)}
+.o-start{display:flex; flex-wrap:wrap; gap:10px; margin-top:6px}
+.o-start .btn{background:rgba(255,255,255,0.92); border-color:transparent; color:#12131f}
+.o-start .btn.primary{background:#12131f; color:#fff}
+.o-block{padding-block:30px 6px}
+.o-eq{display:grid; grid-template-columns:minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 0.8fr); gap:12px; align-items:stretch; margin-top:14px}
+.o-eq .o-box{padding:14px 16px; border-radius:var(--r); background:var(--surface); border:1px solid var(--rule); box-shadow:var(--shadow); border-top:3px solid var(--c)}
+.o-eq h3{font-size:1rem; margin-bottom:4px}
+.o-eq .o-def{font-size:0.8125rem; color:var(--muted); margin-bottom:8px}
+.o-eq p{font-size:0.9375rem; color:var(--ink-2)}
+.o-eq .o-op{align-self:center; font:600 1.75rem/1 var(--serif); color:var(--muted)}
+.o-eq .o-awe{background:color-mix(in srgb, var(--c-awe) 14%, var(--surface)); display:grid; align-content:center}
+.o-wheel-wrap{display:grid; grid-template-columns:minmax(300px, 460px) minmax(0, 1fr); gap:18px; align-items:start}
+.o-wheel svg{display:block; width:100%; height:auto}
+.o-wheel .w-node{cursor:pointer}
+.o-wheel .w-node circle{fill:var(--surface); stroke:var(--c); stroke-width:2.5; transition:fill .15s}
+.o-wheel .w-node text{font:650 14px var(--f); fill:var(--ink); pointer-events:none}
+.o-wheel .w-node text.w-tag{font:500 10.5px var(--f); fill:var(--muted)}
+.o-wheel .w-node[aria-pressed="true"] circle{fill:color-mix(in srgb, var(--c) 30%, var(--surface)); stroke-width:4}
+.o-wheel .w-node:focus-visible circle{stroke-width:5}
+.o-wheel .w-line{stroke:var(--rule); stroke-width:2}
+.o-wheel .w-line.on{stroke:var(--c); stroke-width:3.5}
+.o-wheel .w-core circle{fill:color-mix(in srgb, var(--c-awe) 26%, var(--surface)); stroke:var(--c-awe); stroke-width:3}
+.o-card h3{display:flex; align-items:center; gap:8px; font-size:1.25rem}
+.o-card .o-tagline{font-style:italic; color:var(--ink-2); margin:2px 0 10px}
+.o-card dl{margin:0; display:grid; gap:9px}
+.o-card dt{font-size:0.6875rem; font-weight:650; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted)}
+.o-card dd{margin:2px 0 0; font-size:0.9375rem; color:var(--ink-2)}
+.o-card .chips{margin-top:3px}
+.o-card .chip{cursor:default; font-size:0.75rem; padding:4px 9px}
+.o-card .o-links{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+.o-time{overflow-x:auto}
+.o-tl{display:grid; grid-template-columns:repeat(4, minmax(190px, 1fr)); gap:10px; min-width:820px}
+.o-tl .o-col{display:grid; gap:8px; align-content:start}
+.o-tl .o-when{font:650 0.8125rem var(--f); color:var(--ink); padding-bottom:6px; border-bottom:3px solid var(--c)}
+.o-tl .o-item{background:var(--sunk); border-radius:10px; padding:9px 11px; font-size:0.8125rem; color:var(--ink-2)}
+.o-tl .o-item b{display:block; color:var(--ink); font-size:0.875rem; margin-bottom:2px}
+.o-tl .o-item .tag{margin-top:6px}
+@media (max-width:900px){ .o-eq{grid-template-columns:1fr} .o-eq .o-op{justify-self:center} .o-wheel-wrap{grid-template-columns:1fr} .o-hero-in{padding-block:30px 130px} }

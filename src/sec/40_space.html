@@ -1,0 +1,117 @@
+<section class="wrap block" id="space" hidden>
+  <div class="sec-h"><p class="kicker">Around you</p><h2 id="sTitle">From the world to awe</h2>
+    <p class="small" id="sLede">Awe starts outside you. A scene has a size, a shape and a light that can be measured, and your nervous system measures them too.</p></div>
+
+  <!-- ===== sunrise ===== -->
+  <div class="s-pane" id="sSun">
+    <div class="layout2">
+      <div class="well">
+        <div class="stage" id="sunStage">
+          <div class="s-hud" id="sunHud"></div>
+          <div class="hint">Drag the slider to move the sun · drag the scene to look around</div>
+        </div>
+        <div class="well-tools s-tools">
+          <label class="rng s-rng"><span>Sun <output id="sunOut"></output></span><input type="range" id="sunEl" min="-12" max="12" step="0.1" value="-7" aria-label="Sun elevation in degrees"></label>
+          <button type="button" class="btn sm" id="sunPlay">▶ Play sunrise</button>
+          <span class="seg" id="sunEye" role="group" aria-label="Where you stand"><button type="button" data-h="2" aria-pressed="false">Beach · 2 m</button><button type="button" data-h="300" aria-pressed="true">Hill · 300 m</button><button type="button" data-h="2000" aria-pressed="false">Summit · 2,000 m</button></span>
+        </div>
+      </div>
+      <aside class="s-side">
+        <div class="panel-c pad">
+          <p class="eyebrow">What reaches the eye</p>
+          <dl class="s-read" id="sunRead"></dl>
+          <p class="fine">Typical clear-sky values; real mornings vary with haze, cloud and latitude.</p>
+        </div>
+        <div class="panel-c pad s-steps" id="sunSteps"></div>
+      </aside>
+    </div>
+    <div class="folds"><details class="fold"><summary><span class="fold-t">From photon to feeling: the whole path of one sunrise</span><span class="fold-d">A diagram of every station from the atmosphere to the feeling, with what is measured and what is inferred.</span></summary><div class="fold-b"><div class="s-flow"><div class="s-flow-svg" id="sunFlow"></div></div></div></details></div>
+    <div class="tn"><b>讲解提示</b>这一页演示“环境感知” (environmental perception) 的全过程。建议顺序：先把太阳拖到 -7°（民用晨昏蒙影 civil twilight，蓝调时刻），让学生描述看到的颜色；再点 Play。然后按右侧 8 步讲：光穿过大气（瑞利散射 Rayleigh scattering，低角度时路径是正午的约 38 倍）→ 视网膜三类感光细胞（视杆 rods、视锥 cones、含黑视蛋白的神经节细胞 ipRGCs）→ 三条通路（成像：LGN→V1；生物钟：SCN→松果体；定向：上丘）→ 场景与空间（PPA、RSC、海马）→ “装不下” (need for accommodation)：蓝斑 (locus coeruleus) 释放去甲肾上腺素（由“惊讶”的研究推测）；另外，默认模式网络变安静（只有一项看视频的脑成像研究，两者之间的联系还没有人检验）。切换站立高度（海滩 2 m、山丘 300 m、山顶 2000 m）时，让学生注意“地平线距离” (horizon distance) 的变化：这是可以计算的“宽广” (vastness)。</div>
+  </div>
+
+  <!-- ===== cathedral ===== -->
+  <div class="s-pane" id="sChurch" hidden>
+    <div class="layout2">
+      <div class="well">
+        <div class="stage" id="chStage">
+          <div class="s-hud" id="chHud"></div>
+          <div class="hint">Drag to look around · use the buttons to look up or walk</div>
+        </div>
+        <div class="well-tools s-tools">
+          <span class="seg" id="chLook" role="group" aria-label="Look"><button type="button" data-l="ahead">Look ahead</button><button type="button" data-l="up">Look up</button><button type="button" data-l="back">From the far end</button></span>
+          <button type="button" class="btn sm" id="chClap">👏 Clap</button>
+          <button type="button" class="btn sm" id="chOrgan">🎵 Organ chord</button>
+          <span class="s-note" id="chSound"></span>
+        </div>
+      </div>
+      <aside class="s-side">
+        <div class="panel-c pad">
+          <p class="eyebrow">Build the room</p>
+          <div class="chips s-presets" id="chPre"></div>
+          <div class="s-sliders">
+            <label class="rng"><span>Height to the vault <output id="chHo"></output></span><input type="range" id="chH" min="2.4" max="48" step="0.1" value="33"></label>
+            <label class="rng"><span>Width of the nave <output id="chWo"></output></span><input type="range" id="chW" min="3" max="18" step="0.1" value="12"></label>
+            <label class="rng"><span>Length <output id="chLo"></output></span><input type="range" id="chL" min="5" max="130" step="1" value="60"></label>
+            <label class="rng"><span>Windows <output id="chGo"></output></span><input type="range" id="chG" min="0" max="100" step="1" value="60"></label>
+          </div>
+          <span class="seg s-mat" id="chMat" role="group" aria-label="Surfaces"><button type="button" data-m="stone" aria-pressed="true">Bare stone</button><button type="button" data-m="pews" aria-pressed="false">Stone and wooden pews</button><button type="button" data-m="soft" aria-pressed="false">Carpet and cushions</button></span>
+        </div>
+        <div class="panel-c pad">
+          <p class="eyebrow">What the space measures</p>
+          <dl class="s-read" id="chRead"></dl>
+          <p class="fine">Volume and reverberation are estimates for an empty room with Sabine’s formula at mid frequencies. The named churches use their published vault heights (sources differ by a meter or two); their other dimensions are rounded.</p>
+        </div>
+      </aside>
+    </div>
+    <div class="folds"><details class="fold"><summary><span class="fold-t">What studies of buildings have found</span><span class="fold-d">Ceiling height, immensity, monumental buildings and the people in front of them.</span></summary><div class="fold-b"><div class="s-cards" id="chCards"></div></div></details></div>
+    <div class="tn"><b>讲解提示</b>先选 Bedroom，再依次选 Parish church、Notre-Dame、Amiens、Beauvais，每次都点 Clap，让学生听混响时间 (reverberation time) 的变化，并看右边的数字：体积、层高与身高之比、抬头角度。再问：建筑师用了哪些手段制造“宽广” (vastness)？高度 (verticality)、来自上方的光 (light from above)、重复的拱 (rhythm)、长混响。下面的卡片是相关研究：层高与美感 (Vartanian 2015)、能预测 awe 的建筑特征 (Negami &amp; Ellard)、纪念性建筑让人“定住” (Joye &amp; Dewitte 2016)。提醒学生这些研究多数用的是照片，不是真实建筑。</div>
+  </div>
+
+  <!-- ===== scales of space ===== -->
+  <div class="s-pane" id="sScale" hidden>
+    <div class="s-ladder" id="scLadder"></div>
+    <div class="folds"><details class="fold" open><summary><span class="fold-t">How far can you see? The horizon from your eye height</span><span class="fold-d">From 1 meter to the space station: the geometry behind the overview effect.</span></summary><div class="fold-b"><div class="s-tool">        <div class="s-hz" id="scHz"></div>
+        <label class="rng"><span>Eye height <output id="scHo"></output></span><input type="range" id="scH" min="0" max="1000" step="1" value="0" aria-label="Eye height above the ground, from 1 meter to 400 kilometers"></label>
+        <div class="chips s-marks" id="scMarks"></div>
+        <dl class="s-read" id="scRead"></dl>
+        <p class="fine">Geometry of a smooth sphere of radius R = 6,371 km: distance to the horizon = √(2Rh + h²), with the eye height h in kilometers too. Air bends light a little, so the real horizon is about 8% farther. Hills, haze and buildings usually hide it sooner.</p>
+      </div></div></details><details class="fold"><summary><span class="fold-t">How much can you see? The isovist</span><span class="fold-d">Drag a viewer through a floor plan and watch the visible area change.</span></summary><div class="fold-b"><div class="s-tool">        <div class="s-iso-wrap"><canvas id="scIso" width="640" height="400" aria-label="Floor plan. The colored area is everything visible from the dot. Drag the dot to move the viewer."></canvas></div>
+        <div class="chips" id="scPlans"></div>
+        <dl class="s-read" id="scIsoRead"></dl>
+        <p class="fine">An isovist is everything you can see from one spot. Drag the dot. Its area and its longest line of sight are two measures a geographer or architect would use for “how open is this place”; in the landscape the same idea is called a viewshed.</p>
+      </div></div></details></div>
+    <div class="tn"><b>讲解提示</b>这一页把 awe 的“宽广” (vastness) 和地理学的空间尺度联系起来。Montello (1993) 的四类空间：figural（小于身体的物体）、vista（一眼能看到的场景）、environmental（要走动才能了解的环境）、geographical（只能靠地图了解的地理空间）。让学生拖动“眼睛高度”：从站立 (1.7 m) 到山顶、飞机、空间站，地平线距离按 √h 增长，这就是“总观效应” (overview effect) 的几何基础。右边的 isovist（等视域）可以拖动小圆点：从窄门廊走进中殿时，可见面积突然变大，建筑上叫“先抑后扬” (compression and release)。可以问 GIS 背景的同学：viewshed 分析和这里是什么关系？</div>
+  </div>
+  <!-- ===== geography ===== -->
+  <div class="s-pane" id="sGeo" hidden>
+    <div class="layout2">
+      <div class="well">
+        <div class="g-map" id="gMap"><canvas id="gCv" width="900" height="585" aria-label="A shaded relief map. The bright area is everything visible from the marker. Drag the marker to move the viewer."></canvas></div>
+        <div class="well-tools s-tools">
+          <label class="rng s-rng"><span>Eye above the ground <output id="gEo"></output></span><input type="range" id="gE" min="0" max="100" step="1" value="0" aria-label="Height of the eye above the ground"></label>
+          <button type="button" class="btn sm" id="gBest">Find the widest view</button>
+          <button type="button" class="btn sm" id="gValley">Go to the valley floor</button>
+        </div>
+      </div>
+      <aside class="s-side">
+        <div class="panel-c pad">
+          <p class="eyebrow">What you can see from here</p>
+          <dl class="s-read" id="gRead"></dl>
+          <p class="fine">An invented terrain, 30 by 19.5 km, on a 150 m grid. A cell is visible if nothing between it and your eye rises above the line of sight. The curve of the Earth is ignored: at 30 km it hides about 70 m.</p>
+        </div>
+        <div class="panel-c pad"><p class="eyebrow">Try this</p><p class="small">Drag the marker from the valley up a ridge. The visible area does not grow smoothly: it jumps when you clear a crest. That jump is the “reveal” that hikers, architects and film makers all use. Then ask: would the place with the largest visible area be the most awe-inspiring one?</p></div>
+      </aside>
+    </div>
+    <div class="folds">
+      <details class="fold"><summary><span class="fold-t">A geospatial model of awe: twelve things you could measure</span><span class="fold-d">For each: how to compute it, where the data are, and whether anyone has tested it against awe.</span></summary><div class="fold-b"><div class="t-wrap" id="gPred"></div><p class="note">Most of the evidence concerns rated beauty, not awe. The awe label is the missing layer: crowd ratings measure beauty, and words in posts measure language.</p></div></details>
+      <details class="fold"><summary><span class="fold-t">Numbers worth knowing</span><span class="fold-d">Scenic ratings for every square kilometer of Britain, 2.9 million eclipse tweets, and a sky that brightens 7 to 10 percent a year.</span></summary><div class="fold-b"><ul class="y-ask" id="gNums"></ul></div></details>
+      <details class="fold"><summary><span class="fold-t">Supported, overstated, or not supported?</span><span class="fold-d">Eleven statements about places and awe.</span></summary><div class="fold-b"><div id="gCheck"></div></div></details>
+    </div>
+    <div class="tn"><b>讲解提示</b>这一页把 awe 的“宽广” (vastness) 变成可以计算的地理量，适合有 GIS 背景的学生。可拖动的标记点实时计算可视域 (viewshed)：可见面积、最远视线、相对高差。让学生把点从谷底拖上山脊，注意可见面积不是平滑增加，而是在越过山脊线时突然跳升，这就是“豁然开朗”的几何基础。折叠部分：① 12 个候选预测变量（可视域、地平线距离、起伏度、天空可视因子、夜空亮度、太阳高度角、天气事件、自然度、水体、建筑高度、天际线分形维数、相对家乡的新奇度），每个都给出 GIS 定义、数据来源和现有证据；注意绝大多数证据是关于“美”，不是 awe；② 关键数字，如 Scenic-Or-Not 的 150 万条评分、2017 年日食研究的 290 万推特用户、夜空每年变亮 7% 到 10%；③ 判断题。</div>
+  </div>
+  <!-- ===== other awe scenes ===== -->
+  <div class="s-pane" id="sScenes" hidden>
+    <div class="s-scenes" id="scScenes"></div>
+    <div class="tn"><b>讲解提示</b>这一页把“日出”和“教堂”的分析方法推广到其他场景：夜空、大树、山顶、海、雷暴、音乐厅、从太空看地球。每张卡片都问同样四个问题：什么是“宽广”的？通过哪些感官进入？大脑怎样处理？怎样测量？课堂活动：让学生自己选一个让他们感到 awe 的场景，按这四个问题填写，并说明可以用什么地理或物理量来测量它的“宽广” (vastness)。</div>
+  </div>
+</section>

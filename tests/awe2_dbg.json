@@ -1,0 +1,4 @@
+[
+ { "js": "Object.defineProperty(document, 'hidden', { get: () => false }); AWE.go('faces');", "wait": 2.5, "shot": "d_faces", "sel": "VIEWPORT", "eval": "JSON.stringify({ err: window.__e, top: document.querySelector('.top').getBoundingClientRect().top, hdrH: document.querySelector('.top').offsetHeight, sec: (r => [r.top, r.height])(document.querySelector('#faces').getBoundingClientRect()), sy: scrollY, sub: document.querySelector('#subnavWrap').hidden, bodyH: document.body.scrollHeight, vw: innerWidth, vh: innerHeight, mainTop: document.querySelector('main').getBoundingClientRect().top })" },
+ { "js": "AWE.go('course', 'map');", "wait": 1.5, "shot": "d_course", "sel": "VIEWPORT", "eval": "JSON.stringify({ top: document.querySelector('.top').getBoundingClientRect().top, sec: (r => [r.top, r.height])(document.querySelector('#course').getBoundingClientRect()), sy: scrollY })" }
+]

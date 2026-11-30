@@ -1,0 +1,40 @@
+/* learning goals, self-check quiz, side-by-side table, other awe scenes */
+.o-goals{padding-block:22px 0}
+.o-goals ol{margin:6px 0 0; padding-left:20px; display:grid; gap:5px; font-size:0.9375rem; color:var(--ink-2); max-width:62rem}
+.o-quiz{display:grid; grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:12px}
+.q-item{margin:0; padding:13px 15px; border:1px solid var(--rule); border-radius:var(--r); background:var(--surface); box-shadow:var(--shadow); min-width:0}
+.q-item legend{float:left; width:100%; padding:0; font-weight:650; font-size:0.9375rem; color:var(--ink); margin-bottom:9px}
+.q-item.q-ok{border-color:var(--good)}
+.q-item.q-no{border-color:var(--bad)}
+.q-opts{clear:both; display:grid; gap:6px}
+.q-opt{font:500 0.875rem/1.35 var(--f); text-align:left; padding:8px 11px; border-radius:8px; border:1px solid var(--rule); background:var(--bg); color:var(--ink); cursor:pointer}
+.q-opt:hover:not([disabled]){border-color:var(--brand)}
+.q-opt[disabled]{cursor:default; color:var(--ink-2)}
+.q-opt.is-right{border-color:var(--good); background:color-mix(in srgb, var(--good) 14%, var(--surface)); color:var(--ink); font-weight:650}
+.q-opt.is-wrong{border-color:var(--bad); background:color-mix(in srgb, var(--bad) 12%, var(--surface)); color:var(--ink)}
+.q-why{margin-top:9px; font-size:0.84375rem; color:var(--ink-2)}
+.q-why .btn{margin-left:4px; vertical-align:baseline}
+.q-score{grid-column:1/-1; font-size:0.9375rem; color:var(--ink-2); display:flex; flex-wrap:wrap; align-items:center; gap:10px}
+.m-cmp-note{margin:-4px 0 10px}
+.m-cmp-wrap{overflow:hidden}
+.m-cmp-wrap .m-scroll{overflow-x:auto}
+table.m-cmp{width:100%; min-width:1080px; border-collapse:collapse; font-size:0.8125rem; table-layout:fixed}
+table.m-cmp th, table.m-cmp td{text-align:left; vertical-align:top; padding:9px 11px; border-top:1px solid var(--rule); color:var(--ink-2)}
+table.m-cmp thead th{border-top:0; border-bottom:3px solid var(--c, var(--rule)); background:var(--sunk)}
+table.m-cmp thead th:first-child{width:11%}
+table.m-cmp tbody th{font-size:0.6875rem; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted); font-weight:650}
+.m-cmp-h{font:650 0.875rem/1.2 var(--f); color:var(--ink); background:none; border:0; padding:0; cursor:pointer; display:inline-flex; align-items:center; gap:6px; text-align:left}
+.m-cmp-h:hover{text-decoration:underline}
+.s-scenes-intro{max-width:58rem}
+.s-scenes{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px}
+.s-scene .s-scene-go{margin-top:10px}
+/* history of the study of awe */
+.o-hist{list-style:none; margin:0; padding:0; display:grid; gap:0; min-width:640px}
+.o-hist li{display:grid; grid-template-columns:7.5rem 15rem minmax(0, 1fr); gap:4px 14px; padding:8px 4px; border-top:1px solid var(--rule); font-size:0.875rem; color:var(--ink-2)}
+.o-hist li:first-child{border-top:0}
+.o-hist .h-when{font-weight:650; color:var(--ink); font-variant-numeric:tabular-nums}
+.o-hist .h-who{color:var(--ink); font-weight:600}
+.o-hist li.h-idea .h-when::before, .o-hist li.h-theory .h-when::before, .o-hist li.h-data .h-when::before{content:''; display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:8px; background:var(--muted)}
+.o-hist li.h-theory .h-when::before{background:var(--c-awe)}
+.o-hist li.h-data .h-when::before{background:var(--good)}
+@media (max-width:720px){ .o-hist{min-width:0} .o-hist li{grid-template-columns:1fr} }
