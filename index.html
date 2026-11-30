@@ -306,7 +306,7 @@ body.immersed{overflow:hidden}
 .f-stage img.f-layer{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; will-change:opacity, transform; user-select:none; -webkit-user-drag:none; pointer-events:none}
 .f-stage canvas{position:absolute; inset:0; width:100%; height:100%; display:block}
 .f-vig{position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)}
-.f-cap{position:absolute; left:0; right:0; bottom:92px; display:flex; justify-content:center; padding:0 24px; pointer-events:none}
+.f-cap{position:absolute; left:0; right:0; bottom:calc(var(--barH, 76px) + 14px); display:flex; justify-content:center; padding:0 24px; pointer-events:none}
 .f-cap p{max-width:44rem; text-align:center; font:500 clamp(1.0625rem, 2vw, 1.5rem)/1.4 var(--serif); color:#fff; text-shadow:0 1px 3px rgba(0,0,0,0.9), 0 0 22px rgba(0,0,0,0.75); opacity:0; transition:opacity 1.6s ease}
 .f-cap p.on{opacity:1}
 .f-read{position:absolute; left:18px; top:16px; font:500 0.8125rem/1.5 var(--f); color:#e9ecfa; text-shadow:0 1px 3px rgba(0,0,0,0.9); font-variant-numeric:tabular-nums; pointer-events:none; display:grid; gap:1px}
@@ -356,11 +356,13 @@ body.immersed{overflow:hidden}
   .f-title, #fWords{display:none}
   .f-bar{flex-wrap:wrap; gap:8px}
   .f-ctl{order:5; flex-basis:100%}
-  .f-cap{bottom:128px}
+  .f-marks.many{display:none}
   .f-q label{grid-template-columns:1fr 1.4rem} .f-q label input{grid-column:1/-1; grid-row:2} .f-q .f-ends{grid-column:1/-1}
 }
 
 .f-read sup{font-size:0.55em; vertical-align:super; line-height:0}
+.f-turn{display:none}
+@media (max-width:700px) and (orientation:portrait){ .f-turn{display:block; font-weight:600; color:#ffe9c4!important} }
 /* 3D brain tab */
 .b-emo{margin-bottom:12px}
 .b-emo .chip{font-size:0.875rem; padding:7px 14px}
@@ -825,7 +827,7 @@ table.i-lev td{font-size:0.8125rem}
     <details class="fold"><summary><span class="fold-t">Fleeting or lasting?</span><span class="fold-d">What has been measured seconds, minutes, days and weeks after awe.</span></summary><div class="fold-b"><p class="small">The feeling itself passes in seconds to minutes. Each column says when an effect was measured, not how long it lasted. The further right, the weaker the evidence tends to be. For how well each effect has held up, see <a href="#society-effects" data-go="society-effects">Society, What awe does</a>.</p><div class="panel-c pad o-time" id="oTime"></div></div></details>
     <details class="fold"><summary><span class="fold-t">Check yourself</span><span class="fold-d">Twelve questions across the brain, the molecules and the spaces. Each answer says why and where to look.</span></summary><div class="fold-b"><div class="o-quiz" id="oQuiz"></div></div></details>
   </div>
-  <div class="tn"><b>讲解提示</b>这一页给出 awe 的工作定义：两个要素，“宽广” (vastness) 和“装不下” (need for accommodation)。然后直接回应课程简介的问题：awe 和 pleasure、wonder、fear、amazement、amusement 各有什么重叠和区别？点圆环上的每个词看比较。折叠部分：① awe 的八类来源（Keltner 根据 26 个国家的故事归纳：道德之美、集体欢腾、自然、音乐、视觉设计、灵性与宗教、生与死、顿悟），注意最常见的来源是“别人的善举”而不是自然；② awe 的效应是短暂还是持久（证据越往右越弱）；③ 12 道自测题。</div>
+  <div class="tn"><b>讲解提示</b>这一页给出 awe 的工作定义：两个要素，“宽广” (vastness) 和“装不下” (need for accommodation)。然后直接回应课程简介的问题：awe 和 pleasure、wonder、fear、amazement、amusement 各有什么重叠和区别？点圆环上的每个词看比较。折叠部分：① awe 的八类来源（Keltner 根据 26 个国家的故事归纳：道德之美、集体欢腾、自然、音乐、视觉设计、灵性与宗教、生与死、重大思想的顿悟），注意最常见的来源是“别人的善举”而不是自然；② awe 的效应是短暂还是持久（证据越往右越弱）；③ 12 道自测题。</div>
 </section>
 
 <section class="wrap block" id="faces" hidden>
@@ -1370,7 +1372,7 @@ window.AWE.feelText = {
   },
   voices: {
     you: [
-      'Nobody conducted. Each simulated person only adjusted their own timing a little toward the average of what they heard. Below a critical strength of listening nothing happens; above it, order appears on its own. Real audiences do this when applause turns into rhythmic clapping.',
+      'Nobody conducted. Each simulated person only adjusted their own timing a little toward the average of what they heard. Below a critical strength of listening nothing happens; above it, order appears on its own. Real audiences do this when applause turns into rhythmic clapping {neda2000}.',
       'In a Spanish fire-walking ritual, the heart rates of the walkers and of their relatives watching rose and fell together {konvalinka2011}.',
       'The feeling of being moved by a crowd may not be awe. Tears and goosebumps in such moments also fit “being moved by sudden closeness”, a neighbor of awe that is about connection and not about vastness {zickfeld2019}.',
       'Laughing together raised the release of the brain’s own opioids in a PET study {manninen2017}; nobody has yet done the same measurement for singing or clapping together.'
@@ -1407,7 +1409,7 @@ window.AWE.feelText = {
       'The scene spans 42 powers of ten, from 5 femtometers to 93 billion light-years.',
       'Counting in powers of ten, you are 10 steps larger than an atom and 7 steps smaller than the Earth.',
       'Light crosses a synapse in less than a ten-millionth of a billionth of a second, reaches the Moon in 1.3 seconds and the Sun in 8 minutes, and has not had time to cross the observable universe.',
-      'Voyager 1, launched in 1977, is now about one light-day from home. At that speed the nearest star is more than 70,000 years away.'
+      'On 18 November 2026 Voyager 1, launched in 1977, reached one light-day from Earth {fact_voyager}. At that speed the nearest star is more than 70,000 years away.'
     ],
     lens: [
       'History of science: wonder here follows knowledge. You must already know what the dots stand for, which fits the long view that wonder and inquiry feed each other {daston1998,smith1795}.',
@@ -4979,6 +4981,25 @@ window.AWE.evidence = [
   "discipline": "language"
  },
  {
+  "id": "fact_voyager",
+  "authors": "NASA",
+  "year": 2026,
+  "title": "How far away is Voyager 1? One light-day, explained",
+  "journal": "NASA Scientific Visualization Studio and NASA Science",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://svs.gsfc.nasa.gov/15120",
+  "kind": "fact",
+  "design": "Mission statement based on the spacecraft's carrier signal and trajectory calculations.",
+  "finding": "Voyager 1, launched in 1977, reached a distance of one light-day from Earth on 18 November 2026: about 25.9 billion kilometers, the distance light travels in 24 hours. It is the farthest object people have made.",
+  "limits": "The distance in Earth-Sun units (about 173) is this site's own conversion. The distance to Earth also changes through the year as the Earth moves around the Sun.",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "geo"
+  ]
+ },
+ {
   "id": "negami2021",
   "authors": "Negami HR, Ellard CG",
   "year": 2023,
@@ -5093,6 +5114,26 @@ window.AWE.evidence = [
    "geo"
   ],
   "discipline": "politics"
+ },
+ {
+  "id": "neda2000",
+  "authors": "Néda Z, Ravasz E, Brechet Y, Vicsek T, Barabási AL",
+  "year": 2000,
+  "title": "The sound of many hands clapping",
+  "journal": "Nature",
+  "volume_pages": "403:849-850",
+  "doi": "10.1038/35002660",
+  "url": "https://doi.org/10.1038/35002660",
+  "kind": "human correlational",
+  "design": "Recordings of applause after theater and opera performances in Eastern Europe, and of single people clapping, analyzed as a problem of oscillators falling into step.",
+  "finding": "Loud, disordered applause can turn by itself into waves of synchronized clapping, with a fairly sudden change from one state to the other. The authors relate it to models of coupled oscillators; a companion paper notes that the simplest such model leaves questions open.",
+  "limits": "A short report on audiences in one region; it describes clapping, not feeling. The scene on this site uses the plain Kuramoto model as an illustration, not as a fitted model of an audience.",
+  "verified": "partly",
+  "topics": [
+   "sound",
+   "culture",
+   "method"
+  ]
  },
  {
   "id": "okeefe1971",
@@ -7981,7 +8022,7 @@ window.AWE.ideas = [
   function caption(text, key){ if (key === capKey) return; capKey = key; const host = $('#fCap'); if (capEl){ const old = capEl; old.classList.remove('on'); setTimeout(() => old.remove(), 1700); capEl = null; } if (!text || !words) return; const p = document.createElement('p'); p.textContent = text; host.appendChild(p); capEl = p; requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('on'))); }
   const api = {
     caption, readout: html => { $('#fRead').innerHTML = html || ''; },
-    range(o){ const w = document.createElement('label'); w.className = 'f-rng'; w.innerHTML = `<span class="f-lab">${esc(o.label)}</span><input type="range" min="${o.min}" max="${o.max}" step="${o.step || 1}" value="${o.value}" aria-label="${esc(o.label)}">${o.marks ? `<span class="f-marks">${o.marks.map(m => `<span>${esc(m)}</span>`).join('')}</span>` : ''}`; $('#fCtl').appendChild(w); const inp = $('input', w); inp.addEventListener('input', () => o.onInput(+inp.value)); return { set: v => { inp.value = v; }, el: inp }; },
+    range(o){ const w = document.createElement('label'); w.className = 'f-rng'; w.innerHTML = `<span class="f-lab">${esc(o.label)}</span><input type="range" min="${o.min}" max="${o.max}" step="${o.step || 1}" value="${o.value}" aria-label="${esc(o.label)}">${o.marks ? `<span class="f-marks${o.marks.length > 5 ? ' many' : ''}">${o.marks.map(m => `<span>${esc(m)}</span>`).join('')}</span>` : ''}`; $('#fCtl').appendChild(w); const inp = $('input', w); inp.addEventListener('input', () => o.onInput(+inp.value)); return { set: v => { inp.value = v; }, el: inp }; },
     button(label, fn, o){ const b = document.createElement('button'); b.type = 'button'; b.className = 'f-btn'; b.textContent = label; if (o && o.id) b.id = o.id; b.addEventListener('click', () => fn(b)); $('#fCtl').appendChild(b); return b; },
     flash(){ let f = $('.f-flash', P()); if (!f){ f = document.createElement('div'); f.className = 'f-flash'; $('#fStage').appendChild(f); } return f; }
   };
@@ -7990,6 +8031,8 @@ window.AWE.ideas = [
     if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); } catch (e){ A.fail('scene ' + F.cur.id, e); cancelAnimationFrame(raf); }
     if (now - idleT > 4200) P().classList.add('idle');
   }
+  const barSize = () => { const p = P(); if (p && !p.hidden) p.style.setProperty('--barH', $('#fBar').offsetHeight + 'px'); };
+  window.addEventListener('resize', barSize);
   const wake = () => { idleT = performance.now(); P().classList.remove('idle'); };
   function soundState(){ const b = $('#fSnd'); b.setAttribute('aria-pressed', String(S.on)); b.textContent = S.on ? 'Sound on' : 'Sound off'; if (inst){ try { if (S.on && !inst.sounding && inst.soundOn){ inst.sounding = true; inst.soundOn(); } else if (!S.on && inst.sounding){ inst.sounding = false; if (inst.soundOff) inst.soundOff(); } } catch (e){ A.fail('scene sound', e); } } }
   S.onChange(() => { if (F.cur) soundState(); });
@@ -8001,9 +8044,9 @@ window.AWE.ideas = [
     try { inst = sc.build($('#fStage'), api) || {}; } catch (e){ A.fail('build scene ' + id, e); inst = {}; }
     const v = document.createElement('div'); v.className = 'f-vig'; $('#fStage').appendChild(v);
     const ask = $('#fAsk');
-    if (!S.on && S.ok){ ask.hidden = false; ask.innerHTML = `<div><h3>${esc(sc.name)}</h3><p>This scene is made to be heard. The sound is synthesized in your browser; headphones give the best result.</p><button type="button" class="f-btn f-done" id="fAskOn">Turn sound on</button><button type="button" class="f-btn" id="fAskOff">Continue in silence</button></div>`; }
+    if (!S.on && S.ok){ ask.hidden = false; ask.innerHTML = `<div><h3>${esc(sc.name)}</h3><p>This scene is made to be heard. The sound is synthesized in your browser; headphones give the best result.</p><p class="f-turn">On a phone, turn it sideways.</p><button type="button" class="f-btn f-done" id="fAskOn">Turn sound on</button><button type="button" class="f-btn" id="fAskOff">Continue in silence</button></div>`; }
     else ask.hidden = true;
-    soundState(); last = performance.now(); wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+    soundState(); barSize(); last = performance.now(); wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
     try { history.replaceState(null, '', '#feel-' + id); } catch (e){ /* file pages may refuse */ }
   };
   F.close = keep => {
@@ -8178,7 +8221,7 @@ window.AWE.ideas = [
     { s: 7.688e8, name: 'The Moon’s orbit', note: '384,400 kilometers away: three days by spacecraft', draw(g, R){ ring(g, R, 'rgba(200,205,220,0.45)', 1); dot(g, R * Math.cos(-0.6), R * Math.sin(-0.6), R * 0.0045, '#cfd2da'); } },
     { s: 2 * AU, cx: AU, name: 'The Earth’s orbit', note: 'the Sun is 150 million kilometers away: 8 minutes for light', draw(g, R){ for (const a of [0.387, 0.723, 1, 1.524]) ring(g, R * a, a === 1 ? 'rgba(120,190,255,0.75)' : 'rgba(200,205,220,0.3)', 1); dot(g, 0, 0, Math.max(2.2, R * 0.0047), '#ffe9a8'); } },
     { s: 60.1 * AU, cx: AU, name: 'The planets', note: 'Neptune’s orbit is 9 billion kilometers across', draw(g, R){ for (const a of [5.203, 9.537, 19.19, 30.07]) ring(g, R * a / 30.07, 'rgba(200,205,220,0.34)', 1); g.fillStyle = 'rgba(180,200,230,0.35)'; for (let i = 0; i < 260; i++){ const a = STARS[i % 150][2] * TAU + i, rr = R * (1.02 + 0.6 * STARS[(i * 7) % 150][2]); g.fillRect(rr * Math.cos(a), rr * Math.sin(a), 1, 1); } dot(g, 0, 0, 2, '#ffe9a8'); } },
-    { s: 346 * AU, cx: AU, name: 'Voyager 1', note: 'launched in 1977, now about one light-day away, the farthest thing people have made', draw(g, R){ ring(g, R * 120 / 173, 'rgba(160,140,255,0.3)', 1, [3, 6]); const a = -2.1; g.strokeStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.moveTo(0, 0); g.lineTo(R * Math.cos(a), R * Math.sin(a)); g.stroke(); dot(g, R * Math.cos(a), R * Math.sin(a), 2.2, '#fff'); } },
+    { s: 346 * AU, cx: AU, name: 'Voyager 1', note: 'launched in 1977; in November 2026 it reached one light-day from Earth, the farthest thing people have made', draw(g, R){ ring(g, R * 120 / 173, 'rgba(160,140,255,0.3)', 1, [3, 6]); const a = -2.1; g.strokeStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.moveTo(0, 0); g.lineTo(R * Math.cos(a), R * Math.sin(a)); g.stroke(); dot(g, R * Math.cos(a), R * Math.sin(a), 2.2, '#fff'); } },
     { s: 3.2 * LY, name: 'The Oort cloud', note: 'a shell of comets held by the Sun, about three light-years across', draw(g, R){ g.fillStyle = 'rgba(190,205,235,0.35)'; for (let i = 0; i < 520; i++){ const s = STARS[i % 150], a = s[2] * TAU + i * 0.7, rr = R * (0.35 + 0.65 * Math.sqrt(STARS[(i * 13) % 150][2])); g.fillRect(rr * Math.cos(a), rr * Math.sin(a), 1, 1); } dot(g, 0, 0, 1.6, '#ffe9a8'); } },
     { s: 26 * LY, name: 'The nearest stars', note: 'the closest is 4.4 light-years away', draw(g, R){ g.font = '500 11px Inter, sans-serif'; g.textAlign = 'left'; for (const [n, d, a] of NEAR){ const x = R * d / 13 * Math.cos(a), y = R * d / 13 * Math.sin(a); dot(g, x, y, 2, '#fff7e0'); if (R > 90){ g.fillStyle = 'rgba(230,235,250,0.75)'; g.fillText(n + ' · ' + d + ' ly', x + 6, y + 4); } } dot(g, 0, 0, 2.2, '#ffe9a8'); } },
     { s: 1.05e5 * LY, cx: 2.6e4 * LY, name: 'The Milky Way', note: '100,000 light-years across, a few hundred billion stars; the Sun is one of them', draw(g, R){ g.globalCompositeOperation = 'lighter'; for (const p of GAL){ g.fillStyle = `rgba(${p[2] === 1 ? '255,225,180' : '190,205,255'},${(0.5 * p[2]).toFixed(2)})`; g.fillRect(p[0] * R, p[1] * R, R > 300 ? 1.6 : 1, R > 300 ? 1.6 : 1); } g.globalCompositeOperation = 'source-over'; } },
@@ -8984,7 +9027,7 @@ window.AWE.ideas = [
     ['Push dopamine both ways', 'Borrowed from music research', 'Three sessions: a drug that raises dopamine, a drug that blocks it, and a placebo, as was done for music pleasure {ferreri2019}. Outcomes: the awe scale, how long people choose to keep looking, and memory for the scenes a day later.', 'Dopamine blockers also block serotonin receptors and sedate. And awe may not be a reward state at all.'],
     ['Add one questionnaire', 'The cheapest step of all', 'Ask a drug trial that is already running to add the Awe Experience Scale, as one ketamine trial did {aepfelbacher2024}. A psilocybin study with a blocking arm would show within a year whether drug-induced awe needs the serotonin 2A receptor.', 'It tests drug-induced awe, not the awe of a canyon.']
   ];
-  const EIGHT = [['w_moral', 'Moral beauty', 'Other people’s courage, kindness and strength. The most common source in the stories.'], ['w_collective', 'Collective effervescence', 'Moving and feeling as one with many others: a stadium, a ritual, a march.'], ['w_nature', 'Nature', 'Mountains, storms, old trees, the night sky.'], ['w_music', 'Music', 'A choir, an orchestra, a single voice.'], ['w_design', 'Visual design', 'Buildings, paintings, patterns: made things of great skill or scale.'], ['w_spirit', 'Spirituality and religion', 'Prayer, pilgrimage, the sense of the sacred.'], ['w_life', 'Life and death', 'A birth, a death, the turning of generations.'], ['w_idea', 'Epiphany', 'The moment a big idea falls into place.']];
+  const EIGHT = [['w_moral', 'Moral beauty', 'Other people’s courage, kindness and strength. The most common source in the stories.'], ['w_collective', 'Collective effervescence', 'Moving and feeling as one with many others: a stadium, a ritual, a march.'], ['w_nature', 'Nature', 'Mountains, storms, old trees, the night sky.'], ['w_music', 'Music', 'A choir, an orchestra, a single voice.'], ['w_design', 'Visual design', 'Buildings, paintings, patterns: made things of great skill or scale.'], ['w_spirit', 'Spirituality and religion', 'Prayer, pilgrimage, the sense of the sacred.'], ['w_life', 'Life and death', 'A birth, a death, the turning of generations.'], ['w_idea', 'Big ideas', 'An epiphany: the moment a large idea falls into place.']];
   function mol(){
     if (mol.done) return; mol.done = true;
     $('#mHuman').innerHTML = `<table class="t"><thead><tr><th>Molecule or system</th><th>Evidence in people, for a neighboring state</th><th>Kind</th><th>Strength</th><th>What it does not show</th></tr></thead><tbody>${HUMAN.map(r => `<tr><th>${esc(r[0])}</th><td>${A.rich(r[1])}</td><td>${esc(r[2])}</td><td>${A.meter(r[3])}</td><td>${A.rich(r[4])}</td></tr>`).join('')}</tbody></table>`;

@@ -1,0 +1,6 @@
+[
+ { "js": "Object.defineProperty(document, 'hidden', { get: () => false });", "wait": 4, "shot": "live_home", "sel": "VIEWPORT", "eval": "JSON.stringify({ title: document.title, tab: document.body.dataset.tab, hero: [...document.querySelectorAll('#home img')].map(i => i.naturalWidth), three: !!window.THREE, ev: AWE.evidence.length })" },
+ { "js": "AWE.go('feel');", "wait": 3, "eval": "JSON.stringify({ cards: [...document.querySelectorAll('.f-card img')].map(i => i.naturalWidth) })" },
+ { "js": "AWE.feel.open('nave'); document.querySelector('#fAskOff') && document.querySelector('#fAskOff').click(); const i = document.querySelector('#fCtl input'); i.value = 667; i.dispatchEvent(new Event('input'));", "wait": 5, "shot": "live_nave", "sel": "VIEWPORT", "eval": "JSON.stringify({ imgs: [...document.querySelectorAll('#fStage img')].map(i => i.naturalWidth), read: document.querySelector('#fRead').innerText })" },
+ { "js": "AWE.feel.close(); AWE.go('brain');", "wait": 6, "eval": "JSON.stringify({ tab: document.body.dataset.tab, canvas: !!document.querySelector('#bStage canvas'), hash: location.hash })" }
+]

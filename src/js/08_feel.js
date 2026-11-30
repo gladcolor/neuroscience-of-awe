@@ -29,7 +29,7 @@
   function caption(text, key){ if (key === capKey) return; capKey = key; const host = $('#fCap'); if (capEl){ const old = capEl; old.classList.remove('on'); setTimeout(() => old.remove(), 1700); capEl = null; } if (!text || !words) return; const p = document.createElement('p'); p.textContent = text; host.appendChild(p); capEl = p; requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('on'))); }
   const api = {
     caption, readout: html => { $('#fRead').innerHTML = html || ''; },
-    range(o){ const w = document.createElement('label'); w.className = 'f-rng'; w.innerHTML = `<span class="f-lab">${esc(o.label)}</span><input type="range" min="${o.min}" max="${o.max}" step="${o.step || 1}" value="${o.value}" aria-label="${esc(o.label)}">${o.marks ? `<span class="f-marks">${o.marks.map(m => `<span>${esc(m)}</span>`).join('')}</span>` : ''}`; $('#fCtl').appendChild(w); const inp = $('input', w); inp.addEventListener('input', () => o.onInput(+inp.value)); return { set: v => { inp.value = v; }, el: inp }; },
+    range(o){ const w = document.createElement('label'); w.className = 'f-rng'; w.innerHTML = `<span class="f-lab">${esc(o.label)}</span><input type="range" min="${o.min}" max="${o.max}" step="${o.step || 1}" value="${o.value}" aria-label="${esc(o.label)}">${o.marks ? `<span class="f-marks${o.marks.length > 5 ? ' many' : ''}">${o.marks.map(m => `<span>${esc(m)}</span>`).join('')}</span>` : ''}`; $('#fCtl').appendChild(w); const inp = $('input', w); inp.addEventListener('input', () => o.onInput(+inp.value)); return { set: v => { inp.value = v; }, el: inp }; },
     button(label, fn, o){ const b = document.createElement('button'); b.type = 'button'; b.className = 'f-btn'; b.textContent = label; if (o && o.id) b.id = o.id; b.addEventListener('click', () => fn(b)); $('#fCtl').appendChild(b); return b; },
     flash(){ let f = $('.f-flash', P()); if (!f){ f = document.createElement('div'); f.className = 'f-flash'; $('#fStage').appendChild(f); } return f; }
   };
@@ -38,6 +38,8 @@
     if (inst && inst.frame && $('#fDebrief').hidden) try { inst.frame(dt, now / 1000); } catch (e){ A.fail('scene ' + F.cur.id, e); cancelAnimationFrame(raf); }
     if (now - idleT > 4200) P().classList.add('idle');
   }
+  const barSize = () => { const p = P(); if (p && !p.hidden) p.style.setProperty('--barH', $('#fBar').offsetHeight + 'px'); };
+  window.addEventListener('resize', barSize);
   const wake = () => { idleT = performance.now(); P().classList.remove('idle'); };
   function soundState(){ const b = $('#fSnd'); b.setAttribute('aria-pressed', String(S.on)); b.textContent = S.on ? 'Sound on' : 'Sound off'; if (inst){ try { if (S.on && !inst.sounding && inst.soundOn){ inst.sounding = true; inst.soundOn(); } else if (!S.on && inst.sounding){ inst.sounding = false; if (inst.soundOff) inst.soundOff(); } } catch (e){ A.fail('scene sound', e); } } }
   S.onChange(() => { if (F.cur) soundState(); });
@@ -49,9 +51,9 @@
     try { inst = sc.build($('#fStage'), api) || {}; } catch (e){ A.fail('build scene ' + id, e); inst = {}; }
     const v = document.createElement('div'); v.className = 'f-vig'; $('#fStage').appendChild(v);
     const ask = $('#fAsk');
-    if (!S.on && S.ok){ ask.hidden = false; ask.innerHTML = `<div><h3>${esc(sc.name)}</h3><p>This scene is made to be heard. The sound is synthesized in your browser; headphones give the best result.</p><button type="button" class="f-btn f-done" id="fAskOn">Turn sound on</button><button type="button" class="f-btn" id="fAskOff">Continue in silence</button></div>`; }
+    if (!S.on && S.ok){ ask.hidden = false; ask.innerHTML = `<div><h3>${esc(sc.name)}</h3><p>This scene is made to be heard. The sound is synthesized in your browser; headphones give the best result.</p><p class="f-turn">On a phone, turn it sideways.</p><button type="button" class="f-btn f-done" id="fAskOn">Turn sound on</button><button type="button" class="f-btn" id="fAskOff">Continue in silence</button></div>`; }
     else ask.hidden = true;
-    soundState(); last = performance.now(); wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+    soundState(); barSize(); last = performance.now(); wake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
     try { history.replaceState(null, '', '#feel-' + id); } catch (e){ /* file pages may refuse */ }
   };
   F.close = keep => {

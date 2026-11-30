@@ -3017,6 +3017,25 @@ window.AWE.evidence = [
   "discipline": "language"
  },
  {
+  "id": "fact_voyager",
+  "authors": "NASA",
+  "year": 2026,
+  "title": "How far away is Voyager 1? One light-day, explained",
+  "journal": "NASA Scientific Visualization Studio and NASA Science",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://svs.gsfc.nasa.gov/15120",
+  "kind": "fact",
+  "design": "Mission statement based on the spacecraft's carrier signal and trajectory calculations.",
+  "finding": "Voyager 1, launched in 1977, reached a distance of one light-day from Earth on 18 November 2026: about 25.9 billion kilometers, the distance light travels in 24 hours. It is the farthest object people have made.",
+  "limits": "The distance in Earth-Sun units (about 173) is this site's own conversion. The distance to Earth also changes through the year as the Earth moves around the Sun.",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "geo"
+  ]
+ },
+ {
   "id": "negami2021",
   "authors": "Negami HR, Ellard CG",
   "year": 2023,
@@ -3131,6 +3150,26 @@ window.AWE.evidence = [
    "geo"
   ],
   "discipline": "politics"
+ },
+ {
+  "id": "neda2000",
+  "authors": "Néda Z, Ravasz E, Brechet Y, Vicsek T, Barabási AL",
+  "year": 2000,
+  "title": "The sound of many hands clapping",
+  "journal": "Nature",
+  "volume_pages": "403:849-850",
+  "doi": "10.1038/35002660",
+  "url": "https://doi.org/10.1038/35002660",
+  "kind": "human correlational",
+  "design": "Recordings of applause after theater and opera performances in Eastern Europe, and of single people clapping, analyzed as a problem of oscillators falling into step.",
+  "finding": "Loud, disordered applause can turn by itself into waves of synchronized clapping, with a fairly sudden change from one state to the other. The authors relate it to models of coupled oscillators; a companion paper notes that the simplest such model leaves questions open.",
+  "limits": "A short report on audiences in one region; it describes clapping, not feeling. The scene on this site uses the plain Kuramoto model as an illustration, not as a fitted model of an audience.",
+  "verified": "partly",
+  "topics": [
+   "sound",
+   "culture",
+   "method"
+  ]
  },
  {
   "id": "okeefe1971",

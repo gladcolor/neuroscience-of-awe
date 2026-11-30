@@ -106,7 +106,7 @@ window.AWE.feelText = {
   },
   voices: {
     you: [
-      'Nobody conducted. Each simulated person only adjusted their own timing a little toward the average of what they heard. Below a critical strength of listening nothing happens; above it, order appears on its own. Real audiences do this when applause turns into rhythmic clapping.',
+      'Nobody conducted. Each simulated person only adjusted their own timing a little toward the average of what they heard. Below a critical strength of listening nothing happens; above it, order appears on its own. Real audiences do this when applause turns into rhythmic clapping {neda2000}.',
       'In a Spanish fire-walking ritual, the heart rates of the walkers and of their relatives watching rose and fell together {konvalinka2011}.',
       'The feeling of being moved by a crowd may not be awe. Tears and goosebumps in such moments also fit “being moved by sudden closeness”, a neighbor of awe that is about connection and not about vastness {zickfeld2019}.',
       'Laughing together raised the release of the brain’s own opioids in a PET study {manninen2017}; nobody has yet done the same measurement for singing or clapping together.'
@@ -143,7 +143,7 @@ window.AWE.feelText = {
       'The scene spans 42 powers of ten, from 5 femtometers to 93 billion light-years.',
       'Counting in powers of ten, you are 10 steps larger than an atom and 7 steps smaller than the Earth.',
       'Light crosses a synapse in less than a ten-millionth of a billionth of a second, reaches the Moon in 1.3 seconds and the Sun in 8 minutes, and has not had time to cross the observable universe.',
-      'Voyager 1, launched in 1977, is now about one light-day from home. At that speed the nearest star is more than 70,000 years away.'
+      'On 18 November 2026 Voyager 1, launched in 1977, reached one light-day from Earth {fact_voyager}. At that speed the nearest star is more than 70,000 years away.'
     ],
     lens: [
       'History of science: wonder here follows knowledge. You must already know what the dots stand for, which fits the long view that wonder and inquiry feed each other {daston1998,smith1795}.',
