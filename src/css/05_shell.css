@@ -59,3 +59,5 @@ table.t tbody th{color:var(--ink); font-weight:650; min-width:9rem}
 
 @media (max-width:900px){ .brand span{display:none} .tools{margin-left:auto} .toggle.teach{font-size:0.8125rem} }
 @media (max-width:640px){ .snd-t{display:none} .snd{padding:7px 9px} .prose{font-size:1rem} .sec-h .small{font-size:1rem} }
+/* on a phone all seven parts of the menu must be visible: wrap them instead of scrolling sideways */
+@media (max-width:640px){ .tabs{display:flex; flex-wrap:wrap; overflow:visible; width:100%; order:3} .tabs button{flex:1 1 auto; padding:7px 9px; font-size:0.8125rem; text-align:center} .bar{gap:8px} }
