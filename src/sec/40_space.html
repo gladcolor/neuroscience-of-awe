@@ -8,7 +8,7 @@
       <div class="well">
         <div class="stage" id="sunStage">
           <div class="s-hud" id="sunHud"></div>
-          <div class="hint">Drag the slider to move the sun · drag the scene to look around</div>
+          <div class="hint">Drag the slider or press Play to move the sun · AI-generated photographs of one view, night to morning</div>
         </div>
         <div class="well-tools s-tools">
           <label class="rng s-rng"><span>Sun <output id="sunOut"></output></span><input type="range" id="sunEl" min="-12" max="12" step="0.1" value="-7" aria-label="Sun elevation in degrees"></label>
@@ -36,10 +36,10 @@
       <div class="well">
         <div class="stage" id="chStage">
           <div class="s-hud" id="chHud"></div>
-          <div class="hint">Drag to look around · use the buttons to look up or walk</div>
+          <div class="hint"></div>
         </div>
         <div class="well-tools s-tools">
-          <span class="seg" id="chLook" role="group" aria-label="Look"><button type="button" data-l="ahead">Look ahead</button><button type="button" data-l="up">Look up</button><button type="button" data-l="back">From the far end</button></span>
+          
           <button type="button" class="btn sm" id="chClap">👏 Clap</button>
           <button type="button" class="btn sm" id="chOrgan">🎵 Organ chord</button>
           <span class="s-note" id="chSound"></span>
@@ -95,7 +95,7 @@
   <div class="s-pane" id="sGeo" hidden>
     <div class="layout2">
       <div class="well">
-        <div class="g-map" id="gMap"><canvas id="gCv" width="900" height="585" aria-label="A shaded relief map. The bright area is everything visible from the marker. Drag the marker to move the viewer."></canvas></div>
+        <div class="g-map" id="gMap"><canvas id="gCv" width="1350" height="878" aria-label="A shaded relief map with contour lines. The hatched ground is hidden from the marker; the rest is visible. Drag the marker to move the viewer."></canvas><canvas id="gProf" width="1350" height="250" aria-label="The elevation profile along the longest line of sight, with the visible ground in gold."></canvas></div>
         <div class="well-tools s-tools">
           <label class="rng s-rng"><span>Eye above the ground <output id="gEo"></output></span><input type="range" id="gE" min="0" max="100" step="1" value="0" aria-label="Height of the eye above the ground"></label>
           <button type="button" class="btn sm" id="gBest">Find the widest view</button>

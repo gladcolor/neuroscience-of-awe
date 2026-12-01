@@ -606,6 +606,34 @@ table.x-conf td.diag{background:color-mix(in srgb, var(--good) calc(var(--k) * 5
 .s-iso-wrap canvas{display:block; width:100%; height:auto; cursor:crosshair}
 @media (max-width:1100px){ .s-ladder{grid-template-columns:repeat(2, minmax(0, 1fr))} .s-two{grid-template-columns:1fr} }
 @media (max-width:640px){ .s-ladder{grid-template-columns:1fr} .s-hud{font-size:0.75rem} }
+
+/* Geography: the profile strip under the map */
+#gProf{display:block; width:100%; height:auto; cursor:default; touch-action:auto; border-top:1px solid var(--well-rule)}
+
+/* Sunrise: photographs of one view, dissolved by sun elevation */
+.s-photo{position:absolute; inset:0; overflow:hidden; background:#05070d}
+.s-layer{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:opacity .3s linear; user-select:none; -webkit-user-drag:none}
+
+/* Cathedral: a photograph per named room, a section to scale in the corner, a measured drawing for your own room */
+.ch-view{position:absolute; inset:0; overflow:hidden; background:#0b0a09}
+.ch-photo{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .45s ease; user-select:none; -webkit-user-drag:none}
+.ch-photo.on{opacity:1}
+#chStage canvas.ch-inset{position:absolute; right:12px; bottom:40px; width:min(176px, 26%); height:auto; aspect-ratio:220 / 280; border-radius:8px; box-shadow:0 2px 12px rgba(0,0,0,0.35); cursor:default}
+#chStage canvas.ch-big{position:absolute; inset:0; width:100%; height:100%; display:none; cursor:default}
+#chStage .ch-view.own canvas.ch-big{display:block} #chStage .ch-view.own canvas.ch-inset{display:none}
+#chStage .stage-cv, #chStage .ch-view canvas{cursor:default}
+@media (max-width:640px){ #chStage canvas.ch-inset{width:38%; bottom:36px} }
+
+/* Scale: the photographed view from the chosen height, with the diagram as an inset */
+.s-hz{position:relative; border-radius:10px; overflow:hidden; background:var(--well)}
+.s-hzview{position:relative; aspect-ratio:3 / 2}
+.s-hzimg{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .5s ease}
+.s-hzimg.on{opacity:1}
+.s-hzdia{position:absolute; right:10px; bottom:10px; width:48%; border-radius:8px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.4)}
+.s-hz .s-hzdia svg{border-radius:0; opacity:0.96}
+.s-hzcap{position:absolute; left:10px; top:10px; font-size:0.75rem; color:#e8ecf6; background:rgba(7,11,22,0.62); padding:3px 9px; border-radius:6px}
+.s-iso-wrap{background:#f4f0e6}
+@media (max-width:640px){ .s-hzdia{width:56%} }
 /* Evidence and Glossary tabs */
 .e-tools, .g-tools{display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; position:sticky; top:calc(var(--hdr) + 8px); z-index:5}
 .e-search{flex:1 1 300px; display:flex}
@@ -681,6 +709,20 @@ table.m-cmp tbody th{font-size:0.6875rem; letter-spacing:0.05em; text-transform:
 .o-hist li.h-theory .h-when::before{background:var(--c-awe)}
 .o-hist li.h-data .h-when::before{background:var(--good)}
 @media (max-width:720px){ .o-hist{min-width:0} .o-hist li{grid-template-columns:1fr} }
+
+/* Seven other places: picture cards */
+.s-scene{overflow:hidden; display:flex; flex-direction:column; padding:0}
+.s-scene-img{position:relative; aspect-ratio:3 / 2; overflow:hidden; background:var(--well)}
+.s-scene-img img{display:block; width:100%; height:100%; object-fit:cover}
+.s-scene-img span{position:absolute; right:8px; bottom:8px; font-size:0.6875rem; color:#e8ecf6; background:rgba(7,11,22,0.55); padding:2px 7px; border-radius:5px}
+.s-scene-b{padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1; font-size:0.875rem; color:var(--ink-2)}
+.s-scene-b h3{font-size:1.125rem; color:var(--ink); margin:0}
+.s-scene-vast{margin:0}
+.s-scene-more summary{cursor:pointer; font-weight:600; color:var(--ink); font-size:0.8125rem}
+.s-scene-more dl{margin:8px 0 0; display:grid; gap:5px}
+.s-scene-more dt{font-size:0.6875rem; font-weight:650; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted)}
+.s-scene-more dd{margin:0}
+.s-scene-go{margin:auto 0 0}
 /* Ideas, Society, Course, Watch */
 .i-legend{display:flex; gap:8px; margin-bottom:10px}
 .i-k{font-size:0.6875rem; font-weight:650; letter-spacing:0.05em; text-transform:uppercase; padding:3px 9px; border-radius:999px; border-left:4px solid var(--c); background:var(--sunk); color:var(--ink-2)}
@@ -1444,7 +1486,7 @@ details.s-more > summary + *{margin-top:8px}
       <div class="well">
         <div class="stage" id="sunStage">
           <div class="s-hud" id="sunHud"></div>
-          <div class="hint">Drag the slider to move the sun · drag the scene to look around</div>
+          <div class="hint">Drag the slider or press Play to move the sun · AI-generated photographs of one view, night to morning</div>
         </div>
         <div class="well-tools s-tools">
           <label class="rng s-rng"><span>Sun <output id="sunOut"></output></span><input type="range" id="sunEl" min="-12" max="12" step="0.1" value="-7" aria-label="Sun elevation in degrees"></label>
@@ -1472,10 +1514,10 @@ details.s-more > summary + *{margin-top:8px}
       <div class="well">
         <div class="stage" id="chStage">
           <div class="s-hud" id="chHud"></div>
-          <div class="hint">Drag to look around · use the buttons to look up or walk</div>
+          <div class="hint"></div>
         </div>
         <div class="well-tools s-tools">
-          <span class="seg" id="chLook" role="group" aria-label="Look"><button type="button" data-l="ahead">Look ahead</button><button type="button" data-l="up">Look up</button><button type="button" data-l="back">From the far end</button></span>
+          
           <button type="button" class="btn sm" id="chClap">👏 Clap</button>
           <button type="button" class="btn sm" id="chOrgan">🎵 Organ chord</button>
           <span class="s-note" id="chSound"></span>
@@ -1531,7 +1573,7 @@ details.s-more > summary + *{margin-top:8px}
   <div class="s-pane" id="sGeo" hidden>
     <div class="layout2">
       <div class="well">
-        <div class="g-map" id="gMap"><canvas id="gCv" width="900" height="585" aria-label="A shaded relief map. The bright area is everything visible from the marker. Drag the marker to move the viewer."></canvas></div>
+        <div class="g-map" id="gMap"><canvas id="gCv" width="1350" height="878" aria-label="A shaded relief map with contour lines. The hatched ground is hidden from the marker; the rest is visible. Drag the marker to move the viewer."></canvas><canvas id="gProf" width="1350" height="250" aria-label="The elevation profile along the longest line of sight, with the visible ground in gold."></canvas></div>
         <div class="well-tools s-tools">
           <label class="rng s-rng"><span>Eye above the ground <output id="gEo"></output></span><input type="range" id="gE" min="0" max="100" step="1" value="0" aria-label="Height of the eye above the ground"></label>
           <button type="button" class="btn sm" id="gBest">Find the widest view</button>
@@ -1819,7 +1861,7 @@ details.s-more > summary + *{margin-top:8px}
 </main>
 <footer class="wrap foot">
   <p>Teaching material for the course The Neuroscience of Awe. It simplifies: brain regions do many jobs, and most findings on awe come from small samples, short videos and self-report. Check each claim against its source in the Library.</p>
-  <p>Photographs of scenes and faces are AI-generated illustrations (made with an image model through Codex); the places and people do not exist. Sound in the scenes is synthesized in your browser. The photographs and recordings of rituals and the pictures in the history of the idea are real, come from Wikimedia Commons and Freesound, and keep their own licenses, shown with each one; they are not covered by the license of this site. Brain models: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, simplified. Coastlines: Natural Earth, public domain. Built with three.js. © 2026 Huan Ning, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>.</p>
+  <p>Photographs of scenes, faces, rooms and views are AI-generated illustrations (made with an image model through Codex); the places and people do not exist, and the rooms that carry the heights of named cathedrals are not those buildings. Sound in the scenes is synthesized in your browser. The photographs and recordings of rituals and the pictures in the history of the idea are real, come from Wikimedia Commons and Freesound, and keep their own licenses, shown with each one; they are not covered by the license of this site. Brain models: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, simplified. Coastlines: Natural Earth, public domain. Built with three.js. © 2026 Huan Ning, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>.</p>
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
 <script>
@@ -1828,7 +1870,7 @@ window.AWE_MESH = {"sfgLa":{"lo":[0.23,1552.23,87.75],"hi":[27.67,1627.14,169.73
 <script>
 /* generated by make_media.py: name -> [width, height, kilobytes] */
 window.AWE = window.AWE || {};
-window.AWE.mediaList = {"aur_a":[1536,1024,118],"aur_a_s":[560,373,8],"aur_b":[1536,1024,100],"aur_b_s":[560,373,10],"aur_c":[1536,1024,144],"aur_c_s":[560,373,17],"body_eye":[1536,1024,130],"body_eye_s":[560,373,18],"body_goose":[1536,1024,98],"body_goose_s":[560,373,13],"building_up":[1536,1024,99],"building_up_s":[560,373,16],"dawn_a":[1536,1024,147],"dawn_a_s":[560,373,12],"dawn_b":[1536,1024,53],"dawn_b_s":[560,373,8],"dawn_blue":[1536,1024,126],"dawn_blue_s":[560,373,15],"dawn_c":[1536,1024,70],"dawn_c_s":[560,373,10],"dawn_d":[1536,1024,70],"dawn_d_s":[560,373,10],"dawn_e":[1536,1024,108],"dawn_e_s":[560,373,17],"dawn_rainbow":[1536,1024,144],"dawn_rainbow_s":[560,373,24],"dawn_storm":[1536,1024,100],"dawn_storm_s":[560,373,15],"ecl_a":[1536,1024,165],"ecl_a_s":[560,373,20],"ecl_b":[1536,1024,110],"ecl_b_s":[560,373,12],"ecl_c":[1536,1024,66],"ecl_c_s":[560,373,8],"ecl_d":[1536,1024,107],"ecl_d_s":[560,373,13],"face_a_awe":[503,501,17],"face_a_pleasure":[503,501,16],"face_a_wonder":[502,501,16],"face_a_fear":[502,501,18],"face_a_amaze":[502,501,18],"face_a_amuse":[502,501,17],"face_b_awe":[507,506,20],"face_b_pleasure":[508,507,21],"face_b_wonder":[507,507,21],"face_b_fear":[507,508,22],"face_b_amaze":[508,508,23],"face_b_amuse":[507,508,21],"face_c_awe":[505,504,20],"face_c_pleasure":[505,504,18],"face_c_wonder":[506,504,18],"face_c_fear":[505,504,20],"face_c_amaze":[505,503,19],"face_c_amuse":[504,504,19],"firewalk":[1536,1024,252],"firewalk_s":[560,373,42],"gallery_field":[1536,1024,18],"gallery_field_s":[560,373,3],"lab_cards":[1536,1024,142],"lab_cards_s":[560,373,23],"launch_a":[1536,1024,78],"launch_a_s":[560,373,9],"launch_b":[1536,1024,121],"launch_b_s":[560,373,15],"launch_c":[1536,1024,82],"launch_c_s":[560,373,11],"nave_0":[1536,1024,330],"nave_0_s":[560,373,39],"nave_a":[1536,1024,102],"nave_a_s":[560,373,11],"nave_b":[1536,1024,262],"nave_b_s":[560,373,33],"nave_c":[1536,1024,351],"nave_c_s":[560,373,38],"neutral_room":[1536,1024,128],"neutral_room_s":[560,373,10],"neutral_street":[1536,1024,252],"neutral_street_s":[560,373,27],"orbit_a":[1536,1024,52],"orbit_a_s":[560,373,8],"orbit_b":[1536,1024,260],"orbit_b_s":[560,373,36],"orbit_c":[1536,1024,119],"orbit_c_s":[560,373,13],"power_axis":[1536,1024,253],"power_axis_s":[560,373,27],"storm_a":[1536,1024,59],"storm_a_s":[560,373,6],"storm_a_l":[1536,1024,52],"storm_a_l_s":[560,373,6],"storm_b":[1536,1024,101],"storm_b_s":[560,373,13],"storm_b_l":[1536,1024,120],"storm_b_l_s":[560,373,17],"storm_c":[1536,1024,91],"storm_c_s":[560,373,12],"storm_c_l":[1536,1024,221],"storm_c_l_s":[560,373,29],"tree_a":[1536,1024,305],"tree_a_s":[560,373,31],"tree_b":[1536,1024,331],"tree_b_s":[560,373,39],"tree_c":[1536,1024,378],"tree_c_s":[560,373,45],"trex_hall":[1536,1024,297],"trex_hall_s":[560,373,42],"w_collective":[1536,1024,209],"w_collective_s":[560,373,30],"w_design":[1536,1024,647],"w_design_s":[560,373,80],"w_idea":[1536,1024,182],"w_idea_s":[560,373,25],"w_life":[1536,1024,54],"w_life_s":[560,373,9],"w_moral":[1536,1024,209],"w_moral_s":[560,373,39],"w_music":[1536,1024,173],"w_music_s":[560,373,33],"w_nature":[1536,1024,246],"w_nature_s":[560,373,36],"w_spirit":[1536,1024,171],"w_spirit_s":[560,373,24],"whale_a":[1536,1024,53],"whale_a_s":[560,373,6],"whale_b":[1536,1024,50],"whale_b_s":[560,373,6],"whale_c":[1536,1024,102],"whale_c_s":[560,373,13]};
+window.AWE.mediaList = {"aur_a":[1536,1024,118],"aur_a_s":[560,373,8],"aur_b":[1536,1024,100],"aur_b_s":[560,373,10],"aur_c":[1536,1024,144],"aur_c_s":[560,373,17],"body_eye":[1536,1024,130],"body_eye_s":[560,373,18],"body_goose":[1536,1024,98],"body_goose_s":[560,373,13],"building_up":[1536,1024,99],"building_up_s":[560,373,16],"dawn_a":[1536,1024,147],"dawn_a_s":[560,373,12],"dawn_b":[1536,1024,53],"dawn_b_s":[560,373,8],"dawn_blue":[1536,1024,126],"dawn_blue_s":[560,373,15],"dawn_c":[1536,1024,70],"dawn_c_s":[560,373,10],"dawn_d":[1536,1024,70],"dawn_d_s":[560,373,10],"dawn_e":[1536,1024,108],"dawn_e_s":[560,373,17],"dawn_rainbow":[1536,1024,144],"dawn_rainbow_s":[560,373,24],"dawn_storm":[1536,1024,100],"dawn_storm_s":[560,373,15],"ecl_a":[1536,1024,165],"ecl_a_s":[560,373,20],"ecl_b":[1536,1024,110],"ecl_b_s":[560,373,12],"ecl_c":[1536,1024,66],"ecl_c_s":[560,373,8],"ecl_d":[1536,1024,107],"ecl_d_s":[560,373,13],"face_a_awe":[503,501,17],"face_a_pleasure":[503,501,16],"face_a_wonder":[502,501,16],"face_a_fear":[502,501,18],"face_a_amaze":[502,501,18],"face_a_amuse":[502,501,17],"face_b_awe":[507,506,20],"face_b_pleasure":[508,507,21],"face_b_wonder":[507,507,21],"face_b_fear":[507,508,22],"face_b_amaze":[508,508,23],"face_b_amuse":[507,508,21],"face_c_awe":[505,504,20],"face_c_pleasure":[505,504,18],"face_c_wonder":[506,504,18],"face_c_fear":[505,504,20],"face_c_amaze":[505,503,19],"face_c_amuse":[504,504,19],"firewalk":[1536,1024,252],"firewalk_s":[560,373,42],"gallery_field":[1536,1024,18],"gallery_field_s":[560,373,3],"hz_1":[1536,1024,126],"hz_1_s":[560,373,15],"hz_100k":[1536,1024,197],"hz_100k_s":[560,373,25],"hz_11k":[1536,1024,53],"hz_11k_s":[560,373,9],"hz_30":[1536,1024,172],"hz_30_s":[560,373,23],"hz_300":[1536,1024,152],"hz_300_s":[560,373,20],"hz_3000":[1536,1024,192],"hz_3000_s":[560,373,23],"hz_400k":[1536,1024,178],"hz_400k_s":[560,373,26],"lab_cards":[1536,1024,142],"lab_cards_s":[560,373,23],"launch_a":[1536,1024,78],"launch_a_s":[560,373,9],"launch_b":[1536,1024,121],"launch_b_s":[560,373,15],"launch_c":[1536,1024,82],"launch_c_s":[560,373,11],"nave_0":[1536,1024,330],"nave_0_s":[560,373,39],"nave_a":[1536,1024,102],"nave_a_s":[560,373,11],"nave_b":[1536,1024,262],"nave_b_s":[560,373,33],"nave_c":[1536,1024,351],"nave_c_s":[560,373,38],"neutral_room":[1536,1024,128],"neutral_room_s":[560,373,10],"neutral_street":[1536,1024,252],"neutral_street_s":[560,373,27],"orbit_a":[1536,1024,52],"orbit_a_s":[560,373,8],"orbit_b":[1536,1024,260],"orbit_b_s":[560,373,36],"orbit_c":[1536,1024,119],"orbit_c_s":[560,373,13],"place_hall":[1536,1024,251],"place_hall_s":[560,373,42],"power_axis":[1536,1024,253],"power_axis_s":[560,373,27],"room_amiens":[1536,1024,302],"room_amiens_s":[560,373,36],"room_beauvais":[1536,1024,265],"room_beauvais_s":[560,373,32],"room_bedroom":[1536,1024,78],"room_bedroom_s":[560,373,10],"room_classroom":[1536,1024,131],"room_classroom_s":[560,373,18],"room_nd":[1536,1024,317],"room_nd_s":[560,373,39],"room_parish":[1536,1024,226],"room_parish_s":[560,373,26],"storm_a":[1536,1024,59],"storm_a_s":[560,373,6],"storm_a_l":[1536,1024,52],"storm_a_l_s":[560,373,6],"storm_b":[1536,1024,101],"storm_b_s":[560,373,13],"storm_b_l":[1536,1024,120],"storm_b_l_s":[560,373,17],"storm_c":[1536,1024,91],"storm_c_s":[560,373,12],"storm_c_l":[1536,1024,221],"storm_c_l_s":[560,373,29],"sun_beach_a":[1536,1024,117],"sun_beach_a_s":[560,373,7],"sun_beach_b":[1536,1024,57],"sun_beach_b_s":[560,373,6],"sun_beach_c":[1536,1024,70],"sun_beach_c_s":[560,373,8],"sun_beach_d":[1536,1024,84],"sun_beach_d_s":[560,373,9],"sun_beach_e":[1536,1024,123],"sun_beach_e_s":[560,373,14],"sun_hill_a":[1536,1024,141],"sun_hill_a_s":[560,373,11],"sun_hill_b":[1536,1024,63],"sun_hill_b_s":[560,373,7],"sun_hill_c":[1536,1024,146],"sun_hill_c_s":[560,373,17],"sun_hill_d":[1536,1024,146],"sun_hill_d_s":[560,373,16],"sun_hill_e":[1536,1024,240],"sun_hill_e_s":[560,373,27],"tree_a":[1536,1024,305],"tree_a_s":[560,373,31],"tree_b":[1536,1024,331],"tree_b_s":[560,373,39],"tree_c":[1536,1024,378],"tree_c_s":[560,373,45],"trex_hall":[1536,1024,297],"trex_hall_s":[560,373,42],"w_collective":[1536,1024,209],"w_collective_s":[560,373,30],"w_design":[1536,1024,647],"w_design_s":[560,373,80],"w_idea":[1536,1024,182],"w_idea_s":[560,373,25],"w_life":[1536,1024,54],"w_life_s":[560,373,9],"w_moral":[1536,1024,209],"w_moral_s":[560,373,39],"w_music":[1536,1024,173],"w_music_s":[560,373,33],"w_nature":[1536,1024,246],"w_nature_s":[560,373,36],"w_spirit":[1536,1024,171],"w_spirit_s":[560,373,24],"whale_a":[1536,1024,53],"whale_a_s":[560,373,6],"whale_b":[1536,1024,50],"whale_b_s":[560,373,6],"whale_c":[1536,1024,102],"whale_c_s":[560,373,13]};
 </script>
 <script>
 /* generated by make_world.py: land outlines, Natural Earth 1:110m (public domain); each ring is [lon, lat, lon, lat, ...] */
@@ -16906,7 +16948,9 @@ window.AWE.atlanta = [
   /* ---- other awe scenes (Around you, Seven other places) ---- */
   A.space = A.space || {};
   A.space.scenes = { init(){
-    $('#scScenes').innerHTML = A.scenes.map(s => `<div class="panel-c s-rung s-scene" style="--c:${s.c}"><h3>${esc(s.name)}</h3><dl><dt>What is vast</dt><dd>${A.rich(s.vast)}</dd><dt>How it reaches you</dt><dd>${A.rich(s.sense)}</dd><dt>What the brain does with it</dt><dd>${A.rich(s.brain)}</dd><dt>Put a number on it</dt><dd>${A.rich(s.measure)}</dd></dl><p class="s-scene-go"><button type="button" class="btn sm" data-go="${s.go[0]}">${esc(s.go[1])} ▸</button></p></div>`).join('');
+    /* a picture for each place (AI-generated; most are shared with the scenes in Experience and the Scale view) */
+    const PIC = { 'The night sky': 'dawn_a', 'Tall trees': 'tree_a', 'A mountain overlook': 'hz_3000', 'The sea': 'hz_1', 'A thunderstorm': 'storm_b', 'Music in a great hall': 'place_hall', 'The Earth from orbit': 'hz_400k' };
+    $('#scScenes').innerHTML = A.scenes.map(s => `<div class="panel-c s-scene">${PIC[s.name] ? `<div class="s-scene-img"><img src="${A.media(PIC[s.name])}" alt="" loading="lazy" decoding="async"><span>AI-generated</span></div>` : ''}<div class="s-scene-b"><h3>${esc(s.name)}</h3><p class="s-scene-vast"><b>What is vast.</b> ${A.rich(s.vast)}</p><details class="s-scene-more"><summary>Senses, brain and a number to measure</summary><dl><dt>How it reaches you</dt><dd>${A.rich(s.sense)}</dd><dt>What the brain does with it</dt><dd>${A.rich(s.brain)}</dd><dt>Put a number on it</dt><dd>${A.rich(s.measure)}</dd></dl></details><p class="s-scene-go"><button type="button" class="btn sm" data-go="${s.go[0]}">${esc(s.go[1])} ▸</button></p></div></div>`).join('');
   } };
 })();
 </script>
@@ -17397,81 +17441,39 @@ window.AWE.atlanta = [
   let glideTo = null;
   function glide(e){ glideTo = e; if (scene3) scene3.st.poke(); else setElev(e); }
 
-  /* ---- the 3D picture ---- */
+  /* ---- the picture: photographs of one view from night to morning, a series for each place to stand, dissolved into
+     one another as the sun moves. They are AI-generated illustrations, like the scenes in Experience; the summit series is
+     the one used by the Dawn scene. ---- */
+  const SERIES = {
+    beach: ['sun_beach_a', 'sun_beach_b', 'sun_beach_c', 'sun_beach_d', 'sun_beach_e'],
+    hill: ['sun_hill_a', 'sun_hill_b', 'sun_hill_c', 'sun_hill_d', 'sun_hill_e'],
+    summit: ['dawn_a', 'dawn_b', 'dawn_c', 'dawn_d', 'dawn_e']
+  };
+  const AT = [-16, -9, -3, -0.3, 10];   // the sun elevation each picture shows, in degrees
   function build(){
-    const host = $('#sunStage'), st = A.Stage(host, { fov: 58, near: 0.3, far: 4000, linear: true, label: 'A drawn landscape at sunrise. The colors of the sky follow the position of the sun, which you set with the slider.' }); if (!st) return null;
-    const V3 = T.Vector3, C = a => new T.Color(a[0], a[1], a[2]);
-    // sky dome
-    const skyMat = new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, uniforms: { zen: { value: new V3() }, hor: { value: new V3() }, band: { value: new V3() }, sunCol: { value: new V3() }, sunDir: { value: new V3(0, 0, -1) }, glow: { value: 0 } },
-      vertexShader: 'varying vec3 vDir; void main(){ vDir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-      fragmentShader: 'uniform vec3 zen; uniform vec3 hor; uniform vec3 band; uniform vec3 sunCol; uniform vec3 sunDir; uniform float glow; varying vec3 vDir;'
-        + 'void main(){ vec3 d = normalize(vDir); float h = d.y; vec3 col = mix(hor, zen, pow(clamp(h, 0.0, 1.0), 0.42)); if (h < 0.0) col = mix(hor, hor * 0.55, clamp(-h * 6.0, 0.0, 1.0));'
-        + ' float az = max(dot(normalize(d.xz), normalize(sunDir.xz)), 0.0); col = mix(col, band, pow(az, 2.5) * exp(-abs(h) * 7.5) * 0.92);'
-        + ' float sd = max(dot(d, sunDir), 0.0); col += sunCol * (pow(sd, 10.0) * 0.22 + pow(sd, 90.0) * 0.5) * glow; gl_FragColor = vec4(col, 1.0); }' });
-    const sky = new T.Mesh(new T.SphereGeometry(3000, 48, 24), skyMat); st.scene.add(sky);
-    // stars
-    const sp = []; let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-    for (let i = 0; i < 520; i++){ const th = rnd() * Math.PI * 2, y = 0.04 + rnd() * 0.96, r = Math.sqrt(1 - y * y); sp.push(r * Math.cos(th) * 2800, y * 2800, r * Math.sin(th) * 2800); }
-    const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3));
-    const stars = new T.Points(sg, new T.PointsMaterial({ color: 0xffffff, size: 1.7, sizeAttenuation: false, transparent: true, depthWrite: false })); st.scene.add(stars);
-    // the sun: a disc and a halo
-    const disc = new T.Mesh(new T.CircleGeometry(30, 40),   // drawn about twice its true size (half a degree across) so it can be seen
-      new T.MeshBasicMaterial({ color: 0xffffff, depthWrite: false })); const halo = A.glow(0xffffff, 520, 0.9); halo.material.depthTest = true; st.scene.add(disc, halo);
-    // ridges: silhouettes, paler with distance
-    const ridges = [], RZ = [70, 120, 190, 290, 430, 640], RY = [8, 11, 14, 17, 19, 20], RA = [4, 5, 6, 6, 6, 5];
-    RZ.forEach((z, i) => {
-      const n = 160, W = z * 5, pos = [], ph = [rnd() * 9, rnd() * 9, rnd() * 9, rnd() * 9];
-      for (let k = 0; k <= n; k++){ const u = k / n, x = (u - 0.5) * W, y = RY[i] + RA[i] * (0.55 * Math.sin(u * 7 + ph[0]) + 0.3 * Math.sin(u * 17 + ph[1]) + 0.15 * Math.sin(u * 41 + ph[2])) + (i < 2 ? -6 * Math.exp(-Math.pow((u - 0.5) * 7, 2)) : 0);
-        pos.push(x, y, -z, x, -40, -z); }
-      const idx = []; for (let k = 0; k < n; k++){ const a = k * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
-      const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setIndex(idx);
-      const m = new T.Mesh(g, new T.MeshBasicMaterial({ color: 0x000000 })); st.scene.add(m); ridges.push(m);
-    });
-    // water or plain, and a streak of light on it under the sun
-    const water = new T.Mesh(new T.PlaneGeometry(9000, 9000), new T.MeshBasicMaterial({ color: 0x000000 })); water.rotation.x = -Math.PI / 2; st.scene.add(water);
-    const streak = new T.Mesh(new T.PlaneGeometry(26, 640), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, blending: T.AdditiveBlending, depthWrite: false })); streak.rotation.x = -Math.PI / 2; streak.position.set(0, 0.05, -330); st.scene.add(streak);
-    // clouds
-    const cc = document.createElement('canvas'); cc.width = 256; cc.height = 64; const cg = cc.getContext('2d'), gr = cg.createRadialGradient(128, 32, 2, 128, 32, 128); gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(0.5, 'rgba(255,255,255,0.4)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
-    cg.fillStyle = gr; cg.fillRect(0, 0, 256, 64); const ctex = new T.CanvasTexture(cc), clouds = [];
-    [[-520, 150, -900, 520, 46], [260, 190, -1000, 640, 52], [620, 120, -820, 420, 34], [-180, 250, -1100, 720, 56], [-760, 210, -700, 460, 40], [40, 108, -940, 380, 26], [880, 240, -900, 560, 48]].forEach(([x, y, z, w, h]) => {
-      const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map: ctex, transparent: true, depthWrite: false, opacity: 0.85 })); m.position.set(x, y, z); m.lookAt(0, y * 0.4, 0); st.scene.add(m); clouds.push(m); });
-    // where you stand: a ledge and a person for scale
-    const ground = new T.Mesh(new T.CylinderGeometry(16, 22, 6, 28, 1, false, 0, Math.PI * 2), new T.MeshBasicMaterial({ color: 0x05070d })); st.scene.add(ground);
-    const pm = new T.MeshBasicMaterial({ color: 0x04060b }), person = A.person(pm); st.scene.add(person);
-    // look around by dragging
-    let yaw = 0, pitch = 0.07, camY = 18; const pts = new Map();
-    const aim = () => { st.cam.position.set(0, camY, 0); const cp = Math.cos(pitch); st.cam.lookAt(Math.sin(yaw) * cp * 100, camY + Math.sin(pitch) * 100, -Math.cos(yaw) * cp * 100); st.poke(); };
-    st.cv.addEventListener('pointerdown', e => { pts.set(e.pointerId, [e.clientX, e.clientY]); try { st.cv.setPointerCapture(e.pointerId); } catch (x){ /* synthetic */ } });
-    st.cv.addEventListener('pointermove', e => { const p = pts.get(e.pointerId); if (!p) return; yaw = A.clamp(yaw - (e.clientX - p[0]) * 0.004, -1.25, 1.25); pitch = A.clamp(pitch + (e.clientY - p[1]) * 0.004, -0.25, 0.95); pts.set(e.pointerId, [e.clientX, e.clientY]); aim(); });
-    ['pointerup', 'pointercancel'].forEach(n => st.cv.addEventListener(n, e => pts.delete(e.pointerId)));
-    st.cv.addEventListener('keydown', e => { const k = e.key; if (k === 'ArrowLeft') yaw -= 0.08; else if (k === 'ArrowRight') yaw += 0.08; else if (k === 'ArrowUp') pitch += 0.06; else if (k === 'ArrowDown') pitch -= 0.06; else return; e.preventDefault(); yaw = A.clamp(yaw, -1.25, 1.25); pitch = A.clamp(pitch, -0.25, 0.95); aim(); });
-    function place(){   // the three places to stand: a beach, a hill, a summit
-      camY = eyeH <= 2 ? 1.7 : eyeH <= 300 ? 18 : 62; const beach = eyeH <= 2;
-      ridges.forEach((r, i) => { r.visible = !beach || i >= 4; r.position.y = beach ? -22 : 0; });
-      ground.position.set(0, camY - 4.72, 4); ground.scale.set(beach ? 6 : 1, 1, beach ? 3 : 1); person.position.set(beach ? 2.6 : 3.4, camY - 1.72, -9.5); aim();
-    }
+    const host = $('#sunStage'), box = document.createElement('div'); box.className = 's-photo'; host.insertBefore(box, host.firstChild);
+    const sets = {}; let cur = null, raf = 0, last = 0;
+    const where = () => eyeH <= 2 ? 'beach' : eyeH <= 300 ? 'hill' : 'summit';
     function light(){
-      const s = skyAt(elev), sc = sunCol(elev), u = skyMat.uniforms, er = elev * D2R, day = A.clamp((elev + 6) / 14, 0, 1);
-      u.zen.value.set(...s.zen); u.hor.value.set(...s.hor); u.band.value.set(...s.band); u.sunCol.value.set(...sc); u.glow.value = s.glow; u.sunDir.value.set(0, Math.sin(er), -Math.cos(er)).normalize();
-      stars.material.opacity = s.star;
-      const sd = u.sunDir.value; disc.position.set(sd.x * 2600, sd.y * 2600, sd.z * 2600); disc.lookAt(0, 0, 0); disc.scale.setScalar(2600 / 1600); disc.material.color.copy(C(mix(sc, [1, 1, 1], A.clamp((elev - 1) / 9, 0, 0.75)))); disc.visible = elev > -1.4;
-      halo.position.copy(disc.position); halo.material.color.copy(C(sc)); halo.material.opacity = 0.85 * s.glow; halo.visible = elev > -4;
-      const near = mix([0.02, 0.03, 0.05], [0.11, 0.16, 0.14], day);
-      ridges.forEach((r, i) => r.material.color.copy(C(mix(near, s.hor, [0.06, 0.18, 0.34, 0.5, 0.64, 0.76][i]))));
-      water.material.color.copy(C(mix(mix([0.02, 0.03, 0.07], s.zen, 0.35), s.hor, 0.4)));
-      streak.material.color.copy(C(sc)); streak.material.opacity = A.clamp((elev + 1.5) / 4, 0, 1) * 0.5 * (1 - A.clamp((elev - 6) / 8, 0, 0.7));
-      clouds.forEach((c, i) => { c.material.color.copy(C(mix(s.cloud, [1, 1, 1], i % 3 === 0 ? 0.15 : 0))); c.material.opacity = 0.5 + 0.35 * day; });
-      const dark = mix([0.015, 0.02, 0.035], [0.07, 0.08, 0.07], day); ground.material.color.copy(C(dark)); pm.color.copy(C(mix([0.01, 0.015, 0.03], [0.05, 0.05, 0.06], day)));
-      st.poke();
+      if (!cur) return; const e = A.clamp(elev, AT[0], AT[AT.length - 1]); let i = 0; while (i < AT.length - 2 && e > AT[i + 1]) i++;
+      const f = A.clamp((e - AT[i]) / (AT[i + 1] - AT[i]), 0, 1);
+      sets[cur].forEach((im, j) => { im.style.opacity = j === i ? '1' : j === i + 1 ? f.toFixed(3) : '0'; });
     }
-    st.onFrame(dt => {
-      let live = false;
+    function place(){
+      const k = where();
+      if (!sets[k]) sets[k] = SERIES[k].map(n => { const im = document.createElement('img'); im.alt = ''; im.decoding = 'async'; im.src = A.media(n); im.className = 's-layer'; im.style.opacity = '0'; box.appendChild(im); return im; });
+      if (cur && cur !== k) sets[cur].forEach(im => { im.style.opacity = '0'; });
+      cur = k; box.dataset.place = k; light();
+    }
+    function tick(now){
+      const dt = Math.min(0.1, (now - last) / 1000); last = now; let live = false;
       if (playing){ setElev(elev + dt * (A.reduced ? 3 : 0.75)); live = true; if (elev >= 10){ playing = false; $('#sunPlay').textContent = '▶ Play sunrise'; } }
       else if (glideTo != null){ const d = glideTo - elev; if (Math.abs(d) < 0.05){ setElev(glideTo); glideTo = null; } else { setElev(elev + Math.sign(d) * Math.min(Math.abs(d), dt * (A.reduced ? 60 : 5))); live = true; } }
-      return live;
-    });
-    place(); light();
-    return { st, light, place };
+      raf = live ? requestAnimationFrame(tick) : 0;
+    }
+    const poke = () => { if (!raf){ last = performance.now(); raf = requestAnimationFrame(tick); } };
+    place();
+    return { st: { poke }, light, place };
   }
 
   function init(){
@@ -17481,8 +17483,7 @@ window.AWE.atlanta = [
     $('#sunEye').addEventListener('click', e => { const b = e.target.closest('[data-h]'); if (!b) return; eyeH = +b.dataset.h; $$('#sunEye button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); renderRead(); if (scene3) scene3.place(); });
     $('#sunSteps').addEventListener('click', e => { const i = e.target.closest('[data-i]'), d = e.target.closest('[data-d]'); if (i) setStep(+i.dataset.i, true); else if (d && !d.disabled) setStep(step + +d.dataset.d, true); });
     $('#sunFlow').addEventListener('click', e => { const g = e.target.closest('.fl-node'); if (!g) return; const i = STEPS.findIndex(s => s.n.includes(g.dataset.n)); if (i >= 0) setStep(i, true); });
-    if (A.no3d){ $('#sunStage').insertAdjacentHTML('beforeend', '<div class="nogl">The 3D library did not load, so the landscape cannot be drawn. The numbers and steps still work.</div>'); return; }
-    try { scene3 = build(); } catch (e){ A.fail('sunrise 3D', e); }
+    try { scene3 = build(); } catch (e){ A.fail('sunrise pictures', e); }
   }
   A.space = A.space || {}; A.space.sun = { init, setElev, setStep, state: () => ({ elev, eyeH, step, playing }) };
 })();
@@ -17569,109 +17570,80 @@ window.AWE.atlanta = [
 
   /* ---- the 3D room ---- */
   let R3 = null, rebuildT = 0;
+  /* ---- the picture. Each named room has a photograph taken from the same spot (the entrance, looking down the middle, one
+     person about 8 m ahead), so the rooms can be compared; they are AI-generated rooms of that size, not photographs of the
+     named buildings. A section drawn to scale from the numbers sits in the corner; for your own room it fills the stage. ---- */
+  const PHOTO = { bed: 'room_bedroom', class: 'room_classroom', parish: 'room_parish', nd: 'room_nd', amiens: 'room_amiens', beauvais: 'room_beauvais' };
+  const CAP = { bed: 'An ordinary bedroom', class: 'An ordinary classroom', parish: 'A village church with a timber roof',
+    nd: 'A Gothic nave 33 m high, the height of Notre-Dame de Paris', amiens: 'A Gothic nave 42 m high, the height of Amiens', beauvais: 'A Gothic choir 47 m high, the height of Beauvais' };
   function build(){
-    const host = $('#chStage'), st = A.Stage(host, { fov: 70, near: 0.1, far: 600, linear: true, bg: 0x08070a, label: 'The inside of a room that grows from a bedroom to a Gothic cathedral as you move the sliders. A person stands in it for scale.' }); if (!st) return null;
-    const V3 = T.Vector3, room = new T.Group(); st.scene.add(room);
-    const amb = new T.AmbientLight(0xfff1dd, 0.5), hemi = new T.HemisphereLight(0xdfe8ff, 0x2a2118, 0.45), sun = new T.DirectionalLight(0xfff0d0, 0.6); sun.position.set(30, 60, -10); st.scene.add(amb, hemi, sun);
-    st.scene.fog = new T.Fog(0x0b0908, 30, 200);
-    // textures drawn on canvases: stone blocks, floor tiles, stained glass
-    const canvasTex = (w, h, draw, rx, ry) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(rx || 1, ry || 1); return t; };
-    let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-    const stoneTex = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#b9ad98'; g.fillRect(0, 0, w, h); for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++){ const o = (y % 2) * 32, v = 168 + Math.floor(rnd() * 36); g.fillStyle = `rgb(${v + 14},${v + 4},${v - 14})`; g.fillRect(x * 64 + o - 64, y * 32, 62, 30); g.fillRect(x * 64 + o + 192, y * 32, 62, 30); } });
-    const glassTex = canvasTex(128, 512, (g, w, h) => { const cols = ['#24408f', '#24408f', '#1b3378', '#8f2638', '#c99a3a']; g.fillStyle = '#0c0f1c'; g.fillRect(0, 0, w, h);
-      for (let y = 0; y < 32; y++) for (let x = 0; x < 6; x++){ g.fillStyle = cols[Math.floor(rnd() * cols.length)]; g.globalAlpha = 0.75 + rnd() * 0.25; g.fillRect(x * 21.3 + 1.5, y * 16 + 1.5, 18.5, 13); } g.globalAlpha = 1; });
-    const roseTex = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#0c0f1c'; g.fillRect(0, 0, w, h); const cols = ['#2a56c8', '#c22e3a', '#e2b33c', '#7a3fb0', '#1f7fbf'];
-      for (let r = 5; r >= 1; r--) for (let k = 0; k < 16; k++){ g.beginPath(); g.moveTo(128, 128); g.arc(128, 128, r * 24, k * Math.PI / 8, (k + 0.86) * Math.PI / 8); g.closePath(); g.fillStyle = cols[(k + r) % cols.length]; g.fill(); } g.beginPath(); g.arc(128, 128, 14, 0, 7); g.fillStyle = '#f2d98a'; g.fill(); });
-    const M = { stone: new T.MeshLambertMaterial({ map: stoneTex, side: T.DoubleSide }), dark: new T.MeshLambertMaterial({ color: 0x8d8371, side: T.DoubleSide }), vault: new T.MeshLambertMaterial({ color: 0xc9bfae, side: T.DoubleSide }),
-      rib: new T.MeshLambertMaterial({ color: 0x9a8f7c }), floor: new T.MeshLambertMaterial({ color: 0x7d7566 }), wood: new T.MeshLambertMaterial({ color: 0x5a3d26 }), soft: new T.MeshLambertMaterial({ color: 0x7a2630 }), plaster: new T.MeshLambertMaterial({ color: 0xd8d2c4, side: T.DoubleSide }),
-      glass: new T.MeshBasicMaterial({ map: glassTex, side: T.DoubleSide }), rose: new T.MeshBasicMaterial({ map: roseTex, side: T.DoubleSide }), pane: new T.MeshBasicMaterial({ color: 0xcfe2ff, side: T.DoubleSide }), body: new T.MeshLambertMaterial({ color: 0x2b3550 }),
-      shaft: new T.MeshBasicMaterial({ color: 0xffe9b8, transparent: true, opacity: 0.07, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide }) };
-    const add = (geo, mat, x, y, z) => { const m = new T.Mesh(geo, mat); m.position.set(x || 0, y || 0, z || 0); room.add(m); return m; };
-    // a wall panel in the y-z plane (u runs along the nave, v up), with pointed openings cut out
-    const lancet = (path, u0, u1, v0, v1) => { const uc = (u0 + u1) / 2, vs = v1 - (u1 - u0) * 0.85; path.moveTo(u0, v0); path.lineTo(u0, Math.max(v0, vs)); path.quadraticCurveTo(u0, v1 - (v1 - Math.max(v0, vs)) * 0.25, uc, v1); path.quadraticCurveTo(u1, v1 - (v1 - Math.max(v0, vs)) * 0.25, u1, Math.max(v0, vs)); path.lineTo(u1, v0); path.closePath(); };
-    function person(x, z){ const g = A.person(M.body); g.position.set(x, 0, z); room.add(g); }
-
-    function rebuild(){
-      while (room.children.length){ const c = room.children.pop(); c.traverse(k => { if (k.geometry) k.geometry.dispose(); }); room.remove(c); }
-      const { H, W, L, G } = S, m = measure(), g = gothic(), glass = G / 100;
-      M.shaft.opacity = 0.05 + 0.08 * glass;
-      amb.intensity = 0.28 + 0.4 * glass; hemi.intensity = 0.25 + 0.35 * glass; sun.intensity = 0.25 + 0.5 * glass;
-      st.scene.fog.near = Math.max(12, L * 0.5); st.scene.fog.far = Math.max(60, L * 2.2 + 30);
-      if (!g){   // an ordinary room: flat ceiling, plain walls, windows on one side
-        add(new T.PlaneGeometry(W, L), S.mat === 'soft' ? M.soft : S.mat === 'pews' ? M.wood : M.floor, 0, 0, -L / 2).rotation.x = -Math.PI / 2;
-        add(new T.PlaneGeometry(W, L), M.plaster, 0, H, -L / 2).rotation.x = Math.PI / 2;
-        [[-W / 2, Math.PI / 2], [W / 2, -Math.PI / 2]].forEach(([x, ry]) => { add(new T.PlaneGeometry(L, H), M.plaster, x, H / 2, -L / 2).rotation.y = ry; });
-        add(new T.PlaneGeometry(W, H), M.plaster, 0, H / 2, -L); add(new T.PlaneGeometry(W, H), M.plaster, 0, H / 2, 0.02);
-        const nw = Math.max(1, Math.round(L / 3)), ww = Math.min(1.8, L / nw * 0.6) * (0.4 + glass), wh = H * 0.45;
-        for (let i = 0; i < nw; i++){ const z = -(i + 0.5) * L / nw; add(new T.PlaneGeometry(ww, wh), M.pane, W / 2 - 0.02, H * 0.55, z).rotation.y = -Math.PI / 2; }
-        if (S.mat !== 'stone'){ add(new T.BoxGeometry(1.5, 0.5, 2), M.soft, -W / 2 + 0.9, 0.25, -L + 1.2); add(new T.BoxGeometry(1.2, 0.75, 0.6), M.wood, W / 2 - 0.8, 0.38, -L * 0.5); }
-        amb.intensity = 0.62; person(0.5, -Math.max(L * 0.75, L - 1.4)); return;
-      }
-      const hs = m.hs, ha = m.ha, aw = m.aw, nb = Math.max(2, Math.round(L / A.clamp(W * 0.62, 2.6, 7.5))), b = L / nb, pr = A.clamp(W * 0.045, 0.25, 0.75);
-      stoneTex.repeat.set(1, 1);
-      // floor
-      add(new T.PlaneGeometry(W + 2 * aw, L), M.floor, 0, 0, -L / 2).rotation.x = -Math.PI / 2;
-      if (S.mat === 'soft') add(new T.PlaneGeometry(W * 0.3, L), M.soft, 0, 0.02, -L / 2).rotation.x = -Math.PI / 2;
-      // nave walls bay by bay: arcade below, a band of small arches, tall windows above
-      const wallShape = new T.Shape(); wallShape.moveTo(0, 0); wallShape.lineTo(b, 0); wallShape.lineTo(b, hs); wallShape.lineTo(0, hs); wallShape.closePath();
-      const ao = new T.Path(); lancet(ao, b * 0.14, b * 0.86, 0, ha); wallShape.holes.push(ao);
-      const t0 = ha + H * 0.045, t1 = ha + H * 0.13; for (let k = 0; k < 3; k++){ const p = new T.Path(), u = b * (0.2 + k * 0.22); lancet(p, u, u + b * 0.16, t0, t1); wallShape.holes.push(p); }
-      const ww = b * (0.22 + 0.5 * glass), w0 = t1 + H * 0.035, w1 = hs - H * 0.015, wo = new T.Path(); lancet(wo, b / 2 - ww / 2, b / 2 + ww / 2, w0, w1); wallShape.holes.push(wo);
-      const wallGeo = new T.ShapeGeometry(wallShape), uv = wallGeo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / 4, uv.getY(i) / 4); uv.needsUpdate = true;
-      const glassGeo = new T.PlaneGeometry(ww, w1 - w0), aisleWin = new T.PlaneGeometry(b * 0.3, ha * 0.5);
-      for (let i = 0; i < nb; i++){
-        const z = -i * b;
-        [-1, 1].forEach(sd => {
-          const wall = add(wallGeo, M.stone, sd * W / 2, 0, z); wall.rotation.y = Math.PI / 2;   // the shape's u axis now runs toward -z
-          add(glassGeo, M.glass, sd * (W / 2 + 0.12), (w0 + w1) / 2, z - b / 2).rotation.y = Math.PI / 2;
-          add(new T.CylinderGeometry(pr, pr * 1.15, hs, 14), M.dark, sd * W / 2, hs / 2, z);
-          add(new T.CylinderGeometry(pr * 1.5, pr * 1.2, pr * 0.9, 14), M.rib, sd * W / 2, ha, z);
-          add(aisleWin, M.glass, sd * (W / 2 + aw - 0.05), ha * 0.55, z - b / 2).rotation.y = Math.PI / 2;
-        });
-        if (glass > 0.2 && i % 2 === 0 && i < nb - 1){   // a sheet of light from a window on the right down to the floor
-          const zc = z - b / 2, fx = -W * 0.22, fz = b * 0.35, q = [W / 2, w1, zc - ww / 2, W / 2, w1, zc + ww / 2, fx, 0, zc + ww / 2 - fz, fx, 0, zc - ww / 2 - fz];
-          const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(q, 3)); sg.setIndex([0, 1, 2, 0, 2, 3]); add(sg, M.shaft);
-        }
-      }
-      add(new T.CylinderGeometry(pr, pr * 1.15, hs, 14), M.dark, -W / 2, hs / 2, -L); add(new T.CylinderGeometry(pr, pr * 1.15, hs, 14), M.dark, W / 2, hs / 2, -L);
-      // aisles: outer walls and flat ceilings
-      [-1, 1].forEach(sd => { const ow = add(new T.PlaneGeometry(L, ha), M.dark, sd * (W / 2 + aw), ha / 2, -L / 2); ow.rotation.y = -sd * Math.PI / 2; add(new T.PlaneGeometry(aw, L), M.dark, sd * (W / 2 + aw / 2), ha, -L / 2).rotation.x = Math.PI / 2; });
-      // the vault: a pointed arch swept along the nave, with a rib at every bay and one along the ridge
-      // half of the arch is a circular arc centered on the opposite springing point (an equilateral pointed arch), stretched in height so that its top is at H
-      const NU = 26, prof = []; for (let k = 0; k <= NU; k++){ const t = k / NU, left = t <= 0.5, th = Math.PI - (Math.PI / 3) * 2 * (left ? t : 1 - t), x = W / 2 + W * Math.cos(th);
-        prof.push([left ? x : -x, hs + (H - hs) * Math.sin(th) / Math.sin(Math.PI / 3)]); }
-      const pos = [], idx = []; for (let j = 0; j <= nb; j++) prof.forEach(p => pos.push(p[0], p[1], -j * b)); for (let j = 0; j < nb; j++) for (let k = 0; k < NU; k++){ const a = j * (NU + 1) + k, c = a + NU + 1; idx.push(a, c, a + 1, a + 1, c, c + 1); }
-      const vg = new T.BufferGeometry(); vg.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); vg.setIndex(idx); vg.computeVertexNormals(); add(vg, M.vault);
-      const curve = new T.CatmullRomCurve3(prof.map(p => new V3(p[0], p[1], 0))), ribGeo = new T.TubeGeometry(curve, 30, A.clamp(W * 0.014, 0.08, 0.24), 6);
-      for (let j = 0; j <= nb; j++) add(ribGeo, M.rib, 0, 0, -j * b);
-      add(new T.BoxGeometry(A.clamp(W * 0.02, 0.1, 0.3), A.clamp(W * 0.02, 0.1, 0.3), L), M.rib, 0, H - 0.05, -L / 2);
-      // east end: a wall under the vault with three lancets and a rose window; west wall behind you
-      const end = new T.Shape(); end.moveTo(prof[0][0], 0); prof.forEach(p => end.lineTo(p[0], p[1])); end.lineTo(prof[NU][0], 0); end.closePath();
-      add(new T.ShapeGeometry(end), M.dark, 0, 0, -L); add(new T.ShapeGeometry(end), M.dark, 0, 0, 0);   // the west wall closes the room right behind you
-      const lw = W * 0.16, lh = hs * 0.62; [-1, 0, 1].forEach(k => add(new T.PlaneGeometry(lw, lh * (k === 0 ? 1.12 : 1)), M.glass, k * W * 0.26, lh * (k === 0 ? 0.56 : 0.5) + H * 0.06, -L + 0.06));
-      add(new T.CircleGeometry(Math.min(W * 0.26, (H - hs) * 0.42 + W * 0.1), 40), M.rose, 0, hs + (H - hs) * 0.18, -L + 0.07);
-      [-1, 1].forEach(sd => { add(new T.PlaneGeometry(aw, ha), M.dark, sd * (W / 2 + aw / 2), ha / 2, -L); add(new T.PlaneGeometry(aw, ha), M.dark, sd * (W / 2 + aw / 2), ha / 2, 0); });
-      // pews and a person for scale
-      if (S.mat !== 'stone'){ const rows = Math.min(26, Math.floor(L * 0.6 / 1.1)), pw = W * 0.3; for (let r = 0; r < rows; r++) [-1, 1].forEach(sd => add(new T.BoxGeometry(pw, 0.9, 0.12), S.mat === 'soft' ? M.soft : M.wood, sd * (W * 0.1 + pw / 2), 0.45, -5 - r * 1.1)); }
-      person(0.9, -Math.min(L * 0.3, 12)); person(-W * 0.3, -Math.min(L * 0.7, 40));
+    const host = $('#chStage'), box = document.createElement('div'); box.className = 'ch-view'; host.insertBefore(box, host.firstChild);
+    const imgs = {}, inset = document.createElement('canvas'), big = document.createElement('canvas'), hint = $('.hint', host);
+    inset.className = 'ch-inset'; big.className = 'ch-big'; box.append(big, inset);
+    const photo = k => { if (!imgs[k]){ const im = document.createElement('img'); im.alt = ''; im.decoding = 'async'; im.src = A.media(PHOTO[k]); im.className = 'ch-photo'; box.insertBefore(im, big); imgs[k] = im; } return imgs[k]; };
+    const fit = cv => { const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1), w = Math.max(10, Math.round(r.width * d)), h = Math.max(10, Math.round(r.height * d)); if (cv.width !== w || cv.height !== h){ cv.width = w; cv.height = h; } const g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); return { g, w, h, d }; };
+    /* the cross-section of a room of height H and width W, with x across and y up, in meters, through a mapping m */
+    function shape(g, H, W, m, aisles){
+      const a = W / 2, gothic = H >= 6, rise = gothic ? Math.min(1.2 * a, 0.5 * H) : 0, hs = H - rise;
+      g.beginPath();
+      if (aisles){ const ah = Math.min(0.48 * H, hs), aw = 0.55 * W; g.moveTo(...m(-a - aw, 0)); g.lineTo(...m(-a - aw, ah)); g.lineTo(...m(-a, ah)); }
+      else g.moveTo(...m(-a, 0));
+      g.lineTo(...m(-a, hs));
+      if (gothic && rise > a){   // a pointed arch: each half is a circle centered on the far side of the axis, at the springing line
+        const c = (rise * rise - a * a) / (2 * a), R = a + c, th = Math.atan2(rise, -c), N = 28, pt = i => { const f = Math.PI + (th - Math.PI) * i / N; return [c + R * Math.cos(f), hs + R * Math.sin(f)]; };
+        for (let i = 1; i <= N; i++) g.lineTo(...m(...pt(i)));
+        for (let i = N - 1; i >= 0; i--){ const [x, y] = pt(i); g.lineTo(...m(-x, y)); } }
+      else if (gothic){ for (let i = 1; i <= 28; i++){ const t = Math.PI - Math.PI * i / 28; g.lineTo(...m(a * Math.cos(t), hs + rise * Math.sin(t))); } }   // a low, rounded vault
+      else g.lineTo(...m(a, hs));
+      g.lineTo(...m(a, hs));
+      if (aisles){ const ah = Math.min(0.48 * H, hs), aw = 0.55 * W; g.lineTo(...m(a, ah)); g.lineTo(...m(a + aw, ah)); g.lineTo(...m(a + aw, 0)); }
+      else g.lineTo(...m(a, 0));
     }
-    // look around by dragging
-    let yaw = 0, pitch = 0.1, camZ = -1.2, flip = false; const pts = new Map();
-    const aim = () => { st.cam.position.set(0, EYE, camZ); const cp = Math.cos(pitch), h = yaw + (flip ? Math.PI : 0); st.cam.lookAt(Math.sin(h) * cp * 50, EYE + Math.sin(pitch) * 50, camZ - Math.cos(h) * cp * 50); st.poke(); };
-    st.cv.addEventListener('pointerdown', e => { pts.set(e.pointerId, [e.clientX, e.clientY]); try { st.cv.setPointerCapture(e.pointerId); } catch (x){ /* synthetic */ } });
-    st.cv.addEventListener('pointermove', e => { const p = pts.get(e.pointerId); if (!p) return; yaw = A.clamp(yaw - (e.clientX - p[0]) * 0.005, -1.6, 1.6); pitch = A.clamp(pitch + (e.clientY - p[1]) * 0.005, -0.5, 1.5); pts.set(e.pointerId, [e.clientX, e.clientY]); aim(); });
-    ['pointerup', 'pointercancel'].forEach(n => st.cv.addEventListener(n, e => pts.delete(e.pointerId)));
-    st.cv.addEventListener('keydown', e => { const k = e.key; if (k === 'ArrowLeft') yaw -= 0.1; else if (k === 'ArrowRight') yaw += 0.1; else if (k === 'ArrowUp') pitch += 0.08; else if (k === 'ArrowDown') pitch -= 0.08; else return; e.preventDefault(); yaw = A.clamp(yaw, -1.6, 1.6); pitch = A.clamp(pitch, -0.5, 1.5); aim(); });
-    let goal = null;
-    const look = v => { goal = v; st.poke(); };
-    st.onFrame(dt => { if (!goal) return false; const k = A.reduced ? 1 : Math.min(1, dt * 4); yaw += (goal.yaw - yaw) * k; pitch += (goal.pitch - pitch) * k; if (goal.flip != null && goal.flip !== flip){ flip = goal.flip; camZ = flip ? -S.L + 1.5 : -1.2; }
-      aim(); if (Math.abs(goal.yaw - yaw) + Math.abs(goal.pitch - pitch) < 0.004) goal = null; return true; });
-    const fit = () => { st.cam.fov = S.H < 6 ? 78 : 70; st.cam.updateProjectionMatrix(); camZ = flip ? -S.L + 1.5 : -Math.min(1.2, S.L * 0.15); aim(); };
-    rebuild(); fit();
-    return { st, rebuild: () => { rebuild(); fit(); }, look };
+    function person(g, m, x, k){   // a standing figure 1.7 m tall
+      const [fx, fy] = m(x, 0), [, hy] = m(x, 1.7), hgt = fy - hy, w = hgt * 0.26;
+      g.beginPath(); g.arc(fx, hy + hgt * 0.07, hgt * 0.07, 0, 6.283); g.fill();
+      g.beginPath(); g.moveTo(fx - w / 2, hy + hgt * 0.17); g.lineTo(fx + w / 2, hy + hgt * 0.17); g.lineTo(fx + w * 0.36, hy + hgt * 0.56); g.lineTo(fx + w * 0.22, fy); g.lineTo(fx + w * 0.04, fy); g.lineTo(fx, hy + hgt * 0.6); g.lineTo(fx - w * 0.04, fy); g.lineTo(fx - w * 0.22, fy); g.lineTo(fx - w * 0.36, hy + hgt * 0.56); g.closePath(); g.fill();
+    }
+    const INK = '#2b2721', PAPER = '#f4f0e6';
+    function drawInset(){   // fixed scale, so a bedroom is small and Beauvais nearly fills it; Beauvais is the faint outline behind
+      const { g, w, h } = fit(inset), pad = 14 * (w / 220), sc = Math.min((w - 2 * pad) / 34, (h - 2 * pad - 16) / 50), cx = w / 2, by = h - pad - 14, m = (x, y) => [cx + x * sc, by - y * sc];
+      g.fillStyle = 'rgba(244,240,230,0.94)'; g.fillRect(0, 0, w, h);
+      shape(g, 46.7, 15, m, true); g.strokeStyle = 'rgba(43,39,33,0.22)'; g.lineWidth = 1; g.setLineDash([3, 3]); g.stroke(); g.setLineDash([]);
+      shape(g, S.H, S.W, m, S.H >= 6); g.fillStyle = 'rgba(160,120,60,0.14)'; g.fill(); g.strokeStyle = INK; g.lineWidth = 1.6; g.stroke();
+      g.strokeStyle = INK; g.lineWidth = 1; g.beginPath(); g.moveTo(pad * 0.6, by); g.lineTo(w - pad * 0.6, by); g.stroke();
+      g.fillStyle = INK; person(g, m, -S.W / 2 + Math.min(2.2, S.W * 0.25));
+      g.font = `600 ${Math.round(11 * w / 220)}px Inter, sans-serif`; g.textAlign = 'left'; g.fillText('Section to scale', pad * 0.6, pad + 2);
+      g.font = `500 ${Math.round(10 * w / 220)}px Inter, sans-serif`; g.fillStyle = 'rgba(43,39,33,0.6)'; g.textAlign = 'right'; g.fillText('dashed: 47 m', w - pad * 0.6, pad + 2);
+    }
+    function drawBig(){   // your own room: a measured drawing that fills the stage
+      const { g, w, h, d } = fit(big), pad = 56 * d, span = Math.max(S.W * (S.H >= 6 ? 2.1 : 1) + 4, 8), sc = Math.min((w - 2 * pad) / span, (h - 2 * pad) / (S.H + 2)), cx = w / 2, by = h - pad, m = (x, y) => [cx + x * sc, by - y * sc];
+      g.fillStyle = PAPER; g.fillRect(0, 0, w, h);
+      g.strokeStyle = 'rgba(43,39,33,0.1)'; g.lineWidth = 1; g.font = `500 ${12 * d}px Inter, sans-serif`; g.fillStyle = 'rgba(43,39,33,0.45)'; g.textAlign = 'left';
+      const stepM = S.H > 25 ? 10 : S.H > 8 ? 5 : 1; for (let y = stepM; y <= S.H + 1; y += stepM){ const [, yy] = m(0, y); g.beginPath(); g.moveTo(pad * 0.4, yy); g.lineTo(w - pad * 0.4, yy); g.stroke(); g.fillText(y + ' m', pad * 0.4, yy - 4 * d); }
+      shape(g, S.H, S.W, m, S.H >= 6); g.fillStyle = 'rgba(160,120,60,0.1)'; g.fill(); g.strokeStyle = INK; g.lineWidth = 2 * d; g.stroke();
+      g.lineWidth = 1.2 * d; g.beginPath(); g.moveTo(pad * 0.4, by); g.lineTo(w - pad * 0.4, by); g.stroke();
+      const [rx] = m(S.W / 2, 0), [, ty] = m(0, S.H), [lx] = m(-S.W / 2, 0), dx = rx + (S.H >= 6 ? S.W * 0.55 * sc : 0) + 22 * d;   // dimension lines
+      g.strokeStyle = INK; g.fillStyle = INK; g.lineWidth = 1 * d; g.beginPath(); g.moveTo(dx, by); g.lineTo(dx, ty); g.moveTo(dx - 5 * d, by); g.lineTo(dx + 5 * d, by); g.moveTo(dx - 5 * d, ty); g.lineTo(dx + 5 * d, ty); g.stroke();
+      g.font = `600 ${15 * d}px Inter, sans-serif`; g.textAlign = 'left'; g.fillText(S.H.toFixed(1) + ' m', dx + 8 * d, (by + ty) / 2 + 5 * d);
+      const wy = by + 26 * d; g.beginPath(); g.moveTo(lx, wy); g.lineTo(rx, wy); g.moveTo(lx, wy - 5 * d); g.lineTo(lx, wy + 5 * d); g.moveTo(rx, wy - 5 * d); g.lineTo(rx, wy + 5 * d); g.stroke();
+      g.textAlign = 'center'; g.fillText(S.W.toFixed(1) + ' m wide', (lx + rx) / 2, wy + 20 * d);
+      g.fillStyle = INK; person(g, m, -S.W / 2 + Math.min(2.2, S.W * 0.25));
+      g.font = `600 ${13 * d}px Inter, sans-serif`; g.textAlign = 'left'; g.fillStyle = 'rgba(43,39,33,0.7)'; g.fillText('Your room in section, to scale, with a person 1.7 m tall', pad * 0.4, pad * 0.55);
+    }
+    function rebuild(){
+      const k = S.pre && PHOTO[S.pre] ? S.pre : null;
+      if (k) photo(k); Object.entries(imgs).forEach(([kk, im]) => im.classList.toggle('on', kk === k));
+      box.classList.toggle('own', !k);
+      if (k){ drawInset(); if (hint) hint.textContent = CAP[k] + ' · AI-generated, seen from the entrance with one person ahead for scale'; }
+      else { drawBig(); if (hint) hint.textContent = 'Your own room, drawn to scale from the numbers'; }
+    }
+    window.addEventListener('resize', () => { if (!$('#sChurch') || !$('#sChurch').hidden) rebuild(); });
+    rebuild();
+    return { rebuild, look(){} };
   }
-  function changed(){ renderRead(); if (!R3) return; clearTimeout(rebuildT); rebuildT = setTimeout(() => { try { R3.rebuild(); } catch (e){ A.fail('cathedral rebuild', e); } }, 60); }
-  function setPre(id){ const p = PRE.find(x => x.id === id); if (!p) return; Object.assign(S, { H: p.H, W: p.W, L: p.L, G: p.G, mat: p.mat, pre: id }); $('#chH').value = S.H; $('#chW').value = S.W; $('#chL').value = S.L; $('#chG').value = S.G; changed(); if (R3) R3.look({ yaw: 0, pitch: S.H > 6 ? 0.32 : 0.05, flip: false }); }
+
+  function changed(){ renderRead(); if (!R3) return; clearTimeout(rebuildT); rebuildT = setTimeout(() => { try { R3.rebuild(); } catch (e){ A.fail('cathedral rebuild', e); } }, 30); }
+  function setPre(id){ const p = PRE.find(x => x.id === id); if (!p) return; Object.assign(S, { H: p.H, W: p.W, L: p.L, G: p.G, mat: p.mat, pre: id }); $('#chH').value = S.H; $('#chW').value = S.W; $('#chL').value = S.L; $('#chG').value = S.G; changed(); }
 
   const CARDS = [
     ['How the brain reads the room', 'Scene areas code the shape of a space before you name it. Patterns of activity in the parahippocampal place area separate open scenes from closed ones, whatever kind of place they show {kravitz2011,park2011}. A nave is “open” upward as well as forward.'],
@@ -17689,11 +17661,9 @@ window.AWE.atlanta = [
     $('#chPre').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) setPre(b.dataset.p); });
     [['chH', 'H'], ['chW', 'W'], ['chL', 'L'], ['chG', 'G']].forEach(([id, k]) => $('#' + id).addEventListener('input', e => { S[k] = +e.target.value; S.pre = ''; changed(); }));
     $('#chMat').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b){ S.mat = b.dataset.m; changed(); } });
-    $('#chLook').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b || !R3) return; R3.look(b.dataset.l === 'up' ? { yaw: 0, pitch: 1.35, flip: false } : b.dataset.l === 'back' ? { yaw: 0, pitch: 0.3, flip: true } : { yaw: 0, pitch: gothic() ? 0.32 : 0.05, flip: false }); });
     $('#chClap').addEventListener('click', () => play('clap')); $('#chOrgan').addEventListener('click', () => play('organ'));
     renderRead();
-    if (A.no3d){ $('#chStage').insertAdjacentHTML('beforeend', '<div class="nogl">The 3D library did not load, so the room cannot be drawn. The numbers and the sound still work.</div>'); return; }
-    try { R3 = build(); if (R3) R3.look({ yaw: 0, pitch: 0.32, flip: false }); } catch (e){ A.fail('cathedral 3D', e); }
+    try { R3 = build(); } catch (e){ A.fail('cathedral pictures', e); }
   }
   A.space = A.space || {}; A.space.church = { init, setPre, measure, audioTest, state: () => Object.assign({}, S) };
 })();
@@ -17729,19 +17699,29 @@ window.AWE.atlanta = [
   A.horizon = horizon;
   const nice = v => v >= 100 ? Math.round(v).toLocaleString('en-US') : v >= 10 ? v.toFixed(0) : v.toFixed(1);
   const hTxt = h => h < 1000 ? (h < 10 ? h.toFixed(1) : Math.round(h)) + ' m' : (h / 1000 < 10 ? (h / 1000).toFixed(1) : Math.round(h / 1000).toLocaleString('en-US')) + ' km';
+  /* the same kind of view, the sea horizon, photographed from each preset height (AI-generated illustrations) */
+  const VIEWS = [[1.7, 'hz_1', 'from a beach'], [30, 'hz_30', 'from a lighthouse'], [300, 'hz_300', 'from a tall tower'], [3000, 'hz_3000', 'from a mountain top'], [11000, 'hz_11k', 'from an airliner'], [100000, 'hz_100k', 'from the edge of space'], [400000, 'hz_400k', 'from a space station']];
+  let hzImgs = null;
+  function hzView(h){
+    const box = $('#scHz');
+    if (!hzImgs){ box.innerHTML = '<div class="s-hzview"></div><div class="s-hzdia"></div><span class="s-hzcap"></span>'; hzImgs = VIEWS.map(([, n]) => { const im = document.createElement('img'); im.alt = ''; im.decoding = 'async'; im.src = A.media(n); im.className = 's-hzimg'; $('.s-hzview', box).appendChild(im); return im; }); }
+    let k = 0; VIEWS.forEach((v, i) => { if (Math.abs(Math.log10(v[0] / h)) < Math.abs(Math.log10(VIEWS[k][0] / h))) k = i; });
+    hzImgs.forEach((im, i) => im.classList.toggle('on', i === k));
+    $('.s-hzcap', box).textContent = 'The view ' + VIEWS[k][2] + ', about ' + hTxt(VIEWS[k][0]) + ' up · AI-generated';
+  }
   function renderHz(){
-    const h = hOf(+$('#scH').value), z = horizon(h);
+    const h = hOf(+$('#scH').value), z = horizon(h); hzView(h);
     // a schematic: the curve of the Earth is drawn far too strong at low heights, so the geometry stays visible
     const a = A.clamp(Math.pow(z.dip / 19.6, 0.36), 0.12, 1) * 0.62, Rv = 330, cx = 320, cy = 168 + Rv, ex = cx, ey = cy - Rv - 26 - 96 * Math.pow(z.dip / 19.6, 0.5);
     const hx = cx + Rv * Math.sin(a), hy = cy - Rv * Math.cos(a), hx2 = cx - Rv * Math.sin(a);
-    $('#scHz').innerHTML = `<svg viewBox="0 0 640 300" role="img" aria-label="Diagram: an eye above the curved Earth, with sight lines touching the surface at the horizon."><defs><radialGradient id="hzE" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#2a4d86"/><stop offset="1" stop-color="#0d1a36"/></radialGradient></defs>`
+    $('#scHz .s-hzdia').innerHTML = `<svg viewBox="0 0 640 300" role="img" aria-label="Diagram: an eye above the curved Earth, with sight lines touching the surface at the horizon."><defs><radialGradient id="hzE" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#2a4d86"/><stop offset="1" stop-color="#0d1a36"/></radialGradient></defs>`
       + `<circle cx="${cx}" cy="${cy}" r="${Rv}" fill="url(#hzE)" stroke="#5f86c6" stroke-width="1.5"/>`
       + `<path d="M${hx2},${hy} A${Rv},${Rv} 0 0 1 ${hx},${hy}" fill="none" stroke="#ffc247" stroke-width="5" stroke-linecap="round"/>`
       + `<line x1="${ex}" y1="${ey}" x2="${hx}" y2="${hy}" stroke="#ffe08a" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="${ex}" y1="${ey}" x2="${hx2}" y2="${hy}" stroke="#ffe08a" stroke-width="1.5" stroke-dasharray="5 4"/>`
       + `<line x1="${ex}" y1="${ey}" x2="${ex}" y2="${cy - Rv}" stroke="#97a2b8" stroke-width="1.2"/><circle cx="${ex}" cy="${ey}" r="5.5" fill="#fff"/><circle cx="${hx}" cy="${hy}" r="4" fill="#ffc247"/><circle cx="${hx2}" cy="${hy}" r="4" fill="#ffc247"/>`
-      + `<text x="${ex + 12}" y="${ey + 4}" fill="#e8ecf6" font-size="13" font-weight="600">eye at ${esc(hTxt(h))}</text>`
-      + `<text x="${Math.min(hx + 10, 520)}" y="${hy - 8}" fill="#ffc247" font-size="13" font-weight="600">horizon: ${nice(z.d)} km</text>`
-      + `<text x="320" y="286" fill="#97a2b8" font-size="11.5" text-anchor="middle">not to scale: the yellow arc is the ground you can see</text></svg>`;
+      + `<text x="${ex + 12}" y="${ey + 5}" fill="#e8ecf6" font-size="26" font-weight="600">eye at ${esc(hTxt(h))}</text>`
+      + `<text x="${Math.min(hx + 10, 440)}" y="${hy - 8}" fill="#ffc247" font-size="26" font-weight="600">horizon: ${nice(z.d)} km</text>`
+      + `<text x="320" y="290" fill="#97a2b8" font-size="21" text-anchor="middle">not to scale: the yellow arc is the ground you can see</text></svg>`;
     $('#scHo').textContent = hTxt(h);
     $('#scRead').innerHTML = `<dt>Distance to the horizon</dt><dd>${nice(z.d)} km</dd><dt>Ground in view, in a full turn</dt><dd>${z.cap >= 1e6 ? (z.cap / 1e6).toFixed(1) + ' million' : nice(z.cap)} km²<small>${z.share < 0.0001 ? 'a dot on the globe' : (z.share * 100).toFixed(z.share < 0.01 ? 2 : 1) + '% of the Earth’s surface'}</small></dd>`
       + `<dt>The horizon sits below eye level by</dt><dd>${z.dip < 1 ? z.dip.toFixed(2) : z.dip.toFixed(1)}°<small>${z.dip < 0.5 ? 'too little to notice' : z.dip < 4 ? 'the edge of the world begins to curve' : 'the Earth is a ball below you'}</small></dd>`;
@@ -17776,13 +17756,14 @@ window.AWE.atlanta = [
   A.isovist = (name, x, y) => { const v = cast(PLANS[name].walls, x, y, 720); return { area: v.area, far: v.far }; };
   function drawIso(){
     const cv = $('#scIso'), g = cv.getContext('2d'), P = PLANS[plan], k = cv.width / 64, v = cast(P.walls, eye[0], eye[1], 900);
-    g.fillStyle = '#070b16'; g.fillRect(0, 0, cv.width, cv.height);
-    const gr = g.createRadialGradient(eye[0] * k, eye[1] * k, 2, eye[0] * k, eye[1] * k, Math.max(40, v.far * k));
-    gr.addColorStop(0, 'rgba(255,214,120,0.85)'); gr.addColorStop(1, 'rgba(255,170,80,0.22)');
-    g.beginPath(); v.pts.forEach((p, i) => i ? g.lineTo(p[0] * k, p[1] * k) : g.moveTo(p[0] * k, p[1] * k)); g.closePath(); g.fillStyle = gr; g.fill();
-    g.strokeStyle = '#c9d3ea'; g.lineWidth = 2.2; g.lineCap = 'round'; g.beginPath(); P.walls.forEach(([x1, y1, x2, y2]) => { g.moveTo(x1 * k, y1 * k); g.lineTo(x2 * k, y2 * k); }); g.stroke();
-    g.beginPath(); g.arc(eye[0] * k, eye[1] * k, 6, 0, 7); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = '#070b16'; g.lineWidth = 2; g.stroke();
-    g.fillStyle = '#97a2b8'; g.font = '12px Inter, system-ui, sans-serif'; g.fillText('10 m', 4 * k, 38.4 * k); g.strokeStyle = '#97a2b8'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(4 * k, 37 * k); g.lineTo(14 * k, 37 * k); g.stroke();
+    const INK = '#2b2721'; g.fillStyle = '#f4f0e6'; g.fillRect(0, 0, cv.width, cv.height);
+    g.strokeStyle = 'rgba(43,39,33,0.07)'; g.lineWidth = 1; g.beginPath(); for (let x = 0; x <= 64; x += 2){ g.moveTo(x * k, 0); g.lineTo(x * k, cv.height); } for (let y = 0; y <= 40; y += 2){ g.moveTo(0, y * k); g.lineTo(cv.width, y * k); } g.stroke();   // a 2 m drafting grid
+    g.beginPath(); v.pts.forEach((p, i) => i ? g.lineTo(p[0] * k, p[1] * k) : g.moveTo(p[0] * k, p[1] * k)); g.closePath();
+    const gr = g.createRadialGradient(eye[0] * k, eye[1] * k, 2, eye[0] * k, eye[1] * k, Math.max(40, v.far * k)); gr.addColorStop(0, 'rgba(214,146,52,0.5)'); gr.addColorStop(1, 'rgba(214,146,52,0.16)');
+    g.fillStyle = gr; g.fill(); g.strokeStyle = 'rgba(180,110,30,0.75)'; g.lineWidth = 1.2; g.stroke();
+    g.strokeStyle = INK; g.lineWidth = Math.max(3, 0.55 * k); g.lineCap = 'square'; g.beginPath(); P.walls.forEach(([x1, y1, x2, y2]) => { g.moveTo(x1 * k, y1 * k); g.lineTo(x2 * k, y2 * k); }); g.stroke();   // walls and piers in solid ink
+    g.beginPath(); g.arc(eye[0] * k, eye[1] * k, 7, 0, 7); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = INK; g.lineWidth = 2.5; g.stroke(); g.beginPath(); g.arc(eye[0] * k, eye[1] * k, 2.5, 0, 7); g.fillStyle = INK; g.fill();
+    g.fillStyle = INK; g.font = '600 14px Inter, system-ui, sans-serif'; g.fillText('10 m', 4 * k, 38.6 * k); g.lineWidth = 2; g.lineCap = 'butt'; g.beginPath(); g.moveTo(4 * k, 37 * k); g.lineTo(14 * k, 37 * k); g.moveTo(4 * k, 36.5 * k); g.lineTo(4 * k, 37.5 * k); g.moveTo(14 * k, 36.5 * k); g.lineTo(14 * k, 37.5 * k); g.stroke();
     const floor = 60 * 28;
     $('#scIsoRead').innerHTML = `<dt>Area you can see</dt><dd>${Math.round(v.area).toLocaleString('en-US')} m²<small>${Math.round(v.area / floor * 100)}% of this floor</small></dd><dt>Longest line of sight</dt><dd>${v.far.toFixed(0)} m</dd>`
       + `<dt>What to try</dt><dd style="font-weight:400; text-align:left; grid-column:1/-1">${esc(P.tip)}</dd>`;
@@ -17844,15 +17825,105 @@ window.AWE.atlanta = [
     if (!out) for (let i = 0; i < seen.length; i++) seen[i] = 0;
     return { count, far: far * CELL / 1000, fx, fy };
   }
+  /* ---- the map: drawn once at full resolution like a printed relief map (hypsometric tint, multidirectional hillshade,
+     contours every 50 m, a river in the valley), then only the viewshed layer and the marker are redrawn on each move ---- */
+  const W = 1350, H = Math.round(W * NY / NX), PXM = NX * CELL / W;   // canvas pixels; meters per pixel
+  const TINT = [[150, [196, 210, 182]], [400, [214, 222, 194]], [700, [230, 228, 204]], [1000, [236, 228, 208]], [1300, [232, 226, 216]], [1600, [240, 238, 234]], [2600, [252, 252, 250]]];
+  const tint = h => { if (h <= TINT[0][0]) return TINT[0][1]; for (let i = 1; i < TINT.length; i++) if (h <= TINT[i][0]){ const a = TINT[i - 1], b = TINT[i], k = (h - a[0]) / (b[0] - a[0]); return a[1].map((v, j) => v + (b[1][j] - v) * k); } return TINT[TINT.length - 1][1]; };
+  const hAt = (fx, fy) => { fx = A.clamp(fx, 0, NX - 1.001); fy = A.clamp(fy, 0, NY - 1.001); const ix = fx | 0, iy = fy | 0, tx = fx - ix, ty = fy - iy, k = iy * NX + ix; return (Hm[k] * (1 - tx) + Hm[k + 1] * tx) * (1 - ty) + (Hm[k + NX] * (1 - tx) + Hm[k + NX + 1] * tx) * ty; };
+  /* the same heights with smooth (Catmull-Rom) interpolation, for the shading only: straight-line interpolation leaves facets */
+  const cr = (p0, p1, p2, p3, t) => p1 + 0.5 * t * (p2 - p0 + t * (2 * p0 - 5 * p1 + 4 * p2 - p3 + t * (3 * (p1 - p2) + p3 - p0)));
+  const hAtC = (fx, fy) => { fx = A.clamp(fx, 0, NX - 1.001); fy = A.clamp(fy, 0, NY - 1.001); const ix = fx | 0, iy = fy | 0, tx = fx - ix, ty = fy - iy, at = (x, y) => Hm[A.clamp(y, 0, NY - 1) * NX + A.clamp(x, 0, NX - 1)], row = j => cr(at(ix - 1, j), at(ix, j), at(ix + 1, j), at(ix + 2, j), tx); return cr(row(iy - 1), row(iy), row(iy + 1), row(iy + 2), ty); };
+  const riverY = x => 96 + 9 * Math.sin(x / 23 + 1);   // the valley axis used by terrain()
+  /* marching squares: the line where a grid field crosses a level, as segments in canvas pixels */
+  function iso(field, level, path){
+    const sx = W / NX, sy = H / NY, P = (x, y) => [(x + 0.5) * sx, (y + 0.5) * sy];
+    for (let y = 0; y < NY - 1; y++) for (let x = 0; x < NX - 1; x++){
+      const a = field[y * NX + x], b = field[y * NX + x + 1], c = field[(y + 1) * NX + x + 1], d = field[(y + 1) * NX + x];
+      const m = (a > level) | (b > level) << 1 | (c > level) << 2 | (d > level) << 3; if (m === 0 || m === 15) continue;
+      const e = [P(x + (level - a) / (b - a), y), P(x + 1, y + (level - b) / (c - b)), P(x + (level - d) / (c - d), y + 1), P(x, y + (level - a) / (d - a))];
+      const S = [[], [3, 0], [0, 1], [3, 1], [1, 2], [3, 0, 1, 2], [0, 2], [3, 2], [2, 3], [0, 2], [0, 1, 2, 3], [1, 2], [1, 3], [0, 1], [3, 0], []][m];
+      for (let i = 0; i < S.length; i += 2){ path.moveTo(...e[S[i]]); path.lineTo(...e[S[i + 1]]); }
+    }
+  }
+  let baseCv = null, hatch = null, maskCv = null, overCv = null, peak = null;
+  function baseMap(){
+    baseCv = Object.assign(document.createElement('canvas'), { width: W, height: H }); const b = baseCv.getContext('2d'), img = b.createImageData(W, H), d = img.data;
+    const E = new Float32Array(W * H); let s = 7;
+    const hash = (x, y) => { let h = (x * 374761393 + y * 668265263 + s) | 0; h = (h ^ (h >>> 13)) * 1274126177; return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+    const vn = (x, y) => { const ix = Math.floor(x), iy = Math.floor(y), tx = x - ix, ty = y - iy, u = tx * tx * (3 - 2 * tx), v = ty * ty * (3 - 2 * ty); return (hash(ix, iy) * (1 - u) + hash(ix + 1, iy) * u) * (1 - v) + (hash(ix, iy + 1) * (1 - u) + hash(ix + 1, iy + 1) * u) * v; };
+    for (let py = 0; py < H; py++) for (let px = 0; px < W; px++){   // the grid heights, smoothly interpolated, with a little fine texture (drawing only)
+      const fx = (px + 0.5) / W * NX - 0.5, fy = (py + 0.5) / H * NY - 0.5;
+      E[py * W + px] = hAtC(fx, fy) + 8 * (vn(px / 26, py / 26) - 0.5) + 3 * (vn(px / 9, py / 9) - 0.5);
+    }
+    const LIGHT = [[315, 0.55], [270, 0.2], [0, 0.15], [225, 0.1]].map(([az, w]) => [az * Math.PI / 180, w]), ZEN = 48 * Math.PI / 180, Z = 2.4;
+    for (let py = 0; py < H; py++) for (let px = 0; px < W; px++){
+      const k = py * W + px, l = E[py * W + Math.max(0, px - 1)], r = E[py * W + Math.min(W - 1, px + 1)], u = E[Math.max(0, py - 1) * W + px], dn = E[Math.min(H - 1, py + 1) * W + px];
+      const dzdx = (r - l) / (2 * PXM) * Z, dzdy = (dn - u) / (2 * PXM) * Z, slope = Math.atan(Math.hypot(dzdx, dzdy)), aspect = Math.atan2(dzdy, -dzdx);
+      let sh = 0; for (const [az, w] of LIGHT){ const azm = Math.PI / 2 - az; sh += w * Math.max(0, Math.cos(ZEN) * Math.cos(slope) + Math.sin(ZEN) * Math.sin(slope) * Math.cos(azm - aspect)); }
+      const c = tint(E[k]), f = 0.42 + 0.78 * sh;
+      d[k * 4] = Math.min(255, c[0] * f); d[k * 4 + 1] = Math.min(255, c[1] * f); d[k * 4 + 2] = Math.min(255, c[2] * f); d[k * 4 + 3] = 255;
+    }
+    b.putImageData(img, 0, 0);
+    const sx = W / NX, sy = H / NY;
+    for (const [step, lw, al] of [[50, 0.7, 0.2], [250, 1.2, 0.42]]){   // contours: every 50 m, index contours every 250 m
+      b.beginPath(); for (let lv = step; lv < 2800; lv += step) if (step === 250 || lv % 250) iso(Hm, lv, b); b.strokeStyle = `rgba(120,92,64,${al})`; b.lineWidth = lw; b.stroke();
+    }
+    b.beginPath(); for (let x = 0; x <= NX; x += 0.5){ const y = riverY(x); x ? b.lineTo(x * sx, (y + 0.5) * sy) : b.moveTo(0, (y + 0.5) * sy); }   // the river along the valley floor
+    b.strokeStyle = 'rgba(74,116,150,0.95)'; b.lineWidth = 2.6; b.lineCap = 'round'; b.stroke(); b.strokeStyle = 'rgba(150,188,214,0.9)'; b.lineWidth = 1; b.stroke();
+    let best = -1; for (let i = 0; i < Hm.length; i++) if (Hm[i] > best){ best = Hm[i]; peak = [i % NX, (i / NX) | 0, Hm[i]]; }   // the highest summit, labeled like a spot height
+    const hx = (peak[0] + 0.5) * sx, hy = (peak[1] + 0.5) * sy; b.fillStyle = '#3a2c20'; b.beginPath(); b.moveTo(hx, hy - 6); b.lineTo(hx + 5.5, hy + 4); b.lineTo(hx - 5.5, hy + 4); b.closePath(); b.fill();
+    b.font = '600 20px Inter, sans-serif'; b.textAlign = 'left'; b.lineWidth = 4; b.strokeStyle = 'rgba(250,247,240,0.8)'; const lab = Math.round(peak[2]).toLocaleString('en-US') + ' m'; b.strokeText(lab, hx + 9, hy + 4); b.fillText(lab, hx + 9, hy + 4);
+    maskCv = Object.assign(document.createElement('canvas'), { width: NX, height: NY }); overCv = Object.assign(document.createElement('canvas'), { width: W, height: H });
+    hatch = (() => { const p = Object.assign(document.createElement('canvas'), { width: 10, height: 10 }), q = p.getContext('2d'); q.fillStyle = 'rgba(40,52,86,0.46)'; q.fillRect(0, 0, 10, 10); return overCv.getContext('2d').createPattern(p, 'repeat'); })();   // hidden ground: a dark wash with fine hatching
+  }
+  function furniture(){   // scale bar and north arrow
+    const km = 1000 / PXM, x0 = W - km * 10 - 52, y0 = H - 30;   // bottom right, clear of the marker's usual area
+    g.fillStyle = 'rgba(250,247,240,0.88)'; g.fillRect(x0 - 14, y0 - 34, km * 10 + 58, 54);
+    for (let i = 0; i < 4; i++){ g.fillStyle = i % 2 ? '#fff' : '#22252f'; g.fillRect(x0 + i * km * 2.5, y0, km * 2.5, 6); } g.strokeStyle = '#22252f'; g.lineWidth = 1; g.strokeRect(x0, y0, km * 10, 6);
+    g.fillStyle = '#22252f'; g.font = '600 19px Inter, sans-serif'; g.textAlign = 'center'; ['0', '5', '10 km'].forEach((t, i) => g.fillText(t, x0 + i * km * 5 + (i === 2 ? 14 : 0), y0 - 10));
+    const nx = W - 46, ny = 50; g.fillStyle = 'rgba(250,247,240,0.88)'; g.beginPath(); g.arc(nx, ny, 32, 0, 6.283); g.fill();
+    g.fillStyle = '#22252f'; g.beginPath(); g.moveTo(nx, ny - 24); g.lineTo(nx + 8, ny + 4); g.lineTo(nx, ny - 1); g.closePath(); g.fill(); g.strokeStyle = '#22252f'; g.lineWidth = 1.4; g.beginPath(); g.moveTo(nx, ny - 24); g.lineTo(nx - 8, ny + 4); g.lineTo(nx, ny - 1); g.closePath(); g.stroke();
+    g.font = '700 16px Inter, sans-serif'; g.fillText('N', nx, ny + 23);
+    g.textAlign = 'left';
+  }
+  /* the elevation profile along the longest line of sight, out to the edge of the map */
+  function profile(r){
+    const pc = $('#gProf'); if (!pc) return; const q = pc.getContext('2d'), w = pc.width, h = pc.height;
+    const dx = r.fx - ox, dy = r.fy - oy, len = Math.hypot(dx, dy) || 1, ux = dx / len, uy = dy / len;
+    let tmax = 1e9; if (ux) tmax = Math.min(tmax, ux > 0 ? (NX - 1 - ox) / ux : -ox / ux); if (uy) tmax = Math.min(tmax, uy > 0 ? (NY - 1 - oy) / uy : -oy / uy);
+    const N = 320, h0 = hAt(ox, oy) + eyeH, pts = []; let top = -1e9, lo = 1e9, hi = -1e9;
+    for (let i = 0; i <= N; i++){ const t = i / N * tmax, z = hAt(ox + ux * t, oy + uy * t), dist = t * CELL; let seen = true; if (i){ const sl = (z - h0) / dist; seen = sl >= top; if (seen) top = sl; } pts.push([dist, z, seen]); lo = Math.min(lo, z); hi = Math.max(hi, z, h0); }
+    const L = 92, R = 20, T = 34, B = 40, X = v => L + v / (tmax * CELL || 1) * (w - L - R), zl = lo - 60, zh = hi + 80, Y = z => T + (1 - (z - zl) / (zh - zl)) * (h - T - B);
+    q.clearRect(0, 0, w, h); q.fillStyle = '#0d1322'; q.fillRect(0, 0, w, h);
+    q.strokeStyle = 'rgba(151,162,184,0.18)'; q.lineWidth = 1; q.font = '500 17px Inter, sans-serif'; q.fillStyle = 'rgba(200,208,224,0.8)';
+    const zstep = zh - zl > 1200 ? 500 : 250, zs = Math.ceil(zl / zstep) * zstep; for (let z = zs; z < zh; z += zstep){ q.beginPath(); q.moveTo(L, Y(z)); q.lineTo(w - R, Y(z)); q.stroke(); q.textAlign = 'right'; q.fillText(z.toLocaleString('en-US') + ' m', L - 10, Y(z) + 6); }
+    q.textAlign = 'center'; for (let k = 0; k * 1000 <= tmax * CELL; k += 5) q.fillText(k + ' km', X(k * 1000), h - 12);
+    const gr = q.createLinearGradient(0, Y(zh), 0, Y(zl)); gr.addColorStop(0, 'rgb(150,140,128)'); gr.addColorStop(1, 'rgb(84,104,82)');
+    q.beginPath(); q.moveTo(X(0), Y(zl)); pts.forEach(p => q.lineTo(X(p[0]), Y(p[1]))); q.lineTo(X(pts[N][0]), Y(zl)); q.closePath(); q.fillStyle = gr; q.globalAlpha = 0.55; q.fill(); q.globalAlpha = 1;
+    for (let i = 1; i <= N; i++){ q.beginPath(); q.moveTo(X(pts[i - 1][0]), Y(pts[i - 1][1])); q.lineTo(X(pts[i][0]), Y(pts[i][1])); q.strokeStyle = pts[i][2] ? '#ffd88a' : 'rgba(151,162,184,0.55)'; q.lineWidth = pts[i][2] ? 2.6 : 1.4; q.stroke(); }
+    const farD = Math.hypot(r.fx - ox, r.fy - oy) * CELL; q.setLineDash([6, 5]); q.strokeStyle = 'rgba(255,244,214,0.85)'; q.lineWidth = 1.3; q.beginPath(); q.moveTo(X(0), Y(h0)); q.lineTo(X(farD), Y(hAt(r.fx, r.fy))); q.stroke(); q.setLineDash([]);
+    q.fillStyle = '#fff'; q.strokeStyle = '#0d1322'; q.lineWidth = 2; q.beginPath(); q.arc(X(0), Y(h0), 7, 0, 6.283); q.fill(); q.stroke();
+    q.textAlign = 'left'; q.fillStyle = 'rgba(232,236,246,0.9)'; q.font = '600 18px Inter, sans-serif'; q.fillText('Along your longest line of sight: gold ground is visible, grey is hidden', L, 22);
+  }
   function draw(){
-    const r = viewshed(ox, oy, eyeH, 900, vis), img = g.createImageData(NX, NY), d = img.data; vis[oy * NX + ox] = 1;
-    for (let i = 0; i < NX * NY; i++){ const v = vis[i], k = i * 3; d[i * 4] = base[k] * (v ? 1.12 : 0.56); d[i * 4 + 1] = base[k + 1] * (v ? 1.1 : 0.58); d[i * 4 + 2] = base[k + 2] * (v ? 1 : 0.68); d[i * 4 + 3] = 255; }
-    const off = draw.off || (draw.off = Object.assign(document.createElement('canvas'), { width: NX, height: NY })); off.getContext('2d').putImageData(img, 0, 0);
-    g.imageSmoothingEnabled = true; g.drawImage(off, 0, 0, cv.width, cv.height);
-    const sx = cv.width / NX, sy = cv.height / NY;
-    g.strokeStyle = 'rgba(255,233,196,0.75)'; g.lineWidth = 1.5; g.setLineDash([5, 5]); g.beginPath(); g.moveTo((ox + 0.5) * sx, (oy + 0.5) * sy); g.lineTo((r.fx + 0.5) * sx, (r.fy + 0.5) * sy); g.stroke(); g.setLineDash([]);
-    g.fillStyle = '#fff'; g.strokeStyle = '#12131f'; g.lineWidth = 3; g.beginPath(); g.arc((ox + 0.5) * sx, (oy + 0.5) * sy, 8, 0, 6.283); g.fill(); g.stroke();
-    g.fillStyle = 'rgba(8,10,20,0.7)'; g.fillRect(14, cv.height - 30, 5000 / CELL * sx + 16, 20); g.fillStyle = '#fff'; g.fillRect(22, cv.height - 15, 5000 / CELL * sx, 2); g.font = '600 12px Inter, sans-serif'; g.fillText('5 km', 22, cv.height - 18);
+    if (!baseCv) baseMap();
+    const r = viewshed(ox, oy, eyeH, 900, vis); vis[oy * NX + ox] = 1;
+    const sx = W / NX, sy = H / NY, m = maskCv.getContext('2d'), mi = m.createImageData(NX, NY);
+    let f = new Float32Array(NX * NY); for (let i = 0; i < f.length; i++) f[i] = vis[i];
+    for (let pass = 0; pass < 2; pass++){ const t = new Float32Array(NX * NY); for (let y = 0; y < NY; y++) for (let x = 0; x < NX; x++){ let sum = 0, n = 0; for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++){ const xx = x + i, yy = y + j; if (xx < 0 || yy < 0 || xx >= NX || yy >= NY) continue; sum += f[yy * NX + xx]; n++; } t[y * NX + x] = sum / n; } f = t; }   // smooth the cell-by-cell result so the edge reads as a shape, not a staircase
+    for (let i = 0; i < NX * NY; i++) mi.data[i * 4 + 3] = Math.round(255 * A.clamp((0.62 - f[i]) / 0.24, 0, 1));   // the hidden ground
+    m.putImageData(mi, 0, 0);
+    const o = overCv.getContext('2d'); o.globalCompositeOperation = 'source-over'; o.clearRect(0, 0, W, H); o.imageSmoothingEnabled = true; o.drawImage(maskCv, 0, 0, W, H);
+    o.globalCompositeOperation = 'source-in'; o.fillStyle = hatch; o.fillRect(0, 0, W, H);
+    g.drawImage(baseCv, 0, 0); g.drawImage(overCv, 0, 0);
+    g.beginPath(); iso(f, 0.5, g); g.strokeStyle = 'rgba(28,34,58,0.85)'; g.lineWidth = 3.2; g.stroke(); g.strokeStyle = '#fffaf0'; g.lineWidth = 1.6; g.stroke();   // a crisp edge around what you can see
+    const X0 = (ox + 0.5) * sx, Y0 = (oy + 0.5) * sy, X1 = (r.fx + 0.5) * sx, Y1 = (r.fy + 0.5) * sy;
+    g.lineCap = 'round'; g.strokeStyle = 'rgba(16,20,38,0.55)'; g.lineWidth = 4; g.beginPath(); g.moveTo(X0, Y0); g.lineTo(X1, Y1); g.stroke(); g.strokeStyle = '#fff6de'; g.lineWidth = 1.6; g.stroke();
+    g.fillStyle = '#fff6de'; g.beginPath(); g.arc(X1, Y1, 4, 0, 6.283); g.fill();
+    g.font = '600 20px Inter, sans-serif'; g.lineWidth = 4.5; g.strokeStyle = 'rgba(16,20,38,0.7)'; const lab = r.far.toFixed(1) + ' km'; const lx = X1 + (X1 > W - 110 ? -96 : 10), ly = Y1 + (Y1 < 40 ? 26 : -10); g.strokeText(lab, lx, ly); g.fillStyle = '#fff6de'; g.fillText(lab, lx, ly);
+    g.fillStyle = '#fff'; g.strokeStyle = '#141826'; g.lineWidth = 3; g.beginPath(); g.arc(X0, Y0, 12, 0, 6.283); g.fill(); g.stroke(); g.fillStyle = '#141826'; g.beginPath(); g.arc(X0, Y0, 4, 0, 6.283); g.fill();
+    furniture(); profile(r);
     let lo = 1e9, hi = -1e9; for (let y = Math.max(0, oy - 13); y <= Math.min(NY - 1, oy + 13); y++) for (let x = Math.max(0, ox - 13); x <= Math.min(NX - 1, ox + 13); x++){ const h = Hm[y * NX + x]; if (h < lo) lo = h; if (h > hi) hi = h; }
     const area = r.count * CELL * CELL / 1e6; stat = { area, share: r.count / (NX * NY), far: r.far, elev: Hm[oy * NX + ox], relief: hi - lo, x: ox, y: oy };
     $('#gRead').innerHTML = `<dt>Visible area</dt><dd>${Math.round(area)} km²<small>${Math.round(stat.share * 100)} percent of the map</small></dd><dt>Longest line of sight</dt><dd>${r.far.toFixed(1)} km</dd><dt>Your elevation</dt><dd>${Math.round(stat.elev)} m</dd><dt>Relief within 2 km</dt><dd>${Math.round(stat.relief)} m</dd>`;
@@ -17884,7 +17955,7 @@ window.AWE.atlanta = [
     'The brain was tested at six scales of space, from a room to a continent, in 19 people {peer2019}.'
   ];
   function init(){
-    cv = $('#gCv'); g = cv.getContext('2d'); terrain(); vis = new Uint8Array(NX * NY);
+    cv = $('#gCv'); cv.width = W; cv.height = H; g = cv.getContext('2d'); terrain(); vis = new Uint8Array(NX * NY);
     const heights = [1.7, 10, 30, 100], setEye = () => { const v = +$('#gE').value, t = v / 100; eyeH = t < 0.02 ? 1.7 : 1.7 * Math.pow(100 / 1.7, t); $('#gEo').textContent = eyeH < 3 ? 'standing, 1.7 m' : eyeH < 40 ? 'a tower, ' + Math.round(eyeH) + ' m' : 'a mast, ' + Math.round(eyeH) + ' m'; };
     setEye(); draw();
     const at = e => { const r = cv.getBoundingClientRect(); ox = A.clamp(Math.floor((e.clientX - r.left) / r.width * NX), 1, NX - 2); oy = A.clamp(Math.floor((e.clientY - r.top) / r.height * NY), 1, NY - 2); draw(); };

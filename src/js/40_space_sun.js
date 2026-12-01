@@ -100,81 +100,39 @@
   let glideTo = null;
   function glide(e){ glideTo = e; if (scene3) scene3.st.poke(); else setElev(e); }
 
-  /* ---- the 3D picture ---- */
+  /* ---- the picture: photographs of one view from night to morning, a series for each place to stand, dissolved into
+     one another as the sun moves. They are AI-generated illustrations, like the scenes in Experience; the summit series is
+     the one used by the Dawn scene. ---- */
+  const SERIES = {
+    beach: ['sun_beach_a', 'sun_beach_b', 'sun_beach_c', 'sun_beach_d', 'sun_beach_e'],
+    hill: ['sun_hill_a', 'sun_hill_b', 'sun_hill_c', 'sun_hill_d', 'sun_hill_e'],
+    summit: ['dawn_a', 'dawn_b', 'dawn_c', 'dawn_d', 'dawn_e']
+  };
+  const AT = [-16, -9, -3, -0.3, 10];   // the sun elevation each picture shows, in degrees
   function build(){
-    const host = $('#sunStage'), st = A.Stage(host, { fov: 58, near: 0.3, far: 4000, linear: true, label: 'A drawn landscape at sunrise. The colors of the sky follow the position of the sun, which you set with the slider.' }); if (!st) return null;
-    const V3 = T.Vector3, C = a => new T.Color(a[0], a[1], a[2]);
-    // sky dome
-    const skyMat = new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, uniforms: { zen: { value: new V3() }, hor: { value: new V3() }, band: { value: new V3() }, sunCol: { value: new V3() }, sunDir: { value: new V3(0, 0, -1) }, glow: { value: 0 } },
-      vertexShader: 'varying vec3 vDir; void main(){ vDir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-      fragmentShader: 'uniform vec3 zen; uniform vec3 hor; uniform vec3 band; uniform vec3 sunCol; uniform vec3 sunDir; uniform float glow; varying vec3 vDir;'
-        + 'void main(){ vec3 d = normalize(vDir); float h = d.y; vec3 col = mix(hor, zen, pow(clamp(h, 0.0, 1.0), 0.42)); if (h < 0.0) col = mix(hor, hor * 0.55, clamp(-h * 6.0, 0.0, 1.0));'
-        + ' float az = max(dot(normalize(d.xz), normalize(sunDir.xz)), 0.0); col = mix(col, band, pow(az, 2.5) * exp(-abs(h) * 7.5) * 0.92);'
-        + ' float sd = max(dot(d, sunDir), 0.0); col += sunCol * (pow(sd, 10.0) * 0.22 + pow(sd, 90.0) * 0.5) * glow; gl_FragColor = vec4(col, 1.0); }' });
-    const sky = new T.Mesh(new T.SphereGeometry(3000, 48, 24), skyMat); st.scene.add(sky);
-    // stars
-    const sp = []; let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-    for (let i = 0; i < 520; i++){ const th = rnd() * Math.PI * 2, y = 0.04 + rnd() * 0.96, r = Math.sqrt(1 - y * y); sp.push(r * Math.cos(th) * 2800, y * 2800, r * Math.sin(th) * 2800); }
-    const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3));
-    const stars = new T.Points(sg, new T.PointsMaterial({ color: 0xffffff, size: 1.7, sizeAttenuation: false, transparent: true, depthWrite: false })); st.scene.add(stars);
-    // the sun: a disc and a halo
-    const disc = new T.Mesh(new T.CircleGeometry(30, 40),   // drawn about twice its true size (half a degree across) so it can be seen
-      new T.MeshBasicMaterial({ color: 0xffffff, depthWrite: false })); const halo = A.glow(0xffffff, 520, 0.9); halo.material.depthTest = true; st.scene.add(disc, halo);
-    // ridges: silhouettes, paler with distance
-    const ridges = [], RZ = [70, 120, 190, 290, 430, 640], RY = [8, 11, 14, 17, 19, 20], RA = [4, 5, 6, 6, 6, 5];
-    RZ.forEach((z, i) => {
-      const n = 160, W = z * 5, pos = [], ph = [rnd() * 9, rnd() * 9, rnd() * 9, rnd() * 9];
-      for (let k = 0; k <= n; k++){ const u = k / n, x = (u - 0.5) * W, y = RY[i] + RA[i] * (0.55 * Math.sin(u * 7 + ph[0]) + 0.3 * Math.sin(u * 17 + ph[1]) + 0.15 * Math.sin(u * 41 + ph[2])) + (i < 2 ? -6 * Math.exp(-Math.pow((u - 0.5) * 7, 2)) : 0);
-        pos.push(x, y, -z, x, -40, -z); }
-      const idx = []; for (let k = 0; k < n; k++){ const a = k * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
-      const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setIndex(idx);
-      const m = new T.Mesh(g, new T.MeshBasicMaterial({ color: 0x000000 })); st.scene.add(m); ridges.push(m);
-    });
-    // water or plain, and a streak of light on it under the sun
-    const water = new T.Mesh(new T.PlaneGeometry(9000, 9000), new T.MeshBasicMaterial({ color: 0x000000 })); water.rotation.x = -Math.PI / 2; st.scene.add(water);
-    const streak = new T.Mesh(new T.PlaneGeometry(26, 640), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, blending: T.AdditiveBlending, depthWrite: false })); streak.rotation.x = -Math.PI / 2; streak.position.set(0, 0.05, -330); st.scene.add(streak);
-    // clouds
-    const cc = document.createElement('canvas'); cc.width = 256; cc.height = 64; const cg = cc.getContext('2d'), gr = cg.createRadialGradient(128, 32, 2, 128, 32, 128); gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(0.5, 'rgba(255,255,255,0.4)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
-    cg.fillStyle = gr; cg.fillRect(0, 0, 256, 64); const ctex = new T.CanvasTexture(cc), clouds = [];
-    [[-520, 150, -900, 520, 46], [260, 190, -1000, 640, 52], [620, 120, -820, 420, 34], [-180, 250, -1100, 720, 56], [-760, 210, -700, 460, 40], [40, 108, -940, 380, 26], [880, 240, -900, 560, 48]].forEach(([x, y, z, w, h]) => {
-      const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map: ctex, transparent: true, depthWrite: false, opacity: 0.85 })); m.position.set(x, y, z); m.lookAt(0, y * 0.4, 0); st.scene.add(m); clouds.push(m); });
-    // where you stand: a ledge and a person for scale
-    const ground = new T.Mesh(new T.CylinderGeometry(16, 22, 6, 28, 1, false, 0, Math.PI * 2), new T.MeshBasicMaterial({ color: 0x05070d })); st.scene.add(ground);
-    const pm = new T.MeshBasicMaterial({ color: 0x04060b }), person = A.person(pm); st.scene.add(person);
-    // look around by dragging
-    let yaw = 0, pitch = 0.07, camY = 18; const pts = new Map();
-    const aim = () => { st.cam.position.set(0, camY, 0); const cp = Math.cos(pitch); st.cam.lookAt(Math.sin(yaw) * cp * 100, camY + Math.sin(pitch) * 100, -Math.cos(yaw) * cp * 100); st.poke(); };
-    st.cv.addEventListener('pointerdown', e => { pts.set(e.pointerId, [e.clientX, e.clientY]); try { st.cv.setPointerCapture(e.pointerId); } catch (x){ /* synthetic */ } });
-    st.cv.addEventListener('pointermove', e => { const p = pts.get(e.pointerId); if (!p) return; yaw = A.clamp(yaw - (e.clientX - p[0]) * 0.004, -1.25, 1.25); pitch = A.clamp(pitch + (e.clientY - p[1]) * 0.004, -0.25, 0.95); pts.set(e.pointerId, [e.clientX, e.clientY]); aim(); });
-    ['pointerup', 'pointercancel'].forEach(n => st.cv.addEventListener(n, e => pts.delete(e.pointerId)));
-    st.cv.addEventListener('keydown', e => { const k = e.key; if (k === 'ArrowLeft') yaw -= 0.08; else if (k === 'ArrowRight') yaw += 0.08; else if (k === 'ArrowUp') pitch += 0.06; else if (k === 'ArrowDown') pitch -= 0.06; else return; e.preventDefault(); yaw = A.clamp(yaw, -1.25, 1.25); pitch = A.clamp(pitch, -0.25, 0.95); aim(); });
-    function place(){   // the three places to stand: a beach, a hill, a summit
-      camY = eyeH <= 2 ? 1.7 : eyeH <= 300 ? 18 : 62; const beach = eyeH <= 2;
-      ridges.forEach((r, i) => { r.visible = !beach || i >= 4; r.position.y = beach ? -22 : 0; });
-      ground.position.set(0, camY - 4.72, 4); ground.scale.set(beach ? 6 : 1, 1, beach ? 3 : 1); person.position.set(beach ? 2.6 : 3.4, camY - 1.72, -9.5); aim();
-    }
+    const host = $('#sunStage'), box = document.createElement('div'); box.className = 's-photo'; host.insertBefore(box, host.firstChild);
+    const sets = {}; let cur = null, raf = 0, last = 0;
+    const where = () => eyeH <= 2 ? 'beach' : eyeH <= 300 ? 'hill' : 'summit';
     function light(){
-      const s = skyAt(elev), sc = sunCol(elev), u = skyMat.uniforms, er = elev * D2R, day = A.clamp((elev + 6) / 14, 0, 1);
-      u.zen.value.set(...s.zen); u.hor.value.set(...s.hor); u.band.value.set(...s.band); u.sunCol.value.set(...sc); u.glow.value = s.glow; u.sunDir.value.set(0, Math.sin(er), -Math.cos(er)).normalize();
-      stars.material.opacity = s.star;
-      const sd = u.sunDir.value; disc.position.set(sd.x * 2600, sd.y * 2600, sd.z * 2600); disc.lookAt(0, 0, 0); disc.scale.setScalar(2600 / 1600); disc.material.color.copy(C(mix(sc, [1, 1, 1], A.clamp((elev - 1) / 9, 0, 0.75)))); disc.visible = elev > -1.4;
-      halo.position.copy(disc.position); halo.material.color.copy(C(sc)); halo.material.opacity = 0.85 * s.glow; halo.visible = elev > -4;
-      const near = mix([0.02, 0.03, 0.05], [0.11, 0.16, 0.14], day);
-      ridges.forEach((r, i) => r.material.color.copy(C(mix(near, s.hor, [0.06, 0.18, 0.34, 0.5, 0.64, 0.76][i]))));
-      water.material.color.copy(C(mix(mix([0.02, 0.03, 0.07], s.zen, 0.35), s.hor, 0.4)));
-      streak.material.color.copy(C(sc)); streak.material.opacity = A.clamp((elev + 1.5) / 4, 0, 1) * 0.5 * (1 - A.clamp((elev - 6) / 8, 0, 0.7));
-      clouds.forEach((c, i) => { c.material.color.copy(C(mix(s.cloud, [1, 1, 1], i % 3 === 0 ? 0.15 : 0))); c.material.opacity = 0.5 + 0.35 * day; });
-      const dark = mix([0.015, 0.02, 0.035], [0.07, 0.08, 0.07], day); ground.material.color.copy(C(dark)); pm.color.copy(C(mix([0.01, 0.015, 0.03], [0.05, 0.05, 0.06], day)));
-      st.poke();
+      if (!cur) return; const e = A.clamp(elev, AT[0], AT[AT.length - 1]); let i = 0; while (i < AT.length - 2 && e > AT[i + 1]) i++;
+      const f = A.clamp((e - AT[i]) / (AT[i + 1] - AT[i]), 0, 1);
+      sets[cur].forEach((im, j) => { im.style.opacity = j === i ? '1' : j === i + 1 ? f.toFixed(3) : '0'; });
     }
-    st.onFrame(dt => {
-      let live = false;
+    function place(){
+      const k = where();
+      if (!sets[k]) sets[k] = SERIES[k].map(n => { const im = document.createElement('img'); im.alt = ''; im.decoding = 'async'; im.src = A.media(n); im.className = 's-layer'; im.style.opacity = '0'; box.appendChild(im); return im; });
+      if (cur && cur !== k) sets[cur].forEach(im => { im.style.opacity = '0'; });
+      cur = k; box.dataset.place = k; light();
+    }
+    function tick(now){
+      const dt = Math.min(0.1, (now - last) / 1000); last = now; let live = false;
       if (playing){ setElev(elev + dt * (A.reduced ? 3 : 0.75)); live = true; if (elev >= 10){ playing = false; $('#sunPlay').textContent = '▶ Play sunrise'; } }
       else if (glideTo != null){ const d = glideTo - elev; if (Math.abs(d) < 0.05){ setElev(glideTo); glideTo = null; } else { setElev(elev + Math.sign(d) * Math.min(Math.abs(d), dt * (A.reduced ? 60 : 5))); live = true; } }
-      return live;
-    });
-    place(); light();
-    return { st, light, place };
+      raf = live ? requestAnimationFrame(tick) : 0;
+    }
+    const poke = () => { if (!raf){ last = performance.now(); raf = requestAnimationFrame(tick); } };
+    place();
+    return { st: { poke }, light, place };
   }
 
   function init(){
@@ -184,8 +142,7 @@
     $('#sunEye').addEventListener('click', e => { const b = e.target.closest('[data-h]'); if (!b) return; eyeH = +b.dataset.h; $$('#sunEye button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); renderRead(); if (scene3) scene3.place(); });
     $('#sunSteps').addEventListener('click', e => { const i = e.target.closest('[data-i]'), d = e.target.closest('[data-d]'); if (i) setStep(+i.dataset.i, true); else if (d && !d.disabled) setStep(step + +d.dataset.d, true); });
     $('#sunFlow').addEventListener('click', e => { const g = e.target.closest('.fl-node'); if (!g) return; const i = STEPS.findIndex(s => s.n.includes(g.dataset.n)); if (i >= 0) setStep(i, true); });
-    if (A.no3d){ $('#sunStage').insertAdjacentHTML('beforeend', '<div class="nogl">The 3D library did not load, so the landscape cannot be drawn. The numbers and steps still work.</div>'); return; }
-    try { scene3 = build(); } catch (e){ A.fail('sunrise 3D', e); }
+    try { scene3 = build(); } catch (e){ A.fail('sunrise pictures', e); }
   }
   A.space = A.space || {}; A.space.sun = { init, setElev, setStep, state: () => ({ elev, eyeH, step, playing }) };
 })();

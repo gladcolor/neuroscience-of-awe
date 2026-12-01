@@ -36,6 +36,8 @@
   /* ---- other awe scenes (Around you, Seven other places) ---- */
   A.space = A.space || {};
   A.space.scenes = { init(){
-    $('#scScenes').innerHTML = A.scenes.map(s => `<div class="panel-c s-rung s-scene" style="--c:${s.c}"><h3>${esc(s.name)}</h3><dl><dt>What is vast</dt><dd>${A.rich(s.vast)}</dd><dt>How it reaches you</dt><dd>${A.rich(s.sense)}</dd><dt>What the brain does with it</dt><dd>${A.rich(s.brain)}</dd><dt>Put a number on it</dt><dd>${A.rich(s.measure)}</dd></dl><p class="s-scene-go"><button type="button" class="btn sm" data-go="${s.go[0]}">${esc(s.go[1])} ▸</button></p></div>`).join('');
+    /* a picture for each place (AI-generated; most are shared with the scenes in Experience and the Scale view) */
+    const PIC = { 'The night sky': 'dawn_a', 'Tall trees': 'tree_a', 'A mountain overlook': 'hz_3000', 'The sea': 'hz_1', 'A thunderstorm': 'storm_b', 'Music in a great hall': 'place_hall', 'The Earth from orbit': 'hz_400k' };
+    $('#scScenes').innerHTML = A.scenes.map(s => `<div class="panel-c s-scene">${PIC[s.name] ? `<div class="s-scene-img"><img src="${A.media(PIC[s.name])}" alt="" loading="lazy" decoding="async"><span>AI-generated</span></div>` : ''}<div class="s-scene-b"><h3>${esc(s.name)}</h3><p class="s-scene-vast"><b>What is vast.</b> ${A.rich(s.vast)}</p><details class="s-scene-more"><summary>Senses, brain and a number to measure</summary><dl><dt>How it reaches you</dt><dd>${A.rich(s.sense)}</dd><dt>What the brain does with it</dt><dd>${A.rich(s.brain)}</dd><dt>Put a number on it</dt><dd>${A.rich(s.measure)}</dd></dl></details><p class="s-scene-go"><button type="button" class="btn sm" data-go="${s.go[0]}">${esc(s.go[1])} ▸</button></p></div></div>`).join('');
   } };
 })();

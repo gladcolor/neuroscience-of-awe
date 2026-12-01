@@ -1,0 +1,13 @@
+[
+ { "js": "Object.defineProperty(document, 'hidden', { get: () => false }); AWE.go('space', 'sun'); window.scrollTo(0, 0);", "wait": 3, "shot": "sun_top", "sel": "VIEWPORT", "eval": "JSON.stringify({ err: window.__e })" },
+ { "js": "const s = document.querySelector('#space-sun canvas, #sunStage canvas, #space canvas'); if (s) s.scrollIntoView({ block: 'center' });", "wait": 2, "shot": "sun_canvas", "sel": "VIEWPORT", "eval": "JSON.stringify({ canv: [...document.querySelectorAll('main > section:not([hidden]) canvas')].map(c => c.id + ':' + c.width + 'x' + c.height + ':' + c.getContext ? 1 : 0) })" },
+ { "js": "AWE.go('space', 'church'); window.scrollTo(0, 0);", "wait": 3, "shot": "church_top", "sel": "VIEWPORT", "eval": "JSON.stringify({ err: window.__e })" },
+ { "js": "window.scrollBy(0, 560);", "wait": 1.5, "shot": "church_mid", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "AWE.go('space', 'scale'); window.scrollTo(0, 0);", "wait": 3, "shot": "scale_top", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "window.scrollBy(0, 640);", "wait": 1.5, "shot": "scale_mid", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "document.querySelectorAll('#space-scale details, main > section:not([hidden]) details').forEach(d => d.open = true); const iso = document.querySelector('#scIso, #scIsoRead'); if (iso) iso.scrollIntoView({ block: 'center' });", "wait": 2, "shot": "scale_iso", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "AWE.go('space', 'geo'); window.scrollTo(0, 0);", "wait": 3, "shot": "geo_top", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "window.scrollBy(0, 560);", "wait": 1.5, "shot": "geo_mid", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "AWE.go('space', 'scenes'); window.scrollTo(0, 0);", "wait": 3, "shot": "scenes_top", "sel": "VIEWPORT", "eval": "1" },
+ { "js": "window.scrollBy(0, 600);", "wait": 1.5, "shot": "scenes_mid", "sel": "VIEWPORT", "eval": "JSON.stringify({ err: window.__e })" }
+]

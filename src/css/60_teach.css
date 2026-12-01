@@ -38,3 +38,17 @@ table.m-cmp tbody th{font-size:0.6875rem; letter-spacing:0.05em; text-transform:
 .o-hist li.h-theory .h-when::before{background:var(--c-awe)}
 .o-hist li.h-data .h-when::before{background:var(--good)}
 @media (max-width:720px){ .o-hist{min-width:0} .o-hist li{grid-template-columns:1fr} }
+
+/* Seven other places: picture cards */
+.s-scene{overflow:hidden; display:flex; flex-direction:column; padding:0}
+.s-scene-img{position:relative; aspect-ratio:3 / 2; overflow:hidden; background:var(--well)}
+.s-scene-img img{display:block; width:100%; height:100%; object-fit:cover}
+.s-scene-img span{position:absolute; right:8px; bottom:8px; font-size:0.6875rem; color:#e8ecf6; background:rgba(7,11,22,0.55); padding:2px 7px; border-radius:5px}
+.s-scene-b{padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1; font-size:0.875rem; color:var(--ink-2)}
+.s-scene-b h3{font-size:1.125rem; color:var(--ink); margin:0}
+.s-scene-vast{margin:0}
+.s-scene-more summary{cursor:pointer; font-weight:600; color:var(--ink); font-size:0.8125rem}
+.s-scene-more dl{margin:8px 0 0; display:grid; gap:5px}
+.s-scene-more dt{font-size:0.6875rem; font-weight:650; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted)}
+.s-scene-more dd{margin:0}
+.s-scene-go{margin:auto 0 0}
