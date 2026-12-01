@@ -620,6 +620,25 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "berlyne1971",
+  "authors": "Berlyne DE",
+  "year": 1971,
+  "title": "Aesthetics and Psychobiology",
+  "journal": "Appleton-Century-Crofts, New York",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://openlibrary.org/search?title=aesthetics+and+psychobiology&author=berlyne",
+  "kind": "book",
+  "design": "Theoretical book that joins experiments on curiosity, exploration and arousal with a psychology of art.",
+  "finding": "What draws attention to a picture or a place are its collative properties, so called because they require comparing what is seen with what was seen before or expected: novelty, complexity, surprisingness and incongruity. These raise arousal; pleasure is greatest at moderate arousal and falls at very high levels (an inverted U).",
+  "limits": "Built on laboratory stimuli such as polygons and simple patterns. The inverted U has had uneven support in later work, and the book does not discuss awe.",
+  "verified": "partly",
+  "topics": [
+   "theory",
+   "space"
+  ]
+ },
+ {
   "id": "bermudez2017",
   "authors": "Bermudez J, Krizaj D, Lipschitz DL, Bueler CE, Rogowska J, Yurgelun-Todd D, et al.",
   "year": 2017,
@@ -1203,6 +1222,24 @@ window.AWE.evidence = [
    "awe",
    "theory",
    "method"
+  ]
+ },
+ {
+  "id": "clark2013",
+  "authors": "Clark A",
+  "year": 2013,
+  "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+  "journal": "Behavioral and Brain Sciences",
+  "volume_pages": "36(3):181-204",
+  "doi": "10.1017/S0140525X12000477",
+  "url": "https://doi.org/10.1017/S0140525X12000477",
+  "kind": "review or theory",
+  "design": "Target article with open peer commentary. Reviews hierarchical predictive processing as a general account of perception and action.",
+  "finding": "The brain is described as constantly predicting its own sensory input from a model of the world; what travels up the hierarchy is mainly the error between prediction and input, and perception is the brain's best guess that reduces this error, weighted by how reliable each signal is expected to be.",
+  "limits": "A broad framework that many findings can be made to fit; critics in the commentary ask what result it rules out. It does not mention awe; applying it to awe is this module's step.",
+  "verified": "partly",
+  "topics": [
+   "theory"
   ]
  },
  {
@@ -2225,6 +2262,25 @@ window.AWE.evidence = [
   "discipline": "politics"
  },
  {
+  "id": "gibson1979",
+  "authors": "Gibson JJ",
+  "year": 1979,
+  "title": "The Ecological Approach to Visual Perception",
+  "journal": "Houghton Mifflin, Boston (reissued by Psychology Press, 2014)",
+  "volume_pages": "",
+  "doi": "10.4324/9781315740218",
+  "url": "https://doi.org/10.4324/9781315740218",
+  "kind": "book",
+  "design": "Theoretical book. Gibson argues from experiments on perception and from the optics of a moving observer, without new data of his own.",
+  "finding": "Animals perceive the layout of their surroundings directly from the light that reaches a moving eye, and what they perceive first is what the place affords: what it lets a body of their size do (walk on, climb, hide in, reach). The horizon and the eye height of the observer give a built-in ruler for the size of things.",
+  "limits": "A theory of perception, not of emotion. How affordances are coded in the brain, and whether perception is as direct as Gibson claimed, are still disputed. It says nothing about awe.",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "theory"
+  ]
+ },
+ {
   "id": "goclowska2023",
   "authors": "Gocłowska MA, Elliot AJ, van Elk M, Bulska D, Thorstenson CA, Baas M",
   "year": 2023,
@@ -2423,6 +2479,25 @@ window.AWE.evidence = [
    "awe",
    "theory",
    "culture"
+  ]
+ },
+ {
+  "id": "greene2009",
+  "authors": "Greene MR, Oliva A",
+  "year": 2009,
+  "title": "The briefest of glances: the time course of natural scene understanding",
+  "journal": "Psychological Science",
+  "volume_pages": "20(4):464-472",
+  "doi": "10.1111/j.1467-9280.2009.02316.x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2742770/",
+  "kind": "human experiment",
+  "design": "Observers saw photographs of natural scenes for very short times, each followed by a mask, and either named the basic category (mountain, lake, forest) or classified a global property (for example a large space, or navigable). The shortest exposure that gave 75 percent correct answers was found for each task.",
+  "finding": "All thresholds were short: 19 to 67 milliseconds, with performance at its best by about 100 milliseconds. Global properties were classified with significantly less exposure than basic categories, so there is a moment when a scene is already seen as a large space before it is seen as a mountain or a lake.",
+  "limits": "Photographs on a screen and judgments with a forced choice. It shows what information is available early, not what is felt; no emotion was measured.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "method"
   ]
  },
  {
@@ -3224,6 +3299,25 @@ window.AWE.evidence = [
    "culture"
   ],
   "discipline": "politics"
+ },
+ {
+  "id": "kaplan1989",
+  "authors": "Kaplan R, Kaplan S",
+  "year": 1989,
+  "title": "The Experience of Nature: A Psychological Perspective",
+  "journal": "Cambridge University Press, Cambridge",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://openlibrary.org/search?title=the+experience+of+nature&author=kaplan",
+  "kind": "book",
+  "design": "Book that summarizes two decades of studies in which people rated photographs of natural scenes, plus the authors' framework of why people prefer some places.",
+  "finding": "People prefer scenes that help them make sense of a place and that invite them to explore it. Four qualities carry this: coherence and complexity, which can be read at once from the picture plane, and legibility and mystery, which promise more understanding or more to discover if one walks in. The book also sets out the restorative effect of nature later called attention restoration theory.",
+  "limits": "The outcome in nearly all of these studies is preference for photographs, not awe. Later reviews found mystery and refuge the least consistent of the proposed predictors (dosen2016 in the module).",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "theory"
+  ]
  },
  {
   "id": "kaplan1995",
@@ -4664,6 +4758,25 @@ window.AWE.evidence = [
   "topics": [
    "awe",
    "geo",
+   "space",
+   "method"
+  ]
+ },
+ {
+  "id": "oliva2001",
+  "authors": "Oliva A, Torralba A",
+  "year": 2001,
+  "title": "Modeling the shape of the scene: A holistic representation of the spatial envelope",
+  "journal": "International Journal of Computer Vision",
+  "volume_pages": "42(3):145-175",
+  "doi": "10.1023/A:1011139631724",
+  "url": "https://doi.org/10.1023/A:1011139631724",
+  "kind": "review or theory",
+  "design": "A computational model of scene recognition. Human observers sorted photographs of scenes; the authors then estimated a few perceptual dimensions of each scene from the spread of image energy across spatial frequencies and orientations, without finding any object.",
+  "finding": "A small set of global dimensions, among them naturalness, openness, roughness, expansion and ruggedness, could be estimated from coarse image structure alone and was enough to place scenes into categories that matched human sorting. A scene's shape can be read before its parts.",
+  "limits": "A model fitted to photographs, not a brain study, and the dimensions were chosen by the authors. It does not measure feeling.",
+  "verified": "partly",
+  "topics": [
    "space",
    "method"
   ]
@@ -6805,6 +6918,26 @@ window.AWE.evidence = [
   "topics": [
    "method",
    "pharm"
+  ]
+ },
+ {
+  "id": "warren1984",
+  "authors": "Warren WH",
+  "year": 1984,
+  "title": "Perceiving affordances: visual guidance of stair climbing",
+  "journal": "Journal of Experimental Psychology: Human Perception and Performance",
+  "volume_pages": "10(5):683-703",
+  "doi": "10.1037/0096-1523.10.5.683",
+  "url": "https://doi.org/10.1037/0096-1523.10.5.683",
+  "kind": "human experiment",
+  "design": "Three experiments in which adults of different heights judged whether stairs of varying riser height were climbable and which they preferred, with energy use measured during climbing.",
+  "finding": "The boundary between climbable and unclimbable stairs, as people saw it, was predicted by a biomechanical model that scales riser height to leg length, and the riser height people preferred matched the height at which climbing used the least energy. People see a place in units of their own body.",
+  "limits": "Stairs and climbing, not scenes or emotions. It shows that perception can be body-scaled; it does not show that vast scenes are judged by what a body cannot do.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "theory",
+   "method"
   ]
  },
  {

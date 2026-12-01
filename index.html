@@ -634,6 +634,102 @@ table.x-conf td.diag{background:color-mix(in srgb, var(--good) calc(var(--k) * 5
 .s-hzcap{position:absolute; left:10px; top:10px; font-size:0.75rem; color:#e8ecf6; background:rgba(7,11,22,0.62); padding:3px 9px; border-radius:6px}
 .s-iso-wrap{background:#f4f0e6}
 @media (max-width:640px){ .s-hzdia{width:56%} }
+/* Around you: From perceiving a place to feeling awe (js/41_space_percept.js) */
+
+/* look first: two pictures to choose between, on the dark well */
+.pc-look{background:var(--well); color:var(--well-ink); border-radius:var(--r); padding:20px 22px 22px; display:grid; gap:14px}
+.pc-look .eyebrow{color:var(--well-muted)}
+.pc-look-h h3{font:500 1.375rem/1.35 var(--serif); color:#fff; margin:4px 0 0; max-width:44rem}
+.pc-hint{margin:6px 0 0; font-size:0.875rem; color:var(--well-muted); display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px}
+.pc-pair{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.pc-pair.is-picked{max-width:680px}   /* after a choice the pictures step back so the answer is in view */
+.pc-ph{position:relative; display:block; padding:0; border:0; border-radius:10px; overflow:hidden; aspect-ratio:3 / 2; background:var(--well-2); cursor:pointer; box-shadow:0 0 0 1px var(--well-rule); transition:opacity .35s ease, box-shadow .2s ease}
+.pc-ph img{display:block; width:100%; height:100%; object-fit:cover; transition:transform .6s ease}
+.pc-ph:hover img{transform:scale(1.025)}
+.pc-ph:focus-visible{outline:3px solid #ffc247; outline-offset:2px}
+.pc-ph.on{box-shadow:0 0 0 3px #ffc247}
+.pc-ph.off{opacity:0.5}
+.pc-ph[aria-pressed]:is(.on, .off){cursor:default}
+.pc-ph.on:hover img, .pc-ph.off:hover img{transform:none}
+.pc-cap{position:absolute; left:0; right:0; bottom:0; padding:28px 12px 10px; text-align:left; font:600 0.875rem/1.3 var(--f); color:#fff; background:linear-gradient(transparent, rgba(5,8,16,0.78))}
+.pc-ph .badge-ai{top:8px; bottom:auto}
+.pc-rev{display:grid; gap:10px; border-top:1px solid var(--well-rule); padding-top:14px}
+.pc-rev p{margin:0; font-size:0.9375rem; line-height:1.65; color:var(--well-ink); max-width:52rem}
+.pc-rev b{color:#fff}
+.pc-you{font:500 1.0625rem/1.5 var(--serif)}
+.pc-nums{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:10px; margin:0}
+.pc-nums > div{background:var(--well-2); border:1px solid var(--well-rule); border-radius:8px; padding:9px 12px}
+.pc-nums dt{font-size:0.6875rem; font-weight:650; letter-spacing:0.05em; text-transform:uppercase; color:var(--well-muted)}
+.pc-nums dd{margin:3px 0 0; font-size:0.875rem; color:#fff; line-height:1.45}
+.pc-sum{margin:0; font-size:0.9375rem; line-height:1.65; max-width:52rem}
+.pc-acts{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:0}
+.pc-look .btn:not(.primary){background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.22); color:var(--well-ink)}
+.pc-look .btn:not(.primary):hover{border-color:rgba(255,255,255,0.5)}
+.pc-look .chip{background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.22); color:var(--well-ink)}
+.pc-look .chip:hover{border-color:rgba(255,255,255,0.5); color:#fff}
+
+/* the chain: five links in a row, the chosen one opened below */
+.pc-chain{margin-top:28px; display:grid; gap:12px; scroll-margin-top:calc(var(--top, 60px) + 12px)}
+.pc-head .small{margin:4px 0 0; max-width:46rem}
+.pc-rail{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:10px}
+.pc-rail li{position:relative; display:flex}
+.pc-rail li:not(:last-child)::after{content:""; position:absolute; top:26px; right:-10px; width:10px; height:2px; background:var(--rule)}
+.pc-rail button{flex:1; display:grid; gap:4px; align-content:start; text-align:left; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:12px 12px 13px; cursor:pointer; transition:border-color .15s ease, background .15s ease}
+.pc-rail button:hover{border-color:var(--ink-2)}
+.pc-rail button[aria-selected="true"]{border-color:var(--brand); background:var(--brand-soft); box-shadow:inset 0 0 0 1px var(--brand)}
+.pc-n{width:26px; height:26px; border-radius:50%; display:grid; place-items:center; font:650 0.8125rem/1 var(--f); color:var(--brand); border:1.5px solid var(--brand); background:var(--surface)}
+.pc-rail button[aria-selected="true"] .pc-n{background:var(--brand); color:var(--on-brand)}
+.pc-name{font-weight:650; font-size:0.9375rem; line-height:1.3}
+.pc-short{font-size:0.8125rem; color:var(--muted); line-height:1.35}
+.pc-rail .meter{margin-top:4px}
+.pc-link{display:grid; grid-template-columns:minmax(0, 1.4fr) minmax(0, 1fr); gap:28px; padding:20px 22px 22px}
+.pc-link h3{font:500 1.375rem/1.3 var(--serif); color:var(--ink); margin:4px 0 8px}
+.pc-link p{margin:0 0 6px; font-size:0.9375rem; line-height:1.65; color:var(--ink-2)}
+.pc-side{border-left:1px solid var(--rule); padding-left:24px}
+.pc-k{font-size:0.75rem!important; font-weight:650; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted)!important; margin:14px 0 4px!important; line-height:1.4!important}
+.pc-side .pc-k:first-child{margin-top:2px!important}
+.pc-lvl{display:flex; align-items:center; gap:10px; font-weight:600; color:var(--ink)!important}
+.pc-go{display:flex; flex-wrap:wrap; gap:8px}
+.pc-next{margin-top:16px!important}
+.pc-gap{background:var(--sunk); border-radius:var(--r); padding:14px 20px 16px}
+.pc-gap p{margin:0; font-size:0.9375rem; line-height:1.65; color:var(--ink-2); max-width:56rem}
+.pc-gap .pc-k{margin-top:0!important}
+
+/* theories, questions, activity */
+.pc-theo{gap:10px}
+.pc-who{margin-left:10px; font-weight:500; font-size:0.8125rem; color:var(--muted)}
+.pc-th .fold-d{display:flex; align-items:center; gap:8px}
+.pc-qs{display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap:12px}
+.pc-q{border:1px solid var(--rule); border-radius:10px; padding:14px 16px 15px; background:var(--surface)}
+.pc-q h4{margin:8px 0 6px; font-size:1rem; line-height:1.4; color:var(--ink)}
+.pc-q p{margin:0; font-size:0.875rem; line-height:1.6; color:var(--ink-2)}
+.pc-ql{display:flex; align-items:center; gap:4px}
+.pc-ql span{font-size:0.75rem; color:var(--muted); margin-left:4px}
+.pc-tag{width:22px; height:22px; border-radius:50%; display:grid; place-items:center; padding:0; font:650 0.75rem/1 var(--f); color:var(--brand); background:transparent; border:1.5px solid var(--brand); cursor:pointer}
+.pc-tag:hover{background:var(--brand); color:var(--on-brand)}
+.pc-steps{margin:0; padding-left:22px; display:grid; gap:12px; max-width:52rem}
+.pc-steps li{color:var(--ink-2)}
+.pc-steps li b{color:var(--ink)}
+.pc-min{margin-left:8px; font-size:0.75rem; color:var(--muted); border:1px solid var(--rule); border-radius:999px; padding:1px 8px}
+.pc-steps p{margin:4px 0 0; font-size:0.9375rem; line-height:1.6}
+
+@media (max-width:900px){
+  .pc-rail{grid-template-columns:1fr; gap:6px}
+  .pc-rail li:not(:last-child)::after{top:auto; bottom:-6px; right:auto; left:24px; width:2px; height:6px}
+  .pc-rail button{grid-template-columns:auto 1fr auto; align-items:center; column-gap:10px; padding:10px 12px}
+  .pc-rail .pc-short{display:none}
+  .pc-rail .meter{margin-top:0}
+  .pc-link{grid-template-columns:1fr; gap:6px; padding:18px 16px 20px}
+  .pc-side{border-left:0; padding-left:0; border-top:1px solid var(--rule); padding-top:8px}
+}
+@media (max-width:640px){
+  .pc-look{padding:16px 14px 18px}
+  .pc-pair{gap:10px; grid-template-columns:1fr}   /* large and stacked while choosing, side by side once chosen */
+  .pc-pair.is-picked{grid-template-columns:1fr 1fr; gap:8px}
+  .pc-cap{font-size:0.75rem; padding:22px 8px 7px}
+  .pc-nums{grid-template-columns:1fr}
+  .pc-look-h h3{font-size:1.1875rem}
+}
 /* Evidence and Glossary tabs */
 .e-tools, .g-tools{display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; position:sticky; top:calc(var(--hdr) + 8px); z-index:5}
 .e-search{flex:1 1 300px; display:flex}
@@ -1480,8 +1576,26 @@ details.s-more > summary + *{margin-top:8px}
   <div class="sec-h"><p class="kicker">Around you</p><h2 id="sTitle">From the world to awe</h2>
     <p class="small" id="sLede">Awe starts outside you. A scene has a size, a shape and a light that can be measured, and your nervous system measures them too.</p></div>
 
+  <!-- ===== from perceiving a place to feeling awe ===== -->
+  <div class="s-pane" id="sPercept">
+    <div class="pc-look" id="pcLook"></div>
+    <div class="pc-chain" id="pcChain">
+      <div class="pc-head"><p class="eyebrow">The chain, link by link</p><p class="small">Five links from a place to a feeling. The bars show how strong the evidence is for each link: three for well established, none for not tested. Choose a link.</p></div>
+      <ol class="pc-rail" id="pcRail" role="tablist" aria-label="The five links"></ol>
+      <div class="panel-c pc-link" id="pcLink" role="tabpanel" aria-live="polite"></div>
+      <div class="pc-gap" id="pcGap"></div>
+    </div>
+    <div class="folds">
+      <details class="fold"><summary><span class="fold-t">Five ideas about why seeing a place could lead to awe</span><span class="fold-d">The sublime, ecological perception, prospect and refuge, arousal from novelty, and predictive processing: what each predicts, and whether anyone has tested it for awe.</span></summary><div class="fold-b pc-theo" id="pcTheo"></div></details>
+      <details class="fold"><summary><span class="fold-t">Six questions nobody has answered</span><span class="fold-d">Each names the links it would test and a way to test it, from GPS viewsheds to virtual bodies.</span></summary><div class="fold-b"><div class="pc-qs" id="pcQs"></div></div></details>
+      <details class="fold"><summary><span class="fold-t">Supported, overstated, or not supported?</span><span class="fold-d">Seven statements about perception and awe.</span></summary><div class="fold-b"><div id="pcCheck"></div></div></details>
+      <details class="fold"><summary><span class="fold-t">A class activity: walk the chain</span><span class="fold-d">Fifty minutes: two places near the classroom, five links, one proposed test.</span></summary><div class="fold-b"><ol class="pc-steps" id="pcAct"></ol></div></details>
+    </div>
+    <div class="tn"><b>Teaching note</b>This page joins the five interactive views of Around you into one argument, and works as the opening of week 8. Start with the three pairs before saying anything about theory; ask for a show of hands at each pair, then reveal. The second pair is a trap worth using: the summit view is both farther and more rugged, so ask what a cleaner comparison would hold constant. Then walk the five links and stop at the strength bars: links 1 to 3 rest on physics, physiology and photographs, link 4 on self-report, and the whole chain has never been measured at one real place. Two statements on this page are the page’s own inferences and are labeled as such: the bridge from openness and ruggedness in the first glance to perceived vastness, and the idea that prospect without refuge tilts awe toward fear. Good discussion questions: which link would a geographer measure, which a neuroscientist, and which a psychologist? Which of the five theories makes the riskiest prediction?</div>
+  </div>
+
   <!-- ===== sunrise ===== -->
-  <div class="s-pane" id="sSun">
+  <div class="s-pane" id="sSun" hidden>
     <div class="layout2">
       <div class="well">
         <div class="stage" id="sunStage">
@@ -5159,6 +5273,25 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "berlyne1971",
+  "authors": "Berlyne DE",
+  "year": 1971,
+  "title": "Aesthetics and Psychobiology",
+  "journal": "Appleton-Century-Crofts, New York",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://openlibrary.org/search?title=aesthetics+and+psychobiology&author=berlyne",
+  "kind": "book",
+  "design": "Theoretical book that joins experiments on curiosity, exploration and arousal with a psychology of art.",
+  "finding": "What draws attention to a picture or a place are its collative properties, so called because they require comparing what is seen with what was seen before or expected: novelty, complexity, surprisingness and incongruity. These raise arousal; pleasure is greatest at moderate arousal and falls at very high levels (an inverted U).",
+  "limits": "Built on laboratory stimuli such as polygons and simple patterns. The inverted U has had uneven support in later work, and the book does not discuss awe.",
+  "verified": "partly",
+  "topics": [
+   "theory",
+   "space"
+  ]
+ },
+ {
   "id": "bermudez2017",
   "authors": "Bermudez J, Krizaj D, Lipschitz DL, Bueler CE, Rogowska J, Yurgelun-Todd D, et al.",
   "year": 2017,
@@ -5742,6 +5875,24 @@ window.AWE.evidence = [
    "awe",
    "theory",
    "method"
+  ]
+ },
+ {
+  "id": "clark2013",
+  "authors": "Clark A",
+  "year": 2013,
+  "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+  "journal": "Behavioral and Brain Sciences",
+  "volume_pages": "36(3):181-204",
+  "doi": "10.1017/S0140525X12000477",
+  "url": "https://doi.org/10.1017/S0140525X12000477",
+  "kind": "review or theory",
+  "design": "Target article with open peer commentary. Reviews hierarchical predictive processing as a general account of perception and action.",
+  "finding": "The brain is described as constantly predicting its own sensory input from a model of the world; what travels up the hierarchy is mainly the error between prediction and input, and perception is the brain's best guess that reduces this error, weighted by how reliable each signal is expected to be.",
+  "limits": "A broad framework that many findings can be made to fit; critics in the commentary ask what result it rules out. It does not mention awe; applying it to awe is this module's step.",
+  "verified": "partly",
+  "topics": [
+   "theory"
   ]
  },
  {
@@ -6764,6 +6915,25 @@ window.AWE.evidence = [
   "discipline": "politics"
  },
  {
+  "id": "gibson1979",
+  "authors": "Gibson JJ",
+  "year": 1979,
+  "title": "The Ecological Approach to Visual Perception",
+  "journal": "Houghton Mifflin, Boston (reissued by Psychology Press, 2014)",
+  "volume_pages": "",
+  "doi": "10.4324/9781315740218",
+  "url": "https://doi.org/10.4324/9781315740218",
+  "kind": "book",
+  "design": "Theoretical book. Gibson argues from experiments on perception and from the optics of a moving observer, without new data of his own.",
+  "finding": "Animals perceive the layout of their surroundings directly from the light that reaches a moving eye, and what they perceive first is what the place affords: what it lets a body of their size do (walk on, climb, hide in, reach). The horizon and the eye height of the observer give a built-in ruler for the size of things.",
+  "limits": "A theory of perception, not of emotion. How affordances are coded in the brain, and whether perception is as direct as Gibson claimed, are still disputed. It says nothing about awe.",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "theory"
+  ]
+ },
+ {
   "id": "goclowska2023",
   "authors": "Gocłowska MA, Elliot AJ, van Elk M, Bulska D, Thorstenson CA, Baas M",
   "year": 2023,
@@ -6962,6 +7132,25 @@ window.AWE.evidence = [
    "awe",
    "theory",
    "culture"
+  ]
+ },
+ {
+  "id": "greene2009",
+  "authors": "Greene MR, Oliva A",
+  "year": 2009,
+  "title": "The briefest of glances: the time course of natural scene understanding",
+  "journal": "Psychological Science",
+  "volume_pages": "20(4):464-472",
+  "doi": "10.1111/j.1467-9280.2009.02316.x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2742770/",
+  "kind": "human experiment",
+  "design": "Observers saw photographs of natural scenes for very short times, each followed by a mask, and either named the basic category (mountain, lake, forest) or classified a global property (for example a large space, or navigable). The shortest exposure that gave 75 percent correct answers was found for each task.",
+  "finding": "All thresholds were short: 19 to 67 milliseconds, with performance at its best by about 100 milliseconds. Global properties were classified with significantly less exposure than basic categories, so there is a moment when a scene is already seen as a large space before it is seen as a mountain or a lake.",
+  "limits": "Photographs on a screen and judgments with a forced choice. It shows what information is available early, not what is felt; no emotion was measured.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "method"
   ]
  },
  {
@@ -7763,6 +7952,25 @@ window.AWE.evidence = [
    "culture"
   ],
   "discipline": "politics"
+ },
+ {
+  "id": "kaplan1989",
+  "authors": "Kaplan R, Kaplan S",
+  "year": 1989,
+  "title": "The Experience of Nature: A Psychological Perspective",
+  "journal": "Cambridge University Press, Cambridge",
+  "volume_pages": "",
+  "doi": "",
+  "url": "https://openlibrary.org/search?title=the+experience+of+nature&author=kaplan",
+  "kind": "book",
+  "design": "Book that summarizes two decades of studies in which people rated photographs of natural scenes, plus the authors' framework of why people prefer some places.",
+  "finding": "People prefer scenes that help them make sense of a place and that invite them to explore it. Four qualities carry this: coherence and complexity, which can be read at once from the picture plane, and legibility and mystery, which promise more understanding or more to discover if one walks in. The book also sets out the restorative effect of nature later called attention restoration theory.",
+  "limits": "The outcome in nearly all of these studies is preference for photographs, not awe. Later reviews found mystery and refuge the least consistent of the proposed predictors (dosen2016 in the module).",
+  "verified": "partly",
+  "topics": [
+   "space",
+   "theory"
+  ]
  },
  {
   "id": "kaplan1995",
@@ -9203,6 +9411,25 @@ window.AWE.evidence = [
   "topics": [
    "awe",
    "geo",
+   "space",
+   "method"
+  ]
+ },
+ {
+  "id": "oliva2001",
+  "authors": "Oliva A, Torralba A",
+  "year": 2001,
+  "title": "Modeling the shape of the scene: A holistic representation of the spatial envelope",
+  "journal": "International Journal of Computer Vision",
+  "volume_pages": "42(3):145-175",
+  "doi": "10.1023/A:1011139631724",
+  "url": "https://doi.org/10.1023/A:1011139631724",
+  "kind": "review or theory",
+  "design": "A computational model of scene recognition. Human observers sorted photographs of scenes; the authors then estimated a few perceptual dimensions of each scene from the spread of image energy across spatial frequencies and orientations, without finding any object.",
+  "finding": "A small set of global dimensions, among them naturalness, openness, roughness, expansion and ruggedness, could be estimated from coarse image structure alone and was enough to place scenes into categories that matched human sorting. A scene's shape can be read before its parts.",
+  "limits": "A model fitted to photographs, not a brain study, and the dimensions were chosen by the authors. It does not measure feeling.",
+  "verified": "partly",
+  "topics": [
    "space",
    "method"
   ]
@@ -11347,6 +11574,26 @@ window.AWE.evidence = [
   ]
  },
  {
+  "id": "warren1984",
+  "authors": "Warren WH",
+  "year": 1984,
+  "title": "Perceiving affordances: visual guidance of stair climbing",
+  "journal": "Journal of Experimental Psychology: Human Perception and Performance",
+  "volume_pages": "10(5):683-703",
+  "doi": "10.1037/0096-1523.10.5.683",
+  "url": "https://doi.org/10.1037/0096-1523.10.5.683",
+  "kind": "human experiment",
+  "design": "Three experiments in which adults of different heights judged whether stairs of varying riser height were climbable and which they preferred, with energy use measured during climbing.",
+  "finding": "The boundary between climbable and unclimbable stairs, as people saw it, was predicted by a biomechanical model that scales riser height to leg length, and the riser height people preferred matched the height at which climbing used the least energy. People see a place in units of their own body.",
+  "limits": "Stairs and climbing, not scenes or emotions. It shows that perception can be body-scaled; it does not show that vast scenes are judged by what a body cannot do.",
+  "verified": "yes",
+  "topics": [
+   "space",
+   "theory",
+   "method"
+  ]
+ },
+ {
   "id": "weber2013",
   "authors": "Weber J, Sultana S",
   "year": 2013,
@@ -11938,6 +12185,131 @@ window.AWE = window.AWE || {};
   /* amino acids by one-letter code, for the peptide drawings */
   window.AWE.aa = { Y: 'Tyr', G: 'Gly', F: 'Phe', M: 'Met', T: 'Thr', S: 'Ser', E: 'Glu', K: 'Lys', Q: 'Gln', P: 'Pro', L: 'Leu', V: 'Val', N: 'Asn', A: 'Ala', I: 'Ile' };
 })();
+</script>
+<script>
+/* The Neuroscience of Awe: Around you, From perceiving a place to feeling awe. Three pairs of pictures to look at first,
+   the chain of five links from a place to the feeling with the strength of the evidence for each, five theories of why
+   perceiving a place could lead to awe, open questions, a claim check and a class activity. Citations are {id} records in
+   data/30_evidence.js. level: 3 well established, 2 supported with limits, 1 suggestive or tested only indirectly, 0 not tested. */
+window.AWE = window.AWE || {};
+window.AWE.percept = {
+  pairs: [
+    { q: 'Same hill, same morning: which light moves you more?', link: 1,
+      a: ['sun_hill_d', 'The sun on the horizon'], b: ['sun_hill_e', 'The sun ten degrees up'],
+      nums: [['Sun elevation', 'about 0° against 10°'], ['Light on the ground', 'about 300 lux against about 10,000 lux in the Sunrise model, some 30 times more'], ['Layout, distance, person', 'identical']],
+      changed: 'Only the light: how much there is, its color, and where it comes from. Every surface, every distance and the person on the hill stay the same.',
+      found: 'In an online experiment with 2,509 people, the same computer-made scene was rated higher in awe at sunrise and sunset than under a plain blue sky {smalley2023b}.' },
+    { q: 'Same sea, two eye heights: which view moves you more?', link: 3,
+      a: ['hz_1', 'From the beach, 1.7 m up'], b: ['hz_3000', 'From a summit, 3,000 m up'],
+      nums: [['Distance to the horizon', '4.7 km against 196 km, 42 times farther'], ['Area you could see', 'about 68 km² against about 120,000 km²'], ['Ground', 'flat sand against rugged rock']],
+      changed: 'The extent of the view, but not only that: the summit view is also rugged and the beach is flat, so this pair changes more than one thing at once.',
+      found: 'People in two countries agreed on which photographs looked vast. Vast scenes were highly open, or moderately open and rugged, and judged distance did not directly explain the ratings {klatzky2017}. Did your feeling grow 42 times?' },
+    { q: 'Two rooms, one person in each: which moves you more?', link: 4,
+      a: ['room_classroom', 'A classroom, 3.2 m to the ceiling'], b: ['room_nd', 'A Gothic nave, 33 m to the vault'],
+      nums: [['Height', '3.2 m against 33 m, about 19 body heights'], ['Floor', 'about 9 by 12 m against 12 by 60 m for the nave alone'], ['Light', 'side windows against high colored windows']],
+      changed: 'Mainly height, the dimension a person cannot reach or climb, with length, light and ornament changing along with it.',
+      found: 'In 60 photographs of interiors, features of immensity, adornment and sanctity each predicted awe {negami2021}. Rooms with high ceilings were more often judged beautiful {vartanian2015}.' }
+  ],
+  links: [
+    { n: 1, name: 'The place sends signals', short: 'Light, sound, air, gravity', level: 3, levelText: 'Physics, measured',
+      what: 'A place reaches you as physical energy before anyone feels anything: how much light falls and from where, its color, how long a sound keeps ringing, the wind and the cold, and the drop at an edge. All of it can be measured with instruments, with no person present.',
+      measure: 'Light on the ground in lux, about 400 to 600 at sunset and about 130,000 with the sun overhead {fact_illuminance}. How long a clap rings, from the volume and surfaces of a room {fact_sabine}. How far the horizon is, from eye height {fact_horizon}.',
+      best: 'The physics is not in question; the question is which signals change awe. The same scene was rated higher in awe at sunrise and sunset than under a plain blue sky {smalley2023b}, and longer reverberation raised wonder and transcendence in recorded music {wilkie2025}.',
+      gap: 'Both of those studies used screens or headphones. Which signals weigh most at a real place, and whether they add up, is not known.',
+      go: [['space-sun', 'Sunrise: light, measured'], ['space-church', 'Cathedral: hear a room ring']] },
+    { n: 2, name: 'The senses turn it into nerve signals', short: 'Eye, ear, inner ear, skin', level: 3, levelText: 'Well established',
+      what: 'In the retina, rods work in dim light and three kinds of cones in daylight, while ganglion cells that contain melanopsin report overall brightness to the body clock {berson2002,hattar2002}. The retina sends three streams: to the visual cortex for seeing, to the body clock, and to the superior colliculus for turning the eyes and head. The cochlea codes how a room rings, the inner ear senses tilt and the pull of gravity, and the skin feels wind and cold.',
+      measure: 'Receptor sensitivities and pathways are textbook physiology. The Sunrise view shows which kind of vision is in use at each height of the sun.',
+      best: 'Well established, mostly from animal and anatomical work {berson2002,hattar2002,curcio1990}.',
+      gap: 'Most awe experiments in the Library use pictures, video or virtual reality, which carry only sight and sound. None found for this course varied balance, wind, temperature or smell on its own, although all of them are part of standing at a real edge.',
+      go: [['space-sun', 'Sunrise: steps 2 to 4']] },
+    { n: 3, name: 'The layout is read in a glance', short: 'Openness, depth, size', level: 3, levelText: 'Established, for photographs',
+      what: 'A scene has a shape before it has a name. Shown photographs for a few hundredths of a second, people could tell a large or navigable space with less viewing time than they needed to tell a mountain from a lake; every threshold lay between 19 and 67 milliseconds {greene2009}. A computer model estimates openness, roughness, expansion and ruggedness from coarse image structure without finding a single object {oliva2001}. In the brain, the parahippocampal place area responds to the layout of a space {epstein1998}, its activity sorts scenes into open and closed {kravitz2011,park2011}, and it carries the size of a room in graded steps {park2015}. Going from a room to a continent shifts activity forward along bands of cortex that begin at these areas {peer2019}.',
+      measure: 'Openness and visible area: the isovist in Scale and the viewshed in Geography {benedikt1979,wiener2007}. Ceiling height and volume: Cathedral.',
+      best: 'Established for photographs and for rooms {greene2009,kravitz2011,park2015}.',
+      gap: 'The brain studies used photographs of rooms and ordinary landscapes, or distances recalled from memory. None showed a truly vast scene in the scanner and asked about awe, which is why “the brain has a region for vastness” is marked not supported in the Geography claim check.',
+      go: [['space-scale', 'Scale: the isovist'], ['space-geo', 'Geography: a viewshed']] },
+    { n: 4, name: 'The scene is judged too big to fit', short: 'Vastness and accommodation', level: 2, levelText: 'Supported, with limits',
+      what: 'Here perception becomes judgment. Two appraisals mark every clear case of awe: perceived vastness, and a need for accommodation, the sense that the scene does not fit what you know {keltner2003}. Vastness has a perceptual basis: people in two countries agreed on which photographs looked vast, vast scenes were highly open or moderately open and rugged, and judged distance did not directly explain the ratings {klatzky2017}. Inside buildings, immensity, adornment and sanctity each predicted awe {negami2021}. Accommodation is more than surprise: awe followed outcomes that exceeded expectations, not outcomes that merely contradicted them {goclowska2023}, and the sense that something does not fit comes with horror too {taylor2019}.',
+      measure: 'Ratings of vastness and of the need to accommodate; the Situational Awe Scale {krenzer2020}; openness and ruggedness, rated or computed from the image.',
+      best: 'Supported, with self-report and pictures {klatzky2017,negami2021,goclowska2023}.',
+      gap: 'Openness and ruggedness are two of the dimensions the scene model reads from coarse structure {oliva2001}, so the cue for vastness may already be there in the first glance. That bridge between links 3 and 4 is this page’s inference and has not been tested. Nor is it known what makes a scene, rather than an outcome, exceed expectations.',
+      go: [['space-scale', 'Scale: four scales of space'], ['space-scenes', 'Seven other places: the four questions']] },
+    { n: 5, name: 'Awe, and what follows', short: 'Small self, stillness, attention', level: 2, levelText: 'Supported, with limits',
+      what: 'The felt emotion, and the changes measured after it. People made to feel awe rated or drew themselves smaller, in collectivist and individualist samples alike {bai2017}. People who stood among towering trees helped more and felt less entitled {piff2015}. Pictures of monumental buildings were reported to slow people’s responses {joye2016}. While people watched awe videos without a task, default mode regions were less active {vanelk2019}. Across 84 experiments, images, videos, recall and real settings all produced awe {perez2023}.',
+      measure: 'Small-self drawings, helping and giving, response times, heart and skin measures, brain imaging.',
+      best: 'Supported for the small self {bai2017}; effects on behavior shrink outside the laboratory {lin2025}.',
+      gap: 'Whether a larger scene gives a stronger feeling has not been measured link by link: studies induce awe or not, and rarely vary the size of the place.',
+      go: [['ideas-theory', 'Theories: small self, absorbed attention'], ['feel', 'Experience: feel it again']] }
+  ],
+  gap: 'Each link has been studied on its own, mostly with pictures. Field studies exist, but they compare whole places, such as wild cliffs against manicured gardens {davis2013} or totality against a partial eclipse {mulvey2026}, or they follow where visitors look: under a museum dome, more time spent looking up went with a more diminished sense of self {kroghjespersen2020}. In the Library of this course, no study measured the physical properties of a place (its visible area, height, light or sound) together with the awe of the people standing in it. The chain has not been tested from end to end.',
+  theories: [
+    { name: 'The sublime: a limit of taking in', who: 'Burke 1757; Kant 1790', level: 0,
+      core: 'A scene can be too large or too powerful for the mind to gather into one whole. For Kant the imagination can take in parts one after another without end, but cannot hold them together in one view; feeling that failure while reason still thinks the whole is the mathematical sublime {kant1790}. Burke tied the sublime to greatness, power and obscurity met from a fairly safe distance {burke1757}.',
+      bridge: 'Awe as perception reaching its limit. The point at which a space can no longer be seen from one spot is Montello’s boundary between vista space and environmental space {montello1993}.',
+      predicts: 'Awe should rise most sharply for scenes just past what one glance or one viewpoint can hold, not in proportion to physical size.',
+      best: '{kant1790,burke1757,montello1993,klatzky2017}',
+      weak: 'Philosophy, not data. The limit of taking in has never been measured in an awe study.',
+      against: 'Equal awe for scenes that can be taken in from one spot and for scenes that cannot, with beauty held constant.' },
+    { name: 'Ecological perception: a place is what a body can do there', who: 'Gibson 1979', level: 0,
+      core: 'We perceive our surroundings in units of our own body and as possibilities for action: a step to climb, a gap to pass, a slope to walk {gibson1979}. People judged which stairs they could climb by riser height relative to leg length, and preferred the riser height that cost the least energy {warren1984}.',
+      bridge: 'This page’s reading: a vast scene is one whose layout exceeds every body-scaled unit, too far to walk, too high to climb, too large to act on. The small self may be that reading made conscious.',
+      predicts: 'Changing the felt size of the body, for example eye height or the size of an avatar in virtual reality, should change awe at the same scene.',
+      best: '{gibson1979,warren1984,bai2017}',
+      weak: 'Affordances have been studied for action, not emotion. No study has varied body scale and measured awe.',
+      against: 'Awe unchanged when the viewer’s felt size or reach is changed.' },
+    { name: 'Prospect, refuge and making sense of a place', who: 'Appleton 1975; Kaplan and Kaplan 1989', level: 1,
+      core: 'People prefer places that let them see without being seen: an open view, or prospect, from a protected spot, or refuge {appleton1975}. The Kaplans added that people prefer scenes they can make sense of and that invite exploration: coherence, complexity, legibility and mystery {kaplan1989}.',
+      bridge: 'Many awe scenes are nearly pure prospect with little refuge: an overlook, an edge, an open plain. This page’s hypothesis: prospect without refuge may tilt awe toward its threat-based form {gordon2017}.',
+      predicts: 'Adding a refuge to the same view, such as a wall, a rail or a shelter, should make awe more pleasant and less fearful without making it smaller.',
+      best: '{appleton1975,kaplan1989,dosen2016}',
+      weak: 'The outcome in nearly all of these studies is preference for photographs, not awe. Support was steady for prospect, mostly neutral for refuge in cities and interiors, and mostly neutral or contrary for mystery {dosen2016}.',
+      against: 'Awe and its fearful side unchanged by adding or removing refuge at the same view.' },
+    { name: 'Arousal from novelty and complexity', who: 'Berlyne 1971', level: 1,
+      core: 'What draws attention are collative properties, which require comparing what is seen with what was expected: novelty, complexity, surprise and incongruity. They raise arousal, and pleasure peaks at moderate arousal {berlyne1971}.',
+      bridge: 'Awe scenes are high on all four, yet people travel to find them, so awe does not sit on the falling side of the curve. What may keep it pleasant is that the scene still holds together.',
+      predicts: 'An unfamiliar scene should give more awe than a familiar one, and awe should fall at very high novelty or complexity unless the scene stays coherent.',
+      best: '{berlyne1971,ochadleus2023,goclowska2023,noordewier2024}',
+      weak: 'An unfamiliar canyon gave more awe than a familiar forest, but the two differ in more than familiarity {ochadleus2023}. Surprise alone is not enough: awe went with exceeded expectations, surprise with exceeded and contradicted ones alike {noordewier2024}.',
+      against: 'Awe that keeps growing with novelty and complexity, with no turn and no role for coherence.' },
+    { name: 'Predictive processing: a model forced to grow', who: 'Clark 2013', level: 1,
+      core: 'The brain constantly predicts its own sensory input; what it passes upward is mainly the error, and perception is the best guess that reduces it {clark2013}.',
+      bridge: 'A scene whose scale lies outside the predicted range forces the model to update: the need for accommodation, put in terms of prediction. Ideas, Theories treats this account in more detail.',
+      predicts: 'Awe should grow with how far a scene exceeds the expected scale, and fade as the model learns the place.',
+      best: '{clark2013,goclowska2023,taylor2019}',
+      weak: 'No numerical test from an awe study was found. A broken expectation alone is not enough {goclowska2023}.',
+      against: 'Equal awe for expected and unexpected vast scenes; awe that does not fade over repeated visits.' }
+  ],
+  questions: [
+    { q: 'Does a real overlook give more awe than its photograph, and which link loses most on a screen?', links: [1, 2, 5],
+      how: 'Take the same viewpoint in person, in virtual reality and on a screen. Measure presence, vastness and awe each time {kahn2021,troscianko2012}.' },
+    { q: 'Is the first glance enough?', links: [3, 4],
+      how: 'Flash scenes for 50 milliseconds and for 5 seconds, and rate vastness and awe. If openness and ruggedness predict awe at 50 milliseconds, the cue is in the first glance {greene2009,klatzky2017}.' },
+    { q: 'Does the visible area predict awe in the field?', links: [1, 4],
+      how: 'Ask people at many viewpoints to rate awe on their phones, compute the viewshed at each GPS point, and model awe with visible area, relief and sky view. The Geography view lists twelve candidates.' },
+    { q: 'Does the felt size of your body change awe?', links: [3, 5],
+      how: 'In virtual reality, show the same canyon from a child’s and an adult’s eye height, or with a small and a large avatar {warren1984}.' },
+    { q: 'Do the senses beyond sight and sound add awe?', links: [2],
+      how: 'Show the same edge with and without wind from a fan, vibration in the floor or the sound of the valley below, and measure awe and fear.' },
+    { q: 'Does awe at one place fade with visits, and more slowly for scenes too large to take in at once?', links: [4],
+      how: 'Compare locals with first-time visitors, or follow the same people over repeated visits {ochadleus2023}.' }
+  ],
+  activity: [
+    ['Look first', 5, 'Go through the three pairs at the top of this page. Each student writes down a choice and one word for why.'],
+    ['Two places', 15, 'In pairs, walk to two spots within five minutes of the classroom: one tall and open, one low and enclosed. At each, record link 1 with a phone: light on the ground with a light-meter app, one clap recorded to hear how long it rings, and the farthest thing you can see (measure the distance later on a map). Then each person rates from 1 to 7 how vast the place is, how much it fails to fit what they expected, and how much awe they feel.'],
+    ['Fill the chain', 15, 'Back in class, put both places through the five links. Which link differs most between them? Which link could you not measure at all?'],
+    ['Propose one test', 15, 'Each pair picks one open question from this page and writes a one-paragraph study: what is varied, what is held constant, and what is measured.']
+  ],
+  claims: [
+    ['You have to recognize a mountain before you can see that a scene is vast.', 'no', 'People classified a scene as a large space with less viewing time than they needed to name it as a mountain or a lake {greene2009}.'],
+    ['The farther you can see, the more vast a scene looks.', 'part', 'Vast scenes were highly open, or moderately open and rugged; judged distance did not directly explain vastness ratings {klatzky2017}.'],
+    ['Any big surprise can turn into awe.', 'no', 'Awe followed outcomes that exceeded expectations, not outcomes that merely contradicted them {goclowska2023}, and the sense that something does not fit also comes with horror {taylor2019}.'],
+    ['A high ceiling changes how people think.', 'part', 'In three laboratory experiments a high ceiling primed freedom and more abstract processing, but only when its height was noticeable {meyerslevy2007}. In a scanner study of 18 people, rooms with high ceilings were more often judged beautiful {vartanian2015}.'],
+    ['Awe needs a real place; pictures do not work.', 'no', 'Across 84 experiments, images, videos, recall and real settings all produced awe {perez2023}. More immersive media raised awe through a stronger sense of being there {kahn2021}.'],
+    ['People see places in units of their own bodies.', 'yes', 'For stairs, which ones looked climbable was predicted by riser height relative to leg length {warren1984}. Whether vast scenes are judged this way has not been tested.'],
+    ['Perceiving a real place and feeling awe have been measured in the same people.', 'part', 'In a museum, visitors who spent more time looking up at a dome reported a more diminished self {kroghjespersen2020}. No study in the Library measured a place’s physical properties, such as visible area or height, together with the awe of the people in it.']
+  ]
+};
 </script>
 <script>
 /* The Neuroscience of Awe: glossary terms that are not brain regions (those come from AWE.regions).
@@ -13127,7 +13499,7 @@ window.AWE.weeks = [
     discuss: ['Is awe a positive emotion?', 'A meta-analysis found similar effects for pleasant and threatening awe. Does that make them one emotion?'], do: 'Faces lab: build fear from awe with two sliders in Face and body, then compare the class’s confusion tables.', due: 'Peer feedback on design sketches.',
     tn: 'Fear and “threat-based awe”. Cross-cultural evidence: awe in Chinese students carries more fear (Stellar 2024). Have students compare the facial movements of awe, fear and amazement.' },
   { n: 8, part: 'Around you', title: 'Light, sky and landscape', q: 'What is it about a sunrise, and can vastness be mapped?', open: 'dawn', before: 'Before class: Play Dawn again and rate it again. Your week 1 rating is kept. Then read Smalley and White (2023) first.',
-    see: [['space-sun', 'Sunrise: from photon to feeling'], ['space-geo', 'Geography: a viewshed you can move']], read: [['smalley2023b', 'What was held constant and what was varied?'], ['seresinhe2017', 'What does the image-rating model learn, and whose taste is it?'], ['falchi2016', 'How is night-sky brightness mapped, and who lives under which sky?']],
+    see: [['space-percept', 'Perception to awe: the chain, link by link'], ['space-sun', 'Sunrise: from photon to feeling'], ['space-geo', 'Geography: a viewshed you can move']], read: [['smalley2023b', 'What was held constant and what was varied?'], ['seresinhe2017', 'What does the image-rating model learn, and whose taste is it?'], ['falchi2016', 'How is night-sky brightness mapped, and who lives under which sky?']],
     discuss: ['Most evidence about places concerns beauty, not awe. How would you collect an awe label for a place?', 'Does a familiar landscape stop being awe-inspiring?'], do: 'Viewshed lab: find the spot with the largest visible area on the terrain, then predict which spots people would rate highest.', due: 'Measures and materials chosen.',
     tn: 'Environmental perception, part one: the full process of a sunrise (light, retina, body clock, scenes and space) and “the geography of awe”. The viewshed experiment lets students with a GIS background shine.' },
   { n: 9, part: 'Around you', title: 'Buildings, sound and music', q: 'How do architects and composers produce awe on purpose?', open: 'nave', before: 'Before class: Play The nave and rate it. Then read Negami and Ellard first.',
@@ -14172,7 +14544,7 @@ window.AWE.activities = [
   { move: 'test', name: 'Measure the room', mins: 15, how: ['Clap once in the classroom and time the echo; then in a stairwell or atrium.', 'Estimate the height and volume of each space by pacing.', 'Enter the numbers in Around you, Cathedral and compare with what you heard.', 'Rate each space for awe. Does the rating follow the numbers?'], go: 'space-church', tip: 'Any campus has one reverberant space. Find it before class.' },
   { move: 'test', name: 'Break a classic', mins: 12, how: ['Take a famous finding and write the result that would prove it wrong.', 'In the Lab, set the true effect to “none” and run it 100 times.', 'Count the false alarms. Would any of them have been published?', 'Now read what happened when the study was repeated.'], go: 'society-effects', tip: 'Do this before the class has read the replication paper.' },
   { move: 'sum', name: 'One sentence, one doubt', mins: 6, how: ['Each student writes one sentence they now believe about today’s topic.', 'Under it, one doubt about that sentence.', 'Three students read theirs aloud; the room votes on the strongest doubt.', 'Collect the cards. Open next week with the best doubt.'], go: 'course-map', tip: 'The doubt is worth more than the sentence.' },
-  { move: 'sum', name: 'Thumbs on a claim', mins: 8, how: ['Open a claim check from Theories, Molecules, Geography or Ethics.', 'Read the claim aloud. Thumbs up, sideways or down: supported, overstated, not supported.', 'Tally, then reveal.', 'Whoever was most confident and wrong explains what fooled them.'], go: 'ideas-theory', tip: 'Being wrong together in public is good for a seminar.' },
+  { move: 'sum', name: 'Thumbs on a claim', mins: 8, how: ['Open a claim check from Theories, Molecules, Perception to awe, Geography or Ethics.', 'Read the claim aloud. Thumbs up, sideways or down: supported, overstated, not supported.', 'Tally, then reveal.', 'Whoever was most confident and wrong explains what fooled them.'], go: 'ideas-theory', tip: 'Being wrong together in public is good for a seminar.' },
   { move: 'sum', name: 'What would change your mind?', mins: 8, how: ['Put one of the seven theories on the screen.', 'Each group names one result that would make them drop it.', 'Check their answer against the card’s “What would count against it”.', 'Could that study be run this semester?'], go: 'ideas-theory', tip: 'A theory that nothing could count against is not doing any work.' }
 ];
 </script>
@@ -15383,7 +15755,7 @@ window.AWE.atlanta = [
   A.nav = [
     { id: 'feel', label: 'Experience', tip: 'Thirteen scenes with sound', items: [['feel', 'Scenes']] },
     { id: 'you', label: 'In you', tip: 'Body, brain and molecules', items: [['awe', 'What awe is'], ['faces', 'Face and body'], ['brain', 'Brain'], ['mol', 'Molecules']] },
-    { id: 'world', label: 'Around you', tip: 'Light, buildings, landscapes', items: [['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'Seven other places']] },
+    { id: 'world', label: 'Around you', tip: 'Light, buildings, landscapes', items: [['space-percept', 'Perception to awe'], ['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'Seven other places']] },
     { id: 'ideas', label: 'Ideas', tip: 'History, other disciplines, theories', items: [['ideas-history', 'History'], ['ideas-lenses', 'Many lenses'], ['ideas-power', 'Religion and sovereignty'], ['ideas-theory', 'Theories']] },
     { id: 'society', label: 'Society', tip: 'Effects, health, ethics', items: [['society-effects', 'What awe does'], ['society-health', 'Health and therapy'], ['society-ethics', 'Ethics']] },
     { id: 'lab', label: 'Lab', tip: 'Run the landmark studies yourself', items: [['lab', 'Experiments']] },
@@ -17489,6 +17861,95 @@ window.AWE.atlanta = [
 })();
 </script>
 <script>
+/* Around you: From perceiving a place to feeling awe. First three pairs of pictures to choose between (feel first), then the
+   chain of five links from a place to the feeling, each with what can be measured, the best evidence, how strong it is and
+   what is not known; then five theories, open questions, a claim check and a class activity. The text is in data/41_percept.js. */
+(function(){
+  'use strict';
+  const A = window.AWE, { $, $$, esc } = A;
+  const LEVEL = ['Not tested for awe', 'Suggestive', 'Supported, with limits', 'Well established'];
+  const TESTED = ['Not tested for awe', 'Tested only indirectly'];
+  let P = null, cur = 1, pi = 0;
+  const picks = [];
+  const meter = (n, max) => A.meter ? A.meter(n, max || 3) : '';
+  const linkName = n => (P.links.find(l => l.n === n) || {}).name || '';
+
+  /* ---- look first: one pair at a time, choose, then see what changed ---- */
+  function look(){
+    const host = $('#pcLook');
+    if (pi >= P.pairs.length){
+      const said = P.pairs.map((p, i) => { const k = picks[i]; return k === 'same' ? 'about the same' : (p[k] || p.a)[1].toLowerCase(); });
+      host.innerHTML = `<div class="pc-look-h"><p class="eyebrow">Look first · done</p><h3>Your three choices: ${esc(said.join('; '))}.</h3></div>`
+        + `<p class="pc-sum">Each pair changed a different part of the chain: the light (link 1), the extent of the view (link 3), and the height of a room (links 3 and 4). In a pair of pictures more than one thing always changes, which is why studies try to vary one thing at a time. The chain below follows a place all the way to the feeling.</p>`
+        + `<p class="pc-acts"><button type="button" class="btn sm" data-pc="again">Look again</button><button type="button" class="btn primary sm" data-pc="chain">Follow the chain ▾</button></p>`;
+      return;
+    }
+    const p = P.pairs[pi], k = picks[pi];
+    const fig = (side, [img, cap]) => `<button type="button" class="pc-ph${k === side ? ' on' : ''}${k && k !== side ? ' off' : ''}" data-pick="${side}" aria-pressed="${k === side}"><img src="${A.media(img)}" alt="${esc(cap)}" decoding="async"><span class="pc-cap">${esc(cap)}</span><span class="badge-ai">AI-generated</span></button>`;
+    let rev = '';
+    if (k){
+      const you = k === 'same' ? 'You felt little difference between them. That is a result too.' : `You chose <b>${esc(p[k][1].toLowerCase())}</b>.`;
+      rev = `<div class="pc-rev"><p class="pc-you">${you}</p><dl class="pc-nums">${p.nums.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`
+        + `<p><b>What changed.</b> ${A.rich(p.changed)}</p><p><b>What studies found.</b> ${A.rich(p.found)}</p>`
+        + `<p class="pc-acts"><button type="button" class="chip" data-link="${p.link}">Link ${p.link}: ${esc(linkName(p.link))}</button><button type="button" class="btn primary sm" data-pc="next">${pi + 1 < P.pairs.length ? 'Next pair ▸' : 'See all three ▸'}</button></p></div>`;
+    }
+    host.innerHTML = `<div class="pc-look-h"><p class="eyebrow">Look first · pair ${pi + 1} of ${P.pairs.length}</p><h3>${esc(p.q)}</h3>${k ? '' : '<p class="pc-hint">Look at each for two seconds, then tap the one that moves you more, or <button type="button" class="btn sm" data-pick="same">About the same</button></p>'}</div>`
+      + `<div class="pc-pair${k ? ' is-picked' : ''}">${fig('a', p.a)}${fig('b', p.b)}</div>` + rev;
+  }
+
+  /* ---- the chain ---- */
+  function rail(){
+    $('#pcRail').innerHTML = P.links.map(l => `<li><button type="button" role="tab" data-link="${l.n}" aria-selected="${l.n === cur}" aria-controls="pcLink"><span class="pc-n">${l.n}</span><span class="pc-name">${esc(l.name)}</span><span class="pc-short">${esc(l.short)}</span>${meter(l.level)}</button></li>`).join('');
+  }
+  function link(n){
+    const l = P.links.find(x => x.n === n); if (!l) return; cur = n;
+    $$('#pcRail [data-link]').forEach(b => b.setAttribute('aria-selected', String(+b.dataset.link === n)));
+    const next = P.links.find(x => x.n === n + 1);
+    $('#pcLink').innerHTML = `<div class="pc-main"><p class="eyebrow">Link ${l.n} of ${P.links.length} · ${esc(l.short)}</p><h3>${esc(l.name)}</h3><p>${A.rich(l.what)}</p><p class="pc-k">Measure it</p><p>${A.rich(l.measure)}</p></div>`
+      + `<div class="pc-side"><p class="pc-k">How strong</p><p class="pc-lvl">${meter(l.level)}<span>${esc(l.levelText || LEVEL[l.level])}</span></p><p>${A.rich(l.best)}</p>`
+      + `<p class="pc-k">Not known yet</p><p>${A.rich(l.gap)}</p>`
+      + `<p class="pc-k">Try it</p><p class="pc-go">${l.go.map(([g, t]) => `<button type="button" class="btn sm" data-go="${esc(g)}">${esc(t)} ▸</button>`).join('')}</p>`
+      + (next ? `<p class="pc-next"><button type="button" class="btn primary sm" data-link="${next.n}">Next: ${esc(next.name)} ▸</button></p>` : '') + `</div>`;
+  }
+
+  /* ---- theories, questions, the activity ---- */
+  function theories(){
+    $('#pcTheo').innerHTML = P.theories.map(t => `<details class="fold i-a pc-th"><summary><span class="fold-t">${esc(t.name)}<span class="pc-who">${esc(t.who)}</span></span><span class="fold-d">${meter(t.level, 2)} ${esc(TESTED[t.level])}</span></summary><div class="fold-b"><dl class="i-dl">`
+      + `<dt>The idea</dt><dd>${A.rich(t.core)}</dd><dt>The bridge to awe</dt><dd>${A.rich(t.bridge)}</dd><dt>It predicts</dt><dd>${A.rich(t.predicts)}</dd>`
+      + `<dt>Sources</dt><dd>${A.bare(t.best)}</dd><dt>Weakest point</dt><dd>${A.rich(t.weak)}</dd><dt>What would count against it</dt><dd>${A.rich(t.against)}</dd></dl></div></details>`).join('');
+  }
+  function questions(){
+    $('#pcQs').innerHTML = P.questions.map(q => `<div class="pc-q"><p class="pc-ql">${q.links.map(n => `<button type="button" class="pc-tag" data-link="${n}" title="${esc(linkName(n))}">${n}</button>`).join('')}<span>link${q.links.length > 1 ? 's' : ''}</span></p><h4>${esc(q.q)}</h4><p>${A.rich(q.how)}</p></div>`).join('');
+  }
+  function activity(){
+    $('#pcAct').innerHTML = P.activity.map(([t, m, how]) => `<li><b>${esc(t)}</b><span class="pc-min">${m} min</span><p>${A.rich(how)}</p></li>`).join('');
+  }
+
+  function toChain(n){ if (n) link(n); const el = $('#pcChain'); if (el) el.scrollIntoView({ behavior: A.reduced ? 'auto' : 'smooth', block: 'start' }); }
+  function init(){
+    P = A.percept; if (!P) return;
+    look(); rail(); link(1); theories(); questions(); activity();
+    $('#pcGap').innerHTML = `<p class="pc-k">What has not been measured</p><p>${A.rich(P.gap)}</p>`;
+    if (A.claimCheck) A.claimCheck($('#pcCheck'), P.claims);
+    $('#pcLook').addEventListener('click', e => {
+      const b = e.target.closest('[data-pick], [data-pc], [data-link]'); if (!b) return;
+      if (b.dataset.pick){ if (!picks[pi]){ picks[pi] = b.dataset.pick; look(); } return; }
+      if (b.dataset.link){ toChain(+b.dataset.link); return; }
+      const k = b.dataset.pc;
+      if (k === 'next'){ pi++; look(); $('#pcLook').scrollIntoView({ behavior: 'auto', block: 'nearest' }); }
+      else if (k === 'again'){ pi = 0; picks.length = 0; look(); }
+      else if (k === 'chain') toChain();
+    });
+    $('#sPercept').addEventListener('click', e => { if (e.target.closest('#pcLook')) return; const b = e.target.closest('[data-link]'); if (!b) return; const n = +b.dataset.link; if (b.closest('#pcRail, #pcLink')) link(n); else toChain(n); });
+    $('#pcRail').addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft' && e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      const n = A.clamp(cur + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1), 1, P.links.length); link(n); $(`#pcRail [data-link="${n}"]`).focus(); e.preventDefault();
+    });
+  }
+  A.space = A.space || {}; A.space.percept = { init, link, state: () => ({ cur, pair: pi, picks: picks.slice() }) };
+})();
+</script>
+<script>
 /* Around you, Cathedral: a room you can stretch from a bedroom to the tallest Gothic vault. The picture is rebuilt from
    four numbers (height, width, length, share of glass); the panel reports what a visitor's senses receive: volume,
    height against the body, how far the head must tilt, and the reverberation time, which you can also hear. */
@@ -17972,17 +18433,18 @@ window.AWE.atlanta = [
 })();
 </script>
 <script>
-/* Around you: switches between the views of the Space section (sunrise, cathedral, scale, geography, more scenes);
+/* Around you: switches between the views of the Space section (from perception to awe, sunrise, cathedral, scale, geography, more scenes);
    each is built when first opened. The menu at the top of the page chooses the view. */
 (function(){
   'use strict';
   const A = window.AWE, { $ } = A;
-  const HEAD = { sun: ['One sunrise, from photon to feeling', 'Move the sun and follow its light through the air, the eye and the brain. Eight steps, each marked as measured or inferred.'],
+  const HEAD = { percept: ['From perceiving a place to feeling awe', 'How does a place become a feeling? Look first, then follow one chain: the light and sound a place sends, a layout read in a glance, and the judgment that the scene is too big to fit. Each link shows how strong its evidence is.'],
+    sun: ['One sunrise, from photon to feeling', 'Move the sun and follow its light through the air, the eye and the brain. Eight steps, each marked as measured or inferred.'],
     church: ['Build a cathedral, and hear it', 'Pick a room, from a bedroom to the tallest Gothic vault, or build your own. See what the space measures, then clap or play a chord in it.'],
     scale: ['How big is vast?', 'Drag the eye-height slider and watch how far you can see. Geographers sort space into four scales; awe begins where a scene is too large to take in from one spot.'],
     geo: ['The geography of awe', 'Can vastness be mapped? Drag the viewer across a terrain and watch what becomes visible.'],
     scenes: ['Seven other places', 'For any scene that moves people, ask the same four questions: what is vast, how does it reach the senses, what does the brain do with it, and how could you measure it?'] };
-  const view = A.viewer('space', { sun: { el: '#sSun', init: () => A.space.sun.init() }, church: { el: '#sChurch', init: () => A.space.church.init() }, scale: { el: '#sScale', init: () => A.space.scale.init() }, geo: { el: '#sGeo', init: () => A.space.geo.init() }, scenes: { el: '#sScenes', init: () => A.space.scenes.init() } });
+  const view = A.viewer('space', { percept: { el: '#sPercept', init: () => A.space.percept.init() }, sun: { el: '#sSun', init: () => A.space.sun.init() }, church: { el: '#sChurch', init: () => A.space.church.init() }, scale: { el: '#sScale', init: () => A.space.scale.init() }, geo: { el: '#sGeo', init: () => A.space.geo.init() }, scenes: { el: '#sScenes', init: () => A.space.scenes.init() } });
   function show(s){ if (!HEAD[s]) return; $('#sTitle').textContent = HEAD[s][0]; $('#sLede').textContent = HEAD[s][1]; view(s); }
   A.onTab('space', null, show);
   A.space.show = show;

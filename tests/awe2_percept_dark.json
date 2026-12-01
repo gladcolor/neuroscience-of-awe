@@ -1,0 +1,23 @@
+[
+ {
+  "js": "Object.defineProperty(document, 'hidden', { get: () => false }); location.hash = '#space'; window.scrollTo(0, 0);",
+  "wait": 3,
+  "shot": "p_top",
+  "sel": "VIEWPORT",
+  "eval": "JSON.stringify({ err: window.__e, hash: location.hash, sub: [...document.querySelectorAll('#subnav button')].map(b => b.textContent + (b.getAttribute('aria-selected') === 'true' ? '*' : '')), title: document.querySelector('#sTitle').textContent, imgs: [...document.querySelectorAll('#pcLook img')].map(i => i.complete && i.naturalWidth) })"
+ },
+ {
+  "js": "document.querySelector('#pcRail [data-link=\"4\"]').click();",
+  "wait": 1,
+  "shot": "p_chain4",
+  "sel": "#pcChain",
+  "eval": "JSON.stringify({ h: document.querySelector('#pcLink h3').textContent, cites: document.querySelectorAll('#pcLink .cite').length, empty: [...document.querySelectorAll('#pcLink p')].filter(p => !p.textContent.trim()).length })"
+ },
+ {
+  "js": "document.querySelector('#pcQs').scrollIntoView({ block: 'start' }); window.scrollBy(0, -90);",
+  "wait": 1,
+  "shot": "p_qs",
+  "sel": "VIEWPORT",
+  "eval": "1"
+ }
+]

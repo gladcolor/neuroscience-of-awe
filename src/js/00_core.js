@@ -21,7 +21,7 @@
   A.nav = [
     { id: 'feel', label: 'Experience', tip: 'Thirteen scenes with sound', items: [['feel', 'Scenes']] },
     { id: 'you', label: 'In you', tip: 'Body, brain and molecules', items: [['awe', 'What awe is'], ['faces', 'Face and body'], ['brain', 'Brain'], ['mol', 'Molecules']] },
-    { id: 'world', label: 'Around you', tip: 'Light, buildings, landscapes', items: [['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'Seven other places']] },
+    { id: 'world', label: 'Around you', tip: 'Light, buildings, landscapes', items: [['space-percept', 'Perception to awe'], ['space-sun', 'Sunrise'], ['space-church', 'Cathedral'], ['space-scale', 'Scale'], ['space-geo', 'Geography'], ['space-scenes', 'Seven other places']] },
     { id: 'ideas', label: 'Ideas', tip: 'History, other disciplines, theories', items: [['ideas-history', 'History'], ['ideas-lenses', 'Many lenses'], ['ideas-power', 'Religion and sovereignty'], ['ideas-theory', 'Theories']] },
     { id: 'society', label: 'Society', tip: 'Effects, health, ethics', items: [['society-effects', 'What awe does'], ['society-health', 'Health and therapy'], ['society-ethics', 'Ethics']] },
     { id: 'lab', label: 'Lab', tip: 'Run the landmark studies yourself', items: [['lab', 'Experiments']] },

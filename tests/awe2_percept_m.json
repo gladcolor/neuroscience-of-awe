@@ -1,0 +1,44 @@
+[
+ {
+  "js": "Object.defineProperty(document, 'hidden', { get: () => false }); location.hash = '#space'; window.scrollTo(0, 0);",
+  "wait": 3,
+  "shot": "p_top",
+  "sel": "VIEWPORT",
+  "eval": "JSON.stringify({ err: window.__e, over: document.documentElement.scrollWidth - innerWidth })"
+ },
+ {
+  "js": "document.querySelector('#pcLook [data-pick=b]').click();",
+  "wait": 1.5,
+  "shot": "p_pick1",
+  "sel": "VIEWPORT",
+  "eval": "JSON.stringify({ rev: !!document.querySelector('.pc-rev'), cites: document.querySelectorAll('.pc-rev .cite').length })"
+ },
+ {
+  "js": "document.querySelector('#pcChain').scrollIntoView({ block: 'start' }); window.scrollBy(0, -70);",
+  "wait": 1.2,
+  "shot": "p_chain1",
+  "sel": "VIEWPORT",
+  "eval": "JSON.stringify({ links: document.querySelectorAll('#pcRail button').length, cites: document.querySelectorAll('#pcLink .cite').length })"
+ },
+ {
+  "js": "document.querySelector('#pcRail [data-link=\"4\"]').click();",
+  "wait": 1,
+  "shot": "p_chain4",
+  "sel": "#pcChain",
+  "eval": "JSON.stringify({ h: document.querySelector('#pcLink h3').textContent, cites: document.querySelectorAll('#pcLink .cite').length, empty: [...document.querySelectorAll('#pcLink p')].filter(p => !p.textContent.trim()).length })"
+ },
+ {
+  "js": "document.querySelector('#pcQs').scrollIntoView({ block: 'start' }); window.scrollBy(0, -90);",
+  "wait": 1,
+  "shot": "p_qs",
+  "sel": "VIEWPORT",
+  "eval": "1"
+ },
+ {
+  "js": "window.scrollTo(0,0); document.querySelector('#pcLook').scrollIntoView({block:'start'}); window.scrollBy(0,-120);",
+  "wait": 1,
+  "shot": "m_rev",
+  "sel": "VIEWPORT",
+  "eval": "JSON.stringify({ over: document.documentElement.scrollWidth - innerWidth, err: window.__e })"
+ }
+]

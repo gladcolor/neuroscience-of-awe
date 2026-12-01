@@ -54,7 +54,7 @@ miss = [i for i in E if i not in topics]; assert not miss, ('records without a t
 # version 2: the second literature review (research2/cluster_D..H.json): how awe is evoked, theory and critique, human
 # pharmacology, geography, and the other disciplines. Records carry their own topics; a source found by two searches is merged.
 TOPICS2 = ['awe', 'pleasure', 'wonder', 'fear', 'amaze', 'amuse', 'space', 'light', 'arch', 'sound', 'theory', 'method', 'pharm', 'culture', 'geo', 'ethics', 'apply']
-MAIN = {'D': 'sound', 'E': 'theory', 'F': 'pharm', 'G': 'geo', 'H': 'culture', 'I': 'method', 'J': 'culture', 'K': 'theory', 'L': 'geo', 'M': 'theory', 'N': 'space'}
+MAIN = {'D': 'sound', 'E': 'theory', 'F': 'pharm', 'G': 'geo', 'H': 'culture', 'I': 'method', 'J': 'culture', 'K': 'theory', 'L': 'geo', 'M': 'theory', 'N': 'space', 'O': 'space'}
 disc = {}
 import glob
 for path in sorted(glob.glob(os.path.join(D, 'research2', 'cluster_*.json'))):
